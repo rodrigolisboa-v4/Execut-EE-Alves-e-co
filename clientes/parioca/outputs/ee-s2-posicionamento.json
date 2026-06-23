@@ -1,0 +1,307 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-10",
+    "inputs_used": [
+      "client.json briefing v1",
+      "ee-s1-persona-icp.json v1",
+      "ee-s2-pesquisa-mercado.json v1",
+      "ee-s1-swot.json v1",
+      "base-de-conhecimento/instagram-audit-20260610.md"
+    ],
+    "status": "aprovado"
+  },
+
+  "summary": "Parioca posicionada como 'A mercearia do bairro que já resolveu antes de você chegar' — território 'Perto. Completa. Familiar.' único na Região dos Lagos (RJ), construído sobre 2,4 anos de histórico real e mascote consolidado. PUV: 'A única loja completa do bairro — do pão da manhã ao gelo do churrasco, a 5 minutos de onde você está.'",
+
+  "summary_headline": "Parioca ocupa 'Lar do Bairro' — território vago em toda a Região dos Lagos, com janela de 6–12 meses para digitalizar o que já foi construído fisicamente em 2,4 anos.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Território de marca",
+      "value": "Perto. Completa. Familiar.",
+      "subtext": "Único player com mix completo E proximidade no raio de 6km",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Território dos concorrentes",
+      "value": "Variedade + Escala",
+      "subtext": "Redes regionais são grandes e longe — sem território de comunidade",
+      "tone": "blue"
+    },
+    {
+      "category": "janela",
+      "label": "Janela de ocupação",
+      "value": "6–12 meses",
+      "subtext": "Para reivindicar digitalmente antes de novo entrante local",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "ICP de maior ticket",
+      "value": "Rafael — R$ 200–350",
+      "subtext": "Veranista que já vai pra loja mas não encontra no celular",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Dependência de execução",
+      "value": "Programa de fidelidade",
+      "subtext": "Território 'Familiar' só é verdade para moradores hoje",
+      "tone": "yellow"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Território 'Lar do Bairro' está vago em toda a Região dos Lagos: redes regionais são anônimas e grandes demais, iFood não tem vínculo local, novos entrantes teriam que construir história do zero. A Parioca já tem a história — falta reivindicá-la digitalmente."
+    },
+    {
+      "category": "contexto",
+      "text": "O mascote da Thais (cartoon em 70% dos posts), o tom descontraído confirmado no Instagram e 2,4 anos de relacionamento com moradores são os ativos de marca que diferenciam o território de 'Familiar' — são impossíveis de copiar por um concorrente sem histórico local."
+    },
+    {
+      "category": "ameaca",
+      "text": "O posicionamento 'Familiar' é verdadeiro para ICP1 (moradores que Thais conhece de vista) mas ainda aspiracional para ICP2 (veranistas sem histórico prévio). A promessa só escala completamente quando o programa de fidelidade estiver ativo e capturando o Rafael a partir da segunda visita."
+    },
+    {
+      "category": "acao",
+      "text": "A comunicação com ICP2 deve focar em 'disponibilidade + mix completo' até o programa de fidelidade estar operando. A partir daí, pode migrar para 'já te conhecemos' — com dados reais de histórico de compra para sustentar."
+    }
+  ],
+
+  "positioning_map": {
+    "axis_x": "Proximidade física: Longe (6km+) ↔ Perto (raio imediato)",
+    "axis_y": "Mix: Especialista em 1 produto ↔ Mix completo (one-stop-shop de bairro)",
+    "competitor_positions": [
+      {
+        "competitor": "Supermarket / Guanabara / Redes regionais",
+        "quadrant": "SE",
+        "description": "Mix completo + Longe (6km+) — variedade e preço, sem conveniência de proximidade"
+      },
+      {
+        "competitor": "iFood / Rappi",
+        "quadrant": "NO",
+        "description": "Especialista em entrega + Virtualmente perto — comodidade digital sem experiência presencial e com cobertura limitada na área"
+      },
+      {
+        "competitor": "Novo entrante hipotético",
+        "quadrant": "NE",
+        "description": "Ameaça potencial — o único quadrante que divide território com a Parioca. Não existe hoje, mas o crescimento turístico da Região dos Lagos atrai investidores."
+      }
+    ],
+    "client_position": {
+      "quadrant": "NE",
+      "label": "PARIOCA — posição única e defensável hoje",
+      "description": "Mix completo + Perto: do pão ao gelo, tudo em uma parada, a 5 minutos de qualquer ponto do bairro. Nenhum outro player ocupa esse quadrante na área."
+    },
+    "justification": "O quadrante NE (Perto + Mix completo) é o único ocupado exclusivamente pela Parioca. As redes regionais têm mix completo mas estão longe demais para resolver urgência de reposição. O iFood cobre o digital mas não resolve o físico (gelo gelado, pão fresco, chegada de sexta às 21h). O quadrante NE só pode ser ameaçado por novo entrante físico na área — o que define a janela estratégica de 6–12 meses."
+  },
+
+  "positioning_statements": [
+    {
+      "label": "Opção A — Conveniência de Vizinhança",
+      "statement": "Para moradores e veranistas de Arraial do Cabo, a Parioca é a única mercearia completa do bairro que resolve pão, frios, bebidas e gelo em uma parada porque é a única opção conveniente em raio de 6km — sem precisar ir longe por coisa pouca.",
+      "bet": "Endereça diretamente o job funcional dos dois ICPs com o diferencial geográfico real como prova. Fácil de comunicar e de entender.",
+      "risk": "Posicionamento replicável: quando um concorrente entrar na área, pode fazer a mesma declaração. Não cria barreira semântica de longo prazo.",
+      "icp_focus": "ICP1 (Cláudia) + ICP2 (Rafael) — dual focus"
+    },
+    {
+      "label": "Opção B — Lar do Bairro (RECOMENDADA)",
+      "statement": "Para quem mora ou veraneio em Arraial do Cabo, a Parioca é a mercearia de bairro que faz a geladeira estar cheia quando você chega porque é a única loja completa no raio de 6km que combina pão fresco, frios, bebidas e gelo com um atendimento que te trata como vizinho, não como cliente avulso.",
+      "bet": "Território emocional de comunidade construído sobre 2,4 anos de histórico, mascote da Thais e tom descontraído confirmado. Esse território não pode ser copiado por novo entrante sem tempo e história — é a barreira mais durável.",
+      "risk": "A promessa de 'atendimento que te trata como vizinho' só é 100% verdadeira para ICP1 (moradores frequentes). Para ICP2 (veranistas), o relacionamento depende de o programa de fidelidade estar ativo e capturando histórico a partir da segunda visita. Exige execução para não virar promessa vazia.",
+      "icp_focus": "ICP1 (Cláudia) como base + ICP2 (Rafael) na comunicação de chegada"
+    },
+    {
+      "label": "Opção C — Referência da Região",
+      "statement": "Para veranistas que fazem de Arraial do Cabo parte da rotina de lazer, a Parioca é o ponto de referência obrigatório da Região dos Lagos porque é a única opção de mix completo na área que garante gelo, cerveja, frios e pão numa parada só, sempre disponível quando você precisa.",
+      "bet": "Foco total em ICP2 (veranista recorrente) como protagonista — posicionamento de 'known by the insiders', reforça prova social e cria aspiração para visitantes novos que querem se sentir 'do pedaço'.",
+      "risk": "Deixa ICP1 (moradores) como coadjuvante, o que pode criar incoerência na comunicação do dia a dia voltada para recorrência. Os moradores são a base de faturamento estável — excluí-los da declaração central é um risco na baixa temporada.",
+      "icp_focus": "ICP2 (Rafael) como protagonista, ICP1 implícito"
+    }
+  ],
+
+  "chosen_statement": "Opção B — Lar do Bairro",
+
+  "puv": "A única loja completa do bairro — do pão da manhã ao gelo do churrasco, a 5 minutos de onde você está.",
+
+  "puv_detail": {
+    "full": "A Parioca é a única padaria e mercearia completa de Arraial do Cabo com pão fresco, frios, bebidas e gelo em uma parada só — a 5 minutos de qualquer ponto do bairro, com atendimento que te trata como vizinho.",
+    "quality_test": {
+      "verdadeira": {
+        "pass": true,
+        "evidence": "Monopólio geográfico confirmado (3–6km sem concorrente direto). Mix completo verificado no Instagram e briefing: pão + frios + bebidas + gelo. Localização física no coração do bairro."
+      },
+      "especifica": {
+        "pass": true,
+        "evidence": "Nenhum concorrente na Região dos Lagos pode dizer 'única completa do bairro com pão + frios + bebidas + gelo a 5 minutos'. Redes regionais estão longe. Padarias especializadas não têm mix completo. Novo entrante não existe hoje."
+      },
+      "relevante": {
+        "pass": true,
+        "evidence": "Resolve o job funcional de Cláudia ('reposição em 15 min sem sair do bairro') e o job funcional de Rafael ('abastecer completo na chegada'). Os dois ICPs têm como dor principal exatamente o que a PUV endereça."
+      },
+      "memoravel": {
+        "pass": true,
+        "evidence": "Estrutura simples: o quê (loja completa) + âncora de categoria (pão/gelo) + benefício tangível (5 minutos). A versão curta ('do pão ao gelo, a 5 minutos') é repetível em conversa casual."
+      },
+      "diferente": {
+        "pass": true,
+        "evidence": "Redes regionais dizem 'variedade e preço'. iFood diz 'entrega rápida'. Nenhum player local diz 'completo + perto + atendimento de vizinho'. O território está disponível."
+      }
+    }
+  },
+
+  "canvas_4p": {
+    "product": {
+      "transformation": "De 'preciso pegar o carro e ir longe por coisa pouca' para 'resolvi tudo aqui pertinho em 15 minutos'",
+      "before": "Geladeira vazia, nenhuma opção conveniente próxima — morador precisa pegar carro para supermercado a 6km, gasta 1h e R$30 de gasolina para 5 itens. Veranista chega sexta à noite sem saber onde comprar gelo e cerveja, abre o Google Maps e a Parioca não aparece.",
+      "after": "Morador resolve a reposição a pé ou de carro em menos de 15 minutos, encontra pão fresco + frios + bebida + limpeza sem segunda parada. Veranista abastece tudo na chegada — gelo, cerveja, frios, café da manhã — em uma única parada e começa o fim de semana sem frustração.",
+      "honest_limitations": [
+        "Não é atacado: compra mensal de estoque (arroz, óleo, açúcar em volume) não é o foco — preço por item não compete com Assaí ou Atacadão",
+        "Sem açougue: decisão estratégica de margem e estrutura — cortes de carne não fazem parte do mix",
+        "Delivery não estruturado: atende por WhatsApp mas sem operação de entrega escalável — para quem precisa de delivery estruturado, indicar como complemento, não principal"
+      ],
+      "product_pt": "Padaria e mercearia completa: pão fresco, frios (presunto, queijo, fatiados), bebidas (cerveja, refrigerante, água, sucos), gelo, limpeza, laticínios e itens de higiene. Mix curado para reposição e conveniência de bairro — não para compra de estoque.",
+      "price_brl": null
+    },
+    "price": {
+      "positioning": "mid",
+      "positioning_label": "Mid — conveniência, não guerra de preço",
+      "justification": "A Parioca não compete por preço de item isolado — compete por conveniência e exclusividade geográfica. Âncora correta: 'R$0,10 a mais no pão, mas economiza 40 minutos e R$15 de gasolina'. O ICP1 (Cláudia) compara preço de itens básicos — a ancoragem deve ser sempre no custo total de ir longe, não no item. O ICP2 (Rafael) não compara: aceita 20–30% acima por disponibilidade garantida.",
+      "premium_categories": [
+        "Gelo: +30–50% na alta temporada (Rafael aceita por disponibilidade garantida — 'único lugar que tem')",
+        "Cerveja gelada: +20–25% sobre preço de atacado (pronta para consumo imediato + conveniência)",
+        "Frios prontos para churrasco: +15–20% (mix disponível sem precisar de açougue separado)"
+      ],
+      "price_anchor_message": "Ir ao mercadão pra comprar 5 coisas custa R$15 de gasolina e 40 minutos. Aqui você resolve na ida e na volta da escola.",
+      "what_not_to_do": "Nunca compare preço de item isolado com Assaí ou atacado — essa batalha é perdida. Reposicionar sempre para conveniência vs custo total de deslocamento."
+    },
+    "place": {
+      "primary_channel": "PDV físico (varejo presencial)",
+      "primary_channel_justification": "Insubstituível para os dois ICPs: Cláudia decide por hábito e vai a pé; Rafael chega de viagem e precisa de experiência física imediata (gelo físico, cerveja gelada no cooler, ver o mix). A conveniência física é o diferencial — delivery não resolve o job de 'ver e pegar'.",
+      "secondary_channel": "WhatsApp Business (+55 22 99217-6477)",
+      "secondary_channel_justification": "Canal de pedidos e fidelização. Serve para: confirmar disponibilidade antes de ir, enviar pedido de reserva de gelo em alta temporada, receber promoção semanal do morador cadastrado. Não é delivery estruturado — é conveniência de comunicação.",
+      "emerging_channel": "Google Meu Negócio (GMB) — canal de descoberta para ICP2",
+      "emerging_channel_justification": "Rafael abre o celular ao chegar na região e pesquisa 'padaria perto de mim'. GMB é o único canal que captura essa intenção sem custo de mídia. Prioridade de implementação imediata (ainda não executado).",
+      "channels_to_avoid": [
+        {
+          "channel": "iFood / Rappi",
+          "reason": "Atrai anti-persona (comparador de preço) e destrói margem com taxa de 30%. O cliente que pesquisa no app compara item a item — perfil oposto ao ICP da Parioca. Custo operacional sem volume não compensa."
+        },
+        {
+          "channel": "Delivery próprio estruturado (motoboy)",
+          "reason": "Sem volume de pedidos suficiente para justificar estrutura de entrega. A Parioca não tem o perfil de produto (peso, volume, perecibilidade do gelo) que torna delivery econômico em escala pequena. Manter como exceção para cliente fidelizado que liga, não como canal estruturado."
+        }
+      ]
+    },
+    "promotion": {
+      "tone": "Descontraído, popular, comunidade, próximo — como a Thais fala com o cliente no balcão. Não é formal nem corporativo. Não é apelativo nem agressivo em preço.",
+      "tone_examples": [
+        "✅ 'Bom dia, bairro! Hoje o pão saiu do forno às 6h — vem buscar o seu ainda fresquinho!'",
+        "✅ 'Sexta chegou. Geladeira cheia, fim de semana garantido. A Parioca abriu às 6h e fecha às 20h.'",
+        "❌ 'MEGA PROMOÇÃO!!! PREÇO IMPERDÍVEL!!!' — apelativo, fora do tom",
+        "❌ 'Venha nos visitar!' — genérico, não é como vizinho fala com vizinho"
+      ],
+      "message_tof": "A loja que todo morador de Arraial indica pra quem chega de fora. Pão, frios, bebidas e gelo — tudo no bairro.",
+      "message_tof_context": "Descoberta — para veranistas que não conhecem a Parioca. Usar em: primeiros posts para novo seguidor, stories de boas-vindas geolocalizados, resposta a reviews no GMB.",
+      "message_bof": "Você já é um dos nossos? Ativa o ponto de fidelidade — a cada compra você acumula e o próximo pão é por nossa conta.",
+      "message_bof_context": "Retenção — para moradores com histórico de compra. Usar em: mensagens da lista WhatsApp de cadastrados, stories com CTA de cadastro no PDV.",
+      "posting_cadence": "3 posts/semana: Segunda (padaria + limpeza + frios básicos), Quarta (bebidas + gelo + itens de lazer), Sexta (combo fim de semana + horários de funcionamento). Posts em vídeo ou foto real do produto — sem montagem excessiva."
+    }
+  },
+
+  "brand_territory": {
+    "three_words": ["Perto.", "Completa.", "Familiar."],
+    "meaning": "Perto: a 5 minutos de qualquer ponto do bairro — sem carro, sem planejamento, sem percurso. Completa: do pão da manhã ao gelo do churrasco, tudo em uma parada só — sem segunda parada necessária. Familiar: a Thais conhece você de vista, o atendimento é de vizinho para vizinho, e o mascote faz a loja parecer uma pessoa, não um estabelecimento.",
+    "in_practice": [
+      "A Thais lembra do que você compra com frequência — e às vezes já separa",
+      "O mascote da Thais no Instagram não é uma decisão de design, é a personalidade real da loja",
+      "O tom descontraído dos posts ('Bom dia, bairro!') é o mesmo do atendimento no balcão",
+      "A loja está sempre aberta quando você precisa — horário estendido que atende chegada de veranista às 21h de sexta"
+    ],
+    "competitor_territories": [
+      {
+        "competitor": "Supermarket / Guanabara / Redes regionais RJ",
+        "territory": "Variedade + Escala — 'temos tudo, em volume, com preço competitivo'. Anônimo por design."
+      },
+      {
+        "competitor": "iFood / Rappi",
+        "territory": "Comodidade Digital — 'sem sair de casa, em 30 minutos'. Sem experiência física, sem relacionamento."
+      },
+      {
+        "competitor": "Padaria especializada (hipotético entrante)",
+        "territory": "Artesanal + Qualidade — 'pão de fermentação natural, ingredientes selecionados'. Não compete em mix completo."
+      }
+    ],
+    "why_available": "Nenhum player na Região dos Lagos reivindica os três atributos simultaneamente. 'Perto' sem 'Completa' é a padaria de esquina sem mix (não compete). 'Completa' sem 'Perto' é a rede regional a 6km (não compete na urgência). 'Familiar' sem os outros dois é sentimento, não diferencial. A combinação dos três é única — e a Parioca já entrega na prática. O que falta é nomear e comunicar."
+  },
+
+  "taglines": [
+    {
+      "option": "A",
+      "tagline": "Do pão ao gelo, no bairro.",
+      "tone": "Funcional — inventário completo em linguagem direta",
+      "justification": "Endereça os dois produtos-âncora dos ICPs (pão = Cláudia, gelo = Rafael) e o diferencial geográfico ('no bairro'). Fácil de memorizar, fácil de repetir em boca a boca.",
+      "best_use": "Encarte físico, banner da loja, bio do Instagram complementando o nome"
+    },
+    {
+      "option": "B",
+      "tagline": "Chega. A Parioca já resolveu.",
+      "tone": "Emocional — alívio na chegada, confiança sem verificação",
+      "justification": "Derivada diretamente da mensagem-chave aprovada pelo operador (ICP aprovação). Captura o Job Emocional dos dois ICPs: alívio de Cláudia ('não preciso me preocupar') e alívio de Rafael ('fim de semana garantido na chegada'). Tom imperativo-acolhedor que soa como a Thais falaria.",
+      "best_use": "Stories de sexta-feira, anúncios de geofencing na chegada à região, assinatura de posts sazonais (virada de ano, carnaval, feriados)"
+    },
+    {
+      "option": "C",
+      "tagline": "O bairro tem a sua loja.",
+      "tone": "Social — pertencimento, possessivo que inclui o cliente",
+      "justification": "Usa 'sua' para criar pertencimento — a loja é do bairro e do cliente, não um estabelecimento genérico. Ativa o Job Social de Cláudia ('sou o vizinho que conhece onde ir') e de Rafael ('tenho a minha loja aqui como quem conhece o pedaço').",
+      "best_use": "Identidade visual (logo), sacola de papel, comunicação de inauguração de novos produtos ou reformas, posts de comunidade"
+    }
+  ],
+
+  "recommended_tagline": "Chega. A Parioca já resolveu.",
+
+  "tagline_recommendation_rationale": "A Opção B é a única alinhada com a mensagem-chave já aprovada no ICP ('Chega, abre a geladeira e respira. A Parioca já resolveu.'). Manter consistência entre mensagem-chave e tagline fortalece o recall — o cliente ouve a mesma linha no post do Instagram e na resposta no balcão. As Opções A e C são válidas como linhas de suporte em contextos específicos (encarte físico para A, identidade visual para C).",
+
+  "positioning_declarations": [
+    {
+      "id": "A",
+      "label": "Conveniência de Vizinhança",
+      "declaration": "Para moradores e veranistas de Arraial do Cabo, a Parioca é a única mercearia completa do bairro que resolve pão, frios, bebidas e gelo em uma parada porque é a única opção conveniente em raio de 6km — sem precisar ir longe por coisa pouca.",
+      "bet": "Endereça diretamente o job funcional dos dois ICPs com o diferencial geográfico real como prova.",
+      "risk": "Posicionamento replicável por qualquer novo entrante com mix similar. Não cria barreira semântica de longo prazo."
+    },
+    {
+      "id": "B",
+      "label": "Lar do Bairro (RECOMENDADA)",
+      "declaration": "Para quem mora ou veraneio em Arraial do Cabo, a Parioca é a mercearia de bairro que faz a geladeira estar cheia quando você chega porque é a única loja completa no raio de 6km que combina pão fresco, frios, bebidas e gelo com um atendimento que te trata como vizinho, não como cliente avulso.",
+      "bet": "Território emocional de comunidade construído sobre 2,4 anos de histórico, mascote da Thais e tom descontraído. Não pode ser copiado por novo entrante sem tempo e história.",
+      "risk": "A promessa de 'vizinho' só é 100% verdadeira para ICP1. Para ICP2, depende do programa de fidelidade estar ativo e capturando histórico na segunda visita."
+    },
+    {
+      "id": "C",
+      "label": "Referência da Região",
+      "declaration": "Para veranistas que fazem de Arraial do Cabo parte da rotina de lazer, a Parioca é o ponto de referência obrigatório da Região dos Lagos porque é a única opção de mix completo na área que garante gelo, cerveja, frios e pão numa parada só, sempre disponível quando você precisa.",
+      "bet": "Posicionamento de 'known by the insiders' — reforça prova social e aspiração para visitantes novos que querem se sentir 'do pedaço'.",
+      "risk": "Concentra o posicionamento no ICP2 e fragiliza comunicação com ICP1 (moradores), que são a base de faturamento estável na baixa temporada."
+    }
+  ],
+
+  "key_insight": {
+    "headline": "Território 'Lar do Bairro' está vago em toda a Região dos Lagos — e a Parioca tem os 2,4 anos de história para ocupá-lo antes de qualquer concorrente.",
+    "context": "Nenhum player na Região dos Lagos reivindica o território de comunidade/vizinhança com credibilidade: redes regionais são anônimas e grandes demais, iFood é plataforma sem vínculo local, novos entrantes teriam que construir história do zero. A Parioca tem mascote reconhecível, histórico de crescimento de 5x e clientes que já dizem 'a gente vem direto pra cá'. O território existe na prática — falta reivindicá-lo digitalmente.",
+    "numbered_reasons": [
+      "(1) Está vago: nenhum concorrente na Região dos Lagos se posiciona como 'a mercearia do seu bairro que te conhece' — o território não está ocupado digitalmente por nenhum player.",
+      "(2) O que fecha a janela: qualquer novo entrante com atendimento personalizado e presença digital pode começar a construir esse território em 12–18 meses. É o único diferencial que leva tempo para construir — por isso precisa ser reivindicado agora, antes que alguém tente.",
+      "(3) O que a Parioca ganha ao ocupar primeiro: autoridade de comunidade que protege contra guerra de preço (cliente não migra por R$0,10 se se sente em casa) e diferenciação digital que GMB + Instagram entregarão para novos visitantes que jamais considerariam uma rede regional."
+    ],
+    "discussion_anchor": "Para o Luiz: o posicionamento não é sobre criar algo novo — é sobre nomear o que a Thais já construiu nos últimos 2,4 anos. A decisão é se quer que isso apareça digitalmente ou ficar no boca a boca do bairro enquanto o turismo cresce e um concorrente eventualmente decide entrar."
+  },
+
+  "honesty_alert": "O posicionamento 'Lar do Bairro' é verdadeiro para ICP1 (moradores que Thais já conhece) e aspiracional para ICP2 (veranistas sem histórico prévio). A diferença é resolvida com programa de fidelidade ativo — na segunda visita do Rafael, ele já tem histórico e começa a ser 'vizinho'. A E.E. recomenda NÃO comunicar 'te conhecemos pelo nome' para veranistas até que o programa de fidelidade esteja operando há pelo menos 30 dias. Até lá, a comunicação com ICP2 deve focar em disponibilidade, mix completo e localização — não no relacionamento pessoal."
+}

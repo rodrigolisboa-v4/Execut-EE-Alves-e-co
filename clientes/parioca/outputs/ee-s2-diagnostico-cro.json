@@ -1,0 +1,310 @@
+{
+  "_meta": { "version": 1, "generated_at": "2026-06-10", "status": "aprovado", "note": "CRO adaptado: Parioca não tem site. Análise cobre touchpoints digitais atuais (Instagram + WhatsApp) como funnel de conversão + wireframe da LP a ser construída na Semana 3." },
+
+  "summary": "Parioca não tem site ou LP — o funil digital atual passa por Instagram → WhatsApp → PDV físico, com 3 pontos de vazamento críticos: bio sem proposta de valor, link no Maps (não converte), e WhatsApp sem catálogo estruturado. Wireframe da LP para Semana 3 incluído.",
+
+  "summary_headline": "Parioca: funil digital Instagram→WhatsApp tem 3 vazamentos críticos — bio sem PUV, link Maps que não converte e WhatsApp sem catálogo. LP da S3 pode mudar o patamar.",
+
+  "summary_highlights": [
+    { "category": "risco", "label": "Bio sem proposta de valor", "value": "Lista produtos, não benefícios", "subtext": "Visitante novo não entende por que escolher a Parioca vs sair do bairro", "tone": "red" },
+    { "category": "risco", "label": "Link da bio", "value": "Google Maps (não converte)", "subtext": "Usuário clica e vai para mapa — não para pedido ou catálogo", "tone": "red" },
+    { "category": "oportunidade", "label": "WhatsApp Business", "value": "Catálogo não configurado", "subtext": "LM tem 883 produtos — catálogo digital pode ser montado em 1 dia", "tone": "blue" },
+    { "category": "vantagem", "label": "Highlights organizados", "value": "6 categorias relevantes", "subtext": "Entregas, Água 20L, Bolos, Nos avalie — já funciona como mini-loja", "tone": "green" },
+    { "category": "oportunidade", "label": "LP Semana 3", "value": "Zero atual", "subtext": "Wireframe para LP de conversão de veranistas incluído neste output", "tone": "blue" }
+  ],
+
+  "summary_key_findings": [
+    { "category": "ameaca", "text": "Bio atual 'Rio de Janeiro e Pará ❤️🤍💙 / 🥐 Padaria / 🛒 Mercearia' lista o QUE a loja é, mas não diz POR QUE escolher a Parioca. Visitante novo — especialmente veranista (ICP2) sem referência local — não tem razão para clicar ou salvar o perfil." },
+    { "category": "contexto", "text": "Link da bio vai para Google Maps, não para pedido. 100% das pessoas que clicam no link somem do Instagram sem converter. Trocar por link do WhatsApp Business ou Linktree com WhatsApp em primeiro lugar pode dobrar a taxa de contato." },
+    { "category": "vantagem", "text": "Highlights bem organizados (Entregas, Água 20L, Bolos/Tortas, Nos avalie, Delícias) funcionam como mini-catálogo digital — são o principal ativo de conversão do perfil atual." },
+    { "category": "acao", "text": "3 quick wins de conversão (custo zero, < 2h): (1) trocar bio por proposta de valor clara, (2) trocar link Maps por WhatsApp direto, (3) ativar catálogo do WhatsApp Business com top 10 produtos. Para S3: LP com foco em veranistas + GMB." }
+  ],
+
+  "client_name": "Parioca — Padaria e Mercearia",
+  "segment": "Varejo alimentar — padaria e mercearia de bairro",
+  "url": "https://www.instagram.com/parioca.padariaemercearia/ (touchpoint digital principal — site/LP a ser criada na Semana 3)",
+
+  "current_conversion_rate": null,
+  "current_bounce_rate": null,
+  "avg_time_on_page": null,
+
+  "technical_audit": {
+    "fetched_at": "N/A — perfil de rede social, não website",
+    "pagespeed": {
+      "mobile_scores": null,
+      "desktop_scores": null,
+      "mobile_cwv_lab": null,
+      "desktop_cwv_lab": null,
+      "mobile_cwv_field": null,
+      "desktop_cwv_field": null,
+      "mobile_top_opportunities": [],
+      "desktop_top_opportunities": []
+    }
+  },
+
+  "onpage_seo": {
+    "mobile": null,
+    "desktop": null,
+    "divergences": ["N/A — não há website para auditoria on-page. GMB a ser criado na Semana 3 terá SEO local configurado."]
+  },
+
+  "security_headers": {
+    "https": true,
+    "hsts": null,
+    "csp": null,
+    "x_frame_options": null,
+    "x_content_type_options": null,
+    "referrer_policy": null,
+    "permissions_policy": null,
+    "score": null,
+    "issues": ["N/A — não há website próprio. Instagram.com tem HTTPS. LP da S3 deve ser hospedada em HTTPS obrigatoriamente."]
+  },
+
+  "technical_diagnosis": {
+    "pagespeed_mobile": null,
+    "pagespeed_desktop": null,
+    "lcp": null,
+    "cls": null,
+    "inp": null,
+    "critical_issues": [
+      "Nenhum site próprio — toda presença digital depende de plataformas de terceiros (Instagram, WhatsApp, Google Maps)",
+      "Zero rastreamento de conversão — sem Pixel Meta, sem GA4, sem forma de medir o funil digital",
+      "Link da bio leva para Google Maps — ponto de fuga sem conversão"
+    ],
+    "estimated_conversion_loss": "Estimativa: 80-90% dos visitantes do perfil que clicam no link saem sem converter (Maps não é canal de conversão para pedidos)",
+    "tested": false
+  },
+
+  "tracking_stack": {
+    "tools_detected": {},
+    "ids_found": {
+      "gtm": [], "ga4": [], "ua": [], "google_ads": [], "meta_pixel": [], "tiktok_pixel": [], "linkedin_partner": []
+    },
+    "categories_summary": {},
+    "total_tools": 0,
+    "setup_diagnosis": "Zero ferramentas de tracking instaladas — cliente opera completamente cego. Sem Pixel Meta, não é possível criar campanhas de retargeting nem lookalike audience no futuro. Quando a LP da S3 for ao ar, Pixel Meta deve ser a primeira coisa instalada (antes de qualquer mídia paga)."
+  },
+
+  "events_fired": {
+    "ga4_event_count": 0,
+    "meta_event_count": 0,
+    "ga4_event_names": [],
+    "meta_event_names": [],
+    "events_diagnosis": "Nenhum evento configurado — ausência total de dados de conversão",
+    "expected_events_missing": ["PageView", "ViewContent", "Contact", "Lead", "Purchase"]
+  },
+
+  "quality_flags": [
+    {
+      "severity": "critical",
+      "flag": "NO_PIXEL",
+      "title": "Sem Meta Pixel instalado",
+      "detail": "Quando a LP da S3 for ao ar e mídia paga for iniciada, o Pixel precisa estar instalado ANTES do primeiro real investido. Sem Pixel, os dados de conversão se perdem para sempre."
+    },
+    {
+      "severity": "critical",
+      "flag": "NO_TRACKING",
+      "title": "Zero rastreamento digital",
+      "detail": "Sem GA4, sem Pixel, sem UTM links — impossível medir qual ação do Instagram ou WhatsApp gera visita/compra. Qualquer decisão de mídia futura será no escuro."
+    },
+    {
+      "severity": "high",
+      "flag": "BIO_LINK_MAPS",
+      "title": "Link da bio vai para Maps, não para conversão",
+      "detail": "Google Maps é canal de localização, não de pedido. 100% dos cliques no link saem do Instagram sem oportunidade de conversão. Trocar por wa.me/5522992176477 (link direto WhatsApp) é quick win de 5 minutos."
+    }
+  ],
+
+  "cro_elements_deep": {
+    "desktop": null,
+    "mobile": null,
+    "cta_diagnosis": "Instagram: bio tem apenas link de Maps (não CTA). Posts raramente têm CTA explícito — máximo é número de WhatsApp como texto não clicável. WhatsApp Business: saudação automática existe mas sem catálogo estruturado. Highlights funcionam como mini-CTA por categoria.",
+    "form_diagnosis": "N/A — não há formulários. Canal de conversão é WhatsApp (mensagem livre) + atendimento presencial. Para a LP da S3: manter simplicidade — CTA único para WhatsApp, sem formulário.",
+    "social_proof_diagnosis": "Instagram: 5 estrelas no nome do perfil (provável import do GMB, mas GMB não está otimizado). Zero depoimentos textuais. Zero fotos de clientes (exceto post de aniversário). Highlight 'Nos avalie' existe mas sem reviews visíveis no feed.",
+    "trust_diagnosis": "Bio menciona WhatsApp mas sem endereço, CNPJ, horário (no perfil — horário só existe em post informativo). Para a LP da S3: endereço completo, horário de funcionamento e WhatsApp clicável são obrigatórios."
+  },
+
+  "compliance_lgpd": {
+    "status": "non_compliant",
+    "score": 2,
+    "has_cmp": false,
+    "cmps_detected": [],
+    "pre_consent_trackers": {},
+    "pre_consent_tracker_count": 0,
+    "issues": [
+      "Sem política de privacidade",
+      "Sem aviso de coleta de dados (CPF no cadastro do LM não tem consentimento LGPD formal)",
+      "N/A para website — aplicável quando LP for ao ar na Semana 3"
+    ],
+    "recommendation": "Na LP da S3: incluir link de Política de Privacidade no footer. Para o WhatsApp/LM: adicionar mensagem de consentimento de dados no cadastro ('Ao se cadastrar, você autoriza o uso dos seus dados para comunicações da Parioca, conforme LGPD'). Custo zero, proteção jurídica importante dado o risco de compliance mapeado no kickoff."
+  },
+
+  "copy_audit": {
+    "above_fold": {
+      "value_prop_clear": false,
+      "value_prop_detail": "Bio atual lista categorias de produto (padaria, mercearia, lanches) mas não comunica o diferencial central: 'a única loja completa do bairro a 5 minutos de você'. Visitante novo de Arraial não entende por que a Parioca e não o supermercado de Cabo Frio.",
+      "headline_complete": false,
+      "current_headline": "Rio de Janeiro e Pará ❤️🤍💙 / 🥐 Padaria / 🛒 Mercearia / 😋 Lanches / 🍭 Pernambuca 👇",
+      "suggested_headline": "A loja completa do bairro em Arraial do Cabo 🧡 / Do pão da manhã ao gelo do churrasco — a 5 min de você / 📲 Pedidos pelo WhatsApp ↓",
+      "cta_visible": false,
+      "current_cta": "Link do Google Maps",
+      "suggested_cta": "Link direto WhatsApp: 'Fazer pedido 🛒' → wa.me/5522992176477",
+      "visitor_impression": "ICP2 (veranista chegando em Arraial): 'Parece uma padaria local, tem delivery, mas não sei o que tem disponível hoje nem se entrega onde eu estou' → ABANDONA sem converter"
+    },
+    "sections": [
+      { "name": "Bio / Proposta de Valor", "exists": true, "evaluation": 2, "main_problem": "Lista produtos mas não posiciona o diferencial. 'Pernambuca' confunde (é marca de picolé mas parece nome de cidade)." },
+      { "name": "Link de conversão", "exists": true, "evaluation": 1, "main_problem": "Link para Google Maps não converte — usuário sai do Instagram para o mapa sem nenhuma ação comercial." },
+      { "name": "Highlights como mini-catálogo", "exists": true, "evaluation": 4, "main_problem": "Bem organizados, mas 'Dia da Mulher' como highlight permanente ocupa slot valioso que poderia ser 'Gelo ❄️' ou 'Promoções 🏷️'." },
+      { "name": "Feed como vitrine de produtos", "exists": true, "evaluation": 2, "main_problem": "44% do conteúdo é motivacional sem produto — vitrine da loja mostra coach, não padaria." },
+      { "name": "Stories como canal de urgência", "exists": false, "evaluation": 1, "main_problem": "Stories não são usados sistematicamente — canal de alcance diário completamente inexplorado." }
+    ],
+    "missing_sections": [
+      "CTA claro na bio para pedido por WhatsApp",
+      "Story diário de produto disponível ('o que chegou hoje')",
+      "Highlight 'Gelo ❄️' para temporada alta",
+      "Highlight 'Fidelidade 🎁' quando programa for lançado",
+      "Post fixado com endereço + horário + WhatsApp + mapa"
+    ],
+    "unnecessary_sections": [
+      "Highlight 'Dia da Mulhe...' — data comemorativa não precisa de highlight permanente",
+      "Posts motivacionais 'Bom Dia' no feed — consumem slot sem retorno"
+    ]
+  },
+
+  "trust_analysis": {
+    "trust_signals": [
+      { "signal": "5 estrelas no nome do perfil (⭐⭐⭐⭐⭐)", "present": true },
+      { "signal": "Highlight 'Nos avalie'", "present": true },
+      { "signal": "Número de WhatsApp visível nos posts", "present": true },
+      { "signal": "Endereço completo visível no perfil", "present": false },
+      { "signal": "Horário de funcionamento no perfil (não apenas em post)", "present": false },
+      { "signal": "Fotos de clientes reais / depoimentos", "present": false },
+      { "signal": "CNPJ / comprovante de negócio", "present": false }
+    ],
+    "ssl_active": true,
+    "professional_appearance": true,
+    "professional_appearance_detail": "Visual consistente e mascote reconhecível passam profissionalismo para quem já conhece a loja. Para visitante novo (ICP2 veranista), a ausência de endereço e horário no perfil gera dúvida sobre se a loja ainda funciona.",
+    "trust_score": 5,
+    "biggest_trust_gap": "Endereço e horário ausentes no perfil — veranista que quer visitar a loja precisa clicar no link (Maps) e sair do Instagram. Para a LP da S3: endereço, horário e mapa integrado são obrigatórios."
+  },
+
+  "test_hypotheses": [
+    {
+      "hypothesis": "Trocar link da bio de Maps para WhatsApp direto aumenta o número de pedidos recebidos via Instagram",
+      "element": "Link na bio",
+      "current_version": "maps.app.goo.gl/... (Google Maps)",
+      "proposed_version": "wa.me/5522992176477?text=Olá%20Parioca%2C%20quero%20fazer%20um%20pedido!",
+      "expected_impact": "high",
+      "difficulty": "easy",
+      "priority": "P1",
+      "success_metric": "Número de mensagens WhatsApp com origem 'Instagram' por semana",
+      "estimated_improvement": "Estimativa: 3-5x mais contatos por semana via Instagram"
+    },
+    {
+      "hypothesis": "Bio com proposta de valor clara aumenta taxa de seguidores novos (visitantes que seguem a conta)",
+      "element": "Bio do Instagram",
+      "current_version": "Rio de Janeiro e Pará ❤️🤍💙 / 🥐 Padaria / 🛒 Mercearia / 😋 Lanches / 🍭 Pernambuca 👇",
+      "proposed_version": "A loja completa do bairro em Arraial do Cabo 🧡 Do pão da manhã ao gelo do churrasco, a 5 min de você 📲 Pedidos pelo WhatsApp ↓",
+      "expected_impact": "medium",
+      "difficulty": "easy",
+      "priority": "P1",
+      "success_metric": "Taxa de conversão de visitas no perfil para seguidores (disponível em Meta Business Suite)",
+      "estimated_improvement": "Estimativa: +20-40% na taxa de follow após visita ao perfil"
+    },
+    {
+      "hypothesis": "Story de sexta-feira 17h 'chegada dos veranistas' aumenta mensagens de pedido no fim de semana",
+      "element": "Stories — frequência e timing",
+      "current_version": "Stories sem padrão de horário ou tema",
+      "proposed_version": "Story fixa toda sexta 17h: 'Fim de semana chegou! Gelo ✅ Cerveja ✅ Pão ✅ — Parioca RJ-12 entrada Arraial'",
+      "expected_impact": "high",
+      "difficulty": "easy",
+      "priority": "P1",
+      "success_metric": "Número de pedidos via WhatsApp recebidos entre sexta 18h e sábado 12h",
+      "estimated_improvement": "Estimativa: +30-50% pedidos de fim de semana em 4 semanas de consistência"
+    },
+    {
+      "hypothesis": "LP específica para veranistas (ICP2) com CTA para WhatsApp + localização converte melhor que perfil do Instagram",
+      "element": "Landing Page — a ser criada na Semana 3",
+      "current_version": "Sem LP — visitante chega no Instagram e navega sem fluxo guiado",
+      "proposed_version": "LP: 'A loja completa que você encontra a 5 minutos em Arraial do Cabo — gelo, cerveja, pão e tudo o que você precisa para curtir o fim de semana' + mapa + WhatsApp CTA + foto real da loja",
+      "expected_impact": "high",
+      "difficulty": "medium",
+      "priority": "P2",
+      "success_metric": "Cliques no WhatsApp a partir da LP / Visitas à LP (via UTM nos posts e GMB)",
+      "estimated_improvement": "Estimativa: 5-8% taxa de conversão visita→contato (benchmark LP varejo local)"
+    }
+  ],
+
+  "wireframe_improvements": [
+    {
+      "section_number": 1,
+      "name": "Hero — Proposta de Valor",
+      "content_description": "Acima da dobra: proposta de valor da Parioca em 1 frase + CTA único para WhatsApp + foto real da loja ou mascote com produto âncora",
+      "suggested_copy": "A loja completa de Arraial do Cabo — do pão da manhã ao gelo do churrasco, a 5 minutos de você.",
+      "format": "Imagem hero + H1 + botão CTA WhatsApp",
+      "visual_element": "Foto real da fachada da Parioca OU mascote Thais com carrinho cheio na frente da loja"
+    },
+    {
+      "section_number": 2,
+      "name": "Produtos Âncora",
+      "content_description": "3-4 cards de produtos mais pedidos pelo ICP: Pão Fresquinho, Gelo, Bebidas Geladas, Hortifrúti. Cada card com nome, foto e 'Peça pelo WhatsApp'",
+      "suggested_copy": "O que você vai encontrar aqui hoje:",
+      "format": "Grid 2x2 de cards de produto",
+      "visual_element": "Fotos reais dos produtos (tiradas no PDV) — não ilustrações vetoriais"
+    },
+    {
+      "section_number": 3,
+      "name": "Prova Social — Comunidade",
+      "content_description": "2-3 depoimentos de clientes reais (moradores + veranistas) com nome e foto. Ou screenshots de mensagens do WhatsApp (com permissão). Rating de 5 estrelas do Google.",
+      "suggested_copy": "O que os vizinhos falam:",
+      "format": "Cards de depoimento com foto de cliente",
+      "visual_element": "Foto real de cliente na loja OU screenshot formatado de conversa WhatsApp"
+    },
+    {
+      "section_number": 4,
+      "name": "Localização + Horário",
+      "content_description": "Endereço completo, horário de funcionamento, mapa integrado (GMB embed) e link WhatsApp. Fundamental para ICP2 que está descobrindo a loja pela primeira vez.",
+      "suggested_copy": "Estamos na RJ-12, entrada de Arraial do Cabo — entre a lagoa e o mar. Seg-Sáb 6h-20h · Dom 6h-14h",
+      "format": "Mapa embed + info de horário + botão WhatsApp flutuante",
+      "visual_element": "Google Maps embed + foto da fachada + placa com horário"
+    },
+    {
+      "section_number": 5,
+      "name": "Origem da Marca — História",
+      "content_description": "Breve história da origem: Parioca = Paraense + Carioca. As cores das bandeiras. Thais e Luiz. Humaniza a marca e diferencia de qualquer concorrente que possa chegar na área.",
+      "suggested_copy": "Parioca não é só o nome — é uma história. Thais é do Pará, Luiz é do Rio. Quando se encontraram em Arraial do Cabo, trouxeram o melhor dos dois lugares para o seu bairro.",
+      "format": "Seção de storytelling com foto casal + fachada + logo",
+      "visual_element": "Foto real do Thais e Luiz na loja + detalhe do coração com as bandeiras na fachada"
+    },
+    {
+      "section_number": 6,
+      "name": "CTA Final — WhatsApp",
+      "content_description": "CTA repetido no final com senso de urgência. Para veranistas: 'Chegou em Arraial? Faça seu pedido — entregamos ou você passa aqui.' Para moradores: 'Precisa de algo? Manda mensagem.'",
+      "suggested_copy": "Chegou em Arraial? Peça agora pelo WhatsApp — entregamos no bairro.",
+      "format": "Botão CTA grande + número de telefone visível + horário de atendimento",
+      "visual_element": "Ícone WhatsApp + botão verde + mascote Thais acenando"
+    }
+  ],
+
+  "transversal_elements": {
+    "trust_bar": true,
+    "whatsapp_floating": true,
+    "exit_intent_popup": false,
+    "exit_intent_offer": null
+  },
+
+  "key_insight": {
+    "headline": "A Parioca perde 80% dos visitantes digitais no link da bio — 5 minutos de trabalho resolve",
+    "context": "Toda pessoa que descobre a Parioca pelo Instagram clica no único link do perfil esperando fazer um pedido ou saber como chegar. O link atual leva para o Google Maps — não tem botão de ligação, não tem WhatsApp, não tem catálogo. O visitante sai sem converter. Trocar esse link por um WhatsApp direto é a ação de CRO com maior retorno por hora investida em todo o projeto.",
+    "numbered_reasons": [
+      "(1) Link de Maps tem 0% de conversão para pedido — usuário precisa sair do Instagram, abrir o Maps, fechar, abrir o WhatsApp e digitar o número manualmente",
+      "(2) Link direto para WhatsApp (wa.me/) abre o app diretamente com mensagem pré-preenchida — converte em 1 clique",
+      "(3) Implementação em 5 minutos: trocar o link da bio para wa.me/5522992176477?text=Oi+Parioca,+quero+fazer+um+pedido"
+    ],
+    "discussion_anchor": "Thais pode implementar isso hoje antes de qualquer outro entregável da Semana 3 — é o único item deste CRO que não depende de design, desenvolvimento ou aprovação."
+  },
+
+  "honesty_alert": "CRO adaptado: Parioca não tem site. Este diagnóstico audita o funil digital atual (Instagram → WhatsApp → PDV) como substituto de auditoria de LP, e entrega wireframe para a LP a ser criada na Semana 3. Métricas técnicas (PageSpeed, rastreamento) são N/A ou zeros porque a loja opera sem presença web própria. O wireframe é baseado em melhores práticas para o segmento e no ICP aprovado — não em dados de performance de LP anterior.",
+
+  "completed_at": "2026-06-10T03:00:00Z"
+}

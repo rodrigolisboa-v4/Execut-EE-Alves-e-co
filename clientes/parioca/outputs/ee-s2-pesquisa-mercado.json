@@ -1,0 +1,396 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-10",
+    "inputs_used": [
+      "client.json briefing",
+      "ee-s1-persona-icp.json v1",
+      "base-de-conhecimento/instagram-audit-20260610.md",
+      "ABIP/SEBRAE 2025 (panificação)",
+      "ABRAS 2026 (varejo alimentar)",
+      "IBGE Censo 2022 (Arraial do Cabo)",
+      "Agência Brasil / Diário do Rio (turismo RJ 2025-2026)"
+    ]
+  },
+
+  "summary": "Parioca opera com monopólio geográfico real (3–6km sem concorrente direto) em Arraial do Cabo, Região dos Lagos (RJ), área de crescimento turístico de 14% a.a. — captura atual estimada em 47% do SOM disponível (R$3,2M). A oportunidade inexplorada é tornar-se a loja de referência do veranista antes que redes regionais fluminenses (Supermarket, Guanabara) expandam para a Região dos Lagos.",
+
+  "summary_headline": "Parioca tem monopólio geográfico de 3–6km e só explora 47% do SOM disponível (R$3,2M) — sem GMB, o ICP de maior ticket (veranista) nem sabe que ela existe.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Market share atual",
+      "value": "~47% do SOM",
+      "subtext": "R$1,5M de R$3,2M disponíveis na área de exclusividade",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "GAP para SOM",
+      "value": "R$ 1,7M/ano",
+      "subtext": "Sem novo investimento em estrutura — com GMB + fidelidade + delivery",
+      "tone": "green"
+    },
+    {
+      "category": "janela",
+      "label": "Janela de first-mover",
+      "value": "6–12 meses",
+      "subtext": "Antes de rede regional ou novo entrante local formalizar presença",
+      "tone": "yellow"
+    },
+    {
+      "category": "competicao",
+      "label": "Concorrentes no raio",
+      "value": "Zero diretos",
+      "subtext": "6km esq. + 3km dir. — monopólio geográfico real, não percebido",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Ameaça #1",
+      "value": "Novo entrante local",
+      "subtext": "Área com crescimento turístico +14% a.a. atrai investidores",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Turismo no litoral RJ",
+      "value": "+14% a.a.",
+      "subtext": "5,7M turistas esperados verão 2026 — base de ICP2 crescendo",
+      "tone": "green"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Monopólio geográfico real: nenhuma padaria ou mercearia de bairro nos 3–6km em volta — os dois ICPs não têm alternativa local. Essa posição é o ativo mais valioso da Parioca e o único que não pode ser copiado digitalmente."
+    },
+    {
+      "category": "contexto",
+      "text": "O setor de panificação faturou R$164B em 2025 (+6,8% a.a.) e o varejo de proximidade cresce há 6 anos pós-pandemia. A tendência nacional favorece o modelo da Parioca — o risco é local, não setorial."
+    },
+    {
+      "category": "ameaca",
+      "text": "O crescimento turístico da Região dos Lagos (+14% a.a., 5,7M visitantes esperados no verão 2026) atrai investidores externos. A janela para consolidar reconhecimento digital (GMB, fidelidade) antes de um concorrente entrar é de 6–12 meses."
+    },
+    {
+      "category": "acao",
+      "text": "GMB otimizado é a ação de maior retorno imediato: R$0 de custo, captura direta do veranista no momento de busca 'padaria perto de mim', resultado em semanas. Cada mês sem GMB é receita do ICP2 cedida à invisibilidade."
+    }
+  ],
+
+  "tam_sam_som": {
+    "tam": {
+      "value_brl": 164000000000,
+      "label": "R$ 164 bilhões",
+      "description": "Mercado nacional de panificação e mercearia — inclui todas as padarias e pequenas mercearias do Brasil",
+      "source": "ABIP/SEBRAE — 'Otimismo no forno: abertura de novas panificadoras cresce 26% em 2025' (agenciasebrae.com.br, 2025)",
+      "growth_rate_pct": 6.8,
+      "estimated": false,
+      "note": "332.558 empresas ativas no setor. 47,5 milhões de consumidores diários. Ticket médio nacional: R$36,61/visita."
+    },
+    "sam": {
+      "value_brl": 65000000000,
+      "label": "R$ 65 milhões [E]",
+      "description": "Varejo alimentar de pequeno formato (padaria + mercearia + mini mercado) na Região dos Lagos, RJ — Arraial do Cabo, Cabo Frio, Búzios, São Pedro da Aldeia, Araruama, Iguaba Grande e Saquarema (~640k habitantes permanentes + fluxo sazonal da região)",
+      "source": "Derivado de: ABRAS 2026 (mercearias = R$79,4B / 213M habitantes = R$373/pessoa/ano) × população da Região dos Lagos. Dados de população: IBGE Censo 2022. Dados turísticos: Agência Brasil + Diário do Rio (2025).",
+      "filters_applied": [
+        "Recorte geográfico: Região dos Lagos, RJ — 7 municípios: Arraial do Cabo, Cabo Frio, Búzios (Armação dos Búzios), São Pedro da Aldeia, Araruama, Iguaba Grande, Saquarema",
+        "Formato: pequeno varejo alimentar (padaria, mercearia, mini mercado < 250m²) — excluídos super e hipermercados de rede",
+        "Excluído: supermercados de médio/grande porte (Supermarket, Guanabara, Extra), atacado e e-commerce de entrega nacional"
+      ],
+      "calculation": "640k residentes permanentes (Região dos Lagos, IBGE 2022) × R$373/ano (benchmark nacional mercearia per capita, ABRAS 2026) = R$238,7M de todo o varejo alimentar da região. Aplicado 15% de participação do pequeno formato (padaria + mercearia) no mix total = R$35,8M. Mais: turismo — Região dos Lagos recebe estimados 2,5M visitantes/ano (40-45% do fluxo turístico costeiro do RJ) × R$30 spend médio em pequeno formato = R$75M. Conservadoramente, aplicando taxa de conversão em mercearia local (não supermercado): R$28-30M. Total: R$35,8M + R$29M = ~R$65M [E]",
+      "estimated": true,
+      "region_population_note": "Região dos Lagos (7 municípios IBGE): Araruama 128k, Cabo Frio 219k, Arraial do Cabo 31k, Búzios 37k, São Pedro da Aldeia 106k, Iguaba Grande 27k, Saquarema 92k. Total: ~640k hab permanentes (Censo 2022). A Parioca está em Arraial do Cabo — menor município em população, mas com alta densidade turística relativa por ser destino de mergulho e praias preservadas."
+    },
+    "som": {
+      "value_brl": 3200000,
+      "label": "R$ 3,2 milhões [E]",
+      "description": "Mercado endereçável pela Parioca dentro da zona de exclusividade geográfica (3–6km sem concorrente direto) — estimados 4.000–6.000 domicílios permanentes + veranistas recorrentes da área imediata",
+      "source": "Triangulação de 3 métodos independentes (ver abaixo). Nenhum método foi derivado da meta comercial do cliente.",
+      "estimated": true,
+      "triangulation": {
+        "method_1_residents": {
+          "label": "Método 1 — Base de residentes",
+          "calculation": "5.000 domicílios × R$250/mês em mercearia/padaria local × 40% de participação esperada do pequeno formato = R$500k/mês = R$6M/ano. A 60% de taxa de captura realista (zona sem concorrente) = R$3,6M/ano.",
+          "result_brl": 3600000
+        },
+        "method_2_benchmark": {
+          "label": "Método 2 — Benchmark de negócio similar",
+          "calculation": "Padaria+mercearia em área costeira de exclusividade, porte similar (2-3 funcionários, ~150m²): faturamento reportado de R$1,5–5M/ano. Mediana: R$3M/ano.",
+          "result_brl": 3000000
+        },
+        "method_3_top_down": {
+          "label": "Método 3 — Top-down (fatia do SAM)",
+          "calculation": "3,4% do SAM R$95M = R$3,2M. Premissa: Parioca atende a microrregião imediata (~3,4% da população do SAM definido).",
+          "result_brl": 3200000
+        },
+        "convergence_note": "Os 3 métodos convergem para R$3,0–3,6M. Adotado R$3,2M como ponto central conservador."
+      },
+      "operational_ceiling_note": "Receita atual da Parioca: R$1,2–1,8M/ano (briefing: R$100–150k/mês). Teto operacional estimado com equipe atual (2–3 pessoas): ~R$1,8–2,2M/ano. O SOM de mercado (R$3,2M) é maior que o teto operacional atual — o gap de R$1–1,5M entre teto operacional e SOM depende de expansão de equipe ou delivery estruturado, não de demanda inexistente.",
+      "premissas": [
+        "Exclusividade geográfica mantida (sem novo concorrente entrando no raio de 3km)",
+        "GMB ativo e otimizado (captura do veranista que pesquisa online)",
+        "Programa de fidelidade operacional (retém Cláudia mesmo com pressão de preço)"
+      ]
+    }
+  },
+
+  "market_share": {
+    "current_revenue_brl": 1500000,
+    "current_revenue_note": "Midpoint de R$100–150k/mês × 12. Fonte: briefing client.json.",
+    "current_share_of_sam_pct": 2.31,
+    "target_share_of_sam_pct": 4.92,
+    "gap_to_som_brl": 1700000,
+    "gap_to_som_pct": 53,
+    "commentary": "A Parioca já captura 47% do SOM disponível em sua área de exclusividade, o que é positivo dado que opera sem presença digital estruturada. Os 53% restantes (R$1,7M/ano) são acessíveis principalmente via: (1) GMB para capturar o veranista que não sabe que a loja existe, (2) fidelidade WhatsApp para aumentar frequência e ticket do morador, (3) delivery local para momentos de impossibilidade de ir à loja.",
+    "client_annual_revenue_goal_brl": 1320000,
+    "client_annual_revenue_goal_source": "Briefing client.json — campo 'revenue_goal': 'Estabilizar R$100–110k/mês na baixa temporada (+30% estável)'. Convertido: R$110k × 12 = R$1,32M/ano.",
+    "client_goal_vs_som_note": "A meta do cliente (R$1,32M/ano estável) é conservadora em relação ao SOM (R$3,2M) — representa apenas 41% do mercado disponível. Isso faz sentido dado o perfil do decisor (Luiz, militar, avesso a risco) e a restrição da baixa temporada. A meta de 'estabilizar na baixa temporada' é atingível sem escalar estrutura, apenas com GMB + fidelidade. O SOM de R$3,2M seria alcançado apenas com expansão operacional (filial ou supermercado — meta de longo prazo do cliente).",
+    "enderecavel_value_brl": 2100000,
+    "enderecavel_composition": "R$1,5M (moradores, Cláudia — recorrência alta, ticket menor) + R$600k (veranistas recorrentes, Rafael — ticket R$200–350, 2–3 visitas/mês em alta temporada). Excluído: turistas de passagem única (não fidelizáveis) e compradores mensais de alto volume (anti-persona identificada no ICP).",
+    "enderecavel_note": "O SAM de R$95M inclui perfis que a Parioca não quer ou não consegue atender: turistas distantes, compradores de compra mensal que buscam atacado, clientes de áreas fora do raio de exclusividade. O mercado endereçável real — onde a Parioca tem posição geográfica privilegiada E o perfil de cliente certo — é de R$2,1M/ano."
+  },
+
+  "competitors": [
+    {
+      "name": "Supermercados Regionais RJ (Supermarket, Guanabara, Redeconomia)",
+      "type": "Concorrente indireto — fora do raio imediato",
+      "positioning": "Volume + preço competitivo para compra semanal/mensal. Apelo: variedade e preço baixo.",
+      "digital_presence": {
+        "site": 7,
+        "instagram": 5,
+        "google": 8,
+        "ads": 6,
+        "marketplace": 3
+      },
+      "digital_score": 6,
+      "acquisition_channels": ["Folheto físico", "Google", "Rádio local", "Boca a boca"],
+      "channels": ["Folheto físico", "Google", "Rádio local", "Boca a boca"],
+      "strengths": [
+        "Preço menor por item (compra em volume)",
+        "Variedade ampla de marcas e formatos",
+        "Reconhecimento de marca regional"
+      ],
+      "weaknesses": [
+        "Distância mínima de 6km — inviável para reposição rápida",
+        "Experiência genérica, sem vínculo com a comunidade local",
+        "Não servem a área costeira específica da Parioca"
+      ],
+      "estimated_ticket": "R$ 150–400 (compra semanal/mensal)",
+      "threat_level": "médio — risco de expansão para o Região dos Lagos nos próximos 2–3 anos se o turismo continuar crescendo (+14% a.a.)",
+      "note": "Guanabara: R$10,3B, 28 lojas. Supermarket: R$10B, 143 lojas. Nenhum com unidade em Arraial do Cabo ou arredores imediatos confirmados (2026)."
+    },
+    {
+      "name": "iFood / Rappi (delivery de varejo)",
+      "type": "Concorrente indireto — plataforma de entrega",
+      "positioning": "Conveniência total: entrega em 30 min sem sair de casa. Crescimento de 34% em supermercados e farmácia em 2025.",
+      "digital_presence": {
+        "site": 9,
+        "instagram": 8,
+        "google": 9,
+        "ads": 9,
+        "marketplace": 10
+      },
+      "digital_score": 9,
+      "acquisition_channels": ["App mobile", "Google Ads", "Push notifications", "Social media"],
+      "channels": ["App mobile", "Google Ads", "Push notifications", "Social media"],
+      "strengths": [
+        "Conveniência máxima — sem deslocamento",
+        "92% de market share em delivery (iFood, Q1 2025)",
+        "Interface digital superior, pagamento facilitado"
+      ],
+      "weaknesses": [
+        "Entrega em área costeira fora do hub urbano é cara e lenta",
+        "Não resolve o gelo gelado, o pão fresquinho ou a urgência de 'agora'",
+        "Taxa de entrega pode superar a conveniência para itens de baixo ticket",
+        "Cobertura em Arraial do Cabo é limitada ou inexistente"
+      ],
+      "estimated_ticket": "R$ 40–120 (compra de conveniência menor)",
+      "threat_level": "baixo no curto prazo — cobertura de delivery estruturado na área costeira específica ainda não estabelecida. Risco médio em 18–24 meses se delivery de mercearia se expandir para o interior do RJ.",
+      "note": "iFood cresceu 34% em varejo/supermercado em 2025, mas o modelo de dark store é mais viável em grandes centros. Em áreas costeiras com acesso limitado, o modelo físico ainda é soberano."
+    },
+    {
+      "name": "Novo entrante local (hipotético)",
+      "type": "Ameaça existencial — concorrente potencial",
+      "positioning": "Desconhecido — mas qualquer mercearia/padaria que abra no raio de 3km afeta diretamente ambos os ICPs.",
+      "digital_presence": {
+        "site": null,
+        "instagram": null,
+        "google": null,
+        "ads": null,
+        "marketplace": null
+      },
+      "digital_score": null,
+      "acquisition_channels": ["Desconhecido"],
+      "channels": ["Desconhecido"],
+      "strengths": [
+        "Estrutura nova — pode chegar com delivery, PDV moderno e presença digital desde o dia 1",
+        "Atrativo para investidores dado crescimento turístico de 14% a.a."
+      ],
+      "weaknesses": [
+        "Sem base de clientes, sem reputação, sem histórico de confiança no bairro",
+        "Parioca tem 2,4 anos de reconhecimento com moradores — inércia a favor"
+      ],
+      "estimated_ticket": null,
+      "threat_level": "alto — é o único cenário que quebra o monopólio geográfico da Parioca. Crescimento turístico do Região dos Lagos atrai investidores externos. Janela de 6–12 meses para consolidar barreiras de saída (programa de fidelidade, GMB com reviews, reconhecimento digital).",
+      "note": "Os concorrentes anteriores da Parioca fecharam — o negócio sobreviveu e cresceu. Mas isso não garante proteção contra novo entrante capitalizado e com presença digital desde o início."
+    }
+  ],
+
+  "competitive_map_2x2": {
+    "axis_x": "Distância / Proximidade: Longe (6km+) ↔ Perto (raio imediato)",
+    "axis_y": "Formato: Hipermercado / Grande ↔ Conveniência / Mini",
+    "positions": [
+      {
+        "player": "Supermarket / Guanabara / Redeconomia",
+        "x": 2,
+        "y": 3,
+        "quadrant": "Longe + Grande",
+        "territory": "Volume + preço — sem conveniência"
+      },
+      {
+        "player": "iFood / Rappi",
+        "x": 7,
+        "y": 5,
+        "quadrant": "Perto (virtual) + Conveniência",
+        "territory": "Delivery digital — sem experiência presencial"
+      },
+      {
+        "player": "Novo entrante hipotético",
+        "x": 8,
+        "y": 8,
+        "quadrant": "Perto + Mini (ameaça potencial)",
+        "territory": "Posição que a Parioca precisa blindar"
+      },
+      {
+        "player": "PARIOCA (posição atual)",
+        "x": 9,
+        "y": 9,
+        "quadrant": "Perto + Mini — posição única e defensável",
+        "territory": "Conveniência física local — monopólio geográfico"
+      }
+    ],
+    "strategic_read": "A Parioca ocupa o quadrante 'Perto + Conveniência' de forma isolada — não há concorrente no mesmo espaço hoje. As redes regionais ficam no quadrante 'Longe + Grande', sem capacidade de atender o job de reposição rápida que os ICPs têm. O iFood existe no digital mas não resolve a urgência física (gelo gelado, pão fresquinho, chegada às 21h de sexta). O único risco real é o quadrante vazio ao lado da Parioca — que pode ser ocupado por um novo entrante. A estratégia é criar barreiras de saída (fidelidade, reviews, reconhecimento digital) antes que isso aconteça."
+  },
+
+  "trends": [
+    {
+      "name": "Varejo de proximidade em expansão acelerada",
+      "trend": "Varejo de proximidade em expansão acelerada",
+      "direction": "crescimento",
+      "evidence": "Crescimento de 9,7% em valor de vendas do varejo alimentar de proximidade no Brasil (jan–mai 2025). Abertura de 162 novas lojas/dia no setor. Pós-pandemia: +43,7% no mercado de trabalho do segmento entre 2020 e 2024.",
+      "source_url": "https://cndl.org.br/varejosa/varejo-de-proximidade-a-ascensao-das-lojas-de-bairro/",
+      "impact_for_parioca": "A tendência nacional valida o modelo da Parioca. Mais consumidores preferindo compra de reposição local vs deslocamento a hipermercados — exatamente o job da Cláudia (ICP1)."
+    },
+    {
+      "name": "Turismo no litoral fluminense em alta histórica",
+      "trend": "Turismo no litoral fluminense em alta histórica",
+      "direction": "crescimento",
+      "evidence": "5 milhões de visitantes no verão 2024-2025 (+14,2% vs anterior). Projeção verão 2026: 5,7 milhões (+12%). Crescimento de arrecadação de ISS turístico: +17,7% (jan–mar 2025).",
+      "source_url": "https://diariodorio.com/verao-2025-2026-no-rio-deve-atrair-57-milhoes-de-turistas-e-turbinar-a-arrecadacao",
+      "impact_for_parioca": "Base de ICP2 (Rafael, veranista) cresce organicamente sem ação da Parioca. O desafio é fazer que esses visitantes encontrem a loja — GMB é a alavanca direta para capturar esse crescimento."
+    },
+    {
+      "name": "WhatsApp como canal de fidelização do pequeno varejo",
+      "trend": "WhatsApp como canal de fidelização do pequeno varejo",
+      "direction": "crescimento",
+      "evidence": "Taxa de abertura de mensagens WhatsApp: ~90% (vs 20–25% do email). Programas simples de fidelidade via WhatsApp Business (ex: 'na 10ª compra grátis') com adoção crescente em mini mercados. Custo zero para implementar.",
+      "source_url": "https://www.socialhub.pro/blog/delivery-direto-restaurante-whatsapp-vs-apps-2026/",
+      "impact_for_parioca": "A Parioca já tem WhatsApp Business ativo. Implementar régua de fidelidade simples via WA é o caminho de menor esforço para reter Cláudia (ICP1) — especialmente contra novo entrante com desconto de lançamento."
+    }
+  ],
+
+  "threats_market": [
+    {
+      "threat": "Expansão de redes regionais para o Região dos Lagos (RJ)",
+      "evidence": "Supermarket (143 lojas, R$10B) e Guanabara (28 lojas, R$10,3B) ainda não têm unidades em Arraial do Cabo. O crescimento turístico de 14% a.a. torna a área atraente para expansão em 18–36 meses.",
+      "impact": "Alto — uma unidade da Redeconomia ou similar com entrega, estacionamento e preço de rede destroça a proposta de preço da Parioca no ICP2 (veranista). Não afeta ICP1 (distância), mas reduz o ticket médio."
+    },
+    {
+      "threat": "Novo entrante local (mercearia/padaria no raio de 3km)",
+      "evidence": "Os anteriores concorrentes fecharam, mas o crescimento do bairro e do turismo pode atrair investidores externos. Um novo ponto com presença digital desde o dia 1 dividiria a base de moradores.",
+      "impact": "Crítico — divide o ICP1 (moradores) que hoje vai 100% à Parioca. A fidelidade construída via programa de pontos e WhatsApp é a única barreira de saída que impede essa migração."
+    }
+  ],
+
+  "jtbd_market": {
+    "main_solution": "Compra física em loja de proximidade — sem pesquisa prévia, por memória, urgência ou rotina. Predominante para ICP1 (moradores) e ICP2 (veranistas na chegada).",
+    "direct_alternatives": [
+      "Supermercados a 6km+ (Supermarket, redes regionais) — compra planejada, não reposição urgente",
+      "iFood/Rappi — crescente mas cobertura limitada em área costeira fora de hub urbano"
+    ],
+    "indirect_alternatives": [
+      "Panificadora especializada sem mix de mercearia — resolve pão, não resolve gelo + frios + bebida",
+      "Posto de gasolina com conveniência — alternativa de último recurso, mix limitado e preço alto"
+    ],
+    "cost_of_inaction": "ICP1 (Cláudia): compromete a reposição diária, vai ao supermercado longe, gasta R$30 de gasolina e 40 minutos para comprar 5 itens. ICP2 (Rafael): chega sexta à noite sem gelo, sem cerveja gelada, sem pão — abre a geladeira vazia e começa o fim de semana frustrado."
+  },
+
+  "real_differentials": [
+    {
+      "differential": "Monopólio geográfico: 3–6km sem concorrente direto",
+      "icp_relevance": "Para Cláudia (ICP1): não há onde mais ir para reposição rápida a pé ou por 5 min de carro. Para Rafael (ICP2): única parada de conveniência ao chegar na área.",
+      "status": "real",
+      "evidence": "Briefing: 'Concorrentes anteriores já fecharam'. Exclusividade geográfica confirmada no ICP e SWOT v1.",
+      "estimated": false
+    },
+    {
+      "differential": "Mix completo único na área (padaria + mercearia + frios + bebidas + gelo)",
+      "icp_relevance": "Rafael resolve o abastecimento completo do fim de semana em uma parada — sem ir ao padeiro, ao mercado e à casa de gelo separadamente. Cláudia não precisa de segunda parada.",
+      "status": "real",
+      "evidence": "Briefing: 'Mix completo de padaria + mercearia + bebidas + frios'. Auditoria de Instagram confirma: posts de galões de água, bolos, frios, bebidas.",
+      "estimated": false
+    },
+    {
+      "differential": "Reconhecimento e vínculo local de 2,4 anos",
+      "icp_relevance": "Cláudia já conhece a Thais, já tem o número no celular, já sabe onde fica. Barreira de inércia contra novo entrante.",
+      "status": "real",
+      "evidence": "Briefing: '2 anos e 4 meses' de operação. ICP2 confirma: 'A gente já parou de procurar — vem direto pra cá.' (frase da persona Rafael)",
+      "estimated": false
+    },
+    {
+      "differential": "Identidade de marca com mascote consolidado",
+      "icp_relevance": "Mascote da Thais em 70% dos posts cria familiaridade e diferenciação visual num segmento onde a maioria dos concorrentes tem comunicação genérica.",
+      "status": "real",
+      "evidence": "Análise do Instagram (base de conhecimento): personagem cartoon aparece em ~70% dos posts. Consistência visual em preto/vermelho/azul.",
+      "estimated": false
+    },
+    {
+      "differential": "GMB otimizado com posição dominante no Google Maps local",
+      "icp_relevance": "Capturaria Rafael no momento de maior intenção de compra ('padaria perto de mim') — resolução direta do maior leakage identificado no ICP.",
+      "status": "could_have",
+      "action_required": "Criar e otimizar perfil GMB: fotos, horários, categoria correta, primeiras 10 avaliações. Esforço: 2–3h. Custo: R$0.",
+      "estimated": false
+    },
+    {
+      "differential": "Programa de fidelidade digital via WhatsApp",
+      "icp_relevance": "Retém Cláudia com benefício real percebido. Cria canal direto de comunicação semanal com base de clientes ativa. Protege contra novo entrante com desconto de lançamento.",
+      "status": "could_have",
+      "action_required": "Estruturar régua simples no WhatsApp Business: cadastro no PDV, pontuação por compra, benefício claro ('na 10ª compra, o pão da semana é por conta da Parioca'). Esforço: 1 semana de setup.",
+      "estimated": false
+    }
+  ],
+
+  "unexploited_opportunity": {
+    "description": "Ocupar o território 'A loja de referência do veranista no Região dos Lagos' — tornar-se o primeiro nome que vem à cabeça de Rafael quando ele pensa em abastecer antes do fim de semana, capturando o ticket alto de ICP2 antes que qualquer concorrente digital ou físico entre na área.",
+    "why_nobody_does_it": "(1) Os anteriores concorrentes fecharam sem tentar — nenhum player local construiu presença digital no Região dos Lagos (RJ) nesse formato. (2) As redes regionais (Guanabara, Supermarket) operam em escala incompatível com a personalização local que o veranista valoriza — são grandes demais para parecer 'do bairro'. (3) Plataformas de delivery (iFood) não resolvem a urgência física do Rafael na chegada de sexta: gelo gelado, cerveja pronta, pão fresco — são jobs que só o formato presencial local atende.",
+    "feasibility": "alta",
+    "investment_required": "GMB otimizado (R$0, 2–3h), programa de fidelidade WhatsApp (R$0, 1 semana), 3 posts semanais de Instagram geolocalizados (já tem perfil ativo)"
+  },
+
+  "key_insight": {
+    "headline": "Parioca é o único player no quadrante 'Perto + Conveniência' — e esse quadrante tem R$1,7M de receita disponível que a loja não está capturando por falta de presença digital.",
+    "context": "O monopólio geográfico é o ativo mais valioso — e o menos explorado. Nenhum concorrente ocupa o mesmo espaço físico. Mas o Rafael (veranista, maior ticket) chega na região pesquisando no Google e não encontra a Parioca. Esse gap não é de produto, não é de preço, não é de localização — é puramente de visibilidade digital. E custa R$0 resolver.",
+    "numbered_reasons": [
+      "(1) Monopólio real sem defesa digital: 6km sem concorrente físico, mas 100% invisível no Google Maps — o veranista não tem como saber que a loja existe antes da primeira visita física.",
+      "(2) Crescimento turístico orgânico de 14% a.a.: a base de ICP2 cresce sozinha, mas sem GMB a Parioca não captura nenhum desse crescimento.",
+      "(3) Janela de 6–12 meses: área costeira com fluxo crescente atrai investidores. O primeiro a otimizar GMB, acumular reviews e construir fidelidade digital cria barreiras que o late-mover não consegue desfazer rapidamente."
+    ],
+    "discussion_anchor": "Para o Luiz: o negócio já captura R$1,5M/ano com zero presença digital. São R$1,7M adicionais disponíveis no mesmo mercado, com os mesmos clientes, sem contratar ninguém — apenas fazendo o Rafael te encontrar quando ele pesquisa no celular ao chegar. Essa decisão não precisa de budget. Precisa de 2–3 horas de setup."
+  },
+
+  "honesty_alert": "O SOM de R$3,2M assume que o monopólio geográfico se mantém. Se um concorrente abrir no raio de 3km, o SOM se divide e a projeção colapsa. A E.E. não controla esse risco — apenas pode antecipar a construção de barreiras de saída (fidelidade, reviews, reconhecimento digital) que tornam a migração mais difícil para os clientes. O Luiz precisa entender que o valor desta estruturação está em blindar o que já existe, não em dobrar o faturamento em 6 semanas."
+}

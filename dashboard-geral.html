@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estruturação IA — Dashboard Geral</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0a0a0a; color: #e5e2e1; padding: 2rem; }
+  h1 { font-size: 1.5rem; margin-bottom: 1.5rem; color: #fff; }
+  .client-card { background: #1a1a1a; border: 1px solid #333; border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; }
+  .client-name { font-size: 1.2rem; font-weight: 700; color: #fff; }
+  .client-week { color: #888; font-size: 0.9rem; margin-top: 0.25rem; }
+  .progress-bar { height: 6px; background: #333; border-radius: 3px; margin: 0.75rem 0; overflow: hidden; }
+  .progress-fill { height: 100%; background: #FB2E0A; border-radius: 3px; transition: width 0.3s; }
+  .stats { display: flex; gap: 1rem; font-size: 0.8rem; color: #aaa; }
+</style>
+</head>
+<body>
+<h1>ESTRUTURAÇÃO IA — CLIENTES ATIVOS</h1>
+<div id="clients"></div>
+<script>
+const clients = [{
+  "name": "Art Business",
+  "slug": "art-business",
+  "current_week": 2,
+  "skills": {
+    "ee-s1-diagnostico-maturidade": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 2,
+      "started_at": "2026-05-08",
+      "completed_at": "2026-05-24",
+      "note": "Reprocessado — nova frente B2C/marketplace. Bloqueador sistêmico muda de CRM para loja ML + criativos."
+    },
+    "ee-s1-swot": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 2,
+      "started_at": "2026-05-08",
+      "completed_at": "2026-05-24",
+      "note": "Reprocessado — nova frente B2C/marketplace."
+    },
+    "ee-s1-persona-icp": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 2,
+      "started_at": "2026-05-08",
+      "completed_at": "2026-05-24",
+      "note": "Reprocessado — nova frente B2C/marketplace. Persona Renata substitui Patrícia (B2B)."
+    },
+    "ee-s1-auditoria-comunicacao": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 2,
+      "started_at": "2026-05-08",
+      "completed_at": "2026-05-24",
+      "note": "Reprocessado — nova frente B2C/marketplace. TikTok Shop adicionado como Canal 7."
+    },
+    "ee-s2-pesquisa-mercado": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 1,
+      "started_at": "2026-05-24",
+      "completed_at": "2026-05-24"
+    },
+    "ee-s2-posicionamento": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 1,
+      "started_at": "2026-05-24",
+      "completed_at": "2026-05-24"
+    },
+    "ee-s2-diagnostico-midia": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 1,
+      "started_at": "2026-05-24",
+      "completed_at": "2026-05-24"
+    },
+    "ee-s2-diagnostico-criativos": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 1,
+      "started_at": "2026-05-24",
+      "completed_at": "2026-05-24"
+    },
+    "ee-s2-diagnostico-cro": {
+      "status": "completed",
+      "checkpoint": 1,
+      "version": 1,
+      "started_at": "2026-05-24",
+      "completed_at": "2026-05-24"
+    },
+    "ee-s3-identidade-visual": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-brandbook": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-landing-page": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-copy-anuncios": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-criativos-anuncios": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-crm-setup": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-forecast-midia": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-gmb-otimizacao": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    }
+  },
+  "created_at": "2026-05-08"
+},{
+  "name": "Dream Cursos e Profissões",
+  "slug": "dream-cursos",
+  "current_week": 2,
+  "skills": {
+    "ee-s1-diagnostico-maturidade": {
+      "status": "completed",
+      "checkpoint": 1,
+      "started_at": "2026-06-06T00:00:00Z",
+      "completed_at": "2026-06-06T20:00:00Z"
+    },
+    "ee-s1-swot": {
+      "status": "completed",
+      "checkpoint": 1,
+      "started_at": "2026-06-06T21:00:00Z",
+      "completed_at": "2026-06-06T21:30:00Z"
+    },
+    "ee-s1-persona-icp": {
+      "status": "completed",
+      "checkpoint": 1,
+      "started_at": "2026-06-06T20:00:00Z",
+      "completed_at": "2026-06-06T20:30:00Z"
+    },
+    "ee-s1-auditoria-comunicacao": {
+      "status": "completed",
+      "checkpoint": 1,
+      "started_at": "2026-06-06T20:30:00Z",
+      "completed_at": "2026-06-06T21:00:00Z"
+    },
+    "ee-s2-pesquisa-mercado": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-posicionamento": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-midia": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-criativos": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-cro": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-identidade-visual": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-brandbook": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-landing-page": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-copy-anuncios": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-criativos-anuncios": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-crm-setup": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-forecast-midia": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-gmb-otimizacao": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    }
+  },
+  "created_at": "2026-06-06"
+},{
+  "name": "Parioca — Padaria e Mercearia",
+  "slug": "parioca",
+  "current_week": 1,
+  "skills": {
+    "ee-s1-diagnostico-maturidade": {
+      "status": "completed",
+      "checkpoint": 0,
+      "started_at": "2026-05-13T14:39:14Z",
+      "completed_at": "2026-05-13T15:00:00Z"
+    },
+    "ee-s1-swot": {
+      "status": "completed",
+      "checkpoint": 0,
+      "started_at": "2026-05-13T15:30:00Z",
+      "completed_at": "2026-05-13T16:00:00Z"
+    },
+    "ee-s1-persona-icp": {
+      "status": "completed",
+      "checkpoint": 0,
+      "started_at": "2026-05-13T15:00:00Z",
+      "completed_at": "2026-05-13T15:30:00Z"
+    },
+    "ee-s1-auditoria-comunicacao": {
+      "status": "completed",
+      "checkpoint": 0,
+      "started_at": "2026-05-13T16:00:00Z",
+      "completed_at": "2026-05-13T16:30:00Z"
+    },
+    "ee-s2-pesquisa-mercado": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-posicionamento": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-midia": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-criativos": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-cro": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-identidade-visual": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-brandbook": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-landing-page": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-copy-anuncios": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-criativos-anuncios": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-crm-setup": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-forecast-midia": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-gmb-otimizacao": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    }
+  },
+  "created_at": "2026-05-13"
+}];
+clients.forEach(c => {
+  const skills = Object.values(c.skills || {});
+  const total = skills.length;
+  const done = skills.filter(s => s.status === 'completed').length;
+  const wip = skills.filter(s => s.status === 'in_progress').length;
+  const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+  document.getElementById('clients').innerHTML += `
+    <div class="client-card">
+      <div class="client-name">${c.name}</div>
+      <div class="client-week">Semana ${c.current_week || 1} · ${done}/${total} skills · ${pct}%</div>
+      <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+      <div class="stats">
+        <span>${done} completas</span>
+        <span>${wip} em andamento</span>
+        <span>${total - done - wip} pendentes</span>
+      </div>
+    </div>`;
+});
+</script>
+</body>
+</html>

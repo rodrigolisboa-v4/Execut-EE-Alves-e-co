@@ -1,0 +1,279 @@
+{
+  "client_name": "Parioca — Padaria e Mercearia",
+  "summary": "Maturidade digital crítica (11/100) — nenhum pilar digital está operacional. O negócio cresceu 5x sem infraestrutura digital, mas a janela de exclusividade geográfica (6–12 meses) exige construção imediata de base de clientes e presença local antes que um concorrente entre na área.",
+  "data_source": "manual",
+
+  "summary_headline": "Parioca tem 11/100 de maturidade digital — CRM e SEO local são os pilares críticos que precisam ser construídos antes que a janela geográfica feche.",
+
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Score Geral",
+      "value": "11/100",
+      "subtext": "Classificação Crítica — base zero a construir",
+      "tone": "red"
+    },
+    {
+      "category": "posicao",
+      "label": "vs. Setor",
+      "value": "-20 pts",
+      "subtext": "Abaixo da média de varejo alimentar local (31/100)",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Janela Geográfica",
+      "value": "6–12 meses",
+      "subtext": "Exclusividade sem concorrente — prazo para estruturar base",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Potencial CRM",
+      "value": "+R$ 8–18k/mês",
+      "subtext": "Estimativa com base WhatsApp de 300 contatos na baixa temporada",
+      "tone": "green"
+    },
+    {
+      "category": "maturidade",
+      "label": "Pilar mais forte",
+      "value": "Criativos 18/100",
+      "subtext": "Instagram ativo com audiência orgânica real",
+      "tone": "yellow"
+    },
+    {
+      "category": "maturidade",
+      "label": "Pilar mais fraco",
+      "value": "SEO 8/100",
+      "subtext": "Invisível nas buscas locais — GMB não confirmado",
+      "tone": "red"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Crescimento de 5x em 2,4 anos com zero digital valida o modelo de negócio e a exclusividade geográfica — base sólida para escalar com estrutura."
+    },
+    {
+      "category": "vantagem",
+      "text": "Programa de fidelidade físico existente e Instagram ativo com audiência orgânica são ativos prontos para digitalizar com baixo esforço."
+    },
+    {
+      "category": "ameaca",
+      "text": "100% do fluxo físico é perdido após a compra: sem cadastro, sem WhatsApp segmentado, sem base para reativação. Baixa temporada sem amortecedor digital."
+    },
+    {
+      "category": "ameaca",
+      "text": "Invisibilidade total nas buscas locais: veranistas que pesquisam 'padaria perto de mim' ao chegar na região não encontram a Parioca."
+    },
+    {
+      "category": "acao",
+      "text": "Prioridade imediata: construir base de clientes no WhatsApp (cadastro no PDV) + ativar GMB. São as duas ações de maior ROI com menor esforço e sem custo de mídia."
+    }
+  ],
+
+  "overall_score": 11,
+  "overall_classification": "critical",
+
+  "pillar_scores": [
+    {
+      "pillar": "midia_paga",
+      "score": 5,
+      "classification": "critical",
+      "highlight": "Investimento zero — sem pixel, sem conta, sem histórico de performance",
+      "estimated": true,
+      "details": {
+        "strengths": [],
+        "weaknesses": [
+          "Sem qualquer investimento em mídia paga",
+          "Sem pixel/tag instalado (não há site)",
+          "Sem conta de Meta Ads ou Google Ads",
+          "Sem histórico de performance para otimizar"
+        ],
+        "metrics": {
+          "monthly_investment": "R$ 0",
+          "platforms": [],
+          "pixel_installed": false
+        }
+      }
+    },
+    {
+      "pillar": "criativos",
+      "score": 18,
+      "classification": "critical",
+      "highlight": "Instagram ativo mas sem estratégia, frequência definida ou copy estruturado",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "Instagram (@parioca.padariaemercearia) ativo com audiência orgânica real",
+          "Canal existente — não precisa criar do zero"
+        ],
+        "weaknesses": [
+          "Sem frequência de postagem definida",
+          "Sem copy estratégico ou hook",
+          "Sem identidade visual documentada",
+          "Sem variedade de formatos (reels, carrossel, stories com CTA)",
+          "Produção não profissionalizada"
+        ],
+        "metrics": {
+          "instagram_active": true,
+          "posting_frequency": "irregular",
+          "formats_used": ["imagem estática (estimado)"]
+        }
+      }
+    },
+    {
+      "pillar": "cro",
+      "score": 10,
+      "classification": "critical",
+      "highlight": "Sem site, sem LP, sem tracking; WhatsApp é o único canal e não está estruturado",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "WhatsApp Business ativo — canal de conversão existente",
+          "Loja física com fluxo real como ponto de conversão primário"
+        ],
+        "weaknesses": [
+          "Sem site ou landing page",
+          "Sem Google Analytics ou qualquer tracking digital",
+          "Sem CTA claro no Instagram (link na bio não estruturado)",
+          "WhatsApp sem automação, sem catálogo, sem resposta rápida",
+          "Sem ponto de captura de leads digitais"
+        ],
+        "metrics": {
+          "website": null,
+          "tracking": false,
+          "whatsapp_business": true,
+          "conversion_rate_digital": null
+        }
+      }
+    },
+    {
+      "pillar": "crm",
+      "score": 15,
+      "classification": "critical",
+      "highlight": "Programa de fidelidade físico existe mas subutilizado; sem base digital de clientes",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "Programa de fidelidade físico existente — infraestrutura pronta para digitalizar",
+          "WhatsApp usado funcionalmente — ponto de partida para listas segmentadas"
+        ],
+        "weaknesses": [
+          "Sem CRM digital",
+          "Sem base de clientes registrada",
+          "Programa de fidelidade subutilizado (sem benefício âncora ativo)",
+          "WhatsApp sem listas segmentadas (morador vs. veranista)",
+          "Sem régua de reativação para clientes inativos",
+          "PDV com 883 produtos em estoque incorreto — impede identificação de clientes"
+        ],
+        "metrics": {
+          "crm_tool": null,
+          "loyalty_program_exists": true,
+          "loyalty_program_active": false,
+          "whatsapp_lists": false,
+          "estimated_contacts": null
+        }
+      }
+    },
+    {
+      "pillar": "seo",
+      "score": 8,
+      "classification": "critical",
+      "highlight": "Sem site, GMB não confirmado — invisível nas buscas locais para veranistas",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "Localização física em área de alto tráfego sazonal — potencial GMB alto",
+          "Nome único 'Parioca' — fácil de ranquear localmente"
+        ],
+        "weaknesses": [
+          "Sem site (sem indexação)",
+          "Google Meu Negócio com status desconhecido",
+          "Sem conteúdo indexado",
+          "Sem Google Search Console",
+          "Invisível para veranistas que pesquisam 'padaria perto de mim' ao chegar na região"
+        ],
+        "metrics": {
+          "website": null,
+          "gmb_status": "desconhecido",
+          "google_search_console": false,
+          "blog_content": false
+        }
+      }
+    }
+  ],
+
+  "executive_summary": "A Parioca tem score geral de maturidade digital de 11/100 — classificação Crítica. Na prática: o negócio cresceu 5x nos últimos 2 anos inteiramente por força da exclusividade geográfica e do fluxo espontâneo. Cada R$ 100k/mês gerado hoje não deixa rastro digital: sem base de clientes, sem retenção mensurável, sem canal ativo para baixa temporada. O negócio está sentado sobre uma mina que não sabe extrair.\n\nOs dois gaps que estão custando resultado agora: (1) Zero captura do fluxo físico — a Parioca recebe clientes todos os dias e não tem nenhum mecanismo para registrar, identificar ou reativar nenhum deles. Estimativa conservadora: 20–30% do faturamento de alta temporada não é reconvertido na baixa por falta de canal de reativação. (2) Invisibilidade digital para veranistas — o ICP2 não encontra a Parioca ao pesquisar 'padaria/mercado perto de mim' ao chegar na região. Sem GMB otimizado, a loja não existe digitalmente para esse perfil de cliente.\n\nDois pontos fortes que precisam ser acelerados: (1) Programa de fidelidade físico existente — infraestrutura pronta para digitalizar com baixo esforço; é o caminho mais rápido para construir base ativa. (2) Instagram ativo com audiência orgânica — o canal existe, tem seguidores reais, e pode ser transformado em ferramenta de geração de demanda em semanas.",
+
+  "priorities": [
+    {
+      "rank": 1,
+      "action": "Implementar cadastro de clientes no PDV (nome + WhatsApp) e criar listas segmentadas: morador / veranista. Meta: 100 contatos nos primeiros 30 dias.",
+      "rationale": "É a única alavanca que gera resultado na baixa temporada. Base de 300 contatos com campanha semanal = estimativa de R$ 8–18k/mês incremental sem investimento em mídia.",
+      "effort": "low",
+      "pillar": "crm",
+      "dependencies": ["PDV lançando notas corretamente (pré-requisito operacional)"]
+    },
+    {
+      "rank": 2,
+      "action": "Confirmar status do GMB, preencher perfil completo (fotos reais, horários, descrição com palavras-chave locais como 'padaria [bairro]', 'mercearia [região]') e solicitar avaliações.",
+      "rationale": "Veranistas pesquisam no celular ao chegar na região. GMB otimizado captura essa demanda sem custo de mídia. Ação única de alto impacto para ICP2.",
+      "effort": "low",
+      "pillar": "seo",
+      "dependencies": []
+    },
+    {
+      "rank": 3,
+      "action": "Criar calendário fixo de Social Media: 3 posts/semana com promoção âncora por setor (2ª: padaria/limpeza, 4ª: frios/bebidas, 6ª: combo fim de semana). Tom descontraído, sem conteúdo apelativo.",
+      "rationale": "O Instagram já tem audiência. Com cadência, gera awareness contínuo para moradores e serve de vitrine para veranistas. Alimenta o funil orgânico sem custo.",
+      "effort": "medium",
+      "pillar": "criativos",
+      "dependencies": ["Definição de identidade visual mínima (cores, logo)"]
+    },
+    {
+      "rank": 4,
+      "action": "Digitalizar programa de fidelidade: associar o cadastro WhatsApp ao programa de pontos existente. Benefício âncora: pão francês a preço especial para cadastrados. Comunicar via stories.",
+      "rationale": "O programa existe e a infraestrutura está pronta. Ativar digitalmente transforma ativo ocioso em motor de retenção com zero custo adicional.",
+      "effort": "low",
+      "pillar": "crm",
+      "dependencies": ["Base WhatsApp (prioridade #1)"]
+    },
+    {
+      "rank": 5,
+      "action": "Criar ponto de conversão digital único: link na bio do Instagram com endereço, horários, WhatsApp direto e promoções da semana (Linktree ou página simples).",
+      "rationale": "Hoje não existe nenhum ponto de conversão digital. Visitante do Instagram ou GMB não tem caminho claro para ação. Resolve o gap de CRO com esforço mínimo.",
+      "effort": "low",
+      "pillar": "cro",
+      "dependencies": ["GMB (#2)"]
+    }
+  ],
+
+  "sector_benchmark": {
+    "sector": "Varejo Alimentar Local — Mini Mercado de Bairro / Padaria (RJ)",
+    "sector_average": 31,
+    "comparison": "significantly_below",
+    "pillar_comparison": [
+      { "pillar": "midia_paga", "client_score": 5, "sector_average": 30, "gap": -25, "position": "critical_gap" },
+      { "pillar": "criativos", "client_score": 18, "sector_average": 28, "gap": -10, "position": "below" },
+      { "pillar": "cro", "client_score": 10, "sector_average": 22, "gap": -12, "position": "critical_gap" },
+      { "pillar": "crm", "client_score": 15, "sector_average": 20, "gap": -5, "position": "below" },
+      { "pillar": "seo", "client_score": 8, "sector_average": 25, "gap": -17, "position": "critical_gap" }
+    ],
+    "key_insight": "A Parioca está 20 pontos abaixo da média do varejo alimentar local — segmento historicamente de baixa maturidade digital. O gap mais crítico é Mídia Paga (-25) e SEO (-17), mas a ordem de ataque deve respeitar a base: CRM → SEO local → Criativos → CRO → Mídia Paga."
+  },
+
+  "key_insight": {
+    "headline": "A Parioca está perdendo 100% do tráfego físico — cada cliente que sai da loja some para sempre.",
+    "context": "O negócio tem fluxo real, ticket real e recorrência real. Mas opera como se cada dia fosse o primeiro: sem memória de quem comprou, sem canal para reconectar, sem mecanismo para transformar a alta temporada em resultado na baixa. O CRM (15/100) não é só o pilar mais fraco — é o gargalo que torna inútil qualquer investimento futuro em mídia ou criativos.",
+    "numbered_reasons": [
+      "(1) PDV com 883 produtos sem cadastro ativo, programa de fidelidade subutilizado, WhatsApp sem lista segmentada — zero captura do fluxo físico existente.",
+      "(2) Sem base de clientes → baixa temporada depende 100% de novo tráfego espontâneo → faturamento cai → risco de churn da parceria com Luiz.",
+      "(3) Base de 300 contatos + campanha semanal no WhatsApp = estimativa de R$ 8–18k/mês incremental na baixa temporada sem nenhum real investido em mídia."
+    ],
+    "discussion_anchor": "Antes de falar em Instagram, Google Ads ou qualquer alavanca digital — precisamos parar de jogar fora os clientes que já entram na loja. O programa de fidelidade que já existe é o ativo mais valioso que está dormindo."
+  },
+
+  "honesty_alert": "Score 11/100 é crítico, mas o contexto importa: a Parioca construiu um negócio saudável (R$ 100–150k/mês) com zero digital — o que valida o modelo, não a ausência de estrutura. A janela de exclusividade geográfica (6–12 meses estimados por Luiz) é o prazo real: se um concorrente entrar antes da base digital estar construída, o impacto será imediato e sem amortecedor."
+}

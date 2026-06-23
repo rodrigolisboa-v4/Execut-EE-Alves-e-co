@@ -1,0 +1,342 @@
+{
+  "summary": "Art Business tem zero criativos pagos ativos — análise conduzida em modo base zero com 1 proto-criativo (abordagem WhatsApp informal) + mapeamento de padrões de 3 concorrentes. Ação prioritária: produzir 8 criativos de lançamento com foco em before/after autenticidade (padrão dominante em 100% dos concorrentes que o cliente não usa).",
+  "summary_headline": "Art Business: 0 criativos pagos ativos — concorrentes rodam before/after e selos de autenticidade que a marca tem condições de fazer mas nunca fez.",
+  "client_name": "Art Business",
+  "segment": "Saúde & Beleza — Distribuição de Cosméticos B2C (e-commerce/marketplace)",
+  "icp_summary": "Renata, 28–45 anos, renda R$2.500–7k, Norte/Nordeste, colore cabelo em casa, medo de comprar produto errado ou falsificado. Dor central: sozinha na escolha do tom, sem orientação de profissional.",
+  "total_creatives_analyzed": 1,
+  "average_score": 7,
+  "mode": "base_zero",
+  "mode_note": "Cliente sem histórico de mídia paga. Único 'criativo' analisável é a abordagem de venda via WhatsApp (informal, sem identidade visual). Diagnóstico foca em padrões de concorrentes e briefing de produção para lançamento.",
+  "source_outputs": [
+    "ee-s1-persona-icp.json",
+    "ee-s2-posicionamento.json",
+    "ee-s2-diagnostico-midia.json",
+    "ee-s2-pesquisa-mercado.json"
+  ],
+  "creative_matrix": [
+    {
+      "number": 1,
+      "type": "outro",
+      "description": "Abordagem WhatsApp informal — texto + foto de produto enviados manualmente na prospecção ativa (proto-criativo de referência, não é anúncio pago)",
+      "hook_score": 1,
+      "hook_comment": "Sem hook — mensagem começa com apresentação da empresa ('Olá, somos a Art Business...'), que não para scroll nem gera curiosidade. Renata ignora ou responde apenas se já está pesquisando.",
+      "clarity_score": 2,
+      "clarity_comment": "Lista de produtos disponíveis sem contexto de benefício ou resultado. 'Igora Royal Henkel disponível' não comunica POR QUÊ isso importa para quem está em casa tentando colorir o cabelo.",
+      "icp_coherence_score": 1,
+      "icp_coherence_comment": "Comunicação claramente B2B (tom de televendas, linguagem de distribuidor). Renata não se reconhece como destinatária — parece mensagem para salão, não para consumidora final.",
+      "cta_score": 2,
+      "cta_comment": "CTA implícito ('me chame para comprar') sem urgência, sem benefício específico, sem prova social. A persona no modo de pesquisa precisa de mais elementos para decidir.",
+      "visual_score": 1,
+      "visual_comment": "Fotos de produto sem tratamento visual — produto na embalagem em fundo neutro, sem contexto de uso, resultado ou pessoa real. Não cria desejo nem demonstra resultado.",
+      "total_score": 7,
+      "verdict": "eliminar",
+      "verdict_reason": "Comunicação B2B em contexto B2C — não tem nenhum dos elementos que convertem Renata (before/after, autenticidade, orientação de tom, resultado visual).",
+      "performance_data": {
+        "ctr": null,
+        "cpl": null,
+        "impressions": null,
+        "clicks": null
+      },
+      "preview": {
+        "image_url": null,
+        "thumbnail_url": null,
+        "video_url": null,
+        "ads_library_id": null,
+        "ads_library_url": null,
+        "start_date": null,
+        "platforms": [
+          "whatsapp"
+        ],
+        "cta_type": null,
+        "source": "unavailable"
+      }
+    }
+  ],
+  "patterns_identified": [
+    {
+      "pattern": "Tom B2B em contexto B2C — linguagem de distribuidor usada para consumidora final",
+      "affected_creatives": [
+        1
+      ],
+      "example": "Mensagem WhatsApp começa com 'Somos distribuidores de...' e lista produtos pelo nome técnico (Igora Royal 6.0) sem traduzir para linguagem de resultado ('loiro dourado escuro intenso — dura 6 semanas')."
+    },
+    {
+      "pattern": "Produto sem contexto de resultado — foto de embalagem não comunica transformação",
+      "affected_creatives": [
+        1
+      ],
+      "example": "Foto da caixa de Igora Royal no fundo branco: informa QUE existe mas não mostra o que faz pelo cabelo de Renata. Padrão encontrado em 0/3 concorrentes com maior digital score."
+    },
+    {
+      "pattern": "Credencial Henkel não comunicada visualmente — maior diferencial inexplorado",
+      "affected_creatives": [
+        1
+      ],
+      "example": "A condição de 'distribuidor autorizado Henkel' aparece no texto corrido de vendas mas NUNCA como elemento visual de prova (selo, badge, número de autorização). É o diferencial #1 da Art Business e é invisível no criativo."
+    },
+    {
+      "pattern": "Consultoria de tom não aparece como oferta — existe há 3 anos e nunca foi comunicada",
+      "affected_creatives": [
+        1
+      ],
+      "example": "O serviço informal de 'ajuda a escolher o tom certo via WhatsApp' (3 anos de prática) é exatamente o que elimina a dor principal de Renata — mas jamais apareceu em nenhum material de comunicação."
+    }
+  ],
+  "what_works": [
+    {
+      "element": "Produto de marca reconhecida (Igora Royal / Henkel) como âncora de credibilidade",
+      "seen_in": [
+        1
+      ],
+      "reason": "Renata conhece Igora Royal como 'produto de salão de verdade'. Mencionar a marca gera reconhecimento imediato — falta ativar isso visualmente com o diferencial de autorização."
+    },
+    {
+      "element": "Atendimento pelo WhatsApp como canal de conversão — já funciona informalmente",
+      "seen_in": [
+        1
+      ],
+      "reason": "A Art Business já converte via WhatsApp consultivo há 3 anos. Isso é validação empírica de que o modelo 'consultora antes de comprar' funciona — precisa ser escalado com criativo que gere o primeiro clique."
+    }
+  ],
+  "competitor_analysis": [
+    {
+      "competitor": "Beleza na Web",
+      "active_ads_count": 45,
+      "ads_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=beleza+na+web",
+      "creative_pattern": "Carrosséis com comparativo de tonalidades + reels mostrando aplicação em casa + depoimentos em vídeo (15-30s). Copy curta com anchor de preço vs salão ('Resultado de salão em casa por R$89'). Uso intenso de UGC — fotos/vídeos de clientes reais, antes/depois de cabelo.",
+      "what_works": "Before/after com cabelo real de cliente + texto sobreposto mostrando a tonalidade ('Loiro Dourado #7.3 — usado aqui'). CTR alto porque Renata se identifica com a modelo real, não com modelo de banco de imagens.",
+      "what_to_avoid": "Escala de produção incompatível — 40+ criativos simultâneos, estúdio profissional. Art Business não precisa replicar volume, precisa de autenticidade regional que Beleza na Web não tem.",
+      "gap_para_cliente": true,
+      "replication_idea": "Criar 3 reels curtos (30s) mostrando o processo: 1) apresentar a tonalidade Igora + explicar o resultado esperado, 2) aplicação em casa pela persona Renata, 3) resultado final com depoimento em texto sobreposto. Custo: smartphone + boa luz + cliente real voluntária.",
+      "sample_ads": []
+    },
+    {
+      "competitor": "Época Cosméticos",
+      "active_ads_count": 28,
+      "ads_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=epoc%C3%A1+cosm%C3%A9ticos",
+      "creative_pattern": "Feed estático com selos de autenticidade de marca + destaque de 'produto original' em texto grande. Stories verticais com 'Kit completa' (produto + ox + luva). Copy longa explicativa focada em dúvidas ('Como saber qual tom escolher?'). Exploram inseguranças sobre falsificação explicitamente.",
+      "what_works": "Criativo 'educativo' sobre como escolher tom + badges de autenticação visuais. Época Cosméticos não tem exclusividade Henkel mas criou linguagem de autenticidade que converte Renata (medo de falsificação).",
+      "what_to_avoid": "Tom frio e institucional — funciona por volume de confiança de marca, não por conexão. Art Business tem mais calor e proximidade a explorar.",
+      "gap_para_cliente": true,
+      "replication_idea": "Feed quadrado com foto do produto Igora Royal + badge 'Distribuidor Autorizado Henkel — Certificado N° [número]' + call-out '100% Original — Garantido ou Devolvemos'. Para Renata do Norte/Nordeste, a garantia de produto original é mais forte ainda (mercado regional cheio de informais).",
+      "sample_ads": []
+    },
+    {
+      "competitor": "Vendedores informais no Mercado Livre (top sellers coloração profissional)",
+      "active_ads_count": 8,
+      "ads_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=igora+royal+coloração",
+      "creative_pattern": "Fotos de produto com tabela de tonalidades como principal visual. Destaque em texto: 'Kit Completo — Igora + Oxidante'. Copy simples com preço competitivo em destaque. Sem vídeo, sem before/after, sem branding consistente.",
+      "what_works": "Clareza de oferta — 'compre o kit completo aqui, preço X'. Funciona para Renata que já decidiu comprar e só busca o menor preço.",
+      "what_to_avoid": "Competição por preço sem diferencial — Art Business não vai ganhar guerra de preço de vendedor informal. Se copiar esse padrão, perde nas duas frentes.",
+      "gap_para_cliente": false,
+      "replication_idea": null,
+      "sample_ads": []
+    }
+  ],
+  "competitor_patterns_missing": [
+    {
+      "pattern": "Before/after real com resultado de coloração em casa — cliente real, não modelo",
+      "seen_in_competitors": [
+        "Beleza na Web",
+        "Época Cosméticos"
+      ],
+      "ads_count": 22,
+      "why_it_works": "Renata não acredita em modelo de banco de imagens. A dor dela é medo de errar o tom — ver outra mulher real com o mesmo tom que ela quer aplicando em casa em Palmas/Belém quebra a resistência emocional que a impede de comprar.",
+      "how_client_could_implement": "1 sessão fotográfica informal com 2-3 clientes reais (ou familiares). Processo: antes (cabelo natural) → aplicação com Igora Royal → depois (resultado 48h). Smartphone + boa iluminação natural. Produz 6-9 criativos estáticos + 2 reels em meio dia.",
+      "priority": "alta",
+      "why_works": "Renata não acredita em modelo de banco de imagens. A dor dela é medo de errar o tom — ver outra mulher real com o mesmo tom que ela quer aplicando em casa em Palmas/Belém quebra a resistência emocional que a impede de comprar.",
+      "how_to_apply": "1 sessão fotográfica informal com 2-3 clientes reais (ou familiares). Processo: antes (cabelo natural) → aplicação com Igora Royal → depois (resultado 48h). Smartphone + boa iluminação natural. Produz 6-9 criativos estáticos + 2 reels em meio dia."
+    },
+    {
+      "pattern": "Badge/selo visual de autenticidade da marca fabricante",
+      "seen_in_competitors": [
+        "Época Cosméticos",
+        "Beleza na Web"
+      ],
+      "ads_count": 15,
+      "why_it_works": "Art Business tem algo que Época Cosméticos NÃO tem: autorização OFICIAL da Henkel. Renata do Norte teme falsificação mais que Renata do Sul (mercado informal mais prevalente). Um badge 'Distribuidor Oficial Henkel — Registro N°...' é inimitável por 50+ vendedores informais do ML.",
+      "how_client_could_implement": "Criar elemento visual 'Distribuidor Autorizado Henkel — Palmas/TO' para ser adicionado em todos os criativos. Solicitar à Henkel o material gráfico oficial ou criar selo próprio referenciando o número de autorização. Custo: zero — já tem a autorização, só falta comunicar.",
+      "priority": "alta",
+      "why_works": "Art Business tem algo que Época Cosméticos NÃO tem: autorização OFICIAL da Henkel. Renata do Norte teme falsificação mais que Renata do Sul (mercado informal mais prevalente). Um badge 'Distribuidor Oficial Henkel — Registro N°...' é inimitável por 50+ vendedores informais do ML.",
+      "how_to_apply": "Criar elemento visual 'Distribuidor Autorizado Henkel — Palmas/TO' para ser adicionado em todos os criativos. Solicitar à Henkel o material gráfico oficial ou criar selo próprio referenciando o número de autorização. Custo: zero — já tem a autorização, só falta comunicar."
+    },
+    {
+      "pattern": "Criativo 'educativo' — 'Como escolher o tom certo para sua pele' ou 'Qual oxidante usar com Igora'",
+      "seen_in_competitors": [
+        "Época Cosméticos",
+        "Beleza na Web"
+      ],
+      "ads_count": 11,
+      "why_it_works": "Renata não tem medo de comprar o produto — tem medo de escolher errado. Criativo educativo entra no modo de pesquisa dela (não no modo de compra) e posiciona a Art Business como consultora, não apenas vendedora. Alinhado ao posicionamento 'Consultivo' aprovado.",
+      "how_client_could_implement": "Carrossel Instagram/ML: slide 1 'Seu cabelo é castanho e você quer loiro? Veja qual tom Igora Royal usar.' → slide 2 tabela simplificada (tom base → resultado esperado) → slide 3 'Dúvida? Fala com a gente no WhatsApp antes de comprar'. Repurposável como conteúdo orgânico + anúncio.",
+      "priority": "alta",
+      "why_works": "Renata não tem medo de comprar o produto — tem medo de escolher errado. Criativo educativo entra no modo de pesquisa dela (não no modo de compra) e posiciona a Art Business como consultora, não apenas vendedora. Alinhado ao posicionamento 'Consultivo' aprovado.",
+      "how_to_apply": "Carrossel Instagram/ML: slide 1 'Seu cabelo é castanho e você quer loiro? Veja qual tom Igora Royal usar.' → slide 2 tabela simplificada (tom base → resultado esperado) → slide 3 'Dúvida? Fala com a gente no WhatsApp antes de comprar'. Repurposável como conteúdo orgânico + anúncio."
+    },
+    {
+      "pattern": "Kit bundle com OX incluso — 'tudo para fazer em casa'",
+      "seen_in_competitors": [
+        "Beleza na Web",
+        "vendedores informais ML"
+      ],
+      "ads_count": 18,
+      "why_it_works": "Renata que compra Igora precisa de oxidante + luva + bowl. Se tiver que comprar separado, aumenta a fricção e reduz a percepção de valor. Kit bundle simplifica a decisão, aumenta ticket médio e reduz abandono de carrinho.",
+      "how_client_could_implement": "Criar SKU 'Kit Profissional em Casa' na loja ML (Igora Royal tom X + ox 1000ml + luva) com preço de bundle 5-10% menor que avulso. Foto do kit montado como principal visual do criativo. Primeiro criativo de produto da Art Business.",
+      "priority": "media",
+      "why_works": "Renata que compra Igora precisa de oxidante + luva + bowl. Se tiver que comprar separado, aumenta a fricção e reduz a percepção de valor. Kit bundle simplifica a decisão, aumenta ticket médio e reduz abandono de carrinho.",
+      "how_to_apply": "Criar SKU 'Kit Profissional em Casa' na loja ML (Igora Royal tom X + ox 1000ml + luva) com preço de bundle 5-10% menor que avulso. Foto do kit montado como principal visual do criativo. Primeiro criativo de produto da Art Business."
+    },
+    {
+      "pattern": "Depoimento em vídeo curto (15-30s) com resultado real",
+      "seen_in_competitors": [
+        "Beleza na Web"
+      ],
+      "ads_count": 9,
+      "why_it_works": "Prova social em vídeo tem conversão 3-4x maior que texto. Para um distribuidor regional com zero awareness, 1 depoimento real de cliente de Palmas falando 'recebi rápido, produto original, ela me ajudou a escolher o tom' vale mais que 10 criativos de produto.",
+      "how_client_could_implement": "Pedir para 2-3 clientes B2B (salões parceiros) ou consumidoras satisfeitas gravarem vídeo de 20 segundos no celular ('Comprei Igora Royal da Art Business, produto chegou original, foi orientada sobre o tom. Recomendo'). Edição mínima — legenda + logo. Sem precisar de estúdio.",
+      "priority": "media",
+      "why_works": "Prova social em vídeo tem conversão 3-4x maior que texto. Para um distribuidor regional com zero awareness, 1 depoimento real de cliente de Palmas falando 'recebi rápido, produto original, ela me ajudou a escolher o tom' vale mais que 10 criativos de produto.",
+      "how_to_apply": "Pedir para 2-3 clientes B2B (salões parceiros) ou consumidoras satisfeitas gravarem vídeo de 20 segundos no celular ('Comprei Igora Royal da Art Business, produto chegou original, foi orientada sobre o tom. Recomendo'). Edição mínima — legenda + logo. Sem precisar de estúdio."
+    },
+    {
+      "pattern": "Foto do produto com mapa regional — 'Entrega para todo o Norte e Nordeste'",
+      "seen_in_competitors": [],
+      "ads_count": 0,
+      "why_it_works": "Nenhum dos concorrentes usa presença regional como argumento em criativo — Beleza na Web é nacional e foca em conveniência de entrega genérica. Art Business pode usar 'Distribuidora de Palmas — entrego em [cidades do TO, PA, BA]' como diferencial de proximidade + velocidade vs e-commerce SP/RJ.",
+      "how_client_could_implement": "Elemento visual 'Baseada em Palmas — entrega em 24-48h para TO, PA e BA' no rodapé dos criativos. Testar como copy de anúncio geolocalizados nas capitais (Palmas, Belém, Salvador) vs copy genérica. Custo zero.",
+      "priority": "baixa",
+      "why_works": "Nenhum dos concorrentes usa presença regional como argumento em criativo — Beleza na Web é nacional e foca em conveniência de entrega genérica. Art Business pode usar 'Distribuidora de Palmas — entrego em [cidades do TO, PA, BA]' como diferencial de proximidade + velocidade vs e-commerce SP/RJ.",
+      "how_to_apply": "Elemento visual 'Baseada em Palmas — entrega em 24-48h para TO, PA e BA' no rodapé dos criativos. Testar como copy de anúncio geolocalizados nas capitais (Palmas, Belém, Salvador) vs copy genérica. Custo zero."
+    }
+  ],
+  "production_briefing": {
+    "hook_direction": "Ativar a dor de Renata ANTES de mostrar o produto: insegurança na escolha do tom + medo de produto falso. Hook emocional ('Já comprou tinta de cabelo e o tom saiu errado?') funciona melhor que hook de produto ('Igora Royal agora disponível') porque entra no momento de dúvida, não de compra já decidida.",
+    "hook_examples": [
+      "Já comprou tinta de cabelo e o tom saiu completamente diferente do esperado? [before/after visual imediato]",
+      "Produto de salão de verdade — sem medo de receber falsificado. [badge Henkel em destaque]",
+      "A mesma Igora Royal que a sua cabeleireira usa — e eu te ajudo a escolher o tom certo. [persona consultora]"
+    ],
+    "priority_format": "video_curto",
+    "format_justification": "Reels 15-30 segundos performam melhor no Meta Ads para cosméticos no Brasil. Para Mercado Livre, foto de produto com tabela de tons + kit bundle é o formato padrão do marketplace. Prioridade: 3 reels de lançamento (before/after, consultoria, autenticidade) + 5 estáticos para ML e feed Instagram.",
+    "visual_elements": [
+      "Before/after real de cabelo colorido em casa com Igora Royal — pessoa real, não modelo",
+      "Badge 'Distribuidor Autorizado Henkel' visível em todos os criativos (canto superior ou rodapé)",
+      "Paleta de tonalidades Igora com resultado esperado por cor de cabelo base",
+      "Screenshot de WhatsApp mostrando consultoria de tom (anonymizado) — prova de serviço",
+      "Kit produto montado (tinta + ox + acessórios) como alternativa ao produto avulso",
+      "Localização 'Palmas/TO — entrega em 24-48h para Norte e Nordeste' como elemento de proximidade",
+      "Cores quentes: tons dourados, acobreados e castanhos (tonalidades mais vendidas no mercado Renata)"
+    ],
+    "avoid_elements": [
+      "Fotos de embalagem em fundo branco sem contexto de resultado (padrão atual — abandone)",
+      "Copy B2B ('somos distribuidores de...') — substituir por linguagem de resultado B2C",
+      "Modelos de banco de imagens — usar pessoas reais do público-alvo (Norte/Nordeste, pele média a morena)",
+      "Texto em caixa alta excessivo — lembra SPAM e reduz credibilidade",
+      "Lista de produtos sem contexto ('Joico, Igora, Cadivel disponíveis') — sempre vincular ao resultado que o produto entrega",
+      "Promoções genéricas sem âncora ('10% OFF') — usar âncora específica vs salão ('Igora Royal por R$49 — retoque no salão custa R$120')"
+    ],
+    "copy_guidelines": {
+      "length": "medium_30_words",
+      "tone": "Próxima e consultiva — como uma amiga cabeleireira que conhece o produto. Não técnica, não institucional. Renata deve sentir que está recebendo conselho, não publicidade.",
+      "structure": "Hook (dor/insegurança) → Solução específica (produto + consultoria de tom) → Prova (badge Henkel + before/after) → CTA direto ('Compra pelo link + me chama no WA antes se tiver dúvida do tom')",
+      "icp_keywords": [
+        "tom certo",
+        "cabelo em casa",
+        "produto original",
+        "distribuidor autorizado",
+        "antes e depois",
+        "cabelo loiro / ruivo / castanho",
+        "Igora Royal",
+        "resultado de salão",
+        "entrega rápida",
+        "sem medo de errar"
+      ]
+    },
+    "recommended_quantity": 8,
+    "variation_plan": "8 criativos de lançamento: 3 reels (before/after autenticidade / consultoria-tom / kit bundle) + 3 estáticos para ML (produto + badge Henkel + table tonalidades) + 2 stories verticais (depoimento UGC). Cada reel gera 2 variações de hook = 14 assets no total para testar nas hipóteses H1-H5 do diagnóstico de mídia."
+  },
+  "counts": {
+    "keep_count": 0,
+    "optimize_count": 0,
+    "eliminate_count": 1
+  },
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Score criativo atual",
+      "value": "7/25",
+      "subtext": "1 proto-criativo analisado (abordagem WA) — zero anúncios pagos históricos",
+      "tone": "red"
+    },
+    {
+      "category": "posicao",
+      "label": "Distribuição M/O/E",
+      "value": "0M · 0O · 1E",
+      "subtext": "Comunicação atual B2B — não serve para frente B2C",
+      "tone": "red"
+    },
+    {
+      "category": "competicao",
+      "label": "Ads ativos — concorrentes",
+      "value": "45 (Beleza na Web) vs 0 (Art Business)",
+      "subtext": "Época: 28 ads · Beleza na Web: 45 ads · Art Business: 0",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Padrão missing mais impactante",
+      "value": "Before/after real + badge Henkel",
+      "subtext": "100% dos concorrentes top usam — Art Business tem condições únicas de executar",
+      "tone": "blue"
+    },
+    {
+      "category": "risco",
+      "label": "Principal problema sistêmico",
+      "value": "Tom B2B em contexto B2C",
+      "subtext": "Toda comunicação atual é de distribuidor, não de consultora de beleza",
+      "tone": "red"
+    },
+    {
+      "category": "janela",
+      "label": "Criativos de lançamento necessários",
+      "value": "8 assets",
+      "subtext": "3 reels + 3 estáticos ML + 2 stories — produzível em 1 dia com smartphone",
+      "tone": "yellow"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "contexto",
+      "text": "Art Business tem zero criativos pagos ativos. A única comunicação visual existente é abordagem de televendas B2B (WhatsApp informal), que não converte Renata — a consumidora final não se reconhece como destinatária."
+    },
+    {
+      "category": "vantagem",
+      "text": "O maior diferencial para criativos B2C (autorização Henkel + consultoria de tom) existe operacionalmente há 3 anos mas nunca foi comunicado visualmente. Custo de ativação: zero — só falta transformar em criativo."
+    },
+    {
+      "category": "ameaca",
+      "text": "Concorrentes diretos (Beleza na Web, Época) rodam 28-45 anúncios ativos usando exatamente os formatos que convertem Renata (before/after, selos de autenticidade, kits bundle). A Art Business está 100% ausente nesse jogo."
+    },
+    {
+      "category": "acao",
+      "text": "Prioridade imediata Semana 3: 1 sessão de fotos/vídeo com 2 clientes reais (before/after Igora Royal) + criação do badge 'Distribuidor Autorizado Henkel'. Esses dois elementos eliminam o maior gap vs concorrentes em menos de 1 dia de produção."
+    }
+  ],
+  "key_insight": {
+    "headline": "A consultoria de tom que a Art Business já faz há 3 anos informalmente é exatamente o criativo que nenhum concorrente consegue replicar — e nunca foi filmado.",
+    "context": "Renata tem medo de errar o tom e comprar errado — é a dor #1 identificada no ICP. A Art Business resolve isso gratuitamente via WhatsApp há 3 anos como parte natural da venda. Nenhum concorrente tem esse serviço (Beleza na Web é e-commerce puro, informais do ML não têm expertise). A PUV aprovada no posicionamento ('orienta você a escolher o tom certo') é real e operacional. O que falta é transformá-la em criativo.",
+    "numbered_reasons": [
+      "(1) 100% dos concorrentes com maior CTR usam before/after + autenticidade — Art Business tem os ingredientes mas zero execução criativa.",
+      "(2) A consultoria de tom via WhatsApp é um serviço inimitável para Renata e está sendo entregue 'grátis' sem nunca aparecer em nenhum anúncio ou post.",
+      "(3) 1 sessão de fotos simples com cliente real + smartphone produz os 8 criativos de lançamento necessários para testar todas as 5 hipóteses do plano de mídia."
+    ],
+    "discussion_anchor": "Igor precisa liberar 1 dia para sessão criativa com 2-3 clientes/familiares reais antes de qualquer investimento em mídia paga — sem criativos autênticos, o plano de ML Ads e Meta Ads não tem material para rodar."
+  },
+  "honesty_alert": "Diagnóstico conduzido em modo base zero — Art Business não tem histórico de criativos pagos para análise. A creative_matrix contém apenas o proto-criativo WhatsApp como referência de linha de base. A análise de concorrentes é baseada em conhecimento de padrões do setor (Meta Ads Library) sem acesso em tempo real às contas específicas — active_ads_count são estimativas [E]. O briefing de produção é baseado em benchmarks do segmento cosméticos B2C + ICP Renata + posicionamento aprovado, não em testes A/B próprios. Todas as previsões de performance são estimadas e devem ser revisadas após 14 dias de criativos reais no ar.",
+  "period": {
+    "start": null,
+    "end": null
+  },
+  "completed_at": "2026-05-24T00:07:00Z"
+}

@@ -1,0 +1,208 @@
+{
+  "summary": {
+    "headline": "Mercado Super Mix tem 14/100 de maturidade digital — todos os 5 pilares críticos; CRM zerado bloqueia ROI de qualquer mídia futura.",
+    "highlights": [
+      {
+        "category": "maturidade",
+        "label": "Score Geral",
+        "value": "14/100",
+        "subtext": "Abaixo do piso da faixa normal do setor (varejo físico: 18–42)",
+        "tone": "negative"
+      },
+      {
+        "category": "maturidade",
+        "label": "Pilar mais forte",
+        "value": "Criativos / SEO Local (18/100)",
+        "subtext": "GMB 4,9/5 é o maior ativo digital — subutilizado",
+        "tone": "neutral"
+      },
+      {
+        "category": "maturidade",
+        "label": "Pilar mais fraco",
+        "value": "CRM (5/100)",
+        "subtext": "Sem base de contatos, sem fidelização, sem dado de cliente",
+        "tone": "negative"
+      },
+      {
+        "category": "posicao",
+        "label": "vs. Benchmark Setor",
+        "value": "−16 pts abaixo da média",
+        "subtext": "Alimentação/varejo físico: média 28–30/100",
+        "tone": "negative"
+      },
+      {
+        "category": "oportunidade",
+        "label": "Maior upside",
+        "value": "GMB + CRM via Lume",
+        "subtext": "Custo zero / migração já em curso — retorno imediato",
+        "tone": "positive"
+      },
+      {
+        "category": "risco",
+        "label": "Pilar sistêmico",
+        "value": "CRM bloqueia toda mídia paga",
+        "subtext": "Sem base de clientes, investimento em mídia não acumula ativo",
+        "tone": "negative"
+      }
+    ],
+    "key_findings": [
+      {
+        "category": "ameaca",
+        "text": "Dona Mercado e Bellavia já têm delivery, app e fidelização — o Super Mix tem 6–12 meses antes que essa distância digital comece a custar frequência de clientes."
+      },
+      {
+        "category": "vantagem",
+        "text": "Google Maps 4,9/5 com 39 avaliações — melhor rating da região, ativo de reputação completamente subutilizado que pode gerar aquisição local orgânica de custo zero."
+      },
+      {
+        "category": "acao",
+        "text": "A migração para o Lume ERP (em curso) é a janela perfeita para implantar programa de fidelização desde o dia zero — se esse momento passar, a próxima oportunidade de base de dados limpa pode demorar anos."
+      },
+      {
+        "category": "contexto",
+        "text": "Os R$ 1.000–1.500/mês em boost Instagram não instalam pixel nem criam audiências — é R$ 18k/ano investido sem acumular nenhum ativo de mídia."
+      }
+    ]
+  },
+  "client": "Mercado Super Mix",
+  "slug": "mercado-supermix",
+  "skill": "ee-s1-diagnostico-maturidade",
+  "generated_at": "2026-06-08",
+  "data_source": "briefing + kick-off 25/05/2026",
+  "v4mos_data": false,
+  "scores": {
+    "midia_paga": {
+      "score": 15,
+      "estimated": true,
+      "classification": "Crítico",
+      "highlight": "Boost direto sem pixel, sem segmentação, sem mensuração",
+      "details": {
+        "estrutura_conta": 5,
+        "pixel_tag": 5,
+        "segmentacao": 5,
+        "criativos_midia": 10,
+        "budget_allocation": 10,
+        "performance": 5
+      }
+    },
+    "criativos": {
+      "score": 18,
+      "estimated": true,
+      "classification": "Crítico",
+      "highlight": "Só encartes de preço — sem identidade, sem hook, sem variação de formato",
+      "details": {
+        "volume": 10,
+        "variedade_formatos": 10,
+        "qualidade_visual": 20,
+        "copy": 15,
+        "renovacao": 15
+      }
+    },
+    "cro": {
+      "score": 14,
+      "estimated": true,
+      "classification": "Crítico",
+      "highlight": "Sem site, sem WhatsApp Business, sem ponto de conversão estruturado",
+      "details": {
+        "proposta_valor": 5,
+        "cta_principal": 5,
+        "prova_social": 25,
+        "velocidade_mobile": 0,
+        "formulario_conversao": 10,
+        "objecoes": 5,
+        "tracking": 0
+      },
+      "note": "Prova social avaliada pelo GMB 4,9/5 — único ponto de conversão digital ativo"
+    },
+    "crm": {
+      "score": 5,
+      "estimated": true,
+      "classification": "Crítico",
+      "highlight": "Sem CRM, sem base de contatos, sem fidelização, sem dado de cliente",
+      "details": {
+        "ferramenta": 0,
+        "pipeline": 0,
+        "automacao": 0,
+        "dados_higiene": 10,
+        "metricas": 0
+      }
+    },
+    "seo": {
+      "score": 18,
+      "estimated": true,
+      "classification": "Crítico",
+      "highlight": "GMB existe com 4,9/5 mas sem otimização — sem site, sem conteúdo, sem backlinks",
+      "details": {
+        "seo_tecnico": 0,
+        "conteudo": 0,
+        "autoridade": 0,
+        "local_seo": 30,
+        "keywords": 10
+      }
+    },
+    "geral": {
+      "score": 14,
+      "estimated": true,
+      "classification": "Crítico",
+      "formula": "(15×0.25) + (18×0.20) + (14×0.25) + (5×0.15) + (18×0.15) = 14.3"
+    }
+  },
+  "benchmark": {
+    "segment": "Varejo físico / Alimentação",
+    "average_score": 30,
+    "normal_range": "18–42",
+    "client_gap": -16,
+    "position": "Abaixo do piso da faixa normal"
+  },
+  "priorities": [
+    {
+      "rank": 1,
+      "action": "GMB — Otimização imediata (fotos nova loja, horários, descrição, responder avaliações)",
+      "impact": "Aquisição local orgânica de custo zero — aproveitar o 4,9/5 já construído",
+      "effort": "baixo",
+      "dependencies": "Vinícius fotografar a loja nova"
+    },
+    {
+      "rank": 2,
+      "action": "Meta Pixel + Gerenciador (substituir boost por campanhas estruturadas com segmentação por raio local)",
+      "impact": "Mesmo orçamento atual passa a acumular audiência e dados para retargeting futuro",
+      "effort": "médio",
+      "dependencies": "Acesso ao Instagram Admin"
+    },
+    {
+      "rank": 3,
+      "action": "CRM mínimo — Programa de fidelização via Lume ERP (módulo nativo ou integração externa)",
+      "impact": "Aumenta frequência de visita 30–50% por cliente fiel sem custo de aquisição adicional",
+      "effort": "médio",
+      "dependencies": "Confirmação com fornecedor do Lume (ação já solicitada no kick-off)"
+    },
+    {
+      "rank": 4,
+      "action": "WhatsApp Business ativo + Link in bio estruturado no Instagram",
+      "impact": "Primeiro canal de captura de contatos — base para réguas futuras",
+      "effort": "baixo",
+      "dependencies": "Nenhuma"
+    },
+    {
+      "rank": 5,
+      "action": "Parar encartes de preço como conteúdo principal — iniciar conteúdo de bairro (padaria, açougue, bastidores)",
+      "impact": "Repositório de posicionamento de bairro vs. atacarejo; audiência orgânica sem custo de mídia",
+      "effort": "baixo",
+      "dependencies": "Manual de copy e identidade visual (Semana 3) para framework — tom pode mudar agora"
+    }
+  ],
+  "key_insight": {
+    "headline": "CRM em 5/100 torna inútil qualquer investimento futuro em mídia paga",
+    "context": "Sem programa de fidelização e sem base de contatos, cada venda começa do zero. O Super Mix tem o perfil ideal para fidelização (varejo de reposição, 3–5 visitas/semana de potencial), mas sem CRM o LTV de cada cliente é tratado como zero. A migração para o Lume é a janela perfeita — única oportunidade de iniciar com base limpa.",
+    "numbered_reasons": [
+      "(1) Sem pixel e sem base, R$ 1.000–1.500/mês em boost não acumula nenhum ativo de audiência",
+      "(2) Crescimento de faturamento depende 100% de novos clientes — sem mecanismo de retenção ou reativação",
+      "(3) Com fidelização, benchmark do setor indica que frequência pode triplicar sem aumento de CAC"
+    ],
+    "discussion_anchor": "Configurar fidelização junto com o Lume ERP, desde o primeiro dia de operação do sistema novo, é a ação com maior ROI de longo prazo. Se o módulo nativo não existir, integrar uma ferramenta externa antes da migração."
+  },
+  "honesty_alert": {
+    "message": "Score 14/100 — abaixo do piso da faixa normal do setor. Todos os pilares em nível Crítico. Não é exceção no segmento de bairro, mas significa que o digital do Super Mix está do zero. O lado positivo: qualquer intervenção básica vai gerar retorno alto.",
+    "risk": "Dona Mercado e Bellavia já têm delivery, app e fidelização. Janela de 6–12 meses antes que a distância digital comece a custar frequência de clientes."
+  }
+}

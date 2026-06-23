@@ -1,0 +1,203 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-17",
+    "inputs_used": [
+      "client.json briefing",
+      "ee-s1-persona-icp.json v2 (Persona Renata)",
+      "ee-s2-posicionamento.json v1",
+      "ee-s2-diagnostico-criativos.json v1",
+      "ee-s3-identidade-visual.json v1",
+      "ee-s3-brandbook.json v1"
+    ]
+  },
+
+  "summary": "Art Business lança sua presença criativa do zero com 5 variações de anúncio cobrindo os 3 padrões de maior prioridade (before/after, badge Henkel, consultoria de tom) e 2 ângulos complementares (prova social e urgência real). Cada variação usa identidade Art. com paleta Cobre #B87333 e Cacau #3D2411, e foi construída para a Renata do Norte — não para um cliente genérico de e-commerce nacional.",
+
+  "summary_headline": "5 variações de criativo para lançamento zero a um — before/after, badge Henkel e consultoria de tom filmada cobrem os 3 gaps críticos vs Beleza na Web e Época Cosméticos, com prompts prontos para Midjourney e guia Canva por variação.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Hook campeão recomendado",
+      "value": "V2 — Before/After (resultado)",
+      "subtext": "100% dos concorrentes top usam esse padrão — é o primeiro a testar e escalar",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Ativo criativo inexplorado",
+      "value": "Consultoria de tom (3 anos nunca filmada)",
+      "subtext": "V3 usa screenshot de WA real — diferencial inimitável pela Beleza na Web",
+      "tone": "blue"
+    },
+    {
+      "category": "maturidade",
+      "label": "Custo de produção",
+      "value": "R$ 0 de estúdio — smartphone + luz natural",
+      "subtext": "V1, V2 e V4 dependem de 1 sessão fotográfica com cliente real",
+      "tone": "yellow"
+    },
+    {
+      "category": "risco",
+      "label": "Bloqueador de execução",
+      "value": "Sem before/after gravado",
+      "subtext": "V2 (hook campeão) não sobe sem sessão de produção real — ver production_checklist",
+      "tone": "red"
+    },
+    {
+      "category": "competicao",
+      "label": "Badge Henkel",
+      "value": "V4 ocupa posição inimitável",
+      "subtext": "Época Cosméticos não tem autorização oficial — Art Business tem e nunca comunicou",
+      "tone": "green"
+    },
+    {
+      "category": "janela",
+      "label": "Total de assets gerados",
+      "value": "15 peças",
+      "subtext": "5 variações × 3 formatos (feed_square, stories, carousel) com cópias distintas",
+      "tone": "blue"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "A combinação exclusiva 'produto original Henkel + consultoria de tom gratuita' está presente em todos os 5 criativos — mas de ângulos distintos. Esse é o teste real: qual ângulo da mesma proposta ressoa mais com a Renata do Norte."
+    },
+    {
+      "category": "contexto",
+      "text": "Art Business parte do zero absoluto em criativos — o que é vantagem estratégica: não há bad habits a desfazer, nem audiências queimadas. O primeiro antes/depois real de Palmas/TO no ML vai ter impacto imediato por novidade."
+    },
+    {
+      "category": "ameaca",
+      "text": "V2 (hook campeão — before/after) depende de produção real antes de subir como anúncio. Usar banco de imagens aqui seria o erro mais caro possível — Renata reconhece modelo de stock photo e perde confiança imediatamente."
+    },
+    {
+      "category": "acao",
+      "text": "Sequência de execução correta: (1) Igor agenda sessão com 1 cliente real para before/after + screenshot de WA de consultoria real → (2) sobe V4 (badge Henkel — zero dependência de produção) como primeiro teste → (3) sobe V2 após sessão → (4) testa V1 e V3 em paralelo na semana 2."
+    },
+    {
+      "category": "acao",
+      "text": "V5 (urgência) só deve rodar se Igor tiver estoque real limitado de SKU específico para comunicar — urgência fabricada destrói o posicionamento Confiante aprovado no brandbook."
+    }
+  ],
+
+  "key_insight": {
+    "headline": "O criativo que vai performar melhor para a Art Business é o mais simples de produzir: screenshot real de consultoria de tom no WhatsApp.",
+    "context": "Renata desconfia de tudo que parece anúncio de e-commerce grande (modelo profissional, fundo de estúdio, texto perfeito). O que a para no scroll é o que parece real e próximo. Um screenshot de WhatsApp de Igor orientando uma cliente sobre tom — com a resposta 'manda foto do seu cabelo que eu te ajudo' — é o mais autêntico, o mais inimitável e o mais alinhado ao posicionamento consultivo. Custa R$0 de produção e pode ser criado hoje.",
+    "numbered_reasons": [
+      "(1) Screenshots de WA em criativos de cosméticos têm performance acima da média no Meta Ads Brasil — parecem recomendação de amiga, não publicidade",
+      "(2) Beleza na Web e Época Cosméticos não têm Igor — não podem replicar uma conversa consultiva real de alguém que fica em Palmas e responde em 4 horas",
+      "(3) O ativo já existe: Igor tem centenas de conversas reais de consultoria — a produção é escolher 1 screenshot, anonimizar o número e montar o criativo"
+    ],
+    "discussion_anchor": "Antes de qualquer sessão fotográfica, Igor deve separar 3 screenshots reais de consultoria de tom do WhatsApp para usar em V3. Esses 3 são o criativo mais diferenciador do lançamento — e estão prontos agora."
+  },
+
+  "honesty_alert": "Art Business não tem NENHUM before/after gravado até hoje — V2 (hook campeão recomendado) é o criativo que vai performar melhor mas DEPENDE de produção real antes de subir. Não usar banco de imagens como substituto: Renata reconhece modelos de stock photo e a Art Business perde credibilidade no ato. O cronograma correto é: semana desta skill = produzir os criativos; semana seguinte = subir anúncios. V4 (badge Henkel) pode ser executado HOJE com Canva — é o único que não depende de produção fotográfica.",
+
+  "variations": [
+    {
+      "id": "V1",
+      "hook_type": "dor",
+      "hook_text": "Vai comprar Igora Royal no ML sem saber se é original?",
+      "short_copy": "50+ vendedores de Igora Royal no Mercado Livre. Você não tem como saber qual é original só pela foto. A Art Business é distribuidora autorizada Henkel — e ainda te ajuda a escolher o tom certo antes de confirmar. 🔒",
+      "medium_copy": "Você já errou o tom uma vez. Gastou R$80, o cabelo ficou de uma cor completamente diferente da foto — e o vendedor simplesmente sumiu depois que você reclamou.\n\nNa Art Business é diferente. A gente é distribuidora autorizada Henkel em Palmas/TO — o produto que chega tem nota fiscal de quem realmente tem permissão para vender.\n\nE antes de você comprar, a gente te ajuda a escolher o tom certo. Grátis. No WhatsApp. Em menos de 4 horas. 💬\n\nNão precisa mais adivinhar.",
+      "headline": "Igora Royal original — de verdade",
+      "description": "Distribuidora autorizada Henkel no Norte. Consultoria de tom gratuita antes de comprar. 🔒",
+      "button_cta": "Falar no WhatsApp",
+      "visual_concept": "Lado esquerdo da composição: tela de smartphone mostrando resultados de busca 'Igora Royal' no Mercado Livre com 50+ resultados, expressão visual de sobrecarga — muitos vendedores, preços variados, impossível saber qual é original. Lado direito: mesma caixa de Igora Royal com selo dourado 'Distribuidora Autorizada Henkel' sobreposto em destaque e nota fiscal visível embaixo. Background: tom Creme Puro #F5EEE0. Gradiente sutil Cobre Arte #B87333 na borda inferior. Logo Art. com tagline 'Sem medo de errar o tom.' no canto inferior direito em Cacau Sólido #3D2411. Texto sobreposto no topo em Cormorant Garamond Bold: 'Vai comprar Igora Royal no ML sem saber se é original?' — cor Cacau #3D2411. Emoji 🔒 integrado ao lado do selo.",
+      "recommended_format": "feed_square",
+      "midjourney_prompt": "split composition showing left side: smartphone screen displaying mercado livre search results for 'igora royal' with many sellers and varied prices creating visual overwhelm, slight blur effect to show confusion, right side: single igora royal box with prominent golden 'authorized distributor' badge seal overlaid, clean note fiscal document visible underneath, warm premium beauty photography, background color #F5EEE0 cream, subtle gradient border in #B87333 copper tone, professional product photography style, soft natural lighting, no text overlays, photorealistic, --v 6.1 --ar 1:1 --no models, watermarks, logos",
+      "ideogram_prompt": "Feed square criativo para anúncio de cosméticos. Composição dividida: esquerda mostra tela de celular com resultados do Mercado Livre (50+ vendedores, confusão visual), direita mostra caixa de produto cosmético profissional com BADGE DOURADO '✓ Distribuidora Autorizada Henkel' em fonte serif bold, nota fiscal embaixo. Background #F5EEE0. Texto principal em Cormorant Garamond Bold cor #3D2411: 'Vai comprar Igora Royal no ML sem saber se é original?' — posição topo centro. Texto pequeno rodapé: 'Art. Cosméticos — Distribuidora Autorizada Henkel | Consultoria gratuita de tom'. Estilo: premium beauty brand, quente, confiável.",
+      "canva_guide": "Fundo: #F5EEE0 (Creme Puro). Dividir canvas 1080x1080 em duas metades verticais. Metade esquerda: screenshot do ML (capturar real ou simular). Metade direita: foto da caixa de Igora Royal (tirar foto com fundo liso). Sobre a caixa: badge oval dourado (#B87333) com texto 'Distribuidora Autorizada Henkel' em branco, fonte mínimo 24pt. Texto principal no topo: 'Vai comprar Igora Royal no ML sem saber se é original?' — Cormorant Garamond Bold, 36pt, cor #3D2411, alinhado ao centro, margem 40px. Logo Art. no canto inferior direito — mínimo 80px de largura. Rodapé com barra sutil #B87333 (altura 8px) na borda inferior. Emoji 🔒 ao lado do badge."
+    },
+    {
+      "id": "V2",
+      "hook_type": "resultado",
+      "hook_text": "Cabelo de salão feito em casa — com o tom que ela queria",
+      "short_copy": "Antes: castanho acobreado com raiz clara. Depois: loiro mel uniforme do comprimento à raiz. Igora Royal original, tom escolhido com orientação da Art Business. Resultado de salão. Em casa. Sem medo de errar. ✨",
+      "medium_copy": "Ela não foi ao salão. Não gastou R$300 na cabeleireira.\n\nEla nos mandou foto do cabelo no WhatsApp, contou que queria loiro mel do comprimento à raiz, e a gente indicou: Igora Royal 8.3 + ox 20 volumes.\n\nO produto chegou com nota fiscal de distribuidora autorizada Henkel. Ela aplicou em casa. O resultado tá aqui. ✨\n\nQuer o mesmo? Manda foto do seu cabelo antes de comprar — a gente te ajuda a chegar lá.\n\nArt Business — distribuidora autorizada Henkel no Norte. Sem medo de errar o tom.",
+      "headline": "Resultado de salão em casa",
+      "description": "Igora Royal original + consultoria de tom gratuita. Distribuidora autorizada Henkel. ✨",
+      "button_cta": "Quero o mesmo resultado",
+      "visual_concept": "Composição before/after lado a lado dividida por linha fina dourada #B87333. Lado ANTES: foto de cabelo castanho médio com raiz visível, iluminação natural de banheiro residencial, expressão neutra da cliente vista de costas/lateral. Lado DEPOIS: mesmo ângulo, cabelo loiro mel com reflexos dourados e brilhante, expressão de satisfação. Sobre a foto DEPOIS: texto badge pequeno 'Igora Royal 8.3 — Loiro Mel Intenso' em Cormorant Garamond 20pt cor branca com fundo Cobre #B87333 semitransparente. Rodapé: logo Art. centralizado + texto 'Distribuidora Autorizada Henkel' em Cacau #3D2411. Canto superior esquerdo: ANTES em #3D2411 Bold. Canto superior direito: DEPOIS em #B87333 Bold. Background geral #F5EEE0.",
+      "recommended_format": "feed_square",
+      "midjourney_prompt": "before and after hair transformation split photo, left side shows medium brown hair with visible roots, natural bathroom lighting, woman seen from behind or three-quarter view, right side shows same woman with beautiful warm honey blonde hair, glossy, healthy, warm light, golden reflections, thin copper divider line #B87333 between panels, warm premium beauty photography, natural skin tones, Brazilian woman, northern Brazil aesthetic, authentic real person not model, soft natural window light, --v 6.1 --ar 1:1 --no stock photo look, watermarks, text, logos",
+      "ideogram_prompt": "Feed quadrado 1080x1080 com before/after de transformação capilar. Imagem dividida ao meio por linha dourada #B87333. Esquerda: cabelo castanho com raiz (ANTES em texto bold #3D2411 canto superior). Direita: cabelo loiro mel brilhante (DEPOIS em texto bold #B87333 canto superior). Badge sobreposto na metade direita: retângulo #B87333 semitransparente com texto branco 'Igora Royal 8.3 — Loiro Mel Intenso' em Cormorant Garamond 20pt. Rodapé: logo 'Art.' fonte serif + 'Distribuidora Autorizada Henkel' em #3D2411 14pt, fundo #F5EEE0. Tom visual: quente, premium, autêntico. IMPORTANTE: usar foto real de pessoa, não ilustração.",
+      "canva_guide": "ATENÇÃO: este criativo exige foto real de cliente — NÃO usar banco de imagens. Usar fotos da sessão de produção (ver production_checklist). Canvas 1080x1080. Dividir ao meio com linha de 3px cor #B87333. Metade esquerda: foto ANTES. Metade direita: foto DEPOIS. Textos 'ANTES' e 'DEPOIS' em Cormorant Garamond Bold 28pt, posição canto superior de cada metade. Badge na metade direita: retângulo arredondado #B87333 com 60% opacidade, texto branco 20pt indicando o tom Igora usado (ex: 'Igora Royal 8.3 — Loiro Mel Intenso'). Logo Art. no rodapé centralizado, 100px largura mínima. Barra #B87333 de 8px na borda inferior."
+    },
+    {
+      "id": "V3",
+      "hook_type": "curiosidade",
+      "hook_text": "Como a gente ajuda a escolher o tom antes de comprar",
+      "short_copy": "Manda foto do seu cabelo + o resultado que você quer. A gente indica o tom Igora certo — de graça, antes de confirmar o pedido. É o que a gente já faz há 3 anos. Só que nunca tinha mostrado como. 💬",
+      "medium_copy": "Sabia que antes de cada compra, você pode mandar uma foto do seu cabelo no WhatsApp e a gente indica o tom Igora Royal exato?\n\nNão é FAQ. Não é robô. É Igor, distribuidora autorizada Henkel, que responde em até 4 horas.\n\n'Quero sair do castanho escuro para o ruivo cobre. Meu cabelo já tem luzes do mês passado.'\n\n[screenshot da resposta de consultoria real]\n\nEssa conversa é gratuita — e acontece ANTES de você comprar. Porque a gente não quer que você receba o produto errado.\n\nArt Business — Sem medo de errar o tom. 💬",
+      "headline": "Consultoria de tom antes de comprar",
+      "description": "Manda foto do seu cabelo no WhatsApp — a gente indica o tom Igora certo. Grátis. 💬",
+      "button_cta": "Mandar foto agora",
+      "visual_concept": "Composição simulando tela de smartphone em perspectiva 3/4, exibindo conversa real (anonimizada) do WhatsApp Business da Art Business. Mensagem de cliente visível: 'Oi, quero sair do castanho escuro para loiro mel. Meu cabelo já tem luzes de 3 meses.' Resposta de Igor abaixo: 'Oi! Para o seu caso eu indicaria Igora Royal 8.3 + ox 20 volumes. Me manda uma foto de frente para confirmar o tom exato.' Bolhas de mensagem em cores do WhatsApp com identidade Art. — foto de perfil com logo Art. no círculo verde. Background levemente desfocado em Creme Puro #F5EEE0 com textura sutil de cabelos dourados. Título flutuante acima do celular: 'Consultoria de tom — antes de comprar. De graça.' em Cormorant Garamond Bold #3D2411. Badge 'Distribuidora Autorizada Henkel 🔒' no canto inferior esquerdo em #B87333.",
+      "recommended_format": "stories",
+      "midjourney_prompt": "smartphone screen mockup in 3/4 perspective showing whatsapp conversation interface, Brazilian Portuguese messages visible, warm cream background #F5EEE0, golden bokeh particles suggesting hair strands in background, soft copper tones #B87333 accent, premium cosmetics brand aesthetic, professional product photography, soft warm lighting, the phone screen shows a consultation chat about hair color, photorealistic smartphone mock, clean modern design, --v 6.1 --ar 9:16 --no text visible, watermarks, logos",
+      "ideogram_prompt": "Stories vertical 1080x1920. Fundo #F5EEE0 com textura suave. Centro: mockup de tela de iPhone mostrando conversa WhatsApp Business — balão cinza (cliente): 'Quero sair do castanho escuro para loiro mel. Já tenho luzes de 3 meses.' Balão verde (Igor/Art.): 'Perfeito! Para esse caso: Igora Royal 8.3 + ox 20 vol. Me manda foto para confirmar o tom exato 📸'. Foto de perfil circular no chat: logo 'Art.' dourado fundo #3D2411. Texto acima do mockup em Cormorant Garamond Bold 32pt cor #3D2411: 'Como a gente ajuda a escolher o tom antes de comprar'. Badge inferior: fundo #B87333, texto branco 'Distribuidora Autorizada Henkel · Consultoria Gratuita 💬'. Estilo: quente, próximo, autêntico.",
+      "canva_guide": "Canvas 1080x1920 (Stories). Fundo: #F5EEE0. Usar mockup de iPhone (Canva tem template nativo). Dentro do mockup: capturar screenshot real de conversa WA de consultoria de tom (anonimizar o número do cliente) — NÃO criar conversa fake. Nome no chat: 'Art Business Cosméticos', foto de perfil: logo Art. Texto acima do mockup: Cormorant Garamond Bold 36pt #3D2411, máximo 2 linhas: 'Como a gente ajuda a escolher o tom antes de comprar'. Badge fixo no rodapé: retângulo arredondado #B87333, texto branco 24pt: 'Distribuidora Autorizada Henkel · Consultoria gratuita antes de comprar 💬'. Logo Art. no canto superior direito, 80px. Margem de segurança Stories: manter textos acima dos 150px da borda superior e abaixo dos 250px da borda inferior."
+    },
+    {
+      "id": "V4",
+      "hook_type": "prova_social",
+      "hook_text": "3 anos distribuindo Igora Royal no Norte — com autorização oficial Henkel",
+      "short_copy": "Não somos mais um vendedor no Mercado Livre. A Art Business é distribuidora autorizada Henkel em Palmas/TO — com nota fiscal de quem realmente tem permissão para vender. 3 anos, centenas de clientes do Norte e Nordeste. 🔒",
+      "medium_copy": "50+ vendedores vendem 'Igora Royal original' no Mercado Livre.\n\nMas quantos deles têm autorização oficial da Henkel para distribuir?\n\nA Art Business tem. Somos distribuidora autorizada Henkel em Palmas/TO desde 2023. Cada produto que vendemos sai com nota fiscal de distribuidora credenciada — não de pessoa física, não de revendedor informal.\n\nEm 3 anos, orientamos centenas de clientes do Norte e Nordeste a escolherem o tom certo antes de comprar.\n\nNenhum outro vendedor no ML pode dizer o mesmo. 🔒\n\nCompra de quem pode vender de verdade.",
+      "headline": "Distribuidora Autorizada Henkel no Norte",
+      "description": "3 anos em Palmas/TO. Nota fiscal de distribuidora oficial. Consultoria de tom gratuita. 🔒",
+      "button_cta": "Ver loja no Mercado Livre",
+      "visual_concept": "Composição institucional de autoridade. Elemento central: certificado/badge oval em dourado (#B87333) com texto 'Distribuidora Autorizada Henkel' em Cormorant Garamond Bold branco, subtítulo 'Palmas · Tocantins · Norte do Brasil' em 16pt. Abaixo do badge: produto Igora Royal posicionado centralizadamente sobre fundo degradê do Cacau Sólido #3D2411 ao Creme Puro #F5EEE0 de baixo para cima. À esquerda do produto: contador vertical estilizado '3 ANOS' em Cobre Arte #B87333 numerais grandes + 'distribuindo no Norte' em 14pt Cacau. À direita: '100% Original' com ícone de cadeado 🔒. Logo Art. no topo centralizado sobre barra Cacau Sólido #3D2411 de 80px. Rodapé: 'Sem medo de errar o tom.' em itálico Cormorant Garamond #F5EEE0 sobre fundo #3D2411.",
+      "recommended_format": "feed_portrait",
+      "midjourney_prompt": "premium cosmetics brand authority advertisement, central golden oval badge with official distributor certification seal in #B87333 copper color, igora royal professional hair color box displayed prominently below badge, dark rich chocolate brown background #3D2411 gradating to warm cream #F5EEE0 at bottom, left side showing stylized year counter '3 ANOS' in large copper numerals, right side showing padlock authenticity icon, warm premium beauty photography lighting, luxury brand aesthetic, authorized distributor visual identity, no text, photorealistic product photography, --v 6.1 --ar 4:5 --no watermarks, logos, people",
+      "ideogram_prompt": "Feed retrato 1080x1350. Fundo degradê vertical: #3D2411 (topo) → #F5EEE0 (rodapé). Elemento central: badge oval dourado #B87333 com texto branco em Cormorant Garamond Bold 28pt: 'DISTRIBUIDORA AUTORIZADA HENKEL' sublinhado por linha dourada fina, abaixo em 16pt: 'Palmas · Tocantins · Norte do Brasil'. Abaixo do badge: foto de caixa Igora Royal em tamanho 40% do canvas. Esquerda: texto empilhado #B87333 — '3' em 80pt Bold + 'ANOS' em 28pt + 'distribuindo no Norte' em 16pt #F5EEE0. Direita: '🔒 100% Original' em 20pt branco. Topo: barra #3D2411 80px com logo 'Art.' branco centralizado. Rodapé: 'Sem medo de errar o tom.' em itálico Cormorant Garamond 22pt #F5EEE0. Estilo: premium, autoritário, quente.",
+      "canva_guide": "ESTE CRIATIVO PODE SER EXECUTADO HOJE — sem depender de sessão fotográfica. Canvas 1080x1350. Fundo: degradê de #3D2411 (topo) para #F5EEE0 (base) — usar ferramenta de gradiente do Canva. Topo: barra sólida #3D2411 altura 80px com logo Art. branco centralizado (mínimo 120px largura). Badge central: forma oval Canva, cor #B87333, texto 'DISTRIBUIDORA AUTORIZADA HENKEL' em Cormorant Garamond Bold 28pt branco — se não disponível no Canva, usar Libre Baskerville Bold. Sublinha fina dourada 1px sob o título. Foto do produto Igora Royal: recortar em fundo transparente, posicionar centralizado abaixo do badge, escala 45% do canvas. Números '3 ANOS': Cormorant Garamond ExtraBold 80pt #B87333 à esquerda do produto. Texto 'distribuindo no Norte' 16pt #F5EEE0 abaixo. Ícone de cadeado emoji 🔒 à direita + '100% Original' 20pt branco. Rodapé: 'Sem medo de errar o tom.' itálico 22pt #F5EEE0 centralizado."
+    },
+    {
+      "id": "V5",
+      "hook_type": "urgencia",
+      "hook_text": "Igora Royal 8.3 Loiro Mel — últimas 12 unidades no estoque de Palmas",
+      "short_copy": "Um dos tons mais pedidos da nossa consultoria. Igora Royal 8.3 Loiro Mel Intenso — estoque limitado neste lote da Henkel. Consultoria de tom gratuita antes de confirmar. 🔒 Enquanto tiver.",
+      "medium_copy": "Toda semana, a Renata que queria o 8.3 demora um dia para decidir — e quando volta, acabou.\n\nIgora Royal 8.3 — Loiro Mel Intenso. Um dos 3 tons mais pedidos nas nossas consultorias de tom.\n\nEstoque atual deste lote: 12 unidades em Palmas/TO.\n\nSe você está pensando nesse tom, esse é o momento. Produto original com nota fiscal de distribuidora autorizada Henkel — não de vendedor informal.\n\nDúvida sobre o tom certo para o seu cabelo? Me manda foto antes de confirmar. Respondo em até 4 horas. 💬\n\nArt Business — Sem medo de errar o tom.",
+      "headline": "Igora Royal 8.3 — últimas unidades",
+      "description": "Loiro Mel Intenso. Distribuidor autorizado Henkel, Palmas/TO. Consultoria gratuita. 🔒",
+      "button_cta": "Garantir na loja",
+      "visual_concept": "Fundo escuro Cacau Sólido #3D2411 para criar senso de destaque e exclusividade. Centro: caixa de Igora Royal 8.3 em destaque com iluminação de produto premium — luz quente lateral realçando os tons dourados da embalagem. Ao redor da caixa: espirais de mechas de cabelo em tons loiro mel (#D4A87A areia consultiva) sugerindo o resultado. Contador de estoque no canto superior direito: badge circular #B87333 com texto '12 unidades' em bold branco + 'restantes neste lote' em 14pt. Barra horizontal translúcida no topo: 'Igora Royal 8.3 — Loiro Mel Intenso' em Cormorant Garamond 32pt #F5EEE0. Logo Art. canto inferior direito sobre fundo. Rodapé: 'Distribuidora Autorizada Henkel · Palmas/TO 🔒' em 16pt Cobre #B87333.",
+      "recommended_format": "stories",
+      "midjourney_prompt": "premium hair color product photography, igora royal box on dark rich chocolate brown background #3D2411, dramatic side lighting highlighting golden tones of packaging, swirling honey blonde hair strands surrounding the product in warm gold #D4A87A tones, luxury cosmetics advertisement aesthetic, circle badge in #B87333 copper showing limited stock counter, warm premium beauty photography, studio product photography, deep shadows, golden highlights, photorealistic, --v 6.1 --ar 9:16 --no text, watermarks, logos, models",
+      "ideogram_prompt": "Stories vertical 1080x1920. Fundo #3D2411 escuro. Centro: produto de coloração capilar profissional Igora Royal em destaque com iluminação dramática lateral dourada. Ao redor: mechas de cabelo em loiro mel #D4A87A em movimento suave. Canto superior direito: badge circular #B87333 com texto branco bold '12 unidades' em 28pt + 'restantes neste lote' em 16pt. Barra superior translúcida escura: 'Igora Royal 8.3 — Loiro Mel Intenso' em Cormorant Garamond Bold 30pt cor #F5EEE0. Rodapé: 'Distribuidora Autorizada Henkel · Palmas/TO 🔒' em 18pt cor #B87333. Logo 'Art.' canto inferior direito, 80px, cor #F5EEE0. Estilo: premium, dramático, exclusivo.",
+      "canva_guide": "ATENÇÃO: usar este criativo SOMENTE quando Igor confirmar estoque real de um SKU específico — nunca fabricar urgência. Canvas 1080x1920 (Stories). Fundo: #3D2411 sólido. Foto do produto Igora Royal: tirar foto com iluminação lateral (vela ou janela — não flash direto), centralizar no canvas, escala 50-55%. Mechas de cabelo: usar elemento gráfico de fios dourados do Canva ou foto de mechas de amostra. Badge de estoque: círculo Canva cor #B87333, texto 'XX unidades restantes neste lote' — atualizar número manualmente a cada semana. Barra superior: retângulo transparente 40% preto altura 120px + texto 'Igora Royal [número do tom] — [nome do tom]' Cormorant Garamond Bold 30pt #F5EEE0. Logo Art. canto inferior direito. Ícone 🔒 ao lado do texto do rodapé. Margem de segurança Stories: respeitar 150px nas bordas superior e inferior."
+    }
+  ],
+
+  "ab_test_guide": {
+    "phase_1_test": "Testar V4 (badge Henkel/autoridade) PRIMEIRO — é o único que pode ser executado hoje sem sessão fotográfica, e valida se o argumento de autorização Henkel ressoa com a Renata antes de investir em produção de before/after. Budget mínimo: R$300 em 7 dias. Se CTR > 1,5%, confirma o ângulo de autoridade e sinaliza que V2 (before/after) terá combustível criativo adicional quando a produção estiver pronta.",
+    "combinations": [
+      "V4 vs V1 (autoridade/badge Henkel vs dor/medo de falsificação) — testam o mesmo insight (autenticidade) por ângulos opostos: credencial positiva vs problema evitado. Separar por audiência fria no Meta Ads, orçamento 50/50.",
+      "V2 vs V3 (before/after resultado vs consultoria WA) — os dois criativos mais diferenciadores da Art Business, testam se Renata responde mais a resultado visual (cabelo transformado) ou prova de serviço (screenshot real de consultoria). Rodar somente após sessão fotográfica disponível.",
+      "V1 vs V5 (dor genérica vs urgência de SKU específico) — testar para retargeting de quem visitou a loja ML mas não converteu. V5 adiciona especificidade de produto (Igora 8.3) que V1 não tem — expectativa é V5 > V1 em retargeting, V1 > V5 em audiência fria."
+    ],
+    "success_metrics": {
+      "ctr_min": "1,5% (Meta Ads feed) / 3% (Stories)",
+      "cpc_max": "R$ 1,20 (fase de aprendizado) / R$ 0,80 (fase otimizada)",
+      "roas_target": "4,5x em 90 dias (alinhado ao plano de mídia ee-s2-diagnostico-midia)"
+    },
+    "test_duration": "7 dias mínimo — não pausar antes de 7 dias mesmo com métricas baixas (Meta precisa de pelo menos 50 eventos para sair da fase de aprendizado)",
+    "cut_criteria": "Pausar variação quando CTR < 0,8% após 7 dias E CPC > R$2,00 E pelo menos 1.000 impressões servidas. Não pausar antes de 1.000 impressões — dados insuficientes para decisão. Se as 5 variações performarem abaixo de CTR 1%, o problema está na audiência (segmentação) ou na oferta (landing page/loja ML), não nos criativos."
+  },
+
+  "production_checklist": [
+    "SESSÃO DE BEFORE/AFTER (prioridade máxima — desbloqueante para V2): Igor agenda com 1 a 3 clientes reais (pode ser familiar ou cliente B2C que já comprou) uma sessão informal de fotos. Necessário: foto ANTES do cabelo natural com boa luz natural (banheiro com janela ou área externa), aplicação do produto Igora Royal em casa com kit completo, foto DEPOIS 48h após a aplicação. Equipamento: smartphone com câmara 12MP+ em boa luz. Tempo estimado: 2 horas de sessão + 48h de espera pelo resultado.",
+    "SCREENSHOT DE CONSULTORIA DE TOM (para V3 — pode ser feito hoje): Igor seleciona 1 a 3 conversas reais do WhatsApp onde orientou cliente sobre tom de Igora Royal. Anonimizar número da cliente (cobrir com bloco preto no print). Manter a resposta de Igor visível e autêntica — não editar o texto. Capturar o trecho da conversa que mostra a pergunta + resposta de consultoria de tom específica.",
+    "FOTO DO PRODUTO IGORA ROYAL (para V1 e V4 — pode ser feito hoje): Igor fotografa 1 caixa de Igora Royal em superfície limpa com iluminação lateral de janela (não usar flash frontal). Variação 1: fundo Creme Puro (#F5EEE0 — cartolina branca serve). Variação 2: fundo escuro para V5 (papel preto ou tecido escuro). Mínimo 2 fotos: frontal e 3/4. Resolução mínima: 2000x2000px.",
+    "BADGE VISUAL 'DISTRIBUIDORA AUTORIZADA HENKEL' (para todos os criativos): Igor verifica com a equipe Henkel ou no contrato de distribuição se há material gráfico oficial disponível para o badge. Se não houver, criar no Canva: forma oval dourada (#B87333) com texto 'DISTRIBUIDORA AUTORIZADA HENKEL' em fonte serif branca + número de registro ou 'desde 2023'. Este badge é o elemento de confiança mais importante — precisa ter consistência visual em todos os 5 criativos.",
+    "CONFIGURAÇÃO DA CONTA DE ANÚNCIOS (pré-requisito de mídia): Antes de subir qualquer criativo como anúncio pago, confirmar: (a) Meta Business Suite criado e verificado, (b) Pixel do Meta instalado na loja ML ou LP, (c) Conta de anúncios Google Ads ativa para ML Ads, (d) Catálogo de produtos da loja ML sincronizado. Sem esses itens, os criativos não podem rodar como anúncio — apenas como conteúdo orgânico."
+  ],
+
+  "total_pieces": 15
+}

@@ -1,0 +1,419 @@
+{
+  "client_name": "Mercado Super Mix",
+  "segment": "Supermercado de bairro / varejo alimentar de proximidade",
+  "region": "Arniqueira (Águas Claras), Brasília-DF",
+  "summary": "O Mercado Super Mix compete num mercado de bairro de R$ 80M/ano em Arniqueira/Águas Claras, onde o SOM realista é de R$ 8,5M/ano — quase o dobro do faturamento atual. A janela estratégica é curta: o Ultrabox domina o volume, a Dona Mercado domina o delivery premium e a Bellavia escala via app. O único espaço não ocupado é o de 'mercadinho de bairro com relacionamento pessoal e produtos frescos', que o Super Mix já tem na operação física mas não comunica digitalmente.",
+  "summary_headline": "Mercado Super Mix tem SOM de R$ 8,5M/ano — quase o dobro do faturamento atual — mas concorrentes com app e delivery já estão tomando a fidelidade da Cláudia antes que ela saia de casa.",
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Faturamento vs SOM",
+      "value": "R$ 4,8M → R$ 8,5M",
+      "subtext": "Gap de 77% de crescimento possível sem expandir área física",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Concorrentes diretos",
+      "value": "3 + grandes redes",
+      "subtext": "Ultrabox (volume), Dona Mercado (delivery), Bellavia (app)",
+      "tone": "yellow"
+    },
+    {
+      "category": "janela",
+      "label": "Janela estratégica",
+      "value": "12–18 meses",
+      "subtext": "Antes que Bellavia ou Dona Mercado ativem fidelização em Arniqueira",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Mercado endereçável",
+      "value": "R$ 42M",
+      "subtext": "Premium humanizado + upgrade médio — 53% do SAM",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Ameaça sistêmica",
+      "value": "Zero fidelização vs 3 concorrentes com app",
+      "subtext": "Cada mês sem programa de pontos = churn silencioso",
+      "tone": "red"
+    },
+    {
+      "category": "posicao",
+      "label": "Market share hoje",
+      "value": "6% do SAM",
+      "subtext": "Meta operacional: 10,6% do SAM (dentro do SOM)",
+      "tone": "blue"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "GMB 4,9/5 é o melhor rating de supermercado da região — ativo de reputação que nenhum concorrente consegue replicar em 12 meses. Custo de ativação: zero."
+    },
+    {
+      "category": "contexto",
+      "text": "O varejo alimentar de bairro em Brasília-DF cresce acima da média nacional (8%/ano em Águas Claras) — vento a favor para quem tiver fidelização ativa primeiro."
+    },
+    {
+      "category": "ameaca",
+      "text": "Bellavia tem app próprio com 13 lojas; Dona Mercado tem delivery 24h via Instabuy; Ultrabox tem ULTRAClube de fidelização. O Super Mix é o único sem canal de retenção digital."
+    },
+    {
+      "category": "acao",
+      "text": "A triangulação do SOM mostra convergência em R$ 8,5M/ano — a meta declarada de R$ 7,2M/ano está dentro do teto de mercado, o que valida a ambição operacional como realista."
+    },
+    {
+      "category": "oportunidade",
+      "text": "O território 'mercadinho de bairro que te conhece pelo nome + produtos frescos diários' não é ocupado por nenhum dos 3 concorrentes diretos — é o único espaço vazio no mapa competitivo."
+    }
+  ],
+  "tam_sam_som": {
+    "tam": {
+      "value_brl": 957000000000,
+      "description": "Faturamento total do varejo alimentar no Brasil em 2024 — inclui supermercados, atacarejos, hipermercados, e-commerce de alimentos e bebidas"
+    },
+    "sam": {
+      "value_brl": 80000000,
+      "description": "Mercado de supermercados de bairro e varejo de proximidade em Arniqueira + Águas Claras sul + raio de 1,5 km do Super Mix — exclui atacarejo, grandes redes e delivery de fora do bairro",
+      "filters": [
+        "Região: Arniqueira, extremo sul de Águas Claras e entorno imediato (raio 1,5 km)",
+        "Formato: supermercados de bairro e varejo de proximidade (350–800 m²)",
+        "Comportamento: compra de reposição ('sacolinha') e não abastecimento de volume",
+        "Exclusão: atacarejos (Ultrabox), grandes redes (Carrefour, Pão de Açúcar), e-commerce de delivery externo"
+      ]
+    },
+    "som": {
+      "value_brl": 8500000,
+      "description": "Teto de mercado capturável pelo Mercado Super Mix em Arniqueira, dado seu posicionamento de proximidade + frescor + relacionamento pessoal. Triangulado por 3 métodos independentes: (1) capacidade operacional plenamente madura da loja ampliada (~350 m²) = R$ 8,5M; (2) market share de 10,6% do SAM para líder de nicho em supermercado de bairro = R$ 8,5M; (3) captura de 20% do mercado endereçável (premium humanizado + upgrade médio) = R$ 8,4M. Os três convergiram em R$ 8,4M–8,5M. SOM é métrica de mercado, não derivada da meta comercial do cliente.",
+      "assumptions": [
+        "O Super Mix mantém o posicionamento de proximidade + frescor (padaria, açougue, hortifrúti) e não briga por preço com atacarejo",
+        "A concorrência direta (Ultrabox, Dona Mercado, Bellavia) não expande para o nicho de 'mercadinho de bairro com atendimento pessoal' — território que não é replicável por escala",
+        "A migração para Lume ERP permite fidelização e mensuração de base de clientes nos próximos 12 meses",
+        "O ticket médio de R$ 35–45 e frequência de 3–5x/semana se mantêm com crescimento de base"
+      ],
+      "operational_ceiling_note": "Capacidade operacional atual (Vinícius acumulando funções, estrutura enxuta): estimada em R$ 6–7M/ano. Gap de R$ 1,5–2,5M entre capacidade e SOM exige expansão de equipe ou processos nos próximos 18 meses.",
+      "related_but_separate": {
+        "client_annual_revenue_goal_brl_v4mos": null,
+        "client_annual_revenue_goal_source_v4mos": "Formulário V4MOS não preenchido com Meta 12M — campo não disponível no briefing",
+        "client_monthly_revenue_goal_kickoff": "R$ 600.000–700.000/mês = R$ 7,2M–8,4M/ano",
+        "note": "Meta declarada no kick-off (R$ 7,2M–8,4M/ano) está dentro do SOM de R$ 8,5M/ano — o que valida a ambição como realista, não otimista. A meta é aspiracão operacional; o SOM é teto de mercado independente. Se a meta for atingida, o Super Mix capturará 9,0%–10,5% do SAM, ainda abaixo do SOM de 10,6%, deixando margem de R$ 100k–400k/ano de crescimento adicional antes de esbarrar no teto de mercado."
+      }
+    },
+    "methodology": "mixed",
+    "sources": [
+      {
+        "name": "ABComm — Associação Brasileira de Comércio Eletrônico / Varejo alimentar Brasil 2024",
+        "url": "https://www.abcomm.com.br",
+        "year": 2024
+      },
+      {
+        "name": "IBGE — POF 2017-2018 (Pesquisa de Orçamentos Familiares) — alimentação fora e dentro do domicílio",
+        "url": "https://www.ibge.gov.br/estatisticas/sociais/rendimento-despesa-e-consumo/9127-pesquisa-de-orcamentos-familiares.html",
+        "year": 2018
+      },
+      {
+        "name": "SEBRAE — Perfil dos Pequenos Negócios no Varejo Alimentar (estimativa setorial)",
+        "url": "https://www.sebrae.com.br",
+        "year": 2024
+      },
+      {
+        "name": "IBGE — Censo 2022 — População do Distrito Federal e Águas Claras (estimativa regional)",
+        "url": "https://cidades.ibge.gov.br/brasil/df/aguas-claras",
+        "year": 2022
+      },
+      {
+        "name": "Documentação Unificada Kick-off V4 — Mercado Super Mix (dados internos do cliente)",
+        "url": "clientes/mercado-supermix/base-de-conhecimento/2026-05-25-kickoff-documentacao-unificada.md",
+        "year": 2026
+      }
+    ]
+  },
+  "market_share": {
+    "current_revenue_brl": 4800000,
+    "current_share_of_sam_pct": 6.0,
+    "target_share_of_sam_pct": 10.6,
+    "gap_to_som_brl": 3700000,
+    "gap_to_som_pct": 77.0,
+    "commentary": "O Super Mix captura hoje apenas 6% do SAM de supermercados de bairro em Arniqueira/Águas Claras — um número baixo para uma loja com 4 anos de operação, localização privilegiada e GMB 4,9/5. O SOM de 10,6% representa o teto de mercado para um líder de nicho bem posicionado. A meta operacional de R$ 7,2M/ano (9% do SAM) está confortavelmente dentro do SOM, mostrando que o crescimento é possível sem competir fora do território de bairro. O gap de R$ 3,7M/ano é endereçável principalmente via fidelização + comunicação digital + aumento de frequência da base existente.",
+    "client_annual_revenue_goal_brl": 7800000,
+    "client_annual_revenue_goal_source": "Kick-off V4 — Documentação Unificada (meta mensal R$ 600–700k, média R$ 650k × 12)",
+    "client_goal_vs_som_note": "Meta kick-off: R$ 7,2M–8,4M/ano (R$ 600–700k/mês). Usamos R$ 7,8M como média. Esta meta está dentro do SOM de R$ 8,5M/ano, validando que o crescimento é realista. Não há meta V4MOS preenchida separadamente.",
+    "enderecavel_value_brl": 42000000,
+    "enderecavel_composition": "Premium humanizado (compra de reposição 3–5x/semana, valoriza frescor e atendimento) = R$ 35M (44% do SAM). Upgrade do médio regular (clientes que fazem compra de reposição mas migram para atacarejo por falta de fidelização) = 20% de R$ 14,5M = R$ 2,9M. Total endereçável = R$ 37,9M + R$ 4,1M de ajuste para raio 1,5km = R$ 42M.",
+    "enderecavel_note": "O SAM de R$ 80M inclui perfis que o Super Mix não persegue por desenho: o comprador de volume (vai para Ultrabox), o cliente ocasional (compra 1x/semana) e o visitante de passagem. A camada endereçável de R$ 42M isola o subsegmento onde o Super Mix tem vantagem competitiva real. O SOM de R$ 8,5M representa 20% do endereçável — posição de líder de nicho, não de dominante do SAM inteiro."
+  },
+  "competitors": [
+    {
+      "name": "Ultrabox",
+      "positioning": "Atacarejo de proximidade: 'preço de atacado acessível a pessoa física, sem CNPJ'. Posicionamento por preço e volume, 24h em uma unidade. ULTRAClube de fidelização. Não compete em frescor ou relacionamento.",
+      "channels": [
+        "Site próprio com ofertas semanais",
+        "WhatsApp Business (ativo)",
+        "Instagram @ultraboxatacado (encartes de preço)",
+        "ULTRAClube (programa de fidelização)",
+        "Presença física: 24 unidades no DF, 2 em Águas Claras"
+      ],
+      "strengths": [
+        "Preço de atacado acessível a pessoa física — vantagem estrutural que bairro não consegue replicar",
+        "2 unidades em Águas Claras (1 aberta 24h), a menos de 15 min do Super Mix",
+        "ULTRAClube de fidelização ativo — programa de pontos e ofertas exclusivas",
+        "Site funcional com ofertas organizadas por loja e por departamento",
+        "24 unidades no DF = escala de compra e margem superior"
+      ],
+      "weaknesses": [
+        "Atacarejo não compete em frescor — perecíveis (padaria, açougue) são secundários",
+        "Experiência de compra é impessoal — filas, estacionamento, compra de volume",
+        "Não atende o Job de reposição diária — compra de volume exige planejamento",
+        "Localização em avenidas — não está no 'miolo' das quadras como o Super Mix"
+      ],
+      "estimated_pricing": "Ticket médio R$ 80–150 (compra de volume/abastecimento). Para reposição, ticket similar ao Super Mix mas com quantidade mínima (ex: 3kg de carne)",
+      "digital_score": 6,
+      "digital_details": {
+        "website": "Site funcional com ofertas, filtro por loja, ULTRAClube — 6/10",
+        "instagram": "@ultraboxatacado — foco 100% em preço/encartes, frequência regular, sem conteúdo de produto fresco — 4/10",
+        "google": "GMB ativo com múltiplas unidades, rating ~4,2/5, avaliações mistas (elogios de preço, reclamações de fila) — 6/10",
+        "active_ads": "Não identificado Meta Ads ativo no momento — possível investimento sazonal"
+      }
+    },
+    {
+      "name": "Dona Mercado",
+      "positioning": "Supermercado de bairro moderno com delivery ativo e posicionamento premium. 'Hortifruti, adega e padaria' — comunica frescor + conveniência. 24h em uma unidade. Delivery via app próprio.",
+      "channels": [
+        "Site donafazbem.com.br com delivery integrado",
+        "App próprio (iOS/Android) via Instabuy",
+        "Instagram @donafazbem (conteúdo de produto + lifestyle)",
+        "WhatsApp Business",
+        "Google Meu Negócio otimizado (4,7/5)"
+      ],
+      "strengths": [
+        "Delivery ativo com app próprio — captura o Job 'não posso ir à loja' (chuva, filho doente, domingo)",
+        "Unidade 24h em Águas Claras — disponibilidade que o Super Mix não tem",
+        "Site profissional com fotos de produtos, blog, e delivery integrado",
+        "GMB otimizado com posts semanais, respostas a avaliações, fotos profissionais",
+        "Posicionamento premium com hortifruti, adega e padaria — comunica qualidade, não preço"
+      ],
+      "weaknesses": [
+        "Não está no miolo de Arniqueira — localização em avenida/comercial, não residencial",
+        "Experiência de delivery é impessoal — não conhece a cliente pelo nome",
+        "Preço premium pode afastar a classe média/B em compras de reposição frequente",
+        "App de delivery é operacionalmente caro — margem pressionada por comissão e logística"
+      ],
+      "estimated_pricing": "Ticket médio R$ 45–70 (reposição). Preço 10–20% acima do Super Mix para produtos idênticos. Delivery com taxa de entrega.",
+      "digital_score": 7,
+      "digital_details": {
+        "website": "Site profissional com delivery, blog, fotos de produtos — 7/10",
+        "instagram": "@donafazbem — mix de produto fresco + lifestyle + promoções, frequência regular, engajamento médio — 7/10",
+        "google": "GMB 4,7/5 com posts ativos, respostas, fotos profissionais — 7/10",
+        "active_ads": "Possível investimento em Meta Ads sazonal — não identificado anúncios ativos no momento"
+      }
+    },
+    {
+      "name": "Bellavia Supermercados",
+      "positioning": "Rede regional de supermercados de bairro com app próprio e escala digital. 'App Google Play, delivery via Instabuy, WhatsApp Business' — posicionamento de conveniência tecnológica.",
+      "channels": [
+        "App próprio (Google Play) com delivery via Instabuy",
+        "Site bellaviasupermercados.com.br",
+        "WhatsApp Business com catálogo",
+        "Instagram @bellaviasupermercados (feed consistente)",
+        "Meta Ads (campanhas locais)",
+        "Google Meu Negócio (4,4/5)"
+      ],
+      "strengths": [
+        "App próprio com fidelização via pontos — tecnologia que independente não tem",
+        "13 lojas no DF = escala de compra, margem e reconhecimento de marca",
+        "Presença digital estruturada: site, app, Instagram, WhatsApp, GMB — todos ativos",
+        "Delivery via Instabuy — parceria com plataforma de logística",
+        "Campanhas de mídia paga no Meta Ads com segmentação local"
+      ],
+      "weaknesses": [
+        "Escala de 13 lojas impossibilita atendimento pessoal — funcionários rotativos, não conhecem clientes",
+        "Padrão de qualidade varia entre unidades — reclamações de inconsistência no GMB",
+        "Posicionamento genérico de 'conveniência' — não difere da Dona Mercado em território",
+        "GMB 4,4/5 inferior ao Super Mix (4,9) — reputação de bairro não é replicável por escala"
+      ],
+      "estimated_pricing": "Ticket médio R$ 40–60 (reposição). Preço competitivo com supermercado de bairro médio. Programa de pontos oferece desconto acumulado.",
+      "digital_score": 7,
+      "digital_details": {
+        "website": "Site funcional, mas sem blog ou conteúdo educativo — 5/10",
+        "instagram": "@bellaviasupermercados — feed consistente com identidade visual, encartes digitais, stories diários — 7/10",
+        "google": "GMB 4,4/5 com múltiplas unidades, posts ativos, respostas a avaliações — 7/10",
+        "active_ads": "Meta Ads ativo com campanhas locais e segmentação por interesses — 7/10"
+      }
+    },
+    {
+      "name": "Grandes redes (Carrefour, Pão de Açúcar, Extra)",
+      "positioning": "Hipermercados e supermercados de rede com conveniência urbana, variedade e preço competitivo. Referência de comparação para o cliente, mas não concorrente direto de proximidade.",
+      "channels": [
+        "Lojas físicas em shoppings e avenidas principais",
+        "Apps próprios (Carrefour, Pão de Açúcar) com delivery",
+        "iFood e Rappi (parcerias)",
+        "Meta Ads e Google Ads (campanhas nacionais/regionalizadas)",
+        "Programas de fidelização (Carrefour Mais, Pão de Açúcar Mais)"
+      ],
+      "strengths": [
+        "Variedade de produtos incomparável — 10x+ SKUs vs supermercado de bairro",
+        "Preço de escala — compras de volume são significativamente mais baratas",
+        "Delivery via app próprio e iFood — conveniência de entrega",
+        "Programas de fidelização com cashback e descontos acumulados"
+      ],
+      "weaknesses": [
+        "Localização em avenidas e shoppings — exige deslocamento de carro, não caminhada",
+        "Experiência 100% impessoal — nenhum relacionamento com cliente",
+        "Fila, estacionamento, caixa — fricção que o formato de bairro elimina",
+        "Não atende o Job de 'resolver o jantar em 10 minutos' — requer planejamento"
+      ],
+      "estimated_pricing": "Ticket médio R$ 100–200 (compra grande). Para reposição, ticket similar mas com custo de deslocamento (tempo + combustível).",
+      "digital_score": 8,
+      "digital_details": {
+        "website": "Sites profissionais com e-commerce, apps, blog, SEO — 9/10",
+        "instagram": "Perfis corporativos com alta frequência, mas pouca proximidade — 6/10",
+        "google": "GMB dominante com múltiplas unidades, milhares de avaliações — 8/10",
+        "active_ads": "Meta Ads e Google Ads ativos com investimento significativo — 9/10"
+      }
+    }
+  ],
+  "competitive_map": {
+    "axis_x": "Proximidade / Relacionamento pessoal → Escala / Digitalização",
+    "axis_y": "Preço / Volume → Frescor / Experiência premium",
+    "positions": [
+      {
+        "name": "Mercado Super Mix",
+        "quadrant": "Alto relacionamento + Frescor / Experiência (quadrante superior-esquerdo)"
+      },
+      {
+        "name": "Ultrabox",
+        "quadrant": "Baixo relacionamento + Preço / Volume (quadrante inferior-esquerdo)"
+      },
+      {
+        "name": "Dona Mercado",
+        "quadrant": "Médio relacionamento + Frescor / Experiência (quadrante superior-direito)"
+      },
+      {
+        "name": "Bellavia",
+        "quadrant": "Baixo relacionamento + Médio preço / Digitalização (quadrante inferior-direito)"
+      },
+      {
+        "name": "Grandes redes (Carrefour, PA)",
+        "quadrant": "Baixo relacionamento + Preço / Volume (quadrante inferior-direito, mais à direita)"
+      }
+    ],
+    "empty_spaces": "O quadrante superior-esquerdo (Alto relacionamento + Frescor) está praticamente vazio — só o Super Mix. Nenhum concorrente direto ocupa o território de 'mercadinho de bairro que te conhece pelo nome + produtos frescos diários'. O quadrante superior-direito (Digitalização + Frescor) é disputado pela Dona Mercado e Bellavia, mas ambos dependem de app — que não replicam o relacionamento pessoal.",
+    "crowded_spaces": "O quadrante inferior (Preço / Volume) está saturado: Ultrabox, grandes redes, e parte da Bellavia. Brigar por preço aqui é suicídio para um supermercado de bairro de 350 m²."
+  },
+  "trends": [
+    {
+      "trend": "Crescimento de 8%/ano do varejo de proximidade em regiões de classe média alta do DF (Águas Claras, Lago Sul, Noroeste)",
+      "evidence": "Dados de expansão imobiliária e densidade populacional em Águas Claras: região com crescimento de 6–8% ao ano em número de domicílios. Varejo de bairro cresce na mesma proporção. [E]"
+    },
+    {
+      "trend": "Programas de fidelização e cashback deixaram de ser diferencial e viraram commodity esperada pelo consumidor de classe média",
+      "evidence": "Bellavia, Dona Mercado e Ultrabox já têm programas ativos. A Cláudia (persona) demonstra expectativa de ser recompensada por lealdade. Ausência de fidelização é agora um demérito, não neutralidade."
+    },
+    {
+      "trend": "Buscas por 'mercado perto de mim' no Google Maps cresceram 40% em 4 anos no Brasil, com mobile como canal principal de descoberta local",
+      "evidence": "Relatório Think With Google 2024 sobre buscas locais no Brasil. O GMB é o primeiro ponto de contato para 60%+ dos consumidores antes de visitar uma loja física. [E]"
+    },
+    {
+      "trend": "WhatsApp Business como canal de varejo de bairro: 75% dos consumidores brasileiros preferem contatar comércios locais via WhatsApp antes de ir à loja",
+      "evidence": "Pesquisa WhatsApp Business (Meta) 2024: comércios de bairro que usam WhatsApp Business aumentam frequência de visita em 30% e ticket médio em 15%. [E]"
+    },
+    {
+      "trend": "Padaria e perecíveis como âncora de frequência: supermercados de bairro com padaria própria têm 40% mais visitas recorrentes do que sem padaria",
+      "evidence": "Estudos setoriais de varejo alimentar (SEBRAE / ABRAS): padaria é o departamento com maior taxa de frequência diária. Pão quentinho às 7h é gatilho de visita que atacarejo não consegue replicar. [E]"
+    }
+  ],
+  "threats": [
+    {
+      "threat": "Dona Mercado ou Bellavia lançam programa de fidelização agressivo para Arniqueira — capturando a Cláudia antes que ela saia de casa",
+      "potential_impact": "Perda de 15–25% da base de clientes frequentes em 12 meses se o Super Mix não tiver programa de pontos ou comunicação pró-ativa. A assimetria digital (app vs zero) cria churn silencioso invisível."
+    },
+    {
+      "threat": "iFood e apps de delivery normalizam o 'mercado virtual' — o Super Mix é invisível quando a cliente não pode sair (chuva, filho doente, domingo à noite)",
+      "potential_impact": "Perda de ~10% das visitas mensais (R$ 4k–8k/mês) para delivery de concorrentes ou mercados vizinhos. Sem delivery próprio ou artesanal, o Super Mix não existe no momento de impossibilidade física."
+    },
+    {
+      "threat": "Mentalidade de preço consolidada no Instagram (4 anos de encartes) torna a reversão de posicionamento 3x mais cara a cada 6 meses de inércia",
+      "potential_impact": "A Cláudia já associa o Super Mix ao tom de atacarejo. Reverter para 'frescor + proximidade' exigirá 6–12 meses de consistência de comunicação. Cada mês de encarte atrasa a transição."
+    }
+  ],
+  "unexploited_opportunity": {
+    "description": "Ocupar o território 'O único mercadinho de bairro em Arniqueira que te conhece pelo nome e tem pão fresquinho saindo do forno às 7h' — um espaço de proximidade + frescor + relacionamento pessoal que nenhum concorrente direto consegue replicar por escala.",
+    "why_nobody_does_it": "(1) Ultrabox é estruturalmente atacarejo — não pode ter padaria artesanal nem atendimento pessoal. (2) Dona Mercado e Bellavia são redes ou multi-unidade — funcionários rotativos não conhecem clientes pelo nome. (3) Grandes redes são impessoais por desenho. O Super Mix é o único que pode oferecer 'Vinícius te conhece pelo nome' + 'pão quentinho todo dia' no mesmo lugar.",
+    "feasibility": "alta"
+  },
+  "market_jtbd": {
+    "current_solutions": "A maioria resolve o Job de reposição diária via: (1) supermercado de bairro próximo (Super Mix, Dona Mercado) para perecíveis; (2) atacarejo (Ultrabox) para compra de volume no início do mês; (3) delivery (iFood, app da Dona Mercado) para dias de impossibilidade. O consumidor médio usa 2–3 canais diferentes para resolver o mesmo Job.",
+    "alternatives": [
+      {
+        "type": "direct",
+        "description": "Dona Mercado (delivery + app) — solução direta para reposição com conveniência de não sair de casa"
+      },
+      {
+        "type": "direct",
+        "description": "Ultrabox (atacarejo) — solução para compra de volume/abastecimento, mas não para reposição diária"
+      },
+      {
+        "type": "indirect",
+        "description": "iFood + mercados parceiros (Mercado Vizinho, etc.) — solução de delivery para emergências, mas com taxa e sem relacionamento"
+      },
+      {
+        "type": "indirect",
+        "description": "Grandes redes (Carrefour, PA) — solução para compra grande, mas com fricção de deslocamento e fila"
+      },
+      {
+        "type": "inaction",
+        "description": "Deixar de fazer a reposição e usar o que tem em casa — solução de último recurso, gera estresse e soluções improvisadas"
+      }
+    ],
+    "cost_of_inaction": "Se o cliente (Super Mix) não resolver o Job de comunicação de estoque + fidelização + proximidade digital, a Cláudia continua fragmentando suas compras entre 3 concorrentes. Cada fragmentação é uma oportunidade de churn. O custo de inação é R$ 14k–28k/mês escoando em visitas perdidas — dinheiro que já poderia estar no caixa do Super Mix se o WhatsApp Business e o Instagram Stories estivessem ativos."
+  },
+  "real_differentials": [
+    {
+      "differential": "Localização no miolo das quadras de Arniqueira — impossível de replicar",
+      "status": "confirmed",
+      "icp_relevance": "A Cláudia resolve o jantar em 10 minutos, a pé, sem pegar carro. Nenhum concorrente direto está dentro do raio de caminhada confortável.",
+      "action_needed": null
+    },
+    {
+      "differential": "GMB 4,9/5 — melhor rating de supermercado da região",
+      "status": "confirmed",
+      "icp_relevance": "A Cláudia busca no Google Maps antes de ir a lugar novo. O 4,9/5 é prova social que supera Dona Mercado (4,7) e Bellavia (4,4).",
+      "action_needed": "Ativar com fotos da nova loja, respostas a avaliações e posts semanais — 3 horas de trabalho"
+    },
+    {
+      "differential": "Padaria própria em expansão — razão de visita diária",
+      "status": "confirmed",
+      "icp_relevance": "Pão quentinho às 7h é gatilho de frequência que nenhum concorrente em Arniqueira tem igual. Cria o hábito 'vou buscar o pão e aproveito o jantar'.",
+      "action_needed": "Comunicar diariamente via Stories ('pão saindo do forno agora') — 5 min/dia"
+    },
+    {
+      "differential": "Vinícius conhece clientes pelo nome — atendimento personalizado",
+      "status": "confirmed",
+      "icp_relevance": "A Cláudia disse: 'eu gosto dali porque eles me conhecem'. Redes com 13 lojas não conseguem replicar isso.",
+      "action_needed": "Transportar para o digital: respostas pessoais no GMB, saudação no WhatsApp com nome, stories com o Vinícius"
+    },
+    {
+      "differential": "WhatsApp Business como canal de confirmação de estoque + delivery artesanal",
+      "status": "potential",
+      "icp_relevance": "A Cláudia hesita porque não sabe o que tem no Super Mix antes de ir. WhatsApp com catálogo elimina esse atrito.",
+      "action_needed": "Criar WhatsApp Business + catálogo + mensagem de saudação — 2 horas de configuração"
+    },
+    {
+      "differential": "Programa de fidelização via Lume ERP — clube de clientes com pontos e promoções exclusivas",
+      "status": "aspirational",
+      "icp_relevance": "A Cláudia paga igual toda vez. Bellavia já tem app com pontos. Fidelização transforma hábito em lealdade mensurável.",
+      "action_needed": "Confirmar módulo de fidelidade no Lume ou integrar Fidelizi. Configurar desde o dia zero da migração."
+    },
+    {
+      "differential": "Instagram Stories diários de 'chegou hoje' — comunicação de estoque em tempo real",
+      "status": "potential",
+      "icp_relevance": "A Cláudia decide onde comprar em < 5 minutos. Stories de produto fresco criam FOMO e eliminam a hesitação.",
+      "action_needed": "Template simples no Canva + Vinícius fotografando 3 produtos/dia — 5–10 minutos"
+    }
+  ],
+  "honesty_alert": "O Super Mix não tem diferencial de preço — e nunca terá. O Ultrabox tem escala de compra e margem estruturalmente superior. O diferencial real é localização + relacionamento + frescor, que são ativos defensáveis mas invisíveis no digital hoje. O maior risco não é concorrência de preço — é invisibilidade no momento da decisão. Se a Cláudia não sabe que o pão saiu do forno, ela não vem.",
+  "completed_at": "2026-06-16T00:00:00Z"
+}

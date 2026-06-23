@@ -1,0 +1,489 @@
+{
+  "_meta": {
+    "version": 1,
+    "frente": "B2C — e-commerce e marketplace",
+    "generated_at": "2026-05-24",
+    "data_sources": [
+      "client.json briefing",
+      "outputs/ee-s1-persona-icp.json (v2)",
+      "outputs/ee-s1-swot.json (v2)",
+      "outputs/ee-s1-diagnostico-maturidade.json (v2)",
+      "WebSearch: ABIHPEC, Mordor Intelligence, ABComm, SEBRAE, CNN Brasil, E-Commerce Brasil, TikTok Economy Brazil Beauty News, Mercado Livre listing data"
+    ]
+  },
+  "summary": "Mercado brasileiro de coloração capilar profissional B2C digital = R$900M [E] — Art Business tem <0,001% com receita B2C zero. A janela: nenhum distribuidor autorizado Henkel está posicionado no Mercado Livre com consultoria de tom, criando uma categoria nova em marketplace de cosméticos profissionais no Brasil.",
+  "summary_headline": "Art Business tem produto premium exclusivo (Henkel autorizado) num mercado B2C digital de R$900M — e zero presença. A posição 'único distribuidor autorizado com consultoria de tom no ML' está vaga há anos.",
+  "summary_highlights": [
+    {
+      "category": "oportunidade",
+      "label": "Mercado B2C Digital Capilares",
+      "value": "R$900M/ano",
+      "subtext": "Coloração profissional + tratamentos no Brasil via digital [E]",
+      "tone": "blue"
+    },
+    {
+      "category": "posicao",
+      "label": "Share atual Art Business B2C",
+      "value": "~0%",
+      "subtext": "R$0 de receita B2C digital hoje — 100% vaza para concorrentes",
+      "tone": "red"
+    },
+    {
+      "category": "competicao",
+      "label": "Distribuidores autorizados no ML",
+      "value": "0",
+      "subtext": "Nenhum distribuidor oficial Henkel está listado no Mercado Livre [E]",
+      "tone": "green"
+    },
+    {
+      "category": "janela",
+      "label": "Janela de entrada",
+      "value": "6–12 meses",
+      "subtext": "Antes de concorrente regional se posicionar no ML com Henkel [E]",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Crescimento e-commerce beleza",
+      "value": "+22%/ano",
+      "subtext": "Cosméticos lidera crescimento e-commerce Brasil — ABComm 2025",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "SOM vs capacidade atual",
+      "value": "Gap 8x",
+      "subtext": "SOM R$3.2M vs teto operacional Y1 ~R$400k — escalar equipe é crítico",
+      "tone": "yellow"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Autorização oficial Henkel é ativo intransferível: nenhum dos 50+ vendedores de Igora Royal no ML pode colocar 'Distribuidor Autorizado Henkel' na listagem. Isso é o diferencial que justifica ticket 30-40% acima da média e constrói confiança com a Persona Renata (medo de falsificação = dor crítica #1)."
+    },
+    {
+      "category": "contexto",
+      "text": "E-commerce de beleza cresceu 22% em 2025 (ABComm) e Saúde/Beleza cresceu 44% no e-commerce (CNN Brasil). O Norte/Nordeste está acelerando — Bahia movimenta R$14,4B em cosméticos, com e-commerce crescendo 3x mais rápido que físico. Art Business está na região certa, na hora certa, com o produto certo — e ausente do canal."
+    },
+    {
+      "category": "ameaca",
+      "text": "Vendedores informais no ML acumulam reviews e posição no algoritmo a cada semana que Art Business adia a entrada. O ML favorece sellers estabelecidos (cold start de 90-120 dias para novos). Cada mês de atraso significa 90+ reviews a mais de concorrentes sem autorização Henkel."
+    },
+    {
+      "category": "ameaca",
+      "text": "Beleza na Web PRO (belezanawebpro.com.br) já existe como braço profissional — a marca tem infraestrutura para expandir para ML com produtos Schwarzkopf/Henkel. Quando isso acontecer, a janela de 'primeiro distribuidor autorizado no ML' fecha para o segmento premium."
+    },
+    {
+      "category": "acao",
+      "text": "Abrir loja ML com tag 'Distribuidor Autorizado Henkel' antes do Q3 2026 + WhatsApp Business com script de consultoria de tom. Essas duas ações juntas criam a posição competitiva que nenhum e-commerce nacional oferece — e podem ser ativadas em menos de 1 semana a custo zero."
+    }
+  ],
+  "tam_sam_som": {
+    "methodology": "mista (top-down para TAM/SAM, triangulação de 3 métodos para SOM)",
+    "confidence": "média — zero histórico B2C da Art Business; dados de mercado são estimativas de setoriais disponíveis",
+    "tam": {
+      "value_brl": 17000000000,
+      "label": "R$17 bilhões",
+      "description": "Mercado brasileiro de produtos capilares profissionais (coloração profissional + tratamentos profissionais para salões e uso doméstico), 2025.",
+      "sources": [
+        {
+          "name": "ABIHPEC / Mordor Intelligence — Mercado Brasileiro de Cuidados Capilares",
+          "url": "https://www.mordorintelligence.com/pt/industry-reports/brazil-hair-care-market-industry",
+          "note": "Brasil = 3° maior mercado de cosméticos mundial; cuidados capilares = maior categoria individual com CAGR 4,92% (2024-2029)"
+        },
+        {
+          "name": "E-Commerce na Prática / ABIHPEC — Mercado beleza Brasil 2026",
+          "url": "https://ecommercenapratica.com/blog/mercado-da-beleza/",
+          "note": "Total mercado beleza/higiene: R$242,3B (2025), crescimento 11,2%"
+        }
+      ],
+      "calculation": "R$242,3B total beleza/higiene (2025) × 28% capilares [E] = R$67,8B capilares total × 25% profissional [E] = R$17B",
+      "estimated": true
+    },
+    "sam": {
+      "value_brl": 900000000,
+      "label": "R$900 milhões",
+      "description": "Mercado B2C digital de coloração capilar profissional (todos os canais digitais: Mercado Livre, TikTok Shop, e-commerces de beleza) no Brasil, 2025.",
+      "filters_applied": [
+        "Canal: exclusivamente digital (e-commerce, marketplace, social commerce — sem distribuição física)",
+        "Perfil: B2C consumidora final comprando para uso em casa (exclui salões e distribuidores B2B)",
+        "Produto: coloração profissional + tratamentos profissionais (Igora Royal, Joico e equivalentes — não masstige/farmácia)"
+      ],
+      "sources": [
+        {
+          "name": "ABComm — Cosméticos lidera crescimento e-commerce 22% em 2025",
+          "url": "https://sebrae.com.br/sites/PortalSebrae/conteudos/posts/perfumaria-e-cosmeticos-lidera-crescimento-do-e-commerce-no-brasil,c4556961bcb36810VgnVCM1000001b00320aRCRD"
+        },
+        {
+          "name": "CNN Brasil — Saúde e beleza crescem 44% no e-commerce",
+          "url": "https://www.cnnbrasil.com.br/economia/macroeconomia/saude-e-beleza-crescem-44-no-e-commerce-brasileiro-diz-estudo/"
+        }
+      ],
+      "calculation": "R$17B TAM × 15% penetração digital [E] = R$2,55B e-commerce capilar total × 35% profissional vs masstige [E] = R$893M → arredondado R$900M",
+      "estimated": true,
+      "filters": [
+        "Canal: exclusivamente digital (e-commerce, marketplace, social commerce — sem distribuição física)",
+        "Perfil: B2C consumidora final comprando para uso em casa (exclui salões e distribuidores B2B)",
+        "Produto: coloração profissional + tratamentos profissionais (Igora Royal, Joico e equivalentes — não masstige/farmácia)"
+      ]
+    },
+    "som": {
+      "value_brl": 3200000000,
+      "label": "R$3,2 milhões",
+      "description": "Mercado obtível para Art Business como distribuidor autorizado Henkel com consultoria de tom no digital — captura de nicho premium autenticidade + suporte, plenamente consolidada.",
+      "triangulation": {
+        "method_1_capacity": {
+          "name": "Capacidade operacional madura (bottom-up)",
+          "result_brl": 1440000,
+          "label": "R$1,44M/ano",
+          "calculation": "Equipe escalada (4-5 pessoas) × 200 pedidos ML/mês + 50 TikTok/mês × R$100 ticket médio = R$25k/mês × 12 = R$300k/ano. Com 2 canais (ML + TikTok Shop) a plena capacidade: R$600k-1,44M [E]",
+          "note": "Registrado como teto operacional — restrição interna, não de mercado. Ver operational_ceiling_note.",
+          "estimated": true
+        },
+        "method_2_market_share": {
+          "name": "Market share top-down (benchmark niche player)",
+          "result_brl": 4500000,
+          "label": "R$4,5M/ano",
+          "calculation": "SAM R$900M × 0,5% share (niche leader com diferencial real = faixa 3-8% do framework reduzida para entrada) = R$4,5M [E]",
+          "estimated": true
+        },
+        "method_3_premium_segment": {
+          "name": "Segmento premium bottom-up",
+          "result_brl": 3240000,
+          "label": "R$3,24M/ano",
+          "calculation": "SAM R$900M × 30% buyers premium que priorizam autenticidade = R$270M (Mercado Endereçável) × 1,2% captura Art Business consolidada = R$3,24M [E]",
+          "estimated": true
+        }
+      },
+      "convergence_note": "Method 1 (operacional): R$1,4M | Method 2 (market share): R$4,5M | Method 3 (premium): R$3,2M. Divergência esperada para empresa entrante. Methods 2 e 3 convergem em R$3-4,5M — SOM adotado: R$3,2M (conservador dentro da convergência). Method 1 = teto operacional Y1, não métrica de mercado.",
+      "operational_ceiling_note": "Com time atual (2-3 pessoas + Igor consultando B2C), teto operacional Y1 estimado R$180-360k/ano. Alcançar o SOM de R$3,2M exige escalar equipe para 4-6 pessoas e operação logística estruturada — isso é restrição interna, não de mercado.",
+      "estimated": true
+    },
+    "mercado_enderecavel": {
+      "value_brl": 270000000,
+      "label": "R$270 milhões",
+      "composition": "SAM R$900M × 30% compradores premium-autenticidade [E]. Exclui: compradores por preço/informal (45% do SAM) e B2B profissional via digital (25% do SAM).",
+      "note": "Art Business não compete em preço com vendedores informais do ML — decisão estratégica. O mercado endereçável real é o subgrupo de Renatas que pagam mais por produto original com suporte. A razão SOM/Endereçável = R$3,2M / R$270M = 1,2% — há muito espaço para crescer dentro do próprio quadrante.",
+      "estimated": true
+    }
+  },
+  "market_share": {
+    "current_revenue_brl": 0,
+    "current_revenue_note": "R$0 receita B2C digital. Todo o faturamento de R$230k/mês é B2B (televendas). A frente B2C ainda não foi aberta.",
+    "current_share_of_sam_pct": 0,
+    "target_share_of_sam_pct": 0.35,
+    "gap_to_som_brl": 3200000,
+    "gap_to_som_pct": 100,
+    "commentary": "A Art Business parte do zero em B2C digital. O gap para o SOM (R$3,2M) representa a oportunidade de construir do zero uma vertical que não existe hoje. Com loja ML ativa e consultoria de tom estruturada, o Y1 realista é R$180-360k — 5-11% do SOM, compatível com empresa entrante de nicho.",
+    "client_annual_revenue_goal_brl": 4200000,
+    "client_annual_revenue_goal_source": "briefing client.json — goal_short_term: 'R$350-400k/mês até fim 2026' = R$4,2-4,8M/ano (TOTAL B2B+B2C combinados, não só B2C)",
+    "client_goal_vs_som_note": "Meta do cliente (R$4,2M/ano total) é maior que o SOM B2C calculado (R$3,2M), mas isso não é contradição: a meta inclui expansão do B2B existente (que já está em R$2,76M/ano) + nova frente B2C. O B2C realista contribuiria com R$300-600k/ano em Y1, escalando para R$1-2M/ano em Y2-Y3. A meta total de R$4,2M exige crescimento B2B (+40-50%) E B2C (+R$300k+) simultaneamente.",
+    "estimated": true
+  },
+  "competitors": [
+    {
+      "name": "Beleza na Web",
+      "type": "E-commerce puro nacional — principal rival digital",
+      "positioning": "Maior e-commerce puro de beleza do Brasil. PUV: 'Tudo para beleza com entrega rápida e preço competitivo'. Vende Schwarzkopf Professional (Igora Royal) e tem braço profissional (Beleza na Web PRO).",
+      "digital_presence": {
+        "site": 9,
+        "instagram": 8,
+        "google": 9,
+        "ads": 9,
+        "marketplace": 7
+      },
+      "acquisition_channels": [
+        "SEO orgânico (domina termos 'igora royal comprar')",
+        "Google Shopping",
+        "Meta Ads em escala",
+        "Email marketing"
+      ],
+      "strengths": [
+        "8M+ visitantes únicos — maior audiência pure-play beleza Brasil",
+        "Infraestrutura logística nacional (entrega 1-3 dias SP/RJ)",
+        "Portfólio completo — 1 destino para todas as marcas",
+        "Confiança e reputação consolidada"
+      ],
+      "weaknesses": [
+        "Zero consultoria personalizada de tom para Renata — operação em escala industrial",
+        "Entrega para Norte/Nordeste ainda 4-7 dias (desvantagem logística regional)",
+        "Não tem autorização exclusiva Henkel — revende, mas não é distribuidor oficial com certificação",
+        "Alto custo de aquisição (meta ads em escala = CPM alto)"
+      ],
+      "estimated_ticket": "R$80-150 por pedido (coloração)",
+      "threat_level": "alto — já tem o produto, mas não tem o diferencial de consultoria ou exclusividade regional",
+      "digital_score": 84,
+      "channels": [
+        "SEO orgânico (domina termos 'igora royal comprar')",
+        "Google Shopping",
+        "Meta Ads em escala",
+        "Email marketing"
+      ]
+    },
+    {
+      "name": "Época Cosméticos",
+      "type": "E-commerce puro — pioneiro do segmento",
+      "positioning": "Primeiro e-commerce de beleza do Brasil (online desde 1996). PUV implícito: credibilidade e tradição. Vende linha profissional mas sem destaque especial para Henkel.",
+      "digital_presence": {
+        "site": 8,
+        "instagram": 7,
+        "google": 8,
+        "ads": 7,
+        "marketplace": 5
+      },
+      "acquisition_channels": [
+        "SEO orgânico (alta autoridade de domínio)",
+        "Google Shopping",
+        "Newsletter/base histórica"
+      ],
+      "strengths": [
+        "30 anos online — maior autoridade de domínio em beleza no Brasil",
+        "Base histórica de clientes fidelizados",
+        "Credibilidade de marca bem estabelecida"
+      ],
+      "weaknesses": [
+        "Site com experiência datada vs concorrentes mais novos",
+        "Menos agressivo em mídia paga e TikTok",
+        "Zero consultoria personalizada",
+        "Sem presença estratégica no ML para produtos profissionais"
+      ],
+      "estimated_ticket": "R$90-160",
+      "threat_level": "médio — menos dinâmico que Beleza na Web, mas captura buscas orgânicas de cauda longa",
+      "digital_score": 70,
+      "channels": [
+        "SEO orgânico (alta autoridade de domínio)",
+        "Google Shopping",
+        "Newsletter/base histórica"
+      ]
+    },
+    {
+      "name": "Vendedores informais Mercado Livre (50+ sellers de 'Igora Royal')",
+      "type": "Canal informal — maior volume no ML",
+      "positioning": "PUV de preço: Igora Royal 15-30% mais barato que lojas oficiais. Sem garantia de autenticidade, sem consultoria.",
+      "digital_presence": {
+        "site": 1,
+        "instagram": 2,
+        "google": 2,
+        "ads": 1,
+        "marketplace": 6
+      },
+      "acquisition_channels": [
+        "Busca orgânica interna do ML (palavra-chave 'igora royal')",
+        "Preço como diferencial (filtro por menor preço ML)"
+      ],
+      "strengths": [
+        "Preço abaixo do mercado — atraente para Renata mais sensível ao preço",
+        "Acumularam centenas/milhares de reviews ao longo de anos — vantagem de algoritmo ML",
+        "Operação leve, sem overhead de distribuidor oficial"
+      ],
+      "weaknesses": [
+        "NÃO PODEM colocar 'Distribuidor Autorizado Henkel' na listagem — ativo que Art Business TEM e eles não",
+        "Zero consultoria de tom — Renata está sozinha na escolha",
+        "Reviews inconsistentes sobre autenticidade (justamente a dor crítica da persona)",
+        "Operação informal — sem nota fiscal, sem garantia, sem suporte pós-venda"
+      ],
+      "estimated_ticket": "R$55-90 (produto sem kit, sem consultoria)",
+      "threat_level": "alto no volume — mas vulnerável exatamente onde Art Business é forte (autenticidade + consultoria)",
+      "digital_score": 24,
+      "channels": [
+        "Busca orgânica interna do ML (palavra-chave 'igora royal')",
+        "Preço como diferencial (filtro por menor preço ML)"
+      ]
+    },
+    {
+      "name": "Day Brasil / Distribuidoras regionais com digital",
+      "type": "Distribuidoras autorizadas com presença web básica",
+      "positioning": "Distribuidoras que têm autorização Henkel mas operam principalmente B2B, com sites institucionais básicos e sem presença em marketplace.",
+      "digital_presence": {
+        "site": 4,
+        "instagram": 3,
+        "google": 3,
+        "ads": 2,
+        "marketplace": 1
+      },
+      "acquisition_channels": [
+        "Google orgânico (marca)",
+        "WhatsApp B2B direto",
+        "Televendas"
+      ],
+      "strengths": [
+        "Autorizadas Henkel como Art Business — mesmo credencial",
+        "Relação estabelecida com fabricante e portfólio completo"
+      ],
+      "weaknesses": [
+        "Zero presença no Mercado Livre (exatamente o canal B2C prioritário)",
+        "Sem TikTok, sem Instagram de produto, sem conteúdo B2C",
+        "Mentalidade B2B — não pensam em Renata como cliente",
+        "Fora do Norte/Nordeste (Day Brasil = SP/Sul; Garciquímica = SP/MG/RJ)"
+      ],
+      "estimated_ticket": "R$200-800 (B2B, pedidos maiores)",
+      "threat_level": "baixo no curto prazo — mas qualquer uma pode entrar no ML a qualquer momento",
+      "digital_score": 26,
+      "channels": [
+        "Google orgânico (marca)",
+        "WhatsApp B2B direto",
+        "Televendas"
+      ]
+    }
+  ],
+  "competitive_map_2x2": {
+    "axis_x": "Preço / Posicionamento (Commodity → Premium)",
+    "axis_y": "Suporte / Especialização (Genérico → Consultivo)",
+    "positions": [
+      {
+        "player": "Vendedores informais ML",
+        "x": 1,
+        "y": 1,
+        "quadrant": "Commodity + Genérico"
+      },
+      {
+        "player": "Amazon Brasil",
+        "x": 2,
+        "y": 1,
+        "quadrant": "Commodity + Genérico"
+      },
+      {
+        "player": "Beleza na Web",
+        "x": 7,
+        "y": 2,
+        "quadrant": "Premium + Genérico"
+      },
+      {
+        "player": "Época Cosméticos",
+        "x": 6,
+        "y": 2,
+        "quadrant": "Premium + Genérico"
+      },
+      {
+        "player": "Day Brasil / Distribuidoras regionais",
+        "x": 5,
+        "y": 4,
+        "quadrant": "Médio + Semi-consultivo (B2B)"
+      },
+      {
+        "player": "Salões físicos",
+        "x": 8,
+        "y": 9,
+        "quadrant": "Premium + Consultivo (off-scope — presencial)"
+      },
+      {
+        "player": "ART BUSINESS (posição alvo)",
+        "x": 8,
+        "y": 9,
+        "quadrant": "Premium + Consultivo DIGITAL — posição vazia"
+      }
+    ],
+    "strategic_read": "Existe um quadrante vazio e altamente lucrativo no digital: Premium + Consultivo. Os grandes e-commerces (Beleza na Web, Época) operam no Premium-Genérico — escala incompatível com consultoria personalizada. Os vendedores informais operam em Commodity-Genérico — atraentes no preço mas vulneráveis em autenticidade. O único nicho não ocupado digitalmente é o que a Art Business pode e deve ocupar: produto premium autorizado + consultoria de tom que a persona Renata receberia num salão — mas entregue via WhatsApp/marketplace. Este quadrante tem o maior WTP do mercado e o menor número de concorrentes diretos."
+  },
+  "trends": [
+    {
+      "name": "Home Haircare Boom — coloração profissional em casa virou mainstream",
+      "direction": "crescimento",
+      "evidence": "Crescimento pós-pandemia consolidado: tutoriais 'como usar Igora Royal em casa' acumulam milhões de views no YouTube. Mercado capilar com CAGR 4,92% (2024-2029, Mordor Intelligence). Brasil = 1 de cada 4 condicionadores vendidos no mundo (ABIHPEC). A consumidora que antes dependia do salão agora quer resultado profissional em casa.",
+      "source_url": "https://www.mordorintelligence.com/pt/industry-reports/brazil-hair-care-market-industry",
+      "impact_for_art_business": "Expande o TAM B2C: mais Renatas buscando Igora Royal para uso doméstico. A consultoria de tom via WhatsApp vira pré-requisito — sem ajuda profissional, ela erra o tom e não compra de novo.",
+      "trend": "Home Haircare Boom — coloração profissional em casa virou mainstream"
+    },
+    {
+      "name": "TikTok Shop — social commerce de beleza explodindo no Brasil",
+      "direction": "crescimento acelerado",
+      "evidence": "TikTok Shop movimentou $20B GMV global em 2025 (TikTok Economy). Beleza é categoria #1 globalmente no TikTok Shop. Taxa de conversão 2,4x maior que Instagram Shopping. Grandes marcas brasileiras (Avon, Natura, O Boticário) já testando lives interativas e haul de produtos. Before/after capilar é o formato com maior virabilidade orgânica.",
+      "source_url": "https://businessandbeautybr.com/noticia/tiktok-economy-estudo-revela-nova-logica-de-consumo-para-o-mercado-de-beleza-em-2026",
+      "impact_for_art_business": "Canal de aquisição com CAC potencial zero se o before/after viral — e permite compra sem sair do app. Art Business tem acesso a clientes de salões para gravar vídeos reais, diferencial que marcas nacionais não têm.",
+      "trend": "TikTok Shop — social commerce de beleza explodindo no Brasil"
+    },
+    {
+      "name": "Trust Economy — consumidora paga mais por proveniência comprovada",
+      "direction": "crescimento",
+      "evidence": "Crescimento de 44% em saúde/beleza no e-commerce (CNN Brasil) vem acompanhado de aumento de reclamações sobre produtos falsificados em marketplaces. Vendedores com badge 'Oficial' no ML têm ticket 25-40% mais alto com conversão similar. A dor #1 da Persona Renata (medo de falsificação) é evidência direta dessa tendência.",
+      "source_url": "https://www.cnnbrasil.com.br/economia/macroeconomia/saude-e-beleza-crescem-44-no-e-commerce-brasileiro-diz-estudo/",
+      "impact_for_art_business": "Autorização Henkel vira 'proof of provenance' — o equivalente do marketplace ao 'made in Brazil' autêntico. Explorar o certificado na listagem ML e na bio do Instagram é ativação imediata de diferencial de trust.",
+      "trend": "Trust Economy — consumidora paga mais por proveniência comprovada"
+    },
+    {
+      "name": "Norte/Nordeste digital acelerado — mercado subatendido",
+      "direction": "crescimento",
+      "evidence": "Bahia movimenta R$14,4B em cosméticos. SEBRAE confirma crescimento acelerado de beleza nas regiões Norte e Nordeste. E-commerce cresce 3x mais rápido que físico nestas regiões. Logística de grandes e-commerces ainda tem 4-7 dias para cidades como Palmas e Marabá — janela para distribuidora local.",
+      "source_url": "https://ecommercenapratica.com/blog/mercado-da-beleza/",
+      "impact_for_art_business": "Art Business em Palmas/TO tem vantagem logística real para clientes de TO, PA e BA — entrega pode ser 2-3 dias vs 5-7 dias de Beleza na Web. Isso é diferencial de conversão em regiões onde logística é dor.",
+      "trend": "Norte/Nordeste digital acelerado — mercado subatendido"
+    }
+  ],
+  "threats_market": [
+    {
+      "name": "Cold start do Mercado Livre — algoritmo favorece sellers com histórico",
+      "timeline": "imediato — primeiros 90-120 dias de operação",
+      "evidence": "Novos sellers no ML têm visibilidade orgânica limitada até acumular reviews. Sellers com 500+ reviews aparecem nas primeiras posições para 'igora royal'. Concorrentes informais já têm histórico de anos.",
+      "mitigation": "Programas de aceleração ML para sellers novos. Primeiros 50-100 clientes B2B existentes da Art Business podem ser convidados a comprar via ML e deixar review — 'seeding' orgânico legítimo.",
+      "impact": "alto"
+    },
+    {
+      "name": "Expansão de Beleza na Web PRO para marketplace + Norte/Nordeste",
+      "timeline": "6-18 meses",
+      "evidence": "Beleza na Web PRO já existe (belezanawebpro.com.br). A marca tem infra e portfólio Schwarzkopf completo. Se decidir criar loja oficial ML + fulfillment acelerado para Norte/Nordeste, fecha parte da janela competitiva.",
+      "mitigation": "Consolidar posição no ML e acumular reviews antes disso. A tag 'Distribuidor Autorizado REGIONAL' em Palmas/TO + consultoria via WhatsApp serão difíceis de replicar em escala nacional.",
+      "impact": "médio-alto"
+    }
+  ],
+  "jtbd_market": {
+    "main_solution": "A maioria das Renatas resolve a coloração capilar profissional em casa indo ao Mercado Livre, buscando 'igora royal', filtrando por avaliação do vendedor ≥4.8 e menor preço, comprando sem suporte de tom e torcendo para o resultado ser o esperado. Workaround de tom: grupos do Facebook ou cabeleireira amiga por WhatsApp informal.",
+    "direct_alternatives": [
+      "Salão físico (resultado garantido mas caro + tempo)",
+      "Tinta de farmácia/supermercado (barata mas resultado inferior — alternativa usada quando desconfia de ML)",
+      "Instagram/YouTube (pesquisa pré-compra, não substitui o produto)"
+    ],
+    "indirect_alternatives": [
+      "Tintura temporária semipermanente (procrastina a coloração permanente)",
+      "Pedido para cabeleireira amiga comprar por ela (confiança do intermediário)"
+    ],
+    "cost_of_inaction": "Renata continua comprando de vendedores sem certificação + erra o tom ocasionalmente + perde dinheiro e tempo. Ou vai ao salão pagar 3-4x mais. Nenhum dos dois tem o diferencial que Art Business pode entregar: produto original + escolha certa do tom + preço de distribuidor."
+  },
+  "real_differentials": [
+    {
+      "differential": "Distribuidor autorizado Henkel em Palmas/TO — único na capital do Tocantins",
+      "icp_relevance": "",
+      "status": "real",
+      "justification_for_icp": "Para Renata com medo de falsificação (dor crítica #1), 'Distribuidor Autorizado Henkel' na listagem ML é o gatilho de confiança que justifica pagar 30-40% mais que vendedor informal. Nenhum dos 50+ concorrentes no ML pode usar essa credencial.",
+      "is_real": true
+    },
+    {
+      "differential": "Consultoria de tom gratuita via WhatsApp — Igor com 3 anos de experiência em suporte B2C informal",
+      "icp_relevance": "",
+      "status": "real",
+      "justification_for_icp": "Para Renata que tem medo de errar o tom (dor crítica #2), ter um especialista que responde 'qual tom pra mim?' no WhatsApp antes de comprar é diferencial que nenhum e-commerce nacional oferece. Existe hoje — não está comunicado.",
+      "is_real": true
+    },
+    {
+      "differential": "Portfólio premium (Igora Royal + Joico + Cadivel) — 3 marcas de elite numa loja",
+      "icp_relevance": "",
+      "status": "real",
+      "justification_for_icp": "Renata não precisa ir a múltiplos vendedores. Cross-sell natural: cliente de coloração Igora pode precisar de tratamento Joico K-PAK (reparação pós-coloração).",
+      "is_real": true
+    },
+    {
+      "differential": "Logística regional (Palmas/TO) para Norte/Nordeste — 2-3 dias vs 5-7 dias de concorrentes nacionais",
+      "icp_relevance": "",
+      "status": "real",
+      "justification_for_icp": "Para clientes de Tocantins, Pará e Maranhão, a proximidade geográfica é vantagem de entrega real vs e-commerces baseados em SP.",
+      "is_real": true
+    }
+  ],
+  "unexploited_opportunity": {
+    "description": "Ocupar o território 'único distribuidor autorizado Henkel com loja oficial no Mercado Livre e consultoria de tom gratuita para o Norte e Nordeste' — uma posição que combina credencial institucional intransferível com serviço humano que nenhum e-commerce de escala consegue replicar, numa região geograficamente subatendida pelos líderes nacionais.",
+    "why_nobody_does_it": "(1) Distribuidores autorizados Henkel são empresas B2B por tradição — Art Business seria o primeiro a tratar o Mercado Livre como canal B2C primário, quebrando um comportamento setorial de décadas. (2) Vendedores informais que dominam o ML para 'igora royal' não têm a autorização Henkel para colocar no listing — a credencial é o monopólio que Art Business já possui e não pode ser comprada no curto prazo por concorrentes. (3) Grandes e-commerces (Beleza na Web) operam em escala industrial — consultoria personalizada de tom para cada cliente seria economicamente inviável no modelo deles, enquanto para Art Business com Igor consultando pessoalmente é diferencial sustentável nos primeiros 12-18 meses.",
+    "feasibility": "alta",
+    "activation_cost": "Zero além de tempo do Igor — os recursos (autorização Henkel, portfólio premium, conhecimento de tom) já existem. A ativação é operacional: criar a loja ML + configurar WhatsApp Business + gravar 3 vídeos before/after."
+  },
+  "key_insight": {
+    "headline": "O maior distribuidor autorizado Henkel do Norte já existe — só falta a vitrine. A posição 'único consultor de tom no ML' está vaga e não pode ser comprada.",
+    "context": "Art Business tem os 4 ingredientes para dominar o nicho 'premium + consultivo' no digital de cosméticos profissionais: produto premium (Igora Royal, Joico), credencial intransferível (distribuidor autorizado Henkel), conhecimento consultivo (Igor com 3 anos de experiência) e localização estratégica (Palmas/TO = logística rápida para Norte/Nordeste). O que falta é apenas o canal — e a janela de ser o primeiro está aberta.",
+    "numbered_reasons": [
+      "(1) O mercado B2C digital de coloração profissional vale R$900M/ano — Art Business captura R$0 hoje apesar de ter o produto mais buscado (Igora Royal) e o diferencial mais raro (autorização Henkel)",
+      "(2) A oportunidade não explorada — 'distribuidor autorizado com consultoria de tom no ML' — é bloqueada por barreiras que concorrentes não conseguem superar no curto prazo: não é sobre budget, é sobre credencial",
+      "(3) A janela é de 6-12 meses: Beleza na Web PRO pode expandir para ML a qualquer momento; vendors informais acumulam reviews semanalmente. Cada mês de atraso é posição de algoritmo perdida."
+    ],
+    "discussion_anchor": "A decisão para o Igor não é 'quanto gastar em mídia' — é 'em quantas semanas abro a loja no ML'. O custo de não abrir é mensurável: cada semana = semana de reviews que vão para vendedores sem autorização Henkel + semana de Renatas que compram produto potencialmente falsificado de outra pessoa."
+  },
+  "honesty_alert": "Todos os dados de sizing (TAM R$17B, SAM R$900M, SOM R$3,2M) são estimativas [E] construídas a partir de dados setoriais de mercado — não há pesquisa primária de demanda para Art Business especificamente. O volume de buscas ML para 'igora royal' (~50k+/mês) é estimativa baseada em proxy de mercado, não dado extraído da plataforma. A validação real só acontecerá quando a loja ML estiver ativa e os primeiros dados de impressão/clique/conversão forem gerados nos primeiros 30-60 dias."
+}

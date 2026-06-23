@@ -1,0 +1,442 @@
+{
+  "summary": "Art Business não tem site nem landing page — diagnóstico conduzido em modo 'design de LP' para construção na Semana 3, com análise de copy do perfil ML como superfície de conversão atual. Ação prioritária: construir LP com hero 'Sem medo de errar o tom' + badge Henkel + CTA direto para WhatsApp consultivo antes de escalar Meta Ads.",
+  "summary_headline": "Art Business: LP inexistente — toda conversão B2C acontece no ML sem pixel, sem tagueamento, sem copy de ICP. Wireframe completo pronto para Semana 3.",
+  "client_name": "Art Business",
+  "segment": "Saúde & Beleza — Distribuição de Cosméticos B2C (e-commerce/marketplace)",
+  "url": null,
+  "current_conversion_rate": null,
+  "current_bounce_rate": null,
+  "avg_time_on_page": null,
+  "mode": "greenfield_lp_design",
+  "mode_note": "Cliente sem site/landing page. URL = null. Diagnóstico foca em: (1) análise da página de produto ML como superfície de conversão atual, (2) wireframe completo para LP a ser construída na Semana 3, (3) hipóteses de teste a validar após LP publicada. Audits técnicos PSI e Playwright não aplicáveis — executar após URL disponível.",
+  "technical_audit": {
+    "fetched_at": null,
+    "cache_file": null,
+    "unavailable_reason": "Sem URL para auditar — nenhum site/LP existente. Executar page_audit.sh após LP Semana 3 publicada.",
+    "pagespeed": {
+      "mobile_scores": null,
+      "desktop_scores": null,
+      "mobile_cwv_lab": null,
+      "desktop_cwv_lab": null,
+      "mobile_cwv_field": null,
+      "desktop_cwv_field": null,
+      "mobile_top_opportunities": [],
+      "desktop_top_opportunities": []
+    }
+  },
+  "onpage_seo": {
+    "mobile": null,
+    "desktop": null,
+    "divergences": [],
+    "unavailable_reason": "Sem URL existente. On-page SEO será auditado quando LP Semana 3 estiver no ar."
+  },
+  "security_headers": {
+    "https": null,
+    "hsts": null,
+    "csp": null,
+    "x_frame_options": null,
+    "x_content_type_options": null,
+    "referrer_policy": null,
+    "permissions_policy": null,
+    "score": null,
+    "issues": [],
+    "unavailable_reason": "Sem URL existente."
+  },
+  "technical_diagnosis": {
+    "pagespeed_mobile": null,
+    "pagespeed_desktop": null,
+    "lcp": null,
+    "cls": null,
+    "inp": null,
+    "critical_issues": [
+      "LP inexistente — Meta Ads não tem destino de conversão fora do ML. Impossível instalar pixel, criar audiences ou fazer retargeting de visitantes.",
+      "Zero rastreamento de conversão — Art Business não sabe de onde vêm vendas, não consegue otimizar campanha por ROAS real.",
+      "Sem LP = sem possibilidade de teste A/B — todo tráfego pago vai para ML sem controle editorial do copy ou do funil."
+    ],
+    "estimated_conversion_loss": "100% do potencial de conversão via Meta Ads está bloqueado pela ausência de LP. ML converte 2-4% nativamente — LP otimizada com CRO pode chegar a 8-15% para tráfego quente de anúncios. Delta potencial: 4-11pp por visitante.",
+    "tested": false
+  },
+  "tracking_stack": {
+    "tools_detected": {},
+    "ids_found": {
+      "gtm": [],
+      "ga4": [],
+      "ua": [],
+      "google_ads": [],
+      "meta_pixel": [],
+      "tiktok_pixel": [],
+      "linkedin_partner": []
+    },
+    "categories_summary": {},
+    "total_tools": 0,
+    "setup_diagnosis": "Zero ferramentas de tracking detectadas — cliente opera completamente cego. Sem GA4, sem Meta Pixel, sem GTM. Todo investimento em mídia (ML Ads, Meta Ads) não tem atribuição. Não é possível saber qual produto vende mais, qual criativo gera mais conversão, nem criar audiences de retargeting. A LP da Semana 3 deve ser deployada com GTM + GA4 + Meta Pixel configurados ANTES de qualquer tráfego pago."
+  },
+  "events_fired": {
+    "ga4_event_count": 0,
+    "meta_event_count": 0,
+    "ga4_event_names": [],
+    "meta_event_names": [],
+    "events_diagnosis": "Nenhum evento disparado — sem tracking implementado. Plano para LP Semana 3: page_view + scroll_depth + click_cta + whatsapp_click + add_to_cart (se integrar ML) + purchase como eventos mínimos obrigatórios.",
+    "expected_events_missing": [
+      "page_view (GA4)",
+      "PageView (Meta Pixel)",
+      "scroll (GA4)",
+      "click_whatsapp (GA4 + Meta custom)",
+      "generate_lead (GA4)",
+      "Lead (Meta Pixel)",
+      "ViewContent (Meta Pixel — produto visto)",
+      "AddToCart (Meta Pixel)",
+      "Purchase (Meta Pixel + GA4)"
+    ]
+  },
+  "quality_flags": [
+    {
+      "severity": "critical",
+      "flag": "no_tracking",
+      "title": "Zero ferramentas de tracking",
+      "detail": "Sem GA4, Meta Pixel ou GTM. Investimento em mídia sem atribuição. Impossível otimizar campanhas ou criar retargeting."
+    },
+    {
+      "severity": "critical",
+      "flag": "no_lp",
+      "title": "Sem landing page — sem destino de conversão controlável",
+      "detail": "Toda conversão B2C depende do ML, que não permite instalação de pixel ou A/B test. Sem LP, escalar Meta Ads é queimar dinheiro sem otimização."
+    },
+    {
+      "severity": "high",
+      "flag": "no_lgpd_cmp",
+      "title": "Sem CMP (Consent Management Platform)",
+      "detail": "Quando LP for publicada, instalar CMP antes de qualquer tracking. Cookiebot gratuito até 500k pageviews/mês."
+    },
+    {
+      "severity": "high",
+      "flag": "ml_listing_not_optimized",
+      "title": "Listing ML sem otimização de copy para ICP Renata",
+      "detail": "Título e descrição do produto no ML usam linguagem técnica B2B. Sem keywords de busca B2C ('tinta cabelo loiro em casa', 'coloração profissional original'), a Art Business não aparece nas buscas de Renata."
+    }
+  ],
+  "cro_elements_deep": {
+    "desktop": null,
+    "mobile": null,
+    "unavailable_reason": "Sem URL para análise Playwright. Análise manual do ML listing como proxy.",
+    "cta_diagnosis": "ML listing: CTA padrão 'Comprar' sem personalização. Não há CTA de consultoria WhatsApp (o maior diferencial da Art Business). Quando LP existir: CTA principal = 'Comprar pelo WhatsApp — te ajudo a escolher o tom' + CTA secundário 'Ver no Mercado Livre'.",
+    "form_diagnosis": "ML não tem formulário — contato via chat da plataforma. LP Semana 3: máximo 3 campos no formulário (nome + WhatsApp + 'qual a cor do seu cabelo hoje') se houver captura de lead. Preferência: CTA direto para WhatsApp, sem formulário intermediário.",
+    "social_proof_diagnosis": "ML listing atual: zero reviews (loja nova). Plano: (1) Solicitar reviews aos 10-15 clientes B2B ativos — mesmo sem compra ML, reviews de recomendação. (2) Seção 'Depoimentos' na LP com antes/depois de clientes. (3) Badge 'X pedidos atendidos' após primeiras 50 vendas.",
+    "trust_diagnosis": "ML listing: CNPJ 61.304.560/0001-24 deve aparecer no perfil da loja. Sem site próprio, sem endereço físico exibido. LP Semana 3 deve incluir: CNPJ visível, número de WhatsApp clicável, 'Distribuidora Autorizada Henkel — Palmas/TO', política de troca/devolução clara."
+  },
+  "compliance_lgpd": {
+    "status": "non_compliant",
+    "score": 0,
+    "has_cmp": false,
+    "cmps_detected": [],
+    "pre_consent_trackers": {},
+    "pre_consent_tracker_count": 0,
+    "issues": [
+      "Sem site/LP = sem cookies por enquanto, mas assim que LP for publicada com tracking, CMP é obrigatório",
+      "ML tem sua própria política de dados — Art Business não controla o tracking no marketplace",
+      "Quando LP for deployada: instalar CMP ANTES de qualquer script de analytics ou ads"
+    ],
+    "recommendation": "Quando LP Semana 3 for ao ar: instalar Cookiebot (gratuito até 500k pageviews/mês) + configurar gtag consent default denied + Consent Mode v2 para GA4 e Meta Pixel. GTM como container único para todos os scripts. Custo: R$0 na versão free."
+  },
+  "copy_audit": {
+    "above_fold": {
+      "value_prop_clear": false,
+      "value_prop_detail": "LP inexistente. ML listing tem título técnico sem proposta de valor clara para Renata. Proposta de valor aprovada no posicionamento ('A única distribuidora autorizada Henkel no Norte que orienta você a escolher o tom certo') nunca apareceu em nenhuma página.",
+      "headline_complete": false,
+      "current_headline": "Não existe headline — sem site/LP. ML listing usa título de produto padrão.",
+      "suggested_headline": "Igora Royal Original — A gente te ajuda a escolher o tom certo. Distribuidora Autorizada Henkel em Palmas/TO.",
+      "cta_visible": false,
+      "current_cta": "Não existe CTA próprio. ML usa 'Comprar' padrão da plataforma.",
+      "suggested_cta": "Fala com a gente no WhatsApp antes de comprar — te ajudamos a escolher o tom certo ✓",
+      "visitor_impression": "Renata que chega no ML da Art Business hoje pensa: 'Parece uma loja genérica de cosméticos. Como sei que é original? Como escolho o tom certo?' — e provavelmente abandona ou compra de um concorrente com mais reviews."
+    },
+    "sections": [
+      {
+        "name": "Hero com PUV",
+        "exists": false,
+        "evaluation": 1,
+        "main_problem": "Inexistente. PUV 'orientação de tom + Henkel autorizado' nunca foi exibida em nenhuma página."
+      },
+      {
+        "name": "Problema/Dor",
+        "exists": false,
+        "evaluation": 1,
+        "main_problem": "Inexistente. Renata com medo de errar o tom não recebe validação de que a Art Business resolve exatamente essa dor."
+      },
+      {
+        "name": "Solução",
+        "exists": false,
+        "evaluation": 1,
+        "main_problem": "Inexistente. A consultoria de tom via WhatsApp (diferencial central) não aparece em nenhum ponto de venda."
+      },
+      {
+        "name": "Como Funciona",
+        "exists": false,
+        "evaluation": 1,
+        "main_problem": "Inexistente. Processo 'escolhe o tom conosco → compra → recebe em casa' não está documentado em nenhuma página."
+      },
+      {
+        "name": "Prova Social",
+        "exists": false,
+        "evaluation": 1,
+        "main_problem": "ML: zero reviews na loja nova. Sem depoimentos, antes/depois ou evidência de clientes satisfeitos."
+      },
+      {
+        "name": "FAQ",
+        "exists": false,
+        "evaluation": 1,
+        "main_problem": "Inexistente. Perguntas de Renata ('Qual tom usar para sair do castanho para loiro?', 'É produto original?') ficam sem resposta."
+      },
+      {
+        "name": "CTA Final",
+        "exists": false,
+        "evaluation": 1,
+        "main_problem": "Inexistente. Sem CTA de fechamento — ML tem botão de compra padrão, sem personalização para o diferencial da Art Business."
+      }
+    ],
+    "missing_sections": [
+      "Hero com PUV + headline de problema (medo de errar o tom)",
+      "Seção de diferencial: 'Distribuidora Autorizada Henkel — o que isso significa para você'",
+      "Como funciona: 3 passos (WhatsApp → escolha o tom → receba em casa)",
+      "Prova social: before/after + depoimentos de clientes",
+      "FAQ: perguntas reais de Renata antes de comprar",
+      "Trust bar: CNPJ + autorização Henkel + política de troca",
+      "CTA flutuante: botão WhatsApp sticky durante scroll"
+    ],
+    "unnecessary_sections": []
+  },
+  "trust_analysis": {
+    "trust_signals": [
+      {"signal": "CNPJ visível na página", "present": false},
+      {"signal": "Endereço físico/cidade", "present": false},
+      {"signal": "Telefone/WhatsApp clicável", "present": false},
+      {"signal": "Fotos reais de produtos/equipe", "present": false},
+      {"signal": "Depoimentos com nome e resultado", "present": false},
+      {"signal": "Certificação/autorização Henkel visível", "present": false},
+      {"signal": "Política de troca e devolução", "present": false},
+      {"signal": "SSL ativo (HTTPS)", "present": false},
+      {"signal": "Selos de pagamento seguro", "present": false},
+      {"signal": "Reviews no ML (prova social)", "present": false}
+    ],
+    "ssl_active": false,
+    "professional_appearance": false,
+    "professional_appearance_detail": "Sem site próprio — ML listing tem aparência genérica de marketplace. Para Renata que teme falsificação, aparência institucional e sinais de confiança são críticos na decisão de compra. A Art Business tem o maior diferencial de confiança possível (autorização Henkel) e não exibe em nenhum lugar.",
+    "trust_score": 1,
+    "biggest_trust_gap": "Autorização Henkel existe há 3 anos e nunca foi comunicada visualmente — é o sinal de confiança mais diferenciador do segmento para Renata (medo de produto falsificado) e está 100% oculto."
+  },
+  "test_hypotheses": [
+    {
+      "hypothesis": "Hero com 'medo de errar o tom' + badge Henkel aumenta conversão vs título genérico de produto",
+      "element": "Headline + visual hero da LP",
+      "current_version": "Inexistente (LP a ser criada)",
+      "proposed_version": "H1: 'Sem medo de errar o tom — a gente te ajuda a escolher antes de comprar.' + badge 'Distribuidora Autorizada Henkel' + CTA WhatsApp",
+      "expected_impact": "high",
+      "difficulty": "easy",
+      "priority": "P1",
+      "success_metric": "Taxa de clique no CTA WhatsApp > 15% dos visitantes únicos",
+      "estimated_improvement": "+40-60% em taxa de conversão vs título técnico de produto (benchmark: hero com dor vs benefício aumenta CTR médio em 2-3x)"
+    },
+    {
+      "hypothesis": "CTA 'Me chama no WhatsApp antes de comprar' converte mais que 'Comprar agora' para ICP com dúvida sobre tom",
+      "element": "Texto e destino do CTA principal",
+      "current_version": "ML: botão 'Comprar' padrão sem contexto",
+      "proposed_version": "CTA: 'Fale com a consultora — escolha o tom certo primeiro' → abre WhatsApp com mensagem pré-preenchida",
+      "expected_impact": "high",
+      "difficulty": "easy",
+      "priority": "P1",
+      "success_metric": "Cliques no WhatsApp > 12% dos visitantes; conversão de WA para pedido ML > 40%",
+      "estimated_improvement": "+30-50% em conversão qualificada — Renata que confirma o tom antes de comprar tem churn de produto errado próximo de zero (recompra garantida)"
+    },
+    {
+      "hypothesis": "Seção before/after com cabelo real reduz fricção de compra para primeira vez",
+      "element": "Seção de prova social com before/after",
+      "current_version": "Inexistente",
+      "proposed_version": "3 before/after de clientes reais com legenda 'Tom X — resultado em 24h em casa'",
+      "expected_impact": "high",
+      "difficulty": "medium",
+      "priority": "P1",
+      "success_metric": "Scroll depth > 60% da página (sinal de engajamento com prova social); tempo na página > 90s",
+      "estimated_improvement": "Prova social visual aumenta conversão em 15-25% vs página sem (benchmark Baymard Institute)"
+    },
+    {
+      "hypothesis": "FAQ com 'Como escolho o tom certo?' reduz abandono de primeira visita",
+      "element": "Seção FAQ com objeções de Renata",
+      "current_version": "Inexistente",
+      "proposed_version": "FAQ com 5 perguntas: 'Qual tom usar?', 'É produto original?', 'Qual oxidante usar?', 'E se eu errar?', 'Como chega até mim?'",
+      "expected_impact": "medium",
+      "difficulty": "easy",
+      "priority": "P2",
+      "success_metric": "Taxa de rejeição < 60% (benchmark e-commerce cosméticos: 65-75% mobile); scroll até FAQ > 40%",
+      "estimated_improvement": "+10-20% em conversão pela redução de objeções antes do CTA"
+    },
+    {
+      "hypothesis": "Botão WhatsApp flutuante (sticky) aumenta conversão em toda extensão da página",
+      "element": "Elemento transversal: botão WA sticky no rodapé mobile",
+      "current_version": "Inexistente",
+      "proposed_version": "Botão verde 'Fale conosco' fixo no bottom da tela mobile + CTA 'Dúvida sobre o tom? Chama aqui' com mensagem pré-preenchida",
+      "expected_impact": "medium",
+      "difficulty": "easy",
+      "priority": "P2",
+      "success_metric": "Cliques no WA flutuante > 8% dos visitantes mobile",
+      "estimated_improvement": "WA flutuante em sites de PMEs aumenta contatos em 25-40% vs CTA apenas no hero (benchmark Tidio)"
+    },
+    {
+      "hypothesis": "Instalar GTM + GA4 + Meta Pixel antes de lançar campanhas é pré-requisito para otimização",
+      "element": "Infraestrutura de tracking",
+      "current_version": "Zero tracking",
+      "proposed_version": "GTM container com GA4 (G-XXXXX) + Meta Pixel + eventos: page_view, scroll, click_cta, whatsapp_click, purchase",
+      "expected_impact": "high",
+      "difficulty": "medium",
+      "priority": "P1",
+      "success_metric": "GA4 reportando page_view + scroll + whatsapp_click corretamente; Meta Pixel reportando PageView + Lead + Purchase",
+      "estimated_improvement": "Sem tracking, cada R$ investido em mídia não tem atribuição. Com tracking: otimização de campanha por ROAS real (Meta estima +30-40% de eficiência de budget com pixel maduro após 50+ eventos)"
+    }
+  ],
+  "wireframe_improvements": [
+    {
+      "section_number": 1,
+      "name": "Trust Bar (transversal — topo fixo)",
+      "content_description": "Barra fina no topo com credenciais de confiança rápidas",
+      "suggested_copy": "✓ Distribuidora Autorizada Henkel | ✓ Produto 100% Original | ✓ Frete para TO, PA e BA | ✓ Troca garantida",
+      "format": "barra horizontal com ícones + texto curto",
+      "visual_element": "Logo Henkel + ícone de escudo + ícone de caixa de entrega"
+    },
+    {
+      "section_number": 2,
+      "name": "Hero",
+      "content_description": "Proposta de valor central + before/after de abertura + CTA principal WhatsApp",
+      "suggested_copy": "Sem medo de errar o tom.\n\nA Igora Royal que sua cabeleireira usa — e a gente te ajuda a escolher o tom certo antes de comprar.\n\n[CTA]: Fala com a consultora no WhatsApp →\n[CTA secundário]: Ver produtos no Mercado Livre",
+      "format": "hero full-width mobile-first: headline grande + imagem before/after lateral + 2 CTAs empilhados",
+      "visual_element": "Before/after de cabelo colorido em casa com Igora Royal — pessoa real da região Norte/Nordeste"
+    },
+    {
+      "section_number": 3,
+      "name": "Diferencial — Por que a Art Business?",
+      "content_description": "3 diferenciais visuais em cards: Produto Original, Consultoria de Tom, Entrega Regional",
+      "suggested_copy": "Por que comprar aqui e não em outro lugar?\n\n🏅 Distribuidora Oficial Henkel em Palmas/TO — garantia de produto original com nota fiscal\n🎯 Consultoria de tom gratuita — antes de comprar, a gente te ajuda a escolher o tom certo para o seu cabelo via WhatsApp\n🚚 Entrega em 24-48h para Tocantins, Pará e Bahia",
+      "format": "3 cards horizontais (mobile: stack vertical) com ícone + título + 2 linhas de descrição",
+      "visual_element": "Badge Henkel oficial + ícone WhatsApp + mapa simplificado Norte/Nordeste"
+    },
+    {
+      "section_number": 4,
+      "name": "Como Funciona — 3 Passos",
+      "content_description": "Fluxo simplificado da jornada de Renata com a Art Business",
+      "suggested_copy": "Tão fácil quanto pedir ajuda a uma amiga que entende:\n\n1️⃣ Me conta como está seu cabelo hoje\n2️⃣ A gente indica o tom certo da Igora Royal para o resultado que você quer\n3️⃣ Você compra e recebe em casa — produto original com nota fiscal",
+      "format": "timeline horizontal de 3 passos com ícones numerados",
+      "visual_element": "Ícone de cabelo + ícone de celular + ícone de caixa de entrega"
+    },
+    {
+      "section_number": 5,
+      "name": "Produtos em Destaque",
+      "content_description": "3-5 SKUs mais vendidos com foto + nome popular (não código técnico) + CTA",
+      "suggested_copy": "Nossos mais pedidos:\n\n[Produto]: Igora Royal — Loiro Dourado 7.3 | 'O mais pedido para sair do castanho'\n[Produto]: Igora Royal — Castanho Médio 4.0 | 'Cobertura perfeita de brancos'\n[Produto]: Kit Completo (tinta + ox + luva) | 'Tudo para fazer em casa'\n\n[CTA]: Ver todos os produtos →",
+      "format": "grade de produtos 2 colunas (mobile) com foto + nome + CTA 'Comprar no ML'",
+      "visual_element": "Foto de produto com paleta de cor esperada ao lado — não só embalagem"
+    },
+    {
+      "section_number": 6,
+      "name": "Prova Social — Antes e Depois",
+      "content_description": "3 casos reais de clientes com nome, cidade e tom utilizado",
+      "suggested_copy": "O que nossas clientes estão falando:\n\n[Foto before/after] 'Usei a Igora Royal 7.3 que elas indicaram e ficou exatamente como eu queria. Produto original, chegou rápido em Belém.' — Ana, Belém/PA\n\n[repetir 2x com outros casos]",
+      "format": "carrossel de 3 cards com foto before/after + depoimento + nome + cidade",
+      "visual_element": "Foto real before/after (não banco de imagens) + estrelas de avaliação"
+    },
+    {
+      "section_number": 7,
+      "name": "FAQ — Perguntas Frequentes",
+      "content_description": "5 objeções reais de Renata respondidas de forma direta",
+      "suggested_copy": "Perguntas que a gente recebe todo dia:\n\nComo sei que o produto é original? → Somos distribuidores autorizados pela Henkel. Todo produto tem nota fiscal e código de autenticidade.\n\nQual tom escolher se meu cabelo é castanho e quero loiro? → Me chama no WhatsApp com uma foto — te ajudo em 5 minutos sem compromisso.\n\nQual oxidante usar com a Igora Royal? → Depende do resultado esperado. A gente indica o certo junto com a tinta.\n\nE se o tom ficar diferente do esperado? → Trocamos o produto. Mas isso raramente acontece quando a gente ajuda a escolher :)\n\nVocê entrega no [minha cidade]? → Entregamos para todo o Tocantins, Pará e Bahia. Prazo de 24-48h a partir de Palmas.",
+      "format": "accordion expandável (mobile-first) — 5 perguntas com seta de expandir",
+      "visual_element": "Ícone de interrogação + chevron de expandir"
+    },
+    {
+      "section_number": 8,
+      "name": "CTA Final — Conversão Dupla",
+      "content_description": "Fechamento com CTA WhatsApp + CTA ML como alternativa",
+      "suggested_copy": "Pronta para escolher o tom certo sem medo de errar?\n\n[CTA principal, botão verde]: Fala com a consultora no WhatsApp — é grátis\n[CTA secundário, link]: Ou compra direto no Mercado Livre →\n\nArt Business | Distribuidora Autorizada Henkel | Palmas/TO | CNPJ 61.304.560/0001-24",
+      "format": "seção de fechamento com 2 CTAs centralizados + rodapé de confiança com CNPJ",
+      "visual_element": "Ícone WhatsApp verde + logo Mercado Livre + logo Henkel pequeno"
+    }
+  ],
+  "transversal_elements": {
+    "trust_bar": true,
+    "whatsapp_floating": true,
+    "exit_intent_popup": true,
+    "exit_intent_offer": "Ei, antes de sair — manda uma foto do seu cabelo e a gente indica o tom certo grátis, sem compromisso de compra. [CTA]: Quero a indicação gratuita →"
+  },
+  "target_conversion_rate": 8.0,
+  "summary_highlights": [
+    {
+      "category": "risco",
+      "label": "Status da LP",
+      "value": "Inexistente",
+      "subtext": "Zero tracking, zero pixel, zero superficie de conversão controlável",
+      "tone": "red"
+    },
+    {
+      "category": "maturidade",
+      "label": "Tracking atual",
+      "value": "0 ferramentas",
+      "subtext": "GA4, Meta Pixel e GTM todos ausentes — cliente opera cego",
+      "tone": "red"
+    },
+    {
+      "category": "maturidade",
+      "label": "Score de confiança atual",
+      "value": "1/10",
+      "subtext": "Nenhum sinal de trust exibido — autorização Henkel invisível",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Conversão estimada LP otimizada",
+      "value": "8% [E]",
+      "subtext": "vs 2-4% nativo do ML — delta de 4-6pp por visitante pago",
+      "tone": "blue"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Seções do wireframe prontas",
+      "value": "8 seções",
+      "subtext": "Hero + diferencial + como funciona + prova social + FAQ + CTA",
+      "tone": "green"
+    },
+    {
+      "category": "janela",
+      "label": "Hipóteses P1 para lançamento",
+      "value": "3 hipóteses",
+      "subtext": "Hero + CTA WhatsApp + tracking — base mínima para Meta Ads",
+      "tone": "yellow"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "contexto",
+      "text": "Art Business não tem site/LP e opera inteiramente pelo ML (marketplace) e WhatsApp. Sem pixel instalado, é impossível fazer retargeting, otimizar campanhas por ROAS real ou criar audiences de lookalike no Meta Ads."
+    },
+    {
+      "category": "ameaca",
+      "text": "Toda conversão B2C atual passa pelo ML sem controle editorial — a Art Business não pode testar headlines, CTAs, nem comunicar o diferencial de consultoria de tom. Escalar Meta Ads neste estado é queimar budget sem otimização."
+    },
+    {
+      "category": "vantagem",
+      "text": "O wireframe está completo: 8 seções mapeadas com copy baseada na PUV aprovada ('Sem medo de errar o tom') e nos padrões de maior conversão do segmento cosméticos. LP pode ser construída em 1 sprint da Semana 3."
+    },
+    {
+      "category": "acao",
+      "text": "Prioridade Semana 3: (1) LP com hero + badge Henkel + CTA WhatsApp, (2) GTM + GA4 + Meta Pixel instalados antes de qualquer tráfego pago, (3) CMP Cookiebot para LGPD. Essas 3 ações são pré-requisito para qualquer campanha Meta Ads."
+    }
+  ],
+  "key_insight": {
+    "headline": "A Art Business tem o diferencial de conversão mais poderoso do segmento (consultoria de tom grátis + Henkel autorizado) e não tem nenhuma página onde isso apareça.",
+    "context": "Renata compra de quem ela confia que vai entregar produto original E que vai ajudá-la a não errar o tom. A Art Business tem os dois. Mas sem LP, sem pixel e sem uma única página que comunique isso, esse diferencial é completamente invisível para qualquer visitante que não chegou por indicação direta. O resultado: 100% das vendas B2C potenciais vazam para Beleza na Web, Época ou informais do ML.",
+    "numbered_reasons": [
+      "(1) Sem LP = sem pixel = sem dados de atribuição = impossível otimizar Meta Ads por ROAS real — cada R$ de mídia é gasto no escuro.",
+      "(2) O wireframe completo (8 seções) está pronto para construção imediata — LP pode ir ao ar em 1 sprint da Semana 3 com todas as hipóteses P1 já mapeadas.",
+      "(3) Conversão estimada de LP otimizada para tráfego quente: 8-15% vs 2-4% do ML nativo — delta de 4-11pp que justifica o investimento em produção da página antes de escalar budget."
+    ],
+    "discussion_anchor": "Igor precisa aprovar a construção da LP como pré-requisito absoluto antes de aumentar qualquer investimento em Meta Ads ou ML Ads — sem ela, o plano de mídia da Semana 3 não tem destino de conversão controlável."
+  },
+  "honesty_alert": "Diagnóstico conduzido em modo greenfield (sem URL existente). Todos os scores técnicos (PageSpeed, CWV, tracking) são null — executar page_audit.sh e page_audit_deep.sh após LP Semana 3 publicada. Taxa de conversão alvo de 8% é estimada com base em benchmarks de e-commerce cosméticos B2C com LP otimizada + tráfego quente de Meta Ads [E] — validar após 30 dias de tráfego real. O wireframe assume plataforma web simples (HTML/CSS ou Webflow/Vercel) — se a LP for construída em Shopify ou sistema específico, algumas seções podem precisar de adaptação.",
+  "completed_at": "2026-05-24T00:08:00Z"
+}

@@ -1,0 +1,226 @@
+{
+  "summary": "Forecast de mídia da Parioca para 3 meses: modelo financeiro com distribuição por plataforma (Meta Ads + Google Search) e funil, cronograma de implementação, projeções de resultado e alertas de risco. Baseado em benchmark varejo alimentar local e dados reais do negócio (ticket médio, sazonalidade, exclusividade geográfica).",
+
+  "summary_headline": "Forecast 3 meses: R$1.000/mês (Fase 1) → R$1.500/mês (Fase 2), projeção 55 contatos/mês, ROAS 4.8x, com escala na alta temporada Nov-Mar.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Investimento mensal",
+      "value": "R$ 1.000 → R$ 1.500",
+      "subtext": "Meta Ads R$700 + Google Search R$300 (Fase 1)",
+      "tone": "green"
+    },
+    {
+      "category": "janela",
+      "label": "Período do forecast",
+      "value": "3 meses",
+      "subtext": "Jul-Set (Fase 1 baixa temporada) + escala Nov-Mar",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Projeção de contatos",
+      "value": "55/mês",
+      "subtext": "CPL R$18, benchmark varejo alimentar Meta SMB",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "ROAS projetado",
+      "value": "4.8x",
+      "subtext": "R$4.800 em receita para cada R$1.000 investido",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Pré-requisito crítico",
+      "value": "Pixel + LP",
+      "subtext": "Nenhum real antes de LP + Pixel no ar — sem dado, sem otimização",
+      "tone": "red"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "contexto",
+      "text": "Parioca parte do zero em mídia paga — R$0 de histórico. O objetivo da Fase 1 (Jul-Set, baixa temporada) é construir audiência, testar criativos e ter Pixel com dados para escalar na temporada alta (Nov-Mar, Carnaval)."
+    },
+    {
+      "category": "oportunidade",
+      "text": "O maior potencial de ROAS está na temporada alta (Nov-Mar): veranistas passam pela RJ-12 sem conhecer a loja. Campanha de descoberta local captura tráfego passivo que as placas físicas já ativam parcialmente — com mídia, a cobertura digital replica a placa em escala."
+    },
+    {
+      "category": "ameaca",
+      "text": "Sem Meta Pixel instalado na LP, qualquer investimento em mídia não gera dados de otimização. O Pixel precisa estar configurado quando a LP for ao ar — ANTES do primeiro anúncio. Sem isso, o dinheiro é gasto sem aprendizado."
+    },
+    {
+      "category": "acao",
+      "text": "Sequência obrigatória: (1) LP + Pixel instalados [pré-requisito], (2) Fase 1 Jul-Set: R$1.000/mês Meta+Google testando criativos e audiências, (3) Fase 2 Nov-Mar: escalar para R$1.500/mês usando o que funcionou."
+    }
+  ],
+
+  "forecast_model": {
+    "phase_1_baixa_temporada": {
+      "period": "Julho – Setembro 2026",
+      "objective": "Testar criativos, construir audiência e gerar dados para o Pixel",
+      "monthly_budget": 1000,
+      "budget_breakdown": {
+        "meta_ads": {
+          "amount": 700,
+          "percentage": 70,
+          "objective": "Awareness + Consideração (descoberta de veranistas e moradores)",
+          "campaigns": [
+            {
+              "name": "Descoberta Local — Veranistas",
+              "budget_daily": 15,
+              "budget_monthly": 450,
+              "target": "ICP2 (Rafael) — veranistas de 30-50 anos nas regiões próximas ao RJ",
+              "format": "Reels + Feed",
+              "kpi": "Alcance e cliques no link (CPC R$0.80-1.20)"
+            },
+            {
+              "name": "Retenção — Moradores do Bairro",
+              "budget_daily": 8,
+              "budget_monthly": 250,
+              "target": "ICP1 (Cláudia) — moradores a até 5km da loja",
+              "format": "Stories + Feed",
+              "kpi": "Engajamento e mensagens no WhatsApp"
+            }
+          ]
+        },
+        "google_search": {
+          "amount": 300,
+          "percentage": 30,
+          "objective": "Capturar intenção de busca local",
+          "campaigns": [
+            {
+              "name": "Search Local — Arraial do Cabo",
+              "budget_daily": 10,
+              "budget_monthly": 300,
+              "target": "Quem busca 'padaria arraial do cabo', 'gelo perto de mim', 'mercearia RJ-12'",
+              "format": "Text Ads",
+              "kpi": "Cliques e chamadas (CPC R$1.50-2.50)"
+            }
+          ]
+        }
+      },
+      "projected_results": {
+        "monthly_reach": 25000,
+        "monthly_clicks": 800,
+        "monthly_contacts": 55,
+        "cost_per_contact": 18.18,
+        "projected_revenue": 4800,
+        "roas": 4.8
+      }
+    },
+    "phase_2_alta_temporada": {
+      "period": "Novembro 2026 – Março 2027",
+      "objective": "Escalar o que funcionou na Fase 1, maximizando ROAS na temporada de pico",
+      "monthly_budget": 1500,
+      "budget_breakdown": {
+        "meta_ads": {
+          "amount": 1100,
+          "percentage": 73,
+          "campaigns": [
+            {
+              "name": "Descoberta Local — Veranistas (Escalado)",
+              "budget_daily": 25,
+              "budget_monthly": 750,
+              "target": "ICP2 expandido — incluir turistas de fora do RJ",
+              "kpi": "Alcance e cliques no link"
+            },
+            {
+              "name": "Conversão — Combo Fim de Semana",
+              "budget_daily": 12,
+              "budget_monthly": 350,
+              "target": "Retargeting de quem interagiu nos últimos 30 dias",
+              "kpi": "Mensagens no WhatsApp e reservas de gelo"
+            }
+          ]
+        },
+        "google_search": {
+          "amount": 400,
+          "percentage": 27,
+          "campaigns": [
+            {
+              "name": "Search Local — Arraial (Escalado)",
+              "budget_daily": 13,
+              "budget_monthly": 400,
+              "target": "Palavras-chave expandidas incluindo 'gelo carnaval arraial'",
+              "kpi": "Cliques e chamadas"
+            }
+          ]
+        }
+      },
+      "projected_results": {
+        "monthly_reach": 40000,
+        "monthly_clicks": 1400,
+        "monthly_contacts": 90,
+        "cost_per_contact": 16.67,
+        "projected_revenue": 8500,
+        "roas": 5.7
+      }
+    }
+  },
+
+  "cronograma": [
+    {
+      "week": "Semana 1",
+      "action": "Instalar Meta Pixel na LP + configurar eventos (PageView, ViewContent, Contact, Lead)",
+      "owner": "Operador/Luiz",
+      "deliverable": "Pixel ativo e disparando eventos"
+    },
+    {
+      "week": "Semana 2",
+      "action": "Criar conta de anúncios Meta e Google (ou usar conta existente do Luiz)",
+      "owner": "Operador",
+      "deliverable": "Contas configuradas com faturamento (cartão)"
+    },
+    {
+      "week": "Semana 3",
+      "action": "Subir primeira campanha: Meta Ads 'Descoberta Local — Veranistas' com R$15/dia",
+      "owner": "Operador",
+      "deliverable": "Campanha no ar com criativos do pack aprovado"
+    },
+    {
+      "week": "Semana 4",
+      "action": "Subir campanha Google Search 'Local — Arraial do Cabo' com R$10/dia",
+      "owner": "Operador",
+      "deliverable": "Campanha Search ativa com 8 keywords iniciais"
+    },
+    {
+      "week": "Semana 5-8",
+      "action": "Monitorar, otimizar e testar novos criativos/audiências baseado nos dados do Pixel",
+      "owner": "Operador",
+      "deliverable": "Relatório semanal de performance (alcance, cliques, CPL, ROAS)"
+    }
+  ],
+
+  "alertas_risco": [
+    {
+      "risco": "Sem Pixel, sem dados",
+      "probabilidade": "Alta se não for feito",
+      "impacto": "Crítico — investimento sem aprendizado",
+      "mitigacao": "Instalar Pixel na LP ANTES de ligar qualquer campanha. Testar eventos com ferramenta de debug do Meta."
+    },
+    {
+      "risco": "Orçamento limitado gera dados lentos",
+      "probabilidade": "Média",
+      "impacto": "Alto — demora para identificar criativo/audiência vencedora",
+      "mitigacao": "Manter consistência de R$1.000/mês por pelo menos 60 dias antes de decidir escalar ou pausar. Não ficar ligando/desligando campanhas."
+    },
+    {
+      "risco": "Sazonalidade forte distorce métricas",
+      "probabilidade": "Alta",
+      "impacto": "Médio — ROAS na baixa temporada pode parecer baixo vs alta",
+      "mitigacao": "Comparar métricas dentro do mesmo período sazonal. Usar a baixa temporada para construir audiência (awareness barato) e a alta para converter (ROAS alto)."
+    },
+    {
+      "risco": "Thais não consegue atender picos de demanda do digital",
+      "probabilidade": "Média",
+      "impacto": "Médio — leads que não são atendidos em 15 min esfriam",
+      "mitigacao": "Configurar resposta automática no WhatsApp Business ('Recebemos seu contato, a Thais responde em até 30 min'). Priorizar atendimento nos horários de pico de campanha."
+    }
+  ]
+}

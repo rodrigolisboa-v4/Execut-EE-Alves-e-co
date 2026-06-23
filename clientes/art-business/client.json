@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "name": "Art Business",
+    "slug": "art-business",
+    "workspace_id": "78805eb1-3d26-43d5-bd38-a7a370c2fa2a",
+    "created_at": "2026-05-08",
+    "modulo_vendas": false
+  },
+  "briefing": {
+    "identification": {
+      "name": "MC Comércio e Representação LTDA",
+      "trade_name": "Art Business",
+      "cnpj": "61.304.560/0001-24",
+      "contact_name": "Igor V. Castro",
+      "contact_role": "Sócio/Diretor",
+      "whatsapp": "+55 63 99960-1609",
+      "email": "igorv.castro@hotmail.com",
+      "segment": "Saúde & Beleza — Distribuição de Cosméticos",
+      "location": "Palmas, Tocantins",
+      "region": "Tocantins, Pará e Bahia",
+      "team_size": "2-3 pessoas",
+      "years_in_market": "3 anos",
+      "monthly_revenue": "R$ 230.000",
+      "annual_revenue": "~R$ 2.760.000",
+      "website": null,
+      "instagram": null,
+      "gmb": false
+    },
+    "product": {
+      "main_products": ["Igora Royal (Henkel)", "Joico", "Cadivel"],
+      "billing_model": "B2B via televendas e WhatsApp",
+      "ticket_medio": "~R$ 4.600 (R$230k / 50 vendas/mês)",
+      "sales_cycle": "60 dias",
+      "sales_per_month": 50,
+      "customer_lifetime": "1,5 mês",
+      "goal_short_term": "R$ 350.000–400.000/mês (fim de 2026)",
+      "goal_long_term": "R$ 1.000.000/mês",
+      "strategic_transition": "De salões (histórico financeiro ruim) para varejo e lojistas (pagamento à vista ou cartão)"
+    },
+    "icp": {
+      "best_customers": [
+        "Profissionais da beleza",
+        "Revendedores e lojistas",
+        "Cliente final com dor específica de tratamento"
+      ],
+      "not_customers": "Empresários fora do perfil que não precisam de produtos cosméticos",
+      "problems_before": [
+        "Falta de acesso estruturado a produtos de elite com suporte consultivo regional",
+        "Sem canal confiável que fomente recompra e relacionamento contínuo",
+        "Dificuldade de encontrar distribuidor com exclusividade e portfólio premium na região"
+      ],
+      "results_after": [
+        "Acesso a portfólio de elite (Igora Royal, Joico, Cadivel) com distribuição regional exclusiva",
+        "Suporte consultivo ativo — não apenas venda, mas orientação de produto e aplicação",
+        "Resultados previsíveis para o negócio de beleza com atendimento próximo e personalizado"
+      ],
+      "churn_reasons": "Falta de estrutura de pós-venda — sem acompanhamento sistemático após a compra, o cliente não recebe estímulo para recompra"
+    },
+    "competition": {
+      "competitors": [
+        {"name": "L'Oréal / Wella", "perceived_differential": "Força de marca, distribuição nacional, reconhecimento técnico"},
+        {"name": "Beleza na Web / Época Cosméticos", "perceived_differential": "E-commerce com conveniência, preço e promoções"},
+        {"name": "Amazon Brasil", "perceived_differential": "Entrega rápida, comparação instantânea, menor percepção de risco"}
+      ],
+      "real_differential": "Atuação regional focada e consultiva, portfólio de elite com exclusividade (Igora Royal/Henkel, Joico) e proximidade operacional no Tocantins, Pará e Bahia",
+      "why_choose_us": "A Art Business deixa de ser apenas uma loja para se tornar uma provedora de suporte consultivo e resultados previsíveis para o negócio de beleza — algo que e-commerces e grandes marcas não oferecem regionalmente"
+    },
+    "brand": {
+      "adjectives": null,
+      "voice_tone": null,
+      "admired_brands": null,
+      "current_colors": null,
+      "has_logo": false,
+      "restrictions": null,
+      "note": "Identidade visual inexistente — será construída do zero na Semana 3"
+    },
+    "digital_situation": {
+      "paid_traffic": false,
+      "platforms": [],
+      "monthly_budget_planned": "R$ 5.000",
+      "current_results": "Zero — sem campanhas ativas. Tentativas amadoras anteriores com baixíssimo ROI",
+      "crm": null,
+      "lead_sources": "Prospecção ativa via televendas e WhatsApp, indicação espontânea",
+      "conversion_rate": null,
+      "biggest_pain": "Invisibilidade digital completa + churn alto por falta de pós-venda estruturado",
+      "revenue_concentration": "80% do faturamento em um único cliente — alto risco"
+    },
+    "accesses": {
+      "meta_business": false,
+      "google_ads": false,
+      "google_analytics": false,
+      "google_search_console": false,
+      "instagram_admin": false,
+      "website_admin": false,
+      "crm": false,
+      "gmb": false,
+      "whatsapp_business": false
+    },
+    "sales_module": null
+  },
+  "research": {"fetched_at": null},
+  "connectors": {
+    "fetched_at": "2026-05-08T00:00:00Z",
+    "period": {"start": "2026-02-07T00:00:00Z", "end": "2026-05-08T23:59:59Z"},
+    "google_ads": null,
+    "facebook_ads": null,
+    "note": "Workspace conectado. Zero campanhas ativas — cliente sem histórico de mídia paga estruturada."
+  },
+  "progress": {
+    "current_week": 3,
+    "portal_url": "https://deploy-tmp-delta.vercel.app",
+    "skills": {
+      "ee-s1-diagnostico-maturidade": {"status": "completed", "checkpoint": 1, "version": 2, "started_at": "2026-05-08", "completed_at": "2026-05-24", "note": "Reprocessado — nova frente B2C/marketplace. Bloqueador sistêmico muda de CRM para loja ML + criativos."},
+      "ee-s1-swot": {"status": "completed", "checkpoint": 1, "version": 2, "started_at": "2026-05-08", "completed_at": "2026-05-24", "note": "Reprocessado — nova frente B2C/marketplace."},
+      "ee-s1-persona-icp": {"status": "completed", "checkpoint": 1, "version": 2, "started_at": "2026-05-08", "completed_at": "2026-05-24", "note": "Reprocessado — nova frente B2C/marketplace. Persona Renata substitui Patrícia (B2B)."},
+      "ee-s1-auditoria-comunicacao": {"status": "completed", "checkpoint": 1, "version": 2, "started_at": "2026-05-08", "completed_at": "2026-05-24", "note": "Reprocessado — nova frente B2C/marketplace. TikTok Shop adicionado como Canal 7."},
+      "ee-s2-pesquisa-mercado": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-05-24", "completed_at": "2026-05-24"},
+      "ee-s2-posicionamento": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-05-24", "completed_at": "2026-05-24"},
+      "ee-s2-diagnostico-midia": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-05-24", "completed_at": "2026-05-24"},
+      "ee-s2-diagnostico-criativos": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-05-24", "completed_at": "2026-05-24"},
+      "ee-s2-diagnostico-cro": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-05-24", "completed_at": "2026-05-24"},
+      "ee-s3-identidade-visual": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-06-17", "completed_at": "2026-06-17", "note": "Identidade criada profissionalmente — PDF entregue 'ART_COSMÉTICOS_IDENTIDADE VISUAL.pdf'. Logo tipográfico Art. com gota na letra A. Paleta Cobre Arte (#B87333) + Cacau Sólido (#3D2411). Tipografia digital oficial: Cormorant Garamond (Google Fonts) — decisão aprovada pelo operador em 2026-06-17."},
+      "ee-s3-brandbook": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-06-17", "completed_at": "2026-06-17"},
+      "ee-s3-landing-page": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-06-17", "completed_at": "2026-06-17", "note": "LP criada em modo greenfield — HTML puro, mobile-first, paleta oficial (#B87333/#3D2411/#D4A87A/#F5EEE0/#1C1410), Cormorant Garamond. 8 seções: hero + trust bar + problema + solução + como funciona + O que você recebe + prova social (placeholder) + FAQ (5 objeções reais Renata) + CTA duplo + footer. CTA principal: WhatsApp consultoria de tom. Pré-requisitos antes de escalar: Meta Pixel + GTM + 5 depoimentos B2C reais."},
+      "ee-s3-copy-anuncios": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-06-17", "completed_at": "2026-06-17"},
+      "ee-s3-criativos-anuncios": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-06-17", "completed_at": "2026-06-17", "note": "5 variações geradas (V1 dor, V2 before-after/hook campeão, V3 consultoria WA, V4 badge Henkel, V5 urgência). 15 assets totais com prompts Midjourney, Ideogram e guia Canva. Bloqueador: V2 depende de sessão fotográfica before/after. V4 pode ser executada hoje."},
+      "ee-s3-crm-setup": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-06-17", "completed_at": "2026-06-17", "note": "Pipeline B2C 7 etapas modelado no ciclo real da Art Business. Régua boas-vindas (3 msgs), nutrição (4 semanas), recompra (45/60 dias). Guia Kommo 5 passos. Honesty alert: Salesbot exige plano pago Kommo + WhatsApp Business conectado — Igor não tem nenhum dos dois ainda."},
+      "ee-s3-forecast-midia": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-06-17", "completed_at": "2026-06-17", "note": "Modelagem 3 meses: Mês 1 18 pedidos ROAS 3.6x, Mês 2 38 pedidos ROAS 4.2x, Mês 3 65 pedidos ROAS 5.2x — total R$15k investidos, 121 pedidos, R$12.1k receita [todos E, zero histórico]. Distribuição Mês 3: ML Ads 40% + Meta 44% + TikTok 10%. 3 cenários + 6 alertas + 5 critérios de escala + 10 pré-requisitos."},
+      "ee-s3-gmb-otimizacao": {"status": "completed", "checkpoint": 1, "version": 1, "started_at": "2026-06-17", "completed_at": "2026-06-17", "note": "Descrição SEO 718 chars (Henkel/Palmas/Igora Royal/consultoria de tom), categoria primária 'Distribuidor de cosméticos', 7 serviços, 4 posts 30 dias, 5 Q&As objeções reais Renata. Honesty alert: GMB não existe — Igor precisa criar e verificar (5-7 dias úteis por carta ou vídeo)."}
+    }
+  },
+  "history": [
+    {"ts": "2026-05-08T00:00:00Z", "skill": "ee-novo-cliente", "checkpoint": 0, "decision": "Cliente cadastrado. Briefing completo coletado via documento V4 + respostas do operador. Identidade visual inexistente — construir do zero na S3. Zero histórico de mídia paga no V4MOS. Budget planejado: R$5k/mês. Sem contas Meta/Google configuradas."},
+    {"ts": "2026-05-08T00:01:00Z", "skill": "ee-s1-diagnostico-maturidade", "checkpoint": 1, "decision": "Score geral 8/100 (Crítico). Todos os 5 pilares críticos. CRM identificado como bloqueador sistêmico — lifetime 1,5 mês anula crescimento. Sequência prioritária: CRM Kommo → LP + pixel → GMB → campanhas. Scores estimados — sem histórico de campanhas no V4MOS."},
+    {"ts": "2026-05-08T00:02:00Z", "skill": "ee-s1-persona-icp", "checkpoint": 1, "decision": "ICP primário: Lojista/Revendedor (Patrícia, 42 anos, Palmas/TO). Ticket R$2k-6k, ciclo 1-3 dias, compra por urgência de estoque. Critical leakage: recompra zero — 60-70% dos clientes não voltam. Mensagem-chave funcional aprovada: posicionamento de exclusividade regional vs. e-commerce. ICP terciário (cliente final) ativado na S3."},
+    {"ts": "2026-05-08T00:03:00Z", "skill": "ee-s1-swot", "checkpoint": 1, "decision": "SWOT completa: 5F × 6W × 5O × 5T. Key insight: autorização oficial Henkel em Palmas é ativo intransferível com janela de 12-18 meses antes de concorrente regional se digitalizar. Ação prioritária #1: CRM Kommo (risk score 9.1, ROI estimado 52x em 90 dias). TOWS gerada com 12 estratégias. Concentração de 80% em 1 cliente identificada como ameaça existencial."},
+    {"ts": "2026-05-08T00:04:00Z", "skill": "ee-s1-auditoria-comunicacao", "checkpoint": 1, "decision": "Score de comunicação 3/100. 4 canais inexistentes (site, Instagram, GMB, anúncios) + WhatsApp pessoal sem Business. Duplo leakage crítico: Descoberta 90% (invisibilidade total) + Recompra 65% (sem follow-up). Quick wins aprovados: GMB (2h), WA Business (1h30), Instagram básico (45min) — R$0 de custo. Semana 1 concluída."},
+    {"ts": "2026-05-24T00:00:00Z", "skill": "ee-s1-persona-icp", "checkpoint": 1, "decision": "REPROCESSADO v2 — Nova frente B2C/e-commerce/marketplace. Persona Renata (34 anos, renda R$2.500–7k, Norte/Nordeste) substitui Patrícia (B2B). ICP: consumidora final de cosméticos premium. Dor crítica: medo de falsificação + sozinha na escolha do tom. Diferencial: distribuidora autorizada Henkel + consultoria de tom via WhatsApp. Mensagem-chave emocional aprovada: 'Resultado de salão em casa — sem medo de errar o tom'. 100% das vendas B2C potenciais vazam hoje — entrada prioritária: Mercado Livre com 3–5 SKUs."},
+    {"ts": "2026-05-24T00:01:00Z", "skill": "ee-s1-swot", "checkpoint": 1, "decision": "REPROCESSADO v2 — SWOT para frente B2C/marketplace. 5F × 5W × 5O × 5T. Key insight: autorização Henkel + consultoria de tom = posição vaga no ML com janela de 6–12 meses. Ação #1: política de canal B2B×B2C antes de qualquer ação no ML. Ação #2: abrir loja ML com 3–5 SKUs. Ameaça crítica: canibalização B2B (80% do faturamento em 1 cliente). TOWS com 13 estratégias. 7 ações prioritárias com risk-adjusted score e financial impact."},
+    {"ts": "2026-05-24T00:05:00Z", "skill": "ee-s2-posicionamento", "checkpoint": 1, "decision": "Posicionamento B2C definido. Direção A aprovada: 'A única distribuidora autorizada Henkel no Norte que orienta você a escolher o tom certo antes de comprar.' Território: Autêntico + Consultivo + Próximo — quadrante Premium+Consultivo Digital completamente vago nos concorrentes. Tagline recomendada: 'Sem medo de errar o tom.' Canvas 4P: canal primário ML + TikTok Shop secundário, preço premium justificado por certidão Henkel + consultoria gratuita. Honesty alert: posicionamento 'Consultivo' exige SLA de resposta WA <4h — pré-requisito operacional antes de escalar mídia."},
+    {"ts": "2026-05-24T00:06:00Z", "skill": "ee-s2-diagnostico-midia", "checkpoint": 1, "decision": "Plano de lançamento de mídia B2C gerado (mode: plano_lancamento — zero histórico). Canal primário: ML Ads (intenção de compra alta, ROI estimado 4-8x). Meta Ads fase 2 (após primeiras reviews ML). Google Ads não recomendado fase 1 (sem LP, sem pixel). Cenário B recomendado: R$5k/mês (ML R$2k + Meta R$2k + TikTok R$500 + reserva). Meta 90d: 65 pedidos/mês, CAC R$50, ROAS 4.5x [E]. 5 hipóteses criativas (before/after, autenticidade, consultoria tom, kit bundle, UGC). Honesty alert: todas projeções são estimadas — revisitar após 14 dias de ML Ads ativo."},
+    {"ts": "2026-05-24T00:07:00Z", "skill": "ee-s2-diagnostico-criativos", "checkpoint": 1, "decision": "Diagnóstico conduzido em modo base zero — 0 criativos pagos, 1 proto-criativo WA analisado (score 7/25 — eliminar). Distribuição: 0M/0O/1E. Concorrentes mapeados: Beleza na Web (45 ads), Época Cosméticos (28 ads), informais ML. 6 padrões competitors missing: before/after real (prioridade alta), badge Henkel (prioridade alta), criativo educativo de tom (alta), kit bundle, depoimento UGC, regionalidade. Briefing: 8 criativos de lançamento, formato prioritário reels, hook emocional (medo de errar o tom). Key insight: consultoria de tom existe há 3 anos operacionalmente e nunca foi filmada — maior ativo criativo inexplorado."},
+    {"ts": "2026-05-24T00:08:00Z", "skill": "ee-s2-diagnostico-cro", "checkpoint": 1, "decision": "Diagnóstico conduzido em modo greenfield — LP inexistente. Score de confiança 1/10. Zero tracking (GA4, Meta Pixel, GTM ausentes). 6 hipóteses de teste mapeadas (3×P1: hero+badge Henkel, CTA WhatsApp, tracking setup). Wireframe com 8 seções completas: trust bar + hero 'Sem medo de errar o tom' + diferencial + como funciona + produtos + before/after + FAQ + CTA duplo. Conversão estimada LP otimizada: 8% [E] vs 2-4% ML nativo. Pré-requisito absoluto antes de escalar Meta Ads: LP + GTM + Meta Pixel + CMP LGPD. Honesty alert: page_audit.sh a executar após URL disponível."},
+    {"ts": "2026-05-24T00:04:00Z", "skill": "ee-s2-pesquisa-mercado", "checkpoint": 1, "decision": "Pesquisa de mercado B2C: TAM R$17B (capilares profissionais Brasil), SAM R$900M (digital B2C coloração profissional), SOM R$3,2M (niche player consolidado). Art Business = R$0 B2C atual. Janela de 6-12 meses como único distribuidor autorizado Henkel posicionado no ML. Concorrentes analisados: Beleza na Web, Época Cosméticos, 50+ vendedores informais ML, Day Brasil. Oportunidade: posição 'Premium + Consultivo digital' completamente vaga. Ameaça #1: cold start ML + possível expansão Beleza na Web PRO."},
+    {"ts": "2026-05-24T00:03:00Z", "skill": "ee-s1-diagnostico-maturidade", "checkpoint": 1, "decision": "REPROCESSADO v2 — Diagnóstico de maturidade para frente B2C/marketplace. Score 6/100 (Crítico, -36pts vs benchmark e-commerce cosméticos 42/100). Bloqueador sistêmico muda do CRM (v1 B2B) para: (1) ausência de loja ML + (2) zero criativos B2C. 7 prioridades B2C: política de canal → loja ML → WA Business → before/after vídeos → Instagram+TikTok Shop → pixel+Meta Ads → CRM Kommo B2C. Janela de 6-12 meses como primeiro distribuidor autorizado Henkel posicionado no ML. Honesty alert: 80% faturamento em 1 cliente B2B — política de canal é pré-requisito absoluto."},
+    {"ts": "2026-05-24T00:02:00Z", "skill": "ee-s1-auditoria-comunicacao", "checkpoint": 1, "decision": "REPROCESSADO v2 — Auditoria de comunicação para frente B2C/marketplace. Score 4/100. 7 canais auditados: ML (0), TikTok Shop (0), Instagram (0), WhatsApp (15), GMB (0), Site (0), Anúncios (0). Leakage crítico: 100% na Descoberta — Art Business é invisível para B2C. TikTok Shop adicionado como canal prioritário para cosméticos no Brasil (before/after capilar é viral orgânico). Key insight: consultoria de tom existe há 3 anos informalmente e nunca foi comunicada — pode ser ativada hoje a custo zero. 5 quick wins aprovados: WA Business (30min), Instagram (45min), GMB (2h), Loja ML (4h), TikTok Shop + 3 vídeos (3h). Semana 1 totalmente reprocessada para frente B2C."},
+    {"ts": "2026-06-17T00:02:00Z", "skill": "ee-s3-landing-page", "checkpoint": 1, "decision": "LP criada em modo greenfield — HTML puro com Tailwind CDN, mobile-first, paleta oficial. 8 seções: hero ('Sem medo de errar o tom.') + trust bar + problema + solução + como funciona + entregáveis + prova social (placeholder) + FAQ (5 objeções reais da Renata) + CTA final. CTA principal: WhatsApp consultoria de tom. Pré-requisitos antes de escalar ads: (1) coletar 5 depoimentos B2C reais, (2) instalar Meta Pixel + GTM, (3) banner LGPD."},
+    {"ts": "2026-06-17T00:03:00Z", "skill": "ee-s3-copy-anuncios", "checkpoint": 1, "decision": "32 variações geradas em 4 estágios: Topo (3 Meta — problema sem marca + Google informacional), Meio (3 Meta — autoridade Henkel + consultoria), Fundo (3 Meta — dor/resultado/urgência + Google transacional), Remarketing (2 Meta diferentes da copy fria). Hook campeão recomendado: fundo Meta resultado/transformação ('resultado de salão em casa'). Limites de caracteres verificados. Zero vocabulário proibido."},
+    {"ts": "2026-06-17T00:04:00Z", "skill": "ee-s3-criativos-anuncios", "checkpoint": 1, "decision": "5 variações com hooks distintos: V1 dor (medo falsificação ML), V2 resultado/before-after (HOOK CAMPEÃO — exige sessão fotográfica), V3 curiosidade (screenshot consultoria WA — pode executar hoje), V4 prova social/badge Henkel (pode executar hoje — zero dependência), V5 urgência (aguarda estoque confirmado). Cada variação tem prompt Midjourney + Ideogram + guia Canva. Execução recomendada: V4 → V3 → teste R$300/7 dias → produzir V2."},
+    {"ts": "2026-06-17T00:01:00Z", "skill": "ee-s3-brandbook", "checkpoint": 1, "decision": "Brandbook completo gerado. Tom de voz: Consultivo · Próximo · Confiante · Direto. Propósito específico: 'Acabar com o medo de comprar cosméticos profissionais no escuro'. Tagline de campanha B2C: 'Sem medo de errar o tom.' (distinta da tagline do logo 'A Arte de Cuidar de Você!'). 30 headlines + 25 CTAs prontos. 12 palavras proibidas substituídas. Key insight: toda copy deve comunicar autenticidade Henkel + consultoria juntos — separados, nenhum dos dois diferencia sozinho."},
+    {"ts": "2026-06-17T00:00:00Z", "skill": "ee-s3-identidade-visual", "checkpoint": 1, "decision": "Identidade visual registrada a partir de PDF profissional 'ART_COSMÉTICOS_IDENTIDADE VISUAL.pdf'. Logotipo tipográfico 'Art.' com gota integrada na letra A — triplo significado: ciência cosmética + cuidado consultivo + autorização Henkel. Paleta: Cobre Arte #B87333 (primária), Cacau Sólido #3D2411 (secundária), Areia Consultiva #D4A87A (accent), Creme Puro #F5EEE0 (neutro), Carvão Elegante #1C1410 (fundo escuro). Tipografia: Traditional Arabic Bold/Regular — substituir por Cormorant Garamond no digital (web-safe, Google Fonts). Tagline aprovada: 'A Arte de Cuidar de Você!'. Honesty alert: Traditional Arabic não é web-safe — definir substituta antes de iniciar ee-s3-landing-page."},
+    {"ts": "2026-06-17T00:02:00Z", "skill": "ee-s3-landing-page", "checkpoint": 1, "decision": "LP criada do zero (greenfield). HTML puro, mobile-first, Cormorant Garamond (Google Fonts), paleta oficial. 8 seções: hero 'Sem medo de errar o tom' + trust bar Henkel/Joico/Cadivel + problema (3 cards) + solução (3 benefícios) + como funciona (3 passos) + O que você recebe (4 itens) + prova social placeholder (3 depoimentos a coletar) + FAQ 5 objeções reais da Renata + CTA final + footer. CTA principal: WhatsApp com mensagem pré-preenchida para consultoria de tom. Honesty alert: Meta Pixel + GTM ausentes — instalar antes de ativar tráfego pago. Depoimentos B2C ainda inexistentes — coletar mínimo 5 antes de escalar Meta Ads."},
+    {"ts": "2026-06-17T00:02:00Z", "skill": "ee-s3-criativos-anuncios", "checkpoint": 1, "decision": "5 variações de criativo geradas para lançamento zero-a-um. V1 (dor: medo de falsificação ML), V2 (resultado: before/after Igora Royal — hook campeão), V3 (curiosidade: screenshot consultoria WA), V4 (autoridade: badge Distribuidora Autorizada Henkel — executável hoje), V5 (urgência: estoque limitado SKU específico). 15 assets com Midjourney prompts, Ideogram prompts e guias Canva. Sequência recomendada: V4 primeiro (sem dependência de produção) → sessão fotográfica → V2 e V3. Honesty alert: V2 depende de before/after real — banir banco de imagens."},
+    {"ts": "2026-06-17T00:05:00Z", "skill": "ee-s3-gmb-otimizacao", "checkpoint": 1, "decision": "Descrição SEO 718 chars com keywords prioritárias (distribuidora autorizada Henkel, Palmas Tocantins, Igora Royal, consultoria de tom). Categoria primária: Distribuidor de cosméticos. 7 serviços nomeados como o consumidor busca. 4 posts 30 dias (apresentação → educativo → oferta → prova social). 5 Q&As baseadas em objeções reais da Renata. Honesty alert: GMB não existe — Igor cria, verifica (5-7 dias por carta/vídeo), depois configura tudo."},
+    {"ts": "2026-06-17T00:06:00Z", "skill": "ee-s3-crm-setup", "checkpoint": 1, "decision": "Pipeline B2C 7 etapas: Lead novo → Consultoria enviada → Aguardando pedido ML → Pedido confirmado → Entregue → Cliente ativo (recompra) → Perdido. Régua boas-vindas (3 msgs, tom Igor não-corporativo). Nutrição 4 semanas (educativo/prova social/diferencial/CTA direto). Régua recompra 45+60 dias ('sua raiz já deve estar aparecendo'). Honesty alert: Salesbot exige plano pago Kommo (~USD 15/mês) + WhatsApp Business conectado — Igor não tem nenhum dos dois."},
+    {"ts": "2026-06-17T00:07:00Z", "skill": "ee-s3-forecast-midia", "checkpoint": 1, "decision": "Forecast 3 meses lançamento B2C: Mês 1 (18 pedidos, ROAS 3.6x [E]) → Mês 2 (38 pedidos, ROAS 4.2x [E]) → Mês 3 (65 pedidos, ROAS 5.2x [E]). Budget R$5k/mês. Distribuição Mês 3: ML Ads 40% + Meta 44% + TikTok 10%. 3 cenários (otimista ROAS 6.8x / realista 5.2x / pessimista 3.0x). 10 pré-requisitos antes do lançamento, 6 alertas de performance, 5 critérios de escala. Todas projeções estimadas [E] sem histórico real."}
+  ]
+}

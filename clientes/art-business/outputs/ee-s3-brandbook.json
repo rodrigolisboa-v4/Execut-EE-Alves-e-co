@@ -1,0 +1,290 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-17",
+    "inputs_used": [
+      "client.json briefing",
+      "ee-s1-persona-icp.json v2 (Persona Renata)",
+      "ee-s2-posicionamento.json v1",
+      "ee-s3-identidade-visual.json v1"
+    ]
+  },
+
+  "summary": "Art Business fala com a Renata (28–45 anos, Norte/Nordeste) em tom Consultivo · Próximo · Confiante · Direto — narrativa central: 'você não precisa mais comprar no escuro', tradução verbal do PUV 'distribuidora autorizada Henkel + consultoria de tom gratuita'. Banco de copy com 30 headlines e 25 CTAs prontos para ML, Instagram e WhatsApp.",
+
+  "summary_headline": "Art Business comunica 'Sem medo de errar o tom' para Renata do Norte — 4 adjetivos (Consultivo · Próximo · Confiante · Direto), 30 headlines, vocabulário com 12 palavras proibidas substituídas por linguagem que a Renata usa.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Tom de voz",
+      "value": "Consultivo · Próximo · Confiante · Direto",
+      "subtext": "Fala como Igor fala — especialista que é amigo, não corporativo",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Banco de copy pronto",
+      "value": "30 headlines + 25 CTAs",
+      "subtext": "10 topo, 10 autoridade, 10 vendas — prontos para ML, Meta e WA",
+      "tone": "green"
+    },
+    {
+      "category": "maturidade",
+      "label": "Propósito específico",
+      "value": "Não serve para outro distribuidor",
+      "subtext": "'Acabar com o medo de comprar cosméticos profissionais no escuro' — só Art Business resolve",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Palavras proibidas mapeadas",
+      "value": "12 termos substituídos",
+      "subtext": "Linguagem B2B genérica que vaza se usada nos canais B2C da Renata",
+      "tone": "yellow"
+    },
+    {
+      "category": "posicao",
+      "label": "Tagline de campanha",
+      "value": "Sem medo de errar o tom.",
+      "subtext": "Distinto de 'A Arte de Cuidar de Você!' — logo vs. campanha B2C",
+      "tone": "blue"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "O tom Consultivo + Próximo é autêntico — Igor já faz isso há 3 anos no WhatsApp com clientes B2B. A identidade verbal não precisa ser construída do zero: precisa ser formalizada e escalada para o contexto B2C da Renata."
+    },
+    {
+      "category": "contexto",
+      "text": "Art Business tem 2 taglines com funções distintas: 'A Arte de Cuidar de Você!' (identidade visual, logo — comunicação institucional) e 'Sem medo de errar o tom.' (campanha B2C, anúncios, headlines ML — comunicação de venda). São complementares, não concorrentes."
+    },
+    {
+      "category": "ameaca",
+      "text": "O maior risco verbal da marca é escorregar para linguagem B2B genérica ('distribuidora regional', 'portfólio premium', 'soluções em cosméticos') que afasta a Renata — ela quer 'meu tom de cabelo', não 'portfólio de produtos capilares'."
+    },
+    {
+      "category": "acao",
+      "text": "Prioridade imediata: usar as 10 headlines de topo de funil como roteiro para os primeiros 10 posts do Instagram e os primeiros 3 vídeos do TikTok. O banco de copy existe — agora é executar."
+    }
+  ],
+
+  "purpose": {
+    "why_we_exist": "Acabar com o medo de comprar cosméticos profissionais no escuro. Renata no Norte do Brasil merece saber que o produto é original, saber qual tom vai funcionar no seu cabelo, e receber isso com a confiança de quem realmente entende — não de um e-commerce genérico de São Paulo.",
+    "for_whom": "Para mulheres que já se frustraram com produto errado ou tom que não ficou como esperado — e que estão dispostas a pagar mais para ter certeza na próxima vez. Mora no Norte ou Nordeste, compra no Mercado Livre, e ainda não encontrou um vendedor que a ajude antes de vender.",
+    "not_for_whom": "Para quem só quer o menor preço e não valoriza orientação. Para quem compra pelo impulso de promoção sem se importar com origem do produto. Para salões que compram atacado para revenda — esse não é nosso canal agora.",
+    "positioning": "Para mulheres que colorem o cabelo em casa com medo de comprar produto errado, a Art Business é a distribuidora de cosméticos profissionais que garante produto original com orientação de tom personalizada porque é a única distribuidora autorizada Henkel no Norte com consultoria ativa via WhatsApp.",
+    "promise": "Você não vai precisar adivinhar sozinha. Antes de comprar, a gente te ajuda a escolher o tom certo — e o produto que chega é o original, com nota fiscal de quem tem autorização para vender."
+  },
+
+  "verbal_identity": {
+    "tone_adjectives": [
+      {
+        "adjective": "Consultivo",
+        "opposite": "frio / técnico demais",
+        "explanation": "A Art Business fala como especialista que quer que você acerte, não como vendedor que quer fechar. Na prática: antes de responder 'qual produto você quer', perguntamos 'como está seu cabelo hoje?' e 'qual resultado você quer?'. Nunca usamos termos técnicos sem explicar o que significam para o cabelo da Renata."
+      },
+      {
+        "adjective": "Próximo",
+        "opposite": "distante / corporativo",
+        "explanation": "A Art Business está em Palmas/TO e entende o Norte de dentro. Fala como quem conhece a realidade logística e as marcas de cabelo que a Renata usa. Na prática: tratamento no 'você', tom de conversa de WhatsApp, sem assinatura formal e sem jargões de distribuidora. Áudio é bem-vindo quando cabe."
+      },
+      {
+        "adjective": "Confiante",
+        "opposite": "arrogante / vendedor insistente",
+        "explanation": "A Art Business sabe o que vende e sabe por que é diferente — e não precisa gritar isso. Na prática: apresenta a autorização Henkel como fato (não como argumento de venda), não faz promoções desesperadas de 'ÚLTIMO ESTOQUE', não fala mal de concorrentes — deixa o produto e a consultoria falarem."
+      },
+      {
+        "adjective": "Direto",
+        "opposite": "enrolado / formal demais",
+        "explanation": "A Art Business vai direto ao que a Renata precisa saber. Frases curtas, respostas objetivas, sem rodeios. Na prática: se a pergunta é 'qual tom para cabelo castanho escuro que quer loiro platinado?', a resposta é a orientação de tom — não 3 parágrafos sobre a empresa."
+      }
+    ],
+    "writing_style": {
+      "sentence_length": "Curtas a médias — máximo 2 linhas por parágrafo em textos longos. Frases de impacto de 1 linha para headlines e CTAs. Nunca um parágrafo de 5 linhas sem quebra.",
+      "emoji_usage": "Moderado e funcional — 1 a 2 emojis por mensagem quando cabe. Preferência: 🔒 (autenticidade), 💬 (consultoria/WhatsApp), ✨ (resultado/transformação), 📸 (antes/depois). Nunca 🔥🔥🔥 ou sequências agressivas de promoção.",
+      "humor_usage": "Leve e situacional — nunca forçado, nunca gozação de concorrente, nunca deboche de cliente que errou. Um 'entendemos muito bem esse aperto' ou 'quem nunca errou o tom que atire a primeira pedra' funciona; esquetes ou memes, não.",
+      "technical_language": "Usar termos técnicos só quando a Renata já os conhece (Igora Royal, Joico, K-PAK, coloração permanente). Para conceitos novos, explicar em uma linha: 'Igora Royal é a linha profissional da Henkel — a mesma que os salões usam'.",
+      "form_of_address": "Você (minúsculo). Nunca tu, nunca vocês (plural genérico). Nunca 'prezado/a'. Nome da pessoa quando tiver — 'Renata, nesse caso eu indicaria...'.",
+      "preferred_format": "WhatsApp: parágrafos curtos + emoji quando cabe. Instagram: caption de 3-5 linhas visíveis antes do 'ver mais'. ML: bullet points no início da descrição, primeiro bullet sempre sobre autenticidade + consultoria. Email/LP: parágrafos de 2-3 linhas máximo.",
+      "punctuation_style": "Ponto final nas frases. Reticências só quando criar efeito dramático intencional: 'Você foi ao salão. Gastou R$300. O resultado não foi o que esperava... Já imaginou fazer em casa — com produto original, no tom certo — por R$90?'. Exclamação com moderação — máximo 1 por texto, nunca dois seguidos (!!)."
+    },
+    "donts": [
+      {
+        "do": "Você quer o tom certo no cabelo antes de comprar? Me manda uma foto que eu te oriento.",
+        "dont": "Oferecemos consultoria especializada em coloração capilar para melhor atendimento.",
+        "reason": "O 'faz' fala diretamente com a Renata, propõe ação concreta e usa a linguagem dela. O 'não faz' é linguagem de distribuidora B2B que a Renata não entende e não sente como próxima."
+      },
+      {
+        "do": "Distribuidora autorizada Henkel — o produto que chega é o original, com nota fiscal.",
+        "dont": "Somos representantes exclusivos com portfólio premium de marcas líderes do segmento.",
+        "reason": "Renata entende 'nota fiscal de autorizado' — prova concreta. 'Portfólio premium de marcas líderes' é linguagem de catálogo B2B que não gera confiança nem ação."
+      },
+      {
+        "do": "Qual é a cor atual do seu cabelo? E qual você quer chegar?",
+        "dont": "Nosso atendimento personalizado disponibiliza orientação técnica para colorimetria.",
+        "reason": "Perguntas abertas criam diálogo e posicionam a consultoria como natural. 'Orientação técnica de colorimetria' cria distância e parece burocrático."
+      },
+      {
+        "do": "Igora Royal original. Quem pode vender de verdade é distribuidor autorizado — e a gente é.",
+        "dont": "MEGA PROMOÇÃO! 50% OFF hoje só!! Não perca!!",
+        "reason": "A Art Business compete em autenticidade e consultoria — não em desconto. Promoção agressiva dilui o posicionamento premium e atrai o perfil errado de cliente (caçador de oferta, não a Renata que valoriza certeza)."
+      },
+      {
+        "do": "Resultado de salão em casa — sem medo de errar o tom.",
+        "dont": "Trabalhamos com as melhores marcas do mercado para sua satisfação.",
+        "reason": "'Resultado de salão em casa' é a transformação que a Renata quer. 'As melhores marcas para sua satisfação' é frase de rodapé de nota fiscal — não cria desejo nem diferenciação."
+      }
+    ]
+  },
+
+  "brand_narrative": {
+    "before": "Você quer colorir o cabelo em casa. Abre o Mercado Livre, digita 'Igora Royal' e aparece uma lista de 50 vendedores — alguns com foto de estúdio, outros com foto de celular, todos prometendo produto original. O preço varia do R$30 ao R$120 pelo mesmo kit. Você não tem como saber qual é original. Não tem cabeleireira por perto para perguntar o tom. Já errou uma vez e o cabelo ficou de uma cor completamente diferente da foto. Dessa vez você quer ter certeza — mas não sabe como ter.",
+    "different": "A Art Business não é só mais um vendedor no Mercado Livre. A gente é distribuidora autorizada Henkel em Palmas/TO — a nota fiscal que você recebe vem de quem realmente tem permissão para vender. E antes de você confirmar o pedido, você fala com a gente no WhatsApp: manda uma foto do seu cabelo, diz o que você quer, e a gente indica o tom certo. Não é robô, não é FAQ — é orientação real de quem entende de coloração.",
+    "after": "O produto chega com nota fiscal de distribuidor autorizado. Você sabe exatamente qual tom pediu, por quê, e o que esperar do resultado. Você aplica em casa, o cabelo fica como você queria, e você manda foto para a gente porque ficou feliz. Na próxima vez que a raiz aparecer, você não vai mais pesquisar em grupo do Facebook qual tom escolher — você vai direto na Art Business porque sabe que a gente acerta junto.",
+
+    "templates": {
+      "social_post": "Vai colorir o cabelo em casa? Antes de comprar, me manda uma foto. 📸\n\nEu falo com centenas de mulheres todo mês que erram o tom — não porque são descuidadas, mas porque ninguém as ajudou a escolher antes de comprar.\n\nA Art Business é distribuidora autorizada Henkel aqui no Norte. Produto original com nota fiscal — e consultoria de tom gratuita antes de você confirmar o pedido.\n\nManda mensagem no link da bio. A gente te responde em menos de 4 horas. 💬\n\n#IgoraRoyal #ColoraçãoCapilar #DistribuidoraAutorizada #SemMedoDeErrarOTom",
+
+      "ad": "Vai comprar Igora Royal no Mercado Livre? Compra de quem tem autorização para vender.\n\nArt Business — distribuidora autorizada Henkel no Norte. Consultoria de tom gratuita antes da compra. 🔒\n\nSem medo de errar o tom.",
+
+      "presentation": "A Art Business existe para acabar com um problema que todo mundo que colore o cabelo em casa já teve: comprar produto errado.\n\nSomos distribuidores autorizados Henkel em Palmas, Tocantins — o que significa que cada produto que sai daqui tem procedência garantida, nota fiscal de distribuidor e pode ser rastreado. Não somos um vendedor informal do Mercado Livre. Somos a empresa que tem permissão da Henkel para distribuir Igora Royal, Joico e Cadivel no Norte do Brasil.\n\nMas o que diferencia a Art Business não é só o certificado.\n\nÉ a consultoria. Antes de qualquer compra, você fala com a gente no WhatsApp — manda foto do cabelo, conta o que quer, e a gente indica o tom certo. Não tem cabeleireira disponível perto de você? Não tem mais problema. A gente é essa referência.\n\nNossos clientes do Norte e Nordeste não nos escolhem só pelo produto — nos escolhem porque nunca mais precisaram adivinhar sozinhas.",
+
+      "about_page": "A Arte de Cuidar de Você.\n\nA Art Business nasceu de uma constatação simples: quem mora no Norte do Brasil não deveria precisar ir a São Paulo para ter acesso a cosméticos profissionais originais — nem precisar adivinhar qual tom vai funcionar no seu cabelo.\n\nSomos distribuidores autorizados Henkel em Palmas, Tocantins. O que isso significa? Que o Igora Royal que você compra aqui é o mesmo que o seu salão usa. Com nota fiscal. Com procedência. Com a nossa garantia.\n\nMas a nossa diferença não é só o certificado — é a consultoria. Manda foto do seu cabelo antes de comprar e a gente te ajuda a escolher o tom certo. É simples assim.\n\nSem medo de errar o tom. Esse é o nosso compromisso."
+    }
+  },
+
+  "copy_bank": {
+    "headlines": {
+      "top_funnel": [
+        "Por que você errou o tom do cabelo — e como isso tem solução antes de comprar",
+        "A diferença entre produto original e falsificado no Mercado Livre (você não vai conseguir ver na foto)",
+        "Você compraria um remédio sem receita de um estranho? Por que seu produto de cabelo seria diferente?",
+        "Como 50+ vendedores de Igora Royal vendem a mesma coisa — e por que isso é um problema",
+        "O que uma distribuidora autorizada tem que um vendedor do Mercado Livre não tem",
+        "Coloração capilar em casa: o erro que 7 em 10 mulheres cometem antes de comprar",
+        "Não é o produto que errou. Foi o tom. E você não tinha como saber.",
+        "Por que o resultado em casa nunca fica igual ao do salão — e a resposta não é 'porque você é leiga'",
+        "Você sabe de onde veio o produto que colocou no seu cabelo hoje?",
+        "Antes/depois: o que muda quando você usa o tom certo pela primeira vez"
+      ],
+      "authority": [
+        "Distribuidora autorizada Henkel no Norte: o que isso significa na prática para o seu cabelo",
+        "Igora Royal original vs. informal no ML: comparamos as 5 diferenças que a foto não mostra",
+        "Como orientamos mais de X clientes a escolher o tom certo sem sair de casa (via WhatsApp)",
+        "Colorimetria básica: o que todo mundo que usa Igora Royal em casa precisa saber antes de comprar",
+        "Por que Henkel escolhe distribuidores autorizados — e o que isso protege você como consumidor",
+        "O guia da Renata para comprar Igora Royal no Mercado Livre sem ser enganada",
+        "3 perguntas que você deve fazer antes de confirmar qualquer pedido de cosmético profissional online",
+        "Por que consultoria de tom gratuita muda o resultado final — e custa R$0 com a Art Business",
+        "Nota fiscal de distribuidor autorizado: o documento que garante que você não está comprando falsificado",
+        "Como a Art Business identifica o tom certo para cada cliente em menos de 4 horas pelo WhatsApp"
+      ],
+      "sales_page": [
+        "Igora Royal original — do distribuidor autorizado Henkel no Norte. Com o tom certo, antes de comprar.",
+        "Sem medo de errar o tom: produto original, consultoria gratuita, entrega no Norte.",
+        "A única loja do Mercado Livre que te ajuda a escolher o tom antes de você confirmar o pedido.",
+        "Não é só produto. É certeza. Distribuidora autorizada Henkel + consultoria de tom gratuita.",
+        "Resultado de salão em casa — com produto original e o tom que você escolheu com ajuda de especialista.",
+        "Igora Royal com nota fiscal de distribuidor oficial. Consultoria de tom no WhatsApp. Entrega rápida no Norte.",
+        "Você não precisa mais adivinhar. Manda foto do cabelo e a gente indica o tom certo antes de comprar.",
+        "Distribuidora autorizada Henkel em Palmas/TO: produto com procedência + suporte real pré-compra.",
+        "Qualidade de salão, preço de quem vai direto ao distribuidor. Tom certo — garantido.",
+        "Compre Igora Royal de quem pode vender de verdade. Art Business — autorizada Henkel, Norte do Brasil. 🔒"
+      ]
+    },
+    "ctas": {
+      "request_quote": [
+        "Me manda uma foto do seu cabelo no WhatsApp — te indico o tom certo antes de comprar.",
+        "Fala com a gente: manda foto + o resultado que você quer, e a gente monta o kit ideal.",
+        "Consultoria de tom gratuita: me diz a cor atual e o que você quer chegar. 💬",
+        "Antes de comprar, conversa com a gente. É gratuito e leva menos de 4 horas.",
+        "Pede uma orientação de tom — de graça, no WhatsApp, agora."
+      ],
+      "follow_social": [
+        "Me segue para não perder os antes/depois — e aprender a escolher o tom certo.",
+        "Segue a Art Business: dicas de coloração, antes/depois reais e orientação de tom toda semana.",
+        "Ativa as notificações — a gente posta tutorial de tom toda semana. 🔔",
+        "Segue para receber dicas de como acertar no cabelo em casa sem cabeleireira.",
+        "Acompanha a Art Business: produto original, dicas reais, resultados de verdade."
+      ],
+      "download_material": [
+        "Baixa o guia gratuito: como escolher o tom certo de Igora Royal para o seu cabelo.",
+        "Pega o manual de coloração em casa — o mesmo que a gente manda para os clientes antes de comprar.",
+        "Quer saber como evitar os erros mais comuns de coloração? Baixa o guia da Art Business.",
+        "Guia gratuito: 7 dúvidas de quem colore o cabelo em casa — e como a gente resolve cada uma.",
+        "Recebe o kit de orientação: guia de tons + como identificar produto original. De graça."
+      ],
+      "schedule_demo": [
+        "Agenda uma conversa no WhatsApp — 15 minutos e você sai sabendo o tom certo para o seu cabelo.",
+        "Faz uma consultoria de tom gratuita agora: manda foto e a gente responde em até 4 horas.",
+        "Quer tirar dúvida antes de comprar? A gente está no WhatsApp, de segunda a sexta.",
+        "Consulta de tom sem compromisso — manda a foto, conta o que quer, e a gente orienta.",
+        "15 minutos no WhatsApp para você nunca mais errar o tom em casa."
+      ],
+      "whatsapp": [
+        "Fala com a gente no WhatsApp antes de comprar — consultoria de tom gratuita. 💬",
+        "Manda foto do seu cabelo agora: te digo o tom certo em menos de 4 horas. 📸",
+        "Clica aqui para falar com a Art Business no WhatsApp — produto original + orientação de tom.",
+        "Dúvida sobre qual tom escolher? Me manda mensagem — é grátis e a gente responde rápido.",
+        "Compra com certeza: fala com a gente antes. WhatsApp da Art Business → [link]"
+      ]
+    },
+    "key_phrases": [
+      "Sem medo de errar o tom.",
+      "A Arte de Cuidar de Você.",
+      "Distribuidora autorizada Henkel no Norte — produto original com nota fiscal.",
+      "Consultoria de tom gratuita antes de comprar.",
+      "Você não precisa adivinhar o tom sozinha.",
+      "O produto que chega é o mesmo que o salão usa.",
+      "Resultado de salão em casa — com certeza de origem."
+    ],
+    "vocabulary": {
+      "always_use": [
+        { "word": "distribuidora autorizada Henkel", "context": "Sempre que mencionar procedência — nunca abreviar para 'revendedor' ou 'loja'" },
+        { "word": "produto original", "context": "Adjetivo padrão para o portfólio — acompanhar sempre de 'com nota fiscal' ou 'com procedência'" },
+        { "word": "tom certo", "context": "Substituir 'cor certa' — 'tom' é o vocabulário da Renata e remete ao universo técnico de coloração" },
+        { "word": "consultoria de tom", "context": "Para descrever o serviço de orientação pré-compra — nunca 'atendimento' sozinho" },
+        { "word": "nota fiscal de distribuidor", "context": "Prova de autenticidade — mais específica e crível do que 'nota fiscal' genérica" },
+        { "word": "Renata", "context": "Referência interna à persona-alvo, não para usar em copy — lembrete de para quem estamos escrevendo" },
+        { "word": "antes de comprar", "context": "Reforçar que a consultoria acontece ANTES — elimina a objeção 'já comprei, agora é tarde'" },
+        { "word": "resultado de salão em casa", "context": "Mensagem emocional central para headlines e copy de anúncio" },
+        { "word": "Igor recomenda", "context": "Humanizar a consultoria — Igor é o especialista, não 'nossa equipe'" },
+        { "word": "Norte do Brasil", "context": "Âncora regional que cria proximidade — mais específico e afetivo do que 'região Norte'" },
+        { "word": "Igora Royal original", "context": "Sempre com 'original' — diferencia explicitamente dos informais do ML" },
+        { "word": "manda uma foto", "context": "CTA de consultoria — ação concreta, simples, que a Renata entende imediatamente" }
+      ],
+      "never_use": [
+        { "word": "portfólio", "use_instead": "linha de produtos" },
+        { "word": "soluções", "use_instead": "produtos que resolvem" },
+        { "word": "excelência", "use_instead": "qualidade de verdade / produto original" },
+        { "word": "atendimento personalizado", "use_instead": "consultoria de tom pelo WhatsApp" },
+        { "word": "empresa consolidada", "use_instead": "distribuidora autorizada há 3 anos em Palmas" },
+        { "word": "qualidade premium", "use_instead": "produto de salão / produto profissional original" },
+        { "word": "distribuidor regional exclusivo", "use_instead": "distribuidora autorizada Henkel no Norte" },
+        { "word": "comprometimento", "use_instead": "a gente te ajuda antes de comprar" },
+        { "word": "promoção imperdível", "use_instead": "[não fazer promoção agressiva — posicionamento premium]" },
+        { "word": "melhor custo-benefício", "use_instead": "produto original que vale cada centavo" },
+        { "word": "soluções capilares", "use_instead": "produtos para o cabelo" },
+        { "word": "clientela", "use_instead": "clientes / quem compra com a gente" }
+      ],
+      "call_customers": "Clientes (em geral). Pelo nome quando disponível. 'Você' em toda comunicação — nunca 'vocês' ou 'nossa clientela'.",
+      "call_product": "Produto original. Linha Igora Royal. Kit de coloração. Nunca 'mercadoria', 'item' ou 'produto genérico'."
+    }
+  },
+
+  "key_insight": {
+    "headline": "A Art Business não vende cosmético — vende certeza. A copy que não comunicar isso está comunicando o produto errado.",
+    "context": "O PUV tem duas partes indissociáveis: (1) produto original com nota fiscal de autorizado Henkel + (2) consultoria de tom gratuita antes da compra. Quando só o produto é comunicado, a Art Business parece mais cara do que os informais do ML sem justificativa clara. Quando só a consultoria é comunicada, parece serviço, não venda. O ponto de alavancagem verbal é comunicar os dois juntos — porque é exatamente a combinação que nenhum concorrente tem.",
+    "numbered_reasons": [
+      "(1) A consultoria de tom sem a procedência Henkel pode ser copiada por qualquer vendedor que queira 'parecer especialista' no WhatsApp — é o certificado que torna a consultoria credível e inimitável",
+      "(2) A procedência Henkel sem a consultoria é só mais um claim de 'produto original' que 50+ vendedores já fazem no ML — a consultoria é o que transforma o claim em promessa verificável",
+      "(3) Juntos, eles criam uma categoria nova que a Renata não encontra em nenhum outro lugar: 'distribuidora que me ajuda a comprar certo' — e categorias novas têm zero concorrência imediata"
+    ],
+    "discussion_anchor": "Toda peça de copy — headline ML, bio Instagram, mensagem WA, copy de anúncio — deve passar pelo teste: 'está comunicando os dois?' Se menciona só o produto, adiciona a consultoria. Se menciona só a consultoria, adiciona a procedência. Quando os dois aparecem juntos, o posicionamento se sustenta sozinho."
+  },
+
+  "honesty_alert": "A tagline 'A Arte de Cuidar de Você!' (identidade visual) e a tagline de campanha 'Sem medo de errar o tom.' (copy B2C) cumprem funções distintas e são complementares — mas o time precisa saber usar cada uma no contexto certo. 'A Arte de Cuidar de Você!' vai no logotipo, materiais institucionais e assinatura. 'Sem medo de errar o tom.' vai em headlines, copy de anúncio, CTA e conteúdo orgânico. Misturar as duas no mesmo post ou anúncio dilui ambas."
+}

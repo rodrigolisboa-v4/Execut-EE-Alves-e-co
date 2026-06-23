@@ -1,0 +1,385 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ClienteOculto",
+  "description": "Output estruturado da skill cliente-oculto: simulacao de mystery shopping com perfil do comprador, script de simulacao e avaliacao detalhada.",
+  "type": "object",
+  "required": [
+    "summary",
+    "buyer_profile",
+    "simulation_script",
+    "evaluation"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string",
+      "description": "Resumo executivo de 2-3 frases: nota geral, principal ponto forte, principal ponto critico e impacto estimado do SDR IA."
+    },
+    "buyer_profile": {
+      "type": "object",
+      "required": [
+        "name",
+        "situation",
+        "urgency",
+        "budget",
+        "main_objection"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Nome ficticio do comprador simulado."
+        },
+        "situation": {
+          "type": "string",
+          "description": "Contexto plausivel que justifica o interesse no produto/servico."
+        },
+        "urgency": {
+          "type": "string",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "description": "Nivel de urgencia do comprador simulado."
+        },
+        "urgency_reason": {
+          "type": "string",
+          "description": "Motivo concreto da urgencia (ou falta dela)."
+        },
+        "budget": {
+          "type": "string",
+          "description": "Budget declarado ou implicito do comprador simulado."
+        },
+        "main_objection": {
+          "type": "string",
+          "description": "Objecao principal que sera levantada durante a simulacao."
+        },
+        "knowledge_level": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "description": "Nivel de conhecimento do comprador sobre o produto/servico."
+        }
+      }
+    },
+    "simulation_script": {
+      "type": "object",
+      "required": [
+        "opening_message",
+        "followup_30min",
+        "followup_2h",
+        "questions"
+      ],
+      "properties": {
+        "opening_message": {
+          "type": "string",
+          "description": "Mensagem de abertura natural que o ICP real enviaria."
+        },
+        "followup_30min": {
+          "type": "string",
+          "description": "Mensagem de follow-up caso nao haja resposta em 30 minutos."
+        },
+        "followup_2h": {
+          "type": "string",
+          "description": "Mensagem de follow-up caso nao haja resposta em 2 horas."
+        },
+        "questions": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "question",
+              "objective"
+            ],
+            "properties": {
+              "question": {
+                "type": "string",
+                "description": "Pergunta que o comprador simulado fara."
+              },
+              "objective": {
+                "type": "string",
+                "description": "O que essa pergunta testa (conhecimento do produto, objecao de preco, follow-up, etc.)."
+              }
+            }
+          },
+          "description": "Perguntas estrategicas para testar diferentes aspectos do atendimento."
+        },
+        "buyer_behavior_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Regras de comportamento do comprador simulado (atraso de resposta, cautela, etc.)."
+        }
+      }
+    },
+    "simulation_metadata": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "Data da simulacao (ISO 8601)."
+        },
+        "channel": {
+          "type": "string",
+          "description": "Canal onde a simulacao foi executada (WhatsApp, formulario, email, Instagram DM)."
+        },
+        "attendant_name": {
+          "type": "string",
+          "description": "Nome do atendente que respondeu (ou 'nao se identificou')."
+        },
+        "total_duration_minutes": {
+          "type": "integer",
+          "description": "Duracao total da conversa em minutos."
+        },
+        "conversation_transcript": {
+          "type": "string",
+          "description": "Transcricao completa da conversa com horarios."
+        }
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "required": [
+        "overall_score",
+        "strengths",
+        "critical_improvements",
+        "sdr_impact_per_improvement"
+      ],
+      "properties": {
+        "overall_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10,
+          "description": "Nota geral de 0 a 10."
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "excellent",
+            "good",
+            "regular",
+            "poor",
+            "critical"
+          ],
+          "description": "Classificacao textual baseada na nota."
+        },
+        "criteria_scores": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "criterion",
+              "score",
+              "observation"
+            ],
+            "properties": {
+              "criterion": {
+                "type": "string",
+                "description": "Nome do criterio avaliado."
+              },
+              "score": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10,
+                "description": "Nota de 0 a 10 para este criterio."
+              },
+              "observation": {
+                "type": "string",
+                "description": "Observacao detalhada sobre o desempenho neste criterio."
+              },
+              "evidence": {
+                "type": "string",
+                "description": "Trecho da conversa que evidencia a avaliacao."
+              }
+            }
+          },
+          "description": "Notas individuais por criterio de avaliacao."
+        },
+        "strengths": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "description": "Ponto forte observado com evidencia da conversa."
+          },
+          "description": "Lista de pontos fortes identificados no atendimento."
+        },
+        "critical_improvements": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "description": "Ponto critico de melhoria em ordem de impacto."
+          },
+          "description": "Lista de pontos criticos de melhoria ordenados por impacto."
+        },
+        "sdr_impact_per_improvement": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "improvement",
+              "sdr_solution",
+              "estimated_impact"
+            ],
+            "properties": {
+              "improvement": {
+                "type": "string",
+                "description": "Ponto critico que o SDR IA vai resolver."
+              },
+              "sdr_solution": {
+                "type": "string",
+                "description": "Como especificamente o SDR IA vai resolver este ponto."
+              },
+              "estimated_impact": {
+                "type": "string",
+                "description": "Impacto estimado da melhoria (ex: '+20% na taxa de contato')."
+              }
+            }
+          },
+          "description": "Mapeamento de como o SDR IA vai resolver cada ponto critico."
+        },
+        "overall_sdr_impact": {
+          "type": "object",
+          "properties": {
+            "response_time_before": {
+              "type": "string",
+              "description": "Tempo de resposta observado na simulacao."
+            },
+            "response_time_after": {
+              "type": "string",
+              "description": "Tempo de resposta projetado com SDR IA (< 5 segundos)."
+            },
+            "contact_rate_before": {
+              "type": "number",
+              "description": "Taxa de contato estimada atual (%)."
+            },
+            "contact_rate_after": {
+              "type": "number",
+              "description": "Taxa de contato projetada com SDR IA (%)."
+            },
+            "financial_impact_monthly": {
+              "type": "number",
+              "description": "Impacto financeiro mensal estimado em reais."
+            }
+          }
+        }
+      }
+    },
+    "summary_headline": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "Manchete em 1 linha com o veredito desta skill (hero do resumo executivo no portal). Ver shared-templates/PADRAO-OUTPUT.md"
+    },
+    "summary_highlights": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 8,
+      "description": "KPIs visuais categorizados para o resumo executivo. Cada item: {category, label, value, subtext, tone}. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "label",
+          "value"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "posicao",
+              "competicao",
+              "janela",
+              "maturidade",
+              "oportunidade",
+              "risco"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "value": {
+            "type": "string"
+          },
+          "subtext": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "tone": {
+            "type": "string",
+            "enum": [
+              "green",
+              "yellow",
+              "red",
+              "blue",
+              "gray"
+            ]
+          }
+        }
+      }
+    },
+    "summary_key_findings": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "description": "Achados categorizados por intenção (vantagem/contexto/ameaça/ação). Pelo menos 3 dos 4 tipos cobertos. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "text"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "vantagem",
+              "contexto",
+              "ameaca",
+              "acao"
+            ]
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "key_insight": {
+      "type": "object",
+      "description": "Ponto de alavancagem desta skill — o bloco que merece destaque visual para conversa com o stakeholder. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "properties": {
+        "headline": {
+          "type": "string",
+          "description": "Frase-manchete do ponto (pode virar quote destacada no renderer)"
+        },
+        "context": {
+          "type": "string",
+          "description": "Contexto em 2-3 linhas explicando o cenário"
+        },
+        "numbered_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Razões numeradas (renderer vira 3 cards numerados)"
+        },
+        "discussion_anchor": {
+          "type": "string",
+          "description": "Por que este é o ponto para stakeholder decidir/validar"
+        }
+      }
+    },
+    "honesty_alert": {
+      "type": "string",
+      "description": "Alerta se a análise revelou fragilidade real do cliente (sem diferencial claro, premissa contraditória, etc.). Nunca omitir se justificado. Ver shared-templates/PADRAO-OUTPUT.md."
+    }
+  }
+}

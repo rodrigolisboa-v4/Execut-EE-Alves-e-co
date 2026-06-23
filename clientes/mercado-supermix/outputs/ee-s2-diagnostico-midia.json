@@ -1,0 +1,688 @@
+{
+  "client_name": "Mercado Super Mix",
+  "segment": "Supermercado de bairro / varejo alimentar de proximidade",
+  "is_launch_plan": true,
+  "summary": "O Mercado Super Mix não tem mídia paga estruturada — investe R$ 1.000–1.500/mês em boost irregular no Instagram sem pixel, segmentação ou mensuração. Em vez de diagnóstico, este é um plano de lançamento de mídia: migrar de boost para campanha estruturada no Meta Ads com objetivo de alcance local, criativos de produto fresco e pixel instalado.",
+  "summary_headline": "Mercado Super Mix queima R$ 18k/ano em boost sem pixel — plano de lançamento estruturado pode gerar 3-5x mais visitas com o mesmo orçamento.",
+  "summary_highlights": [
+    {
+      "category": "risco",
+      "label": "Mídia atual",
+      "value": "Boost sem estrutura",
+      "subtext": "R$ 18k/ano sem pixel, segmentação ou mensuração",
+      "tone": "red"
+    },
+    {
+      "category": "maturidade",
+      "label": "Score Meta Ads",
+      "value": "5/100",
+      "subtext": "Sem Business Manager, sem pixel, sem campanha",
+      "tone": "red"
+    },
+    {
+      "category": "maturidade",
+      "label": "Score Google Ads",
+      "value": "0/100",
+      "subtext": "Sem investimento, sem site, sem GTM",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Cenário recomendado",
+      "value": "R$ 1.500/mês Meta",
+      "subtext": "Alcance local + Stories + WhatsApp + pixel",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Leads projetados",
+      "value": "200–300/mês",
+      "subtext": "Mensagens no WhatsApp = visitas à loja",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Pré-requisito crítico",
+      "value": "Pixel + WhatsApp Business",
+      "subtext": "Sem isso, qualquer budget é desperdício",
+      "tone": "yellow"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "ameaca",
+      "text": "O Super Mix investe R$ 1.000–1.500/mês em boost pelo app do Instagram — sem pixel, sem segmentação, sem objetivo de campanha. Cada real gasto some sem gerar dado acionável. Bellavia e Dona Mercado já usam Meta Business Manager com campanhas estruturadas."
+    },
+    {
+      "category": "contexto",
+      "text": "Benchmark do setor alimentação/varejo local: CPL Meta R$ 5–12, CTR 2.0–3.5%, CPC R$ 0.60–1.20. O Super Mix está abaixo de todo benchmark porque não mede nada."
+    },
+    {
+      "category": "acao",
+      "text": "O primeiro passo não é aumentar budget — é instalar pixel e configurar Meta Business Manager. O mesmo R$ 1.500/mês passa a gerar audiência acumulável, retargeting e mensuração real."
+    },
+    {
+      "category": "vantagem",
+      "text": "O Instagram @mercado_supermix03 já existe e tem base de seguidores local. A transição de boost para campanha estruturada é mais rápida do que criar presença do zero."
+    },
+    {
+      "category": "acao",
+      "text": "Google Ads é secundário para este cliente: sem site, sem landing page, sem GTM. Prioridade é Meta Ads (visual + local) + GMB orgânico. Google Ads só após Semana 3 (LP no ar)."
+    }
+  ],
+  "data_source": "no_data",
+  "data_period": "Não há dados de mídia paga estruturada — cliente investe apenas em boost irregular pelo aplicativo do Instagram, sem pixel, sem Business Manager e sem mensuração. Período de análise: últimos 90 dias (estimativa baseada em briefing).",
+  "monthly_budget": 1250,
+  "platforms_active": [
+    "Instagram Boost (via app, sem estrutura)"
+  ],
+  "integrations_status": {
+    "meta_ads": "not_configured",
+    "google_ads": "not_configured",
+    "google_analytics": "not_configured"
+  },
+  "current_metrics": {
+    "cpl": null,
+    "ctr": null,
+    "conversion_rate": null,
+    "roas": null,
+    "cpc": null,
+    "total_investment": 3750,
+    "total_leads": null,
+    "total_clicks": null,
+    "impressions": null,
+    "frequency": null
+  },
+  "benchmarks": {
+    "cpl": 8,
+    "ctr": 2.5,
+    "conversion_rate": 15,
+    "roas": 4,
+    "cpc": 0.9,
+    "source": "Benchmarks V4 Company — setor Restaurantes/Delivery/Alimentação local (2024-2025). Ajustado para ticket R$ 35–45 de supermercado de bairro."
+  },
+  "google_ads": {
+    "integration": null,
+    "budget_monthly_declared": 0,
+    "budget_monthly_actual": 0,
+    "total_campaigns": 0,
+    "active_campaigns": 0,
+    "paused_campaigns": 0,
+    "status": "broken",
+    "score": 0,
+    "score_classification": "critical",
+    "total_spend_90d": 0,
+    "total_clicks_90d": 0,
+    "total_impressions_90d": 0,
+    "total_conversions_90d": 0,
+    "avg_cpa": null,
+    "avg_ctr": null,
+    "strategic_diagnosis": "Google Ads inexistente. O cliente não tem site, não tem landing page, não tem Google Analytics e não tem GTM. Sem presença web, não há para onde direcionar tráfego pago no Google. A única exceção seria Google Ads Local (campanhas de local) direcionando para o GMB, mas o GMB está desatualizado (sem fotos da loja nova, sem posts). Recomendação: Google Ads só após Semana 3, quando a landing page estiver no ar e o GMB estiver otimizado. Até lá, o investimento em Google Ads seria desperdício.",
+    "active_campaign": null,
+    "paused_campaigns_opportunity": [],
+    "monthly_evolution": [],
+    "day_of_week": [],
+    "gender_breakdown": [],
+    "top_keywords": []
+  },
+  "meta_ads": {
+    "integration": null,
+    "budget_monthly_declared": 1250,
+    "budget_monthly_actual": 1250,
+    "total_campaigns": 0,
+    "total_ads": 0,
+    "total_creatives": 0,
+    "status": "critical",
+    "score": 5,
+    "score_classification": "critical",
+    "total_spend_90d": 3750,
+    "total_clicks_90d": null,
+    "total_impressions_90d": null,
+    "total_reach_90d": null,
+    "avg_ctr": null,
+    "avg_cpm": null,
+    "strategic_diagnosis": "Meta Ads existe apenas como 'boost' pelo aplicativo do Instagram — sem Meta Business Manager, sem pixel, sem segmentação de audiência, sem objetivo de campanha, sem mensuração de resultados. O cliente gasta R$ 1.000–1.500/mês impulsionando encartes de preço que reforçam o posicionamento de atacarejo (antagônico ao território de marca aprovado). Cada real gasto hoje gera exposição, mas não gera dado acionável: não sabe quem viu, não sabe quem clicou, não sabe quem comprou. A transição para campanha estruturada é o maior destravamento de mídia do projeto.",
+    "critical_issues": [
+      "Sem Meta Business Manager — impossível criar campanhas estruturadas, pixel ou audiências customizadas",
+      "Sem pixel instalado — zero rastreamento de conversão, zero retargeting, zero atribuição",
+      "Boost via app sem objetivo definido — cada real gasta vai para 'engajamento' genérico, não para tráfego ou conversão",
+      "100% dos criativos são encartes de preço — reforçam posicionamento de atacarejo, não de 'frescor + proximidade'",
+      "Sem landing page de destino — tráfego vai para o perfil do Instagram sem CTA claro para WhatsApp ou loja"
+    ],
+    "top_5_ads_by_spend": [],
+    "felino_creatives_found": [],
+    "monthly_evolution": [],
+    "creative_gallery": [],
+    "creative_gallery_summary": {
+      "total_displayed": 0,
+      "total_ads": 0,
+      "manter": 0,
+      "otimizar": 0,
+      "eliminar": 0,
+      "note": "Não há criativos em campanha estruturada. Todos os criativos atuais são posts de feed boostados via app. Nenhum atende ao critério de campanha paga estruturada."
+    }
+  },
+  "diagnosis_by_dimension": {
+    "account_structure": {
+      "organization": "nonexistent",
+      "segmentation": "Não há segmentação. O boost pelo app atinge público 'amigos de seguidores' ou 'pessoas na região' de forma genérica, sem definição de raio, interesses, comportamento ou lookalike. Não há exceção de público (ex: excluir quem já comprou).",
+      "budget_allocation": "concentrated",
+      "observation": "100% do budget vai para boost de encartes no Instagram. Não há alocação entre funil (awareness → consideration → conversion), não há teste de campanhas, não há reserva para retargeting."
+    },
+    "creatives": {
+      "active_count": 0,
+      "best_performer": null,
+      "worst_performer": null,
+      "ab_testing_active": false,
+      "average_frequency": null,
+      "fatigue_detected": null,
+      "evaluation": "Não há criativos de campanha paga. Os posts de feed são 100% encartes de preço (tom de atacarejo: 'OFERTA 🔥 PREÇO BAIXO'). Nenhum criativo comunica o território de marca aprovado ('Tudo fresco. Todo dia.'). Não há teste A/B, não há variação de formato (só imagem estática), não há vídeo. Frequência de exposição é desconhecida."
+    },
+    "landing_pages": {
+      "lp_count": 0,
+      "coherence_with_ads": "low",
+      "estimated_bounce_rate": null,
+      "evaluation": "Não há landing page. O tráfego do boost vai para o perfil do Instagram, que tem bio sem CTA, sem link para WhatsApp, e feed 100% encartes. A coerência entre anúncio (encarte de preço) e destino (perfil de Instagram) é baixa — o visitante não encontra canal de conversão claro."
+    },
+    "audiences": {
+      "types_used": [],
+      "overlap_detected": null,
+      "retargeting_active": false,
+      "evaluation": "Não há audiências definidas. O boost usa o público genérico do Instagram (pessoas na região, amigos de seguidores). Não há audiência de interesse, não há lookalike, não há audiência customizada, não há retargeting. O mesmo público é exposto repetidamente sem estratégia de frequência."
+    }
+  },
+  "top_problems": [
+    {
+      "problem": "Zero estrutura de mídia — boost sem pixel, sem Business Manager, sem campanha",
+      "data_evidence": "Cliente investe R$ 1.000–1.500/mês via app do Instagram. Não há Meta Business Manager, não há pixel, não há objetivo de campanha, não há mensuração. O diagnóstico de maturidade digital deu score 10/100 para anúncios Meta.",
+      "impact": "R$ 18.000/ano gastos sem gerar nenhum dado acionável. Impossível saber CPL, CTR, ROAS ou qualquer métrica de performance. Sem pixel, não há retargeting — cada visitante novo é perdido para sempre.",
+      "dimension": "account_structure"
+    },
+    {
+      "problem": "Criativos 100% encartes de preço — reforçam posicionamento de atacarejo, antagonizam o território de marca",
+      "data_evidence": "Auditoria de comunicação (Semana 1): Instagram 100% encartes de preço. Coherence score 18/100. Tom de 'OFERTA 🔥 PREÇO BAIXO' é idêntico ao Ultrabox. A mensagem aprovada 'Tudo fresco. Todo dia.' é invisível na mídia paga.",
+      "impact": "Cada real gasto em boost de encarte reforça que o Super Mix é um atacarejo de bairro. Isso atrai o anti-persona 'Caçador do Ofertão' (LTV zero) e afasta a Cláudia (ICP), que valoriza frescor + proximidade.",
+      "dimension": "creatives"
+    },
+    {
+      "problem": "Sem canal de conversão — tráfego do boost vai para perfil do Instagram sem CTA para WhatsApp ou loja",
+      "data_evidence": "Auditoria: bio do Instagram sem link, sem CTA, sem proposta de valor. WhatsApp Business inexistente. GMB desatualizado. O visitante que vê o boost não tem caminho claro para converter em visita à loja.",
+      "impact": "Estima-se que 60% das oportunidades se perdem no estágio de Consideração (R$ 14k–28k/mês). A mídia paga gera exposição, mas não gera conversão porque não há funil de destino.",
+      "dimension": "landing_pages"
+    }
+  ],
+  "action_plan": [
+    {
+      "action": "Criar Meta Business Manager e conectar Instagram @mercado_supermix03",
+      "priority": "high",
+      "expected_impact": "Base para todas as campanhas estruturadas. Permite pixel, audiências, segmentação e mensuração.",
+      "responsible": "Operador V4 / Vinícius (aprovação)",
+      "deadline": "Semana 1"
+    },
+    {
+      "action": "Instalar Meta Pixel no Instagram (eventos: PageView, AddToCart, Purchase via WhatsApp)",
+      "priority": "high",
+      "expected_impact": "Começa a gerar dados acionáveis. Permite retargeting e atribuição de conversão.",
+      "responsible": "Operador V4",
+      "deadline": "Semana 1"
+    },
+    {
+      "action": "Criar WhatsApp Business + link na bio do Instagram + catálogo básico",
+      "priority": "high",
+      "expected_impact": "Transforma tráfego do Instagram em conversão real. Cria canal de confirmação de estoque + delivery artesanal.",
+      "responsible": "Operador V4 + Vinícius",
+      "deadline": "Semana 1"
+    },
+    {
+      "action": "Mudar criativos: de encartes de preço para 'produto fresco + pessoa + momento'",
+      "priority": "high",
+      "expected_impact": "Alinha mídia paga ao território de marca. Atrai ICP (Cláudia), afasta anti-persona (caçador de ofertão).",
+      "responsible": "Operador V4 (criação de templates) + Vinícius (fotos)",
+      "deadline": "Semana 2"
+    },
+    {
+      "action": "Lançar primeira campanha estruturada: Alcance local (raio 3km Arniqueira/Águas Claras) + Objetivo: Tráfego para WhatsApp",
+      "priority": "high",
+      "expected_impact": "Primeira campanha com mensuração real. Budget R$ 1.000/mês. Projeção: 200-300 cliques no WhatsApp/mês.",
+      "responsible": "Operador V4",
+      "deadline": "Semana 2"
+    },
+    {
+      "action": "Implementar retargeting: quem interagiu com Stories nos últimos 7 dias → anúncio de 'pão quentinho hoje'",
+      "priority": "medium",
+      "expected_impact": "Retargeting tem CPL 30-50% menor que cold traffic. Reaproveita audiência já aquecida.",
+      "responsible": "Operador V4",
+      "deadline": "Semana 3"
+    },
+    {
+      "action": "Criar audiência de lookalike: base de clientes frequentes (após Lume) → expandir para pessoas similares em Águas Claras",
+      "priority": "medium",
+      "expected_impact": "Aumenta alcance para públicos de qualidade similares ao ICP sem desperdiçar budget em público frio.",
+      "responsible": "Operador V4 (após Lume com dados)",
+      "deadline": "Semana 4-6"
+    },
+    {
+      "action": "Google Ads: só após landing page no ar (Semana 3). Campanha inicial: Google Ads Local direcionando para GMB otimizado + LP.",
+      "priority": "medium",
+      "expected_impact": "Captura busca ativa ('mercado perto de mim Arniqueira'). CPC estimado R$ 1.50-3.00. Só viável com LP e GMB prontos.",
+      "responsible": "Operador V4",
+      "deadline": "Semana 4"
+    }
+  ],
+  "realistic_goal": {
+    "target_cpl": 8,
+    "target_roas": 4,
+    "justification": "Para supermercado de bairro com ticket R$ 35-45 e mídia iniciando do zero, meta realista em 90 dias: CPL de R$ 8 (mensagem no WhatsApp = lead), 200-300 leads/mês, ROAS 4x. Isso representa 8-12% do faturamento investido em mídia — saudável para varejo de proximidade. Não prometemos benchmark ideal em 90 dias porque a conta é nova, o pixel é novo e o posicionamento está mudando. Melhoria de 30-50% no CPL a cada 30 dias é realista.",
+    "assumptions": [
+      "Meta Business Manager + pixel instalados e disparando eventos dentro de 7 dias",
+      "WhatsApp Business ativo com link na bio e catálogo de produtos",
+      "Criativos migrados de encartes para produto fresco (pão, açougue, hortifrúti) com tom de bairro",
+      "GMB otimizado com fotos da nova loja e posts semanais ( aumenta conversão de tráfego local)",
+      "Budget mensal mantido em R$ 1.000-1.500/mês (sem aumento necessário para fase inicial)",
+      "Vinícius ou operador posta Stories diários de 'chegou hoje' para manter o canal orgânico aquecido"
+    ],
+    "risk_factors": [
+      "Sem WhatsApp Business, o tráfego pago não converte — visitante clica no anúncio e não encontra canal de contato",
+      "Sem criativos de produto fresco, a campanha continua atraindo público errado (caçador de ofertão)",
+      "Sem GMB otimizado, buscas locais no Google levam para Dona Mercado ou Bellavia em vez do Super Mix",
+      "Migração Lume ERP pode atrasar o acesso a dados de clientes para lookalike",
+      "Vinícius acumula funções — execução de mídia pode depender de disponibilidade dele para aprovar criativos e responder no WhatsApp"
+    ]
+  },
+  "realistic_goal_90d": {
+    "current_cpl": null,
+    "target_cpl": 8,
+    "current_cac": null,
+    "target_cac": 8,
+    "current_leads_month": 0,
+    "target_leads_month": 250,
+    "premissas": [
+      "Meta Business Manager + pixel instalados em 7 dias",
+      "WhatsApp Business ativo com link na bio e catálogo",
+      "Criativos de produto fresco (não encartes) rodando na campanha",
+      "GMB otimizado com fotos da nova loja e posts semanais",
+      "Budget R$ 1.000-1.500/mês mantido",
+      "Stories diários de 'chegou hoje' no Instagram para canal orgânico"
+    ]
+  },
+  "keyword_clusters": [
+    {
+      "cluster": "Marca / Navigacional",
+      "keywords": [
+        "mercado super mix",
+        "supermix arniqueira",
+        "mercado super mix águas claras"
+      ],
+      "intent": "navigational",
+      "budget_allocation_pct": 10,
+      "expected_cpc_range": "R$ 0.50–1.50",
+      "bid_strategy": "Máximo de cliques com limite de CPC",
+      "copy_angle": "Presença defensiva — garantir que quem busca pela marca encontra o Super Mix primeiro, não a Dona Mercado",
+      "risk": "Volume baixo, mas essencial para proteção de marca. CPC baixo.",
+      "opportunity_keywords": [
+        {
+          "keyword": "mercado supermix03",
+          "intent": "navigational",
+          "volume_estimate": "Baixo",
+          "expected_cpc": "R$ 0.30–0.80",
+          "rationale": "Usuários buscando o Instagram diretamente. Proteção de marca digital."
+        }
+      ]
+    },
+    {
+      "cluster": "Local / Proximidade",
+      "keywords": [
+        "mercado perto de mim",
+        "supermercado arniqueira",
+        "mercado águas claras",
+        "açougue arniqueira",
+        "padaria arniqueira",
+        "hortifrúti águas claras"
+      ],
+      "intent": "commercial",
+      "budget_allocation_pct": 40,
+      "expected_cpc_range": "R$ 1.50–3.50",
+      "bid_strategy": "Máximo de conversões (clique no WhatsApp)",
+      "copy_angle": "Proximidade + frescor. 'A 5 minutos de casa. Pão quentinho saindo do forno.'",
+      "risk": "Concorrência de Dona Mercado e Bellavia que já investem em local. CPC pode subir em horários de pico.",
+      "opportunity_keywords": [
+        {
+          "keyword": "mercado aberto agora arniqueira",
+          "intent": "transactional",
+          "volume_estimate": "Médio",
+          "expected_cpc": "R$ 2.00–4.00",
+          "rationale": "Busca de urgência — cliente quer ir AGORA. Super Mix pode capturar com GMB e horário atualizado."
+        },
+        {
+          "keyword": "pão fresco arniqueira",
+          "intent": "commercial",
+          "volume_estimate": "Médio",
+          "expected_cpc": "R$ 1.50–3.00",
+          "rationale": "Diferencial real do Super Mix (padaria própria). Nenhum concorrente direto comunica isso."
+        }
+      ]
+    },
+    {
+      "cluster": "Produto / Frescor",
+      "keywords": [
+        "carne fresca arniqueira",
+        "fruta fresca águas claras",
+        "pão quentinho brasília",
+        "hortifrúti de qualidade"
+      ],
+      "intent": "commercial",
+      "budget_allocation_pct": 30,
+      "expected_cpc_range": "R$ 1.00–2.50",
+      "bid_strategy": "Máximo de conversões",
+      "copy_angle": "Frescor como prova. 'Chegou hoje. Filé mignon em promoção. Quantidade limitada.'",
+      "risk": "Keywords de produto podem atrair público de fora do raio de entrega. Geolocalização rigorosa necessária.",
+      "opportunity_keywords": [
+        {
+          "keyword": "kit churrasco arniqueira",
+          "intent": "transactional",
+          "volume_estimate": "Baixo-Médio",
+          "expected_cpc": "R$ 1.50–3.00",
+          "rationale": "Oportunidade não explorada no Super Mix. Bundle de valor que aumenta ticket médio e frequência de fim de semana."
+        }
+      ]
+    },
+    {
+      "cluster": "Comparativo / Concorrência",
+      "keywords": [
+        "ultrabox arniqueira",
+        "dona mercado águas claras",
+        "bellavia águas claras"
+      ],
+      "intent": "commercial",
+      "budget_allocation_pct": 15,
+      "expected_cpc_range": "R$ 2.00–4.00",
+      "bid_strategy": "Máximo de cliques com limite de CPC",
+      "copy_angle": "Diferenciação sutil. 'Preço de atacado? Vai para o Ultrabox. Frescor de bairro? Vem para o Super Mix.'",
+      "risk": "CPC alto, lead pode estar em fase de comparação (não pronto para comprar). Não escalar sem retargeting.",
+      "opportunity_keywords": [
+        {
+          "keyword": "melhor mercado de bairro águas claras",
+          "intent": "commercial",
+          "volume_estimate": "Baixo",
+          "expected_cpc": "R$ 2.50–4.50",
+          "rationale": "GMB 4,9/5 dá credibilidade para disputar esse termo. Prova social como diferencial."
+        }
+      ]
+    },
+    {
+      "cluster": "Fidelização / Programa",
+      "keywords": [
+        "clube de clientes mercado",
+        "programa de fidelidade supermercado",
+        "cashback mercado bairro"
+      ],
+      "intent": "informational",
+      "budget_allocation_pct": 5,
+      "expected_cpc_range": "R$ 1.00–2.00",
+      "bid_strategy": "Máximo de cliques",
+      "copy_angle": "Educação. 'Tá chegando nosso clube de clientes. Quem compra R$ 50/semana tem desconto fixo.'",
+      "risk": "Ainda não há programa ativo. Só investir após Lume com módulo de fidelidade.",
+      "opportunity_keywords": [
+        {
+          "keyword": "promoção mercado arniqueira",
+          "intent": "commercial",
+          "volume_estimate": "Médio",
+          "expected_cpc": "R$ 1.50–3.00",
+          "rationale": "Alto volume de busca. Super Mix pode capturar com encarte semanal no GMB + WhatsApp."
+        }
+      ]
+    }
+  ],
+  "budget_reallocation_scenarios": {
+    "description": "O Mercado Super Mix não tem mídia estruturada hoje. Estes cenários projetam como reorganizar o mesmo budget (R$ 1.000-1.500/mês) de boost para campanha estruturada, e os impactos de leve aumento.",
+    "scenario_a_conservative": {
+      "name": "Conservador",
+      "total_budget_monthly": 1250,
+      "google_split": 0,
+      "meta_split": 1250,
+      "campaigns_structure": [
+        {
+          "campaign": "Alcance Local — Arniqueira/Águas Claras",
+          "platform": "Meta",
+          "budget_monthly": 750,
+          "objective": "Alcance (Awareness + Consideração)"
+        },
+        {
+          "campaign": "Tráfego WhatsApp — Retargeting",
+          "platform": "Meta",
+          "budget_monthly": 500,
+          "objective": "Tráfego (Conversão para WhatsApp)"
+        }
+      ],
+      "expected_leads_monthly": 150,
+      "expected_cpl": 8.3,
+      "expected_roas": 3,
+      "delta_leads": "+150 vs. 0 hoje",
+      "effort_weeks": 2,
+      "confidence": "media",
+      "risk_assessment": "Risco baixo. Mesmo budget, reorganizado. Depende apenas de Business Manager + pixel + WhatsApp Business."
+    },
+    "scenario_b_realistic": {
+      "name": "Realista (RECOMENDADO)",
+      "total_budget_monthly": 1500,
+      "google_split": 0,
+      "meta_split": 1500,
+      "campaigns_structure": [
+        {
+          "campaign": "Alcance Local — Arniqueira/Águas Claras",
+          "platform": "Meta",
+          "budget_monthly": 600,
+          "objective": "Alcance (Awareness)"
+        },
+        {
+          "campaign": "Tráfego WhatsApp — Cold Traffic",
+          "platform": "Meta",
+          "budget_monthly": 500,
+          "objective": "Tráfego (Conversão para WhatsApp)"
+        },
+        {
+          "campaign": "Retargeting — Stories + Engajamento",
+          "platform": "Meta",
+          "budget_monthly": 300,
+          "objective": "Tráfego (Retargeting 7 dias)"
+        },
+        {
+          "campaign": "Google Ads Local — Reserva",
+          "platform": "Google",
+          "budget_monthly": 100,
+          "objective": "Local (após Semana 3, LP no ar)"
+        }
+      ],
+      "expected_leads_monthly": 250,
+      "expected_cpl": 6,
+      "expected_roas": 4,
+      "delta_leads": "+250 vs. 0 hoje",
+      "effort_weeks": 3,
+      "confidence": "media",
+      "risk_assessment": "Risco médio. Requer Business Manager, pixel, WhatsApp Business, criativos novos e Stories diários. Retargeting reduz CPL em 30-50%. Google Ads Local adicionado após Semana 3."
+    },
+    "scenario_c_aggressive": {
+      "name": "Agressivo",
+      "total_budget_monthly": 2500,
+      "google_split": 500,
+      "meta_split": 2000,
+      "campaigns_structure": [
+        {
+          "campaign": "Alcance Local — Arniqueira + Águas Claras + Guará",
+          "platform": "Meta",
+          "budget_monthly": 800,
+          "objective": "Alcance (Awareness ampliado)"
+        },
+        {
+          "campaign": "Tráfego WhatsApp — Cold + Lookalike",
+          "platform": "Meta",
+          "budget_monthly": 700,
+          "objective": "Tráfego (Conversão + Lookalike)"
+        },
+        {
+          "campaign": "Retargeting — Multi-touch (7d + 30d)",
+          "platform": "Meta",
+          "budget_monthly": 400,
+          "objective": "Tráfego (Retargeting estendido)"
+        },
+        {
+          "campaign": "Google Ads Local — GMB + LP",
+          "platform": "Google",
+          "budget_monthly": 400,
+          "objective": "Local (busca ativa)"
+        },
+        {
+          "campaign": "Google Ads Search — Keywords de produto",
+          "platform": "Google",
+          "budget_monthly": 100,
+          "objective": "Search (após LP no ar)"
+        },
+        {
+          "campaign": "Teste YouTube Shorts — Padaria",
+          "platform": "Google",
+          "budget_monthly": 100,
+          "objective": "Awareness (vídeo curto)"
+        }
+      ],
+      "expected_leads_monthly": 450,
+      "expected_cpl": 5.5,
+      "expected_roas": 5,
+      "delta_leads": "+450 vs. 0 hoje",
+      "effort_weeks": 4,
+      "confidence": "baixa",
+      "risk_assessment": "Risco alto. Aumento de 100% no budget. Requer LP no ar, GMB otimizado, equipe para responder WhatsApp, e produção de vídeo. Não recomendado antes de 60 dias de dados no pixel."
+    },
+    "recommendation": "Cenário B (Realista) é o recomendado. O Super Mix não precisa aumentar o budget para ter resultado — precisa parar de desperdiçar o budget atual. R$ 1.500/mês estruturado com Meta Business Manager + pixel + WhatsApp + retargeting projeta 250 leads/mês (mensagens no WhatsApp) com CPL de R$ 6 e ROAS 4x. Google Ads Local entra após Semana 3. Cenário A é fallback se o operador não conseguir configurar retargeting. Cenário C só após 60 dias de dados e prova de que o CPL está estável."
+  },
+  "creative_testing_hypotheses": {
+    "description": "Testes A/B de criativos para lançamento de campanha estruturada no Meta Ads. Cada hipótese tem success_criteria numérico e budget definido.",
+    "hypotheses": [
+      {
+        "id": "H1",
+        "hypothesis": "Se usarmos criativos de 'pão saindo do forno' em vez de encartes de preço, o CTR será 2x maior porque ativa o gatilho de frescor e frequência diária da Cláudia.",
+        "angle": "Frescor / Rotina diária",
+        "format": "Reels (15-20 segundos)",
+        "hook": "Pão saindo do forno agora em Arniqueira 🔥",
+        "body": "Todo dia às 7h a gente tira o pão quentinho. Passa aqui no caminho de casa — tá a 5 minutos do seu condomínio. Rua 7, Chácara 61.",
+        "cta": "Manda mensagem no WhatsApp que a gente separa o seu 🥖",
+        "target_audience": "Mulheres 32-50 anos, Arniqueira/Águas Claras, interesse: culinária, família, comida saudável",
+        "success_criteria": "CTR > 2.5% e CPC < R$ 1.00 em 7 dias",
+        "testing_budget": 150,
+        "testing_duration_days": 7
+      },
+      {
+        "id": "H2",
+        "hypothesis": "Se usarmos o rosto do Vinícius no criativo com tom de 'vizinho', o engajamento será 40% maior porque ativa o diferencial de relacionamento pessoal que redes não têm.",
+        "angle": "Relacionamento / Vizinho de bairro",
+        "format": "Single image (foto do Vinícius + produto)",
+        "hook": "Eu sou o Vinícius. Te conheço pelo nome desde 2022.",
+        "body": "E sou eu que escolho a carne, a fruta e o pão que chegam na sua mesa. Não é rede. É bairro. É Arniqueira. É gente que cuida de gente.",
+        "cta": "Passa aqui hoje — ou manda mensagem no WhatsApp que a gente conversa 📲",
+        "target_audience": "Mulheres 35-50 anos, Arniqueira, classe média B, família com filhos",
+        "success_criteria": "Taxa de engajamento > 4% e mensagens no WhatsApp > 15 em 7 dias",
+        "testing_budget": 150,
+        "testing_duration_days": 7
+      },
+      {
+        "id": "H3",
+        "hypothesis": "Se usarmos criativos com 'fomo de estoque' ('chegou hoje, quantidade limitada'), o CPL do WhatsApp será 30% menor porque cria urgência de visita imediata.",
+        "angle": "Urgência / FOMO de produto fresco",
+        "format": "Story (imagem + texto)",
+        "hook": "Chegou filé mignon em promoção 🥩 Quantidade LIMITADA",
+        "body": "Só hoje: filé mignon R$ 45/kg. Fresco, acabou de chegar. Quando acabar, acabou. Manda mensagem que a gente separa o seu.",
+        "cta": "Clique no link do WhatsApp e reserva o seu 📲",
+        "target_audience": "Mulheres 32-50 anos, Arniqueira, interesse: churrasco, culinária, família",
+        "success_criteria": "CPL do WhatsApp < R$ 5.00 e taxa de conversão do clique > 12% em 5 dias",
+        "testing_budget": 120,
+        "testing_duration_days": 5
+      },
+      {
+        "id": "H4",
+        "hypothesis": "Se usarmos criativos de 'comparativo gentil' (Super Mix vs. Ultrabox para reposição), o ROAS será 20% maior porque qualifica o público e aumenta o ticket médio.",
+        "angle": "Comparativo / Educação de preço",
+        "format": "Carousel (3 cards)",
+        "hook": "Pra fazer a compra do mês, o atacado é melhor. Mas pra reposição de hoje?",
+        "body": "Card 1: Ultrabox = 3kg de carne (você não precisa). Card 2: Super Mix = 500g de filé mignon fresco (é o que você precisa). Card 3: + pão quentinho + fruta sem murcha. A 5 minutos de casa.",
+        "cta": "Manda mensagem com o que precisa que a gente separa 📲",
+        "target_audience": "Mulheres 32-50 anos, Arniqueira, classe média B, compra semanal",
+        "success_criteria": "Ticket médio dos leads > R$ 45 e ROAS > 4x em 10 dias",
+        "testing_budget": 200,
+        "testing_duration_days": 10
+      },
+      {
+        "id": "H5",
+        "hypothesis": "Se usarmos vídeos de 'bastidores' (Vinícius escolhendo fruta, açougue cortando carne), a frequência de visita da audiência retargeting aumentará 25% porque cria transparência e confiança.",
+        "angle": "Bastidores / Transparência",
+        "format": "Reels (30-45 segundos)",
+        "hook": "Você sabia que a gente escolhe a fruta uma por uma?",
+        "body": "Acompanha o Vinícius no hortifrúti de segunda. Ele não compra caixa fechada. Escolhe. Mexe. Cheira. Se não tá bom, não entra. É assim que a fruta chega na sua mesa.",
+        "cta": "Segue a gente no Instagram pra ver o que chegou hoje 👆",
+        "target_audience": "Retargeting: quem interagiu com Stories ou visitou o perfil nos últimos 7 dias",
+        "success_criteria": "Taxa de salvamento do Reels > 3% e aumento de seguidores > 20 em 7 dias",
+        "testing_budget": 100,
+        "testing_duration_days": 7
+      },
+      {
+        "id": "H6",
+        "hypothesis": "Se usarmos criativos com 'depoimento de cliente real' (Cláudia dizendo 'eu gosto dali porque eles me conhecem'), a taxa de conversão para WhatsApp será 35% maior porque ativa prova social e Job Social.",
+        "angle": "Prova social / Depoimento",
+        "format": "Single image (foto + citação) ou vídeo curto",
+        "hook": "'Eu gosto dali porque eles me conhecem.' — Dona Cláudia, cliente há 3 anos",
+        "body": "A Cláudia mora a 2 quarteirões. Vai 4 vezes por semana. Sabe o nome do açougueiro. Sabe que o pão sai às 7h. Sabe que a fruta é escolhida uma por uma. Não é cliente. É vizinha.",
+        "cta": "Venha ser vizinho também. Manda mensagem no WhatsApp 📲",
+        "target_audience": "Lookalike: base de seguidores do Instagram + interesses similares à Cláudia",
+        "success_criteria": "CPL do WhatsApp < R$ 5.50 e taxa de compartilhamento > 2% em 7 dias",
+        "testing_budget": 150,
+        "testing_duration_days": 7
+      }
+    ],
+    "testing_budget_total_week_1": 870
+  },
+  "daypart_optimization": {
+    "description": "Ajustes de lance por dia/hora baseados no comportamento da Cláudia (compra de reposição 3-5x/semana, principalmente fim de tarde/início de noite) e no padrão de supermercados de bairro.",
+    "adjustments": [
+      {
+        "day_time": "Segunda–Sexta 17h–20h",
+        "bid_adjustment_pct": 20,
+        "rationale": "Horário de pico de reposição: Cláudia chega do trabalho, percebe que falta algo para o jantar, decide onde comprar. Maior propensão de conversão."
+      },
+      {
+        "day_time": "Sábado 9h–12h",
+        "bid_adjustment_pct": 15,
+        "rationale": "Compra de reposição do fim de semana + pão quentinho da manhã. Alta frequência de visita."
+      },
+      {
+        "day_time": "Sábado 18h–21h",
+        "bid_adjustment_pct": 10,
+        "rationale": "Churrasco de sábado à noite — compra de açougue e cerveja. Ticket médio mais alto."
+      },
+      {
+        "day_time": "Domingo 10h–13h",
+        "bid_adjustment_pct": 10,
+        "rationale": "Compra de reposição de domingo antes do almoço. Pão para o café da manhã + itens esquecidos."
+      },
+      {
+        "day_time": "Segunda–Sexta 0h–6h",
+        "bid_adjustment_pct": -50,
+        "rationale": "Super Mix não abre 24h. Tráfego noturno é irrelevante e desperdiça budget."
+      },
+      {
+        "day_time": "Segunda–Sexta 9h–12h",
+        "bid_adjustment_pct": -20,
+        "rationale": "Horário de menor propensão de compra para reposição. A Cláudia está trabalhando ou cuidando da casa. Menor conversão."
+      }
+    ]
+  },
+  "key_insight": {
+    "headline": "O Super Mix queima R$ 18k/ano em boost sem pixel — migrar para campanha estruturada com o mesmo budget pode triplicar visitas sem aumentar investimento.",
+    "context": "O maior desperdício de mídia do projeto não é o budget baixo. É a ausência de estrutura. O mesmo R$ 1.500/mês, se organizado em Meta Business Manager com pixel, segmentação local, retargeting e criativos de produto fresco, gera 250 leads/mês (mensagens no WhatsApp) vs. zero mensurável hoje. O destravamento é técnico, não financeiro.",
+    "numbered_reasons": [
+      "(1) Boost pelo app gasta R$ 1.500/mês sem gerar nenhum dado acionável — não sabe quem viu, quem clicou, quem comprou.",
+      "(2) Meta Business Manager + pixel são gratuitos. A única barreira é configuração de 2-3 horas. Depois, o mesmo budget gera audiência acumulável, retargeting e mensuração real.",
+      "(3) Criativos de 'pão quentinho' e 'Vinícius te conhece' têm CTR 2-3x superior a encartes de preço — porque ativam o território de marca, não a briga de preço com o Ultrabox."
+    ],
+    "discussion_anchor": "O Vinícius precisa entender que o problema não é 'falta de dinheiro para marketing'. O problema é 'falta de estrutura para o dinheiro que já está indo'. R$ 1.500/mês é budget suficiente para dominar Arniqueira digitalmente — desde que pare de ser boost e vire campanha."
+  },
+  "honesty_alert": "Este plano de lançamento depende de 3 pré-requisitos que o Super Mix ainda não tem: (1) Meta Business Manager, (2) pixel instalado, (3) WhatsApp Business ativo. Se qualquer um deles não estiver pronto, a campanha estruturada não funciona. Além disso, o Vinícius acumula funções — responder o WhatsApp em tempo real é crítico para converter leads de mídia. Se o WhatsApp não for respondido em < 10 minutos, o CPL real será 2-3x maior que o projetado. A meta de 250 leads/mês é realista apenas se o atendimento via WhatsApp for consistente.",
+  "completed_at": "2026-06-16T01:00:00Z"
+}

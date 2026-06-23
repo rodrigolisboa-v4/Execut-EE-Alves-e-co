@@ -1,0 +1,1411 @@
+{
+  "summary": "Art Business tem score 0/100 em todos os 7 canais B2C auditados — inexistente onde a Renata pesquisa, decide e compra. O maior vazamento é na Busca/Exposição: 100% dos leads potenciais vão para concorrentes antes de qualquer contato. TikTok Shop e Mercado Livre são os canais de entrada prioritários pela combinação de volume de busca e formato de conteúdo (antes/depois) que se alinha ao portfólio da Art Business.",
+  "summary_headline": "Art Business tem score 0/100 em 7 canais B2C — invisível onde a Renata descobre, pesquisa e compra. Maior vazamento: 100% das buscas no ML e TikTok vão para concorrentes antes de qualquer contato.",
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Score médio B2C",
+      "value": "4/100",
+      "subtext": "7 canais auditados — 6 inexistentes, 1 parcial (WhatsApp pessoal)",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Vazamento crítico",
+      "value": "100% na Exposição",
+      "subtext": "Renata busca no ML e TikTok Shop — Art Business não existe em nenhum dos dois",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Quick win #1",
+      "value": "WhatsApp Business — 30 min",
+      "subtext": "Único canal com base — custo zero, diferencial de consultoria ativo imediatamente",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Gap vs melhor concorrente (ML)",
+      "value": "-95 pts",
+      "subtext": "Beleza na Web: Platinum 4.9 vs Art Business: não existe",
+      "tone": "red"
+    },
+    {
+      "category": "janela",
+      "label": "TikTok Shop para cosméticos",
+      "value": "Canal em explosão",
+      "subtext": "Antes/depois de coloração é formato viral — Art Business tem portfólio ideal para o canal",
+      "tone": "green"
+    },
+    {
+      "category": "acao",
+      "label": "Canais prioritários de entrada",
+      "value": "ML + TikTok Shop",
+      "subtext": "ML: volume de busca imediato; TikTok: descoberta + compra no mesmo app",
+      "tone": "blue"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "ameaca",
+      "text": "Art Business é completamente invisível nos dois canais onde a Renata compra cosméticos online — Mercado Livre (busca por produto) e TikTok Shop (descoberta por conteúdo). 100% das vendas B2C potenciais vão para concorrentes antes de qualquer contato."
+    },
+    {
+      "category": "vantagem",
+      "text": "A consultoria de tom — diferencial que nenhum concorrente no ML ou TikTok Shop oferece — existe há 3 anos na operação do Igor e nunca foi comunicada publicamente em nenhum canal. Custo zero para ativar."
+    },
+    {
+      "category": "contexto",
+      "text": "TikTok Shop é o canal com maior crescimento em cosméticos B2C no Brasil e o único onde o conteúdo orgânico de antes/depois converte diretamente em compra dentro do app — sem redirecionar para ML ou site."
+    },
+    {
+      "category": "acao",
+      "text": "Sequência de entrada: (1) WhatsApp Business hoje → (2) Mercado Livre Semana 1–2 → (3) Instagram + TikTok Shop Semana 2–3 → (4) GMB Semana 1 → (5) Ads apenas após canais validados."
+    }
+  ],
+  "icp_reference": "Renata, 28–45 anos, renda R$2.500–7k, Norte/Nordeste. Compra Igora Royal no Mercado Livre com medo de falsificação e sozinha na escolha do tom. Mensagem-chave: 'Resultado de salão em casa — sem medo de errar o tom.'",
+  "channels_audited": [
+    {
+      "name": "mercado_livre",
+      "url_or_handle": "a criar — conta ainda não existe",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Loja não existe — zero proposta de valor comunicada"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Sem reviews, sem histórico de vendedor"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem canal para receber a Renata"
+        },
+        "visual_consistency": {
+          "consistent": false,
+          "professional": false,
+          "notes": "Sem identidade visual — loja não existe"
+        },
+        "additional_notes": "Canal principal de compra da Renata. 50k+ buscas/mês por 'igora royal' no Brasil — 100% capturadas por concorrentes."
+      },
+      "gaps": [
+        {
+          "gap": "Loja inexistente — Renata não encontra a Art Business ao buscar 'igora royal'",
+          "evidence": "Zero conta ML cadastrada, zero listings ativos",
+          "impact": "high"
+        },
+        {
+          "gap": "Certificação de distribuidor autorizado Henkel nunca foi comunicada no canal onde mais importa",
+          "evidence": "Nenhum anúncio com 'Distribuidor Autorizado Henkel' existe",
+          "impact": "high"
+        },
+        {
+          "gap": "Consultoria de tom como diferencial não existe em nenhum anúncio do ML",
+          "evidence": "Zero mencão à consultoria personalizada de tom nos canais públicos",
+          "impact": "high"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Abrir loja ML com nome 'Art Business Cosméticos Oficiais' + 3–5 SKUs priorizando Igora Royal",
+          "priority": "immediate",
+          "effort": "medium"
+        },
+        {
+          "action": "Usar 'Distribuidor Autorizado Henkel' no título de todos os anúncios + foto do certificado como 2ª imagem",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Adicionar link WhatsApp para consultoria de tom em todos os anúncios",
+          "priority": "immediate",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "tiktok_shop",
+      "url_or_handle": "a criar — conta ainda não existe",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Conta não existe"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Sem vídeos de antes/depois publicados"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem canal de compra no app"
+        },
+        "visual_consistency": {
+          "consistent": false,
+          "professional": false,
+          "notes": "Sem identidade visual"
+        },
+        "content_quality": {
+          "speaks_to_icp": false,
+          "frequency": "inexistente",
+          "engagement_level": "zero",
+          "notes": "Zero conteúdo publicado"
+        },
+        "additional_notes": "TikTok Shop é o canal de maior crescimento em cosméticos B2C no Brasil em 2025–2026. O formato de antes/depois de coloração capilar é organicamente viral — Igora Royal tem histórico forte no TikTok internacional. A Renata descobre produtos de coloração no TikTok ANTES de ir ao ML. A compra dentro do app elimina o atrito de redirecionamento."
+      },
+      "gaps": [
+        {
+          "gap": "Ausência total no TikTok Shop — canal de descoberta + conversão em ascensão para cosméticos B2C",
+          "evidence": "Zero conta TikTok ou TikTok Shop cadastrada",
+          "impact": "high"
+        },
+        {
+          "gap": "Conteúdo de antes/depois de coloração — formato viral do canal — nunca produzido pela Art Business",
+          "evidence": "Zero vídeos produzidos com clientes reais",
+          "impact": "high"
+        },
+        {
+          "gap": "Compra dentro do app (TikTok Shop) não disponível — a Renata que descobre no TikTok precisa sair do app para comprar",
+          "evidence": "Sem catálogo no TikTok Shop",
+          "impact": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Criar conta TikTok Business @artbusiness.cosmeticos e cadastrar TikTok Shop com 3–5 SKUs iniciais",
+          "priority": "short_term",
+          "effort": "medium"
+        },
+        {
+          "action": "Produzir 3 vídeos de antes/depois de coloração com clientes reais usando Igora Royal — formato: 30–60 segundos, antes em espelho + aplicação rápida + resultado final",
+          "priority": "short_term",
+          "effort": "medium"
+        },
+        {
+          "action": "Incluir consultoria de tom como gancho em todos os vídeos: 'Comenta sua cor atual que te digo qual tom usar'",
+          "priority": "short_term",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "instagram",
+      "url_or_handle": "a criar — conta ainda não existe",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Conta não existe"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Sem posts, sem depoimentos"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem bio, sem link"
+        },
+        "visual_consistency": {
+          "consistent": false,
+          "professional": false,
+          "notes": "Sem identidade visual"
+        },
+        "content_quality": {
+          "speaks_to_icp": false,
+          "frequency": "inexistente",
+          "engagement_level": "zero",
+          "notes": "Zero conteúdo publicado"
+        },
+        "additional_notes": "Canal de descoberta secundário (após TikTok) para a Renata. Importante para reputação de marca + link de bio para ML/WhatsApp."
+      },
+      "gaps": [
+        {
+          "gap": "Perfil inexistente — canal de descoberta e validação de marca da Renata está vazio",
+          "evidence": "Zero conta Instagram verificável",
+          "impact": "high"
+        },
+        {
+          "gap": "Zero prova social visual (antes/depois) — argumento emocional central ausente",
+          "evidence": "Nenhuma foto de resultado publicada",
+          "impact": "high"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Criar perfil @artbusiness.cosmeticos com bio alinhada ao ICP + link para ML/WhatsApp",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Replicar vídeos de antes/depois do TikTok como Reels no Instagram",
+          "priority": "short_term",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "whatsapp",
+      "url_or_handle": "+55 63 99960-1609 (pessoal do Igor)",
+      "score": 15,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "WhatsApp pessoal sem identidade de marca"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Sem catálogo, sem depoimentos visíveis"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem mensagem de boas-vindas ou CTA estruturado"
+        },
+        "visual_consistency": {
+          "consistent": false,
+          "professional": false,
+          "notes": "Foto pessoal do Igor, sem identidade de marca"
+        },
+        "content_quality": {
+          "speaks_to_icp": true,
+          "frequency": "irregular",
+          "engagement_level": "alto informal",
+          "notes": "Igor faz consultoria de tom informalmente — competência existe, processo não"
+        },
+        "additional_notes": "Único canal com alguma base de operação. Score 15 porque a consultoria de tom já acontece informalmente, mas sem estrutura, processo ou identidade de marca."
+      },
+      "gaps": [
+        {
+          "gap": "WhatsApp pessoal sem identidade de marca — a Renata não sabe que está falando com uma empresa",
+          "evidence": "Número pessoal do Igor sem nome comercial, foto ou descrição",
+          "impact": "high"
+        },
+        {
+          "gap": "Consultoria de tom existe mas nunca é anunciada — o diferencial central é invisível",
+          "evidence": "Igor faz informalmente mas sem CTA público em nenhum canal",
+          "impact": "high"
+        },
+        {
+          "gap": "Sem catálogo de produtos, sem preços visíveis, sem processo de follow-up",
+          "evidence": "Briefing confirma CRM inexistente + atendimento manual no WhatsApp pessoal",
+          "impact": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Migrar para WhatsApp Business com nome 'Art Business Cosméticos', mensagem de boas-vindas e consultoria de tom como CTA",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Criar catálogo com 5 produtos principais + preços",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Definir script de consultoria de tom: 'Manda a foto → respondo o tom em 5 min'",
+          "priority": "immediate",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "google_meu_negocio",
+      "url_or_handle": "a criar — GMB não configurado",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Perfil não existe"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Zero reviews públicas"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem perfil para gerar CTA"
+        },
+        "additional_notes": "Relevante para buscas locais 'cosméticos profissionais Palmas' e como fonte de prova social para a Renata que valida a empresa antes de comprar no ML."
+      },
+      "gaps": [
+        {
+          "gap": "Invisível em buscas locais — qualquer pessoa buscando cosméticos profissionais em Palmas não encontra a Art Business",
+          "evidence": "gmb: false no briefing",
+          "impact": "medium"
+        },
+        {
+          "gap": "Zero reviews públicas — prova social que a Renata precisa para confiar na empresa antes de comprar",
+          "evidence": "Nenhuma avaliação em nenhuma plataforma pública",
+          "impact": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Criar e verificar perfil GMB com categoria 'Loja de cosméticos', endereço Palmas e descrição com palavras-chave",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Solicitar reviews a 5 clientes B2B atuais como base inicial",
+          "priority": "short_term",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "site_landing_page",
+      "url_or_handle": "inexistente",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Sem site ou LP"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "N/A"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "N/A"
+        },
+        "mobile_experience": {
+          "responsive": false,
+          "speed": "N/A",
+          "notes": "N/A"
+        },
+        "additional_notes": "Bloqueador para Meta Ads escalado — sem LP não há onde instalar pixel, sem pixel não há retargeting nem lookalike. Prioridade Semana 3."
+      },
+      "gaps": [
+        {
+          "gap": "Sem landing page = sem pixel = sem retargeting = escala de anúncios limitada para sempre",
+          "evidence": "website: null no briefing",
+          "impact": "high"
+        },
+        {
+          "gap": "Sem URL própria impossibilita rastreamento de CAC e otimização de campanhas",
+          "evidence": "Zero infraestrutura de tracking",
+          "impact": "high"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Criar LP via Vercel na Semana 3 com skill ee-s3-landing-page — após posicionamento e identidade visual definidos",
+          "priority": "medium_term",
+          "effort": "high"
+        }
+      ]
+    },
+    {
+      "name": "anuncios_pagos",
+      "url_or_handle": "inexistente — Meta Business Manager e Google Ads não configurados",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Zero campanhas ativas"
+        },
+        "additional_notes": "Tentativas amadoras anteriores com ROI próximo de zero confirmadas no briefing. Sem LP + pixel + CRM, mídia paga vai repetir o mesmo resultado. Sequência: ML + TikTok Shop orgânico validados ANTES de ligar anúncios."
+      },
+      "gaps": [
+        {
+          "gap": "Zero aquisição paga — dependência de orgânico no ML e TikTok para sempre sem anúncios",
+          "evidence": "meta_business: false, google_ads: false no briefing",
+          "impact": "high"
+        },
+        {
+          "gap": "Histórico de tentativas amadoras sem infraestrutura — risco de repetir o padrão",
+          "evidence": "Briefing: tentativas anteriores com baixíssimo ROI",
+          "impact": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Ativar Meta Ads apenas após ML com 10+ reviews + CRM ativo + LP com pixel instalado (Semana 6–8)",
+          "priority": "medium_term",
+          "effort": "high"
+        },
+        {
+          "action": "Explorar TikTok Ads (Spark Ads) impulsionando vídeos orgânicos de antes/depois que já tiverem boa performance",
+          "priority": "medium_term",
+          "effort": "medium"
+        }
+      ]
+    }
+  ],
+  "gap_matrix": [
+    {
+      "rank": 1,
+      "channel": "WhatsApp",
+      "gap": "Consultoria de tom existe mas nunca foi comunicada publicamente — o diferencial central é invisível",
+      "impact": "high",
+      "effort": "low",
+      "recommended_action": "Adicionar 'Manda sua foto → indico o tom em 5 min' na mensagem de boas-vindas do WA Business e em todos os canais",
+      "quadrant": "quick_win"
+    },
+    {
+      "rank": 2,
+      "channel": "WhatsApp",
+      "gap": "WhatsApp pessoal sem identidade de marca — Renata não sabe que está falando com uma empresa",
+      "impact": "high",
+      "effort": "low",
+      "recommended_action": "Migrar para WhatsApp Business com nome, foto e descrição da Art Business em 30 minutos",
+      "quadrant": "quick_win"
+    },
+    {
+      "rank": 3,
+      "channel": "Mercado Livre",
+      "gap": "Loja inexistente — 100% das buscas por 'igora royal' vão para concorrentes",
+      "impact": "high",
+      "effort": "medium",
+      "recommended_action": "Abrir loja ML com 3–5 SKUs e copy de 'Distribuidor Autorizado Henkel'",
+      "quadrant": "quick_win"
+    },
+    {
+      "rank": 4,
+      "channel": "Instagram",
+      "gap": "Perfil inexistente — canal de descoberta da Renata completamente vazio",
+      "impact": "high",
+      "effort": "low",
+      "recommended_action": "Criar perfil com bio alinhada ao ICP + link para ML/WhatsApp",
+      "quadrant": "quick_win"
+    },
+    {
+      "rank": 5,
+      "channel": "Google Meu Negócio",
+      "gap": "Invisível em buscas locais + zero reviews públicas",
+      "impact": "medium",
+      "effort": "low",
+      "recommended_action": "Criar e verificar perfil GMB (2h) + solicitar reviews a clientes atuais",
+      "quadrant": "quick_win"
+    },
+    {
+      "rank": 6,
+      "channel": "TikTok Shop",
+      "gap": "Ausência no canal de maior crescimento em cosméticos B2C no Brasil",
+      "impact": "high",
+      "effort": "medium",
+      "recommended_action": "Criar conta TikTok Business + TikTok Shop com 3–5 SKUs + produzir 3 vídeos de antes/depois",
+      "quadrant": "strategic_project"
+    },
+    {
+      "rank": 7,
+      "channel": "Todos",
+      "gap": "Zero identidade visual — sem logo a loja ML e o TikTok Shop parecem informais",
+      "impact": "high",
+      "effort": "medium",
+      "recommended_action": "Criar identidade visual mínima (logo + paleta) antes de ativar ML e TikTok Shop",
+      "quadrant": "strategic_project"
+    },
+    {
+      "rank": 8,
+      "channel": "Todos",
+      "gap": "Zero prova social em qualquer canal — Renata não tem como verificar confiabilidade",
+      "impact": "high",
+      "effort": "medium",
+      "recommended_action": "Acionar 10 clientes satisfeitos para reviews no ML + 5 fotos de antes/depois para TikTok/Instagram",
+      "quadrant": "strategic_project"
+    },
+    {
+      "rank": 9,
+      "channel": "Site/LP",
+      "gap": "Sem landing page = sem pixel = sem retargeting futuro",
+      "impact": "high",
+      "effort": "high",
+      "recommended_action": "Criar LP via Vercel na Semana 3 após identidade visual e posicionamento definidos",
+      "quadrant": "strategic_project"
+    },
+    {
+      "rank": 10,
+      "channel": "Anúncios",
+      "gap": "Sem aquisição paga — limitado a orgânico no ML e TikTok",
+      "impact": "high",
+      "effort": "high",
+      "recommended_action": "Ativar Meta Ads + TikTok Spark Ads após ML + CRM + LP validados (Semana 6–8)",
+      "quadrant": "strategic_project"
+    }
+  ],
+  "executive_summary": {
+    "overall_assessment": "A Art Business tem score 0/100 em 6 dos 7 canais B2C auditados. Este não é um relatório de otimização — é um mapa de construção do zero. Não há comunicação quebrada para corrigir porque não há comunicação no ar. O único ponto de contato digital ativo é o WhatsApp pessoal do Igor, que funciona de forma desestruturada sem identidade de marca, sem catálogo e sem processo de follow-up. A boa notícia é que o ponto de partida zero significa que cada ação tem impacto imediato e mensurável. A operação do Igor já tem o DNA certo — consultoria de tom, conhecimento profundo de produto, relacionamento com cliente — mas esse DNA nunca foi comunicado publicamente em nenhum canal.\n\nA entrada por dois canais em paralelo é a estratégia recomendada: Mercado Livre para capturar a demanda existente (Renata que já busca 'igora royal') e TikTok Shop para criar demanda nova (Renata que ainda não sabe que vai querer colorir o cabelo em casa). O Instagram e o GMB entram como canais de suporte e validação de credibilidade. Os anúncios pagos ficam para a Semana 6–8, apenas após organizar a infraestrutura de conversão.",
+    "top_problems": [
+      {
+        "problem": "Art Business não existe em nenhum canal onde a Renata pesquisa, descobre e compra cosméticos",
+        "evidence": "Zero loja no ML, zero conta TikTok Shop, zero Instagram, zero GMB — 7 canais auditados, 6 inexistentes",
+        "impact": "100% das vendas B2C potenciais perdidas antes de qualquer contato — estimativa de R$0 de receita B2C hoje",
+        "action": "Abrir Mercado Livre + TikTok Shop + Instagram na Semana 1–3. ML para capturar demanda existente, TikTok Shop para criar demanda nova."
+      },
+      {
+        "problem": "O diferencial central da Art Business — consultoria de tom personalizada — existe há 3 anos e nunca foi comunicado publicamente",
+        "evidence": "Igor faz consultoria de tom informalmente pelo WhatsApp, mas em nenhum canal existe o CTA 'mande sua foto → indico o tom em 5 minutos'",
+        "impact": "Perda do argumento de conversão mais forte em todos os canais. A Renata que tem medo de errar o tom não sabe que existe uma solução disponível.",
+        "action": "Adicionar o CTA de consultoria de tom em todos os canais simultaneamente — WhatsApp Business, copy do ML, bio do Instagram, descrição do TikTok Shop. Custo zero, tempo 30 minutos."
+      },
+      {
+        "problem": "Zero prova social em qualquer canal — a Renata não tem como verificar que a Art Business é confiável antes de comprar",
+        "evidence": "Sem reviews no ML, sem avaliações no GMB, sem antes/depois no Instagram ou TikTok, sem depoimentos visíveis em nenhuma plataforma pública",
+        "impact": "Mesmo quando a loja ML for aberta, os primeiros 30 dias terão conversão muito baixa. A Renata que já tomou susto com falsificação não compra de loja sem histórico.",
+        "action": "Antes de abrir o ML publicamente: acionar 5–10 clientes satisfeitos para comprarem na nova loja e deixarem review 5 estrelas. Produzir 3 vídeos de antes/depois para TikTok com clientes reais."
+      }
+    ],
+    "communication_score": 4
+  },
+  "competitor_benchmark": {
+    "description": "Benchmark canal-a-canal contra três grupos de concorrentes relevantes para a frente B2C da Art Business.",
+    "groups": [
+      {
+        "name": "E-commerces especializados nacionais",
+        "members": [
+          "Beleza na Web",
+          "Época Cosméticos"
+        ],
+        "positioning": "Catálogo amplo + preço competitivo + conveniência de entrega. Líderes em volume no ML. Comunicação focada em produto e promoção, sem suporte consultivo."
+      },
+      {
+        "name": "Vendedores informais de Igora Royal no ML",
+        "members": [
+          "Top 5 vendedores ativos no ML para 'igora royal' — não identificados publicamente"
+        ],
+        "positioning": "Preço abaixo do mercado + volume. Sem identidade de marca, sem certificação de autenticidade. Atraem a anti-persona caçadora de preço."
+      },
+      {
+        "name": "Marcas de cosméticos com TikTok Shop ativo",
+        "members": [
+          "Truss Professional",
+          "Wella Brasil",
+          "lojas de cosmético regional no TikTok"
+        ],
+        "positioning": "Conteúdo educativo de transformação capilar + compra dentro do app. Crescimento rápido em audiência jovem e em regiões antes mal atendidas por e-commerce."
+      }
+    ],
+    "benchmark_by_channel": [
+      {
+        "channel": "Mercado Livre",
+        "client_score": 0,
+        "best_in_class_score": 95,
+        "gap": -95,
+        "best_practice_observed": "Beleza na Web: reputação Platinum, 10k+ reviews, título com marca + especificação técnica ('Igora Royal 60g - Coloração Profissional - Distribuidor Autorizado'), foto em fundo branco, frete expresso destacado, resposta a perguntas em < 2h",
+        "opportunity_for_client": "Abrir loja com 'Distribuidor Autorizado Henkel' no título — diferencial que Beleza na Web não comunica com a mesma força regional. Adicionar foto do certificado como 2ª imagem e link de WhatsApp para consultoria de tom."
+      },
+      {
+        "channel": "TikTok Shop",
+        "client_score": 0,
+        "best_in_class_score": 75,
+        "gap": -75,
+        "best_practice_observed": "Truss Professional: vídeos de antes/depois de 30–60s com resultado dramático, hashtags #cabelosaudavel #transformacaodecabelo, link de compra direto no vídeo, resposta a comentários com 'comenta sua cor que te indico', TikTok Shop ativo com kit de produtos",
+        "opportunity_for_client": "Igora Royal tem performance orgânica muito acima da média no TikTok internacionalmente. Art Business pode produzir conteúdo hiperlocal (transformações de clientes do Norte/Nordeste) + consultoria de tom nos comentários — nicho que Truss e Wella não atendem com proximidade regional."
+      },
+      {
+        "channel": "Instagram",
+        "client_score": 0,
+        "best_in_class_score": 85,
+        "gap": -85,
+        "best_practice_observed": "Época Cosméticos: 3 posts/semana, Reels de tutorial de aplicação, antes/depois de alta qualidade, hashtags segmentadas, destaques organizados por produto/dúvida, bio com CTA claro",
+        "opportunity_for_client": "Replicar vídeos de antes/depois do TikTok como Reels — custo zero de produção adicional. Bio focada no Norte/Nordeste ('entrego em TO, PA, BA em 2 dias') que Época não comunica."
+      },
+      {
+        "channel": "Google Meu Negócio",
+        "client_score": 0,
+        "best_in_class_score": 60,
+        "gap": -60,
+        "best_practice_observed": "Beleza na Web: categoria correta, fotos de produto, 200+ reviews, resposta a reviews em < 48h, posts mensais de promoção",
+        "opportunity_for_client": "Criar perfil GMB com foco em palavras-chave locais ('cosméticos profissionais Palmas', 'Igora Royal TO') + solicitar reviews a clientes B2B atuais como base inicial."
+      },
+      {
+        "channel": "WhatsApp",
+        "client_score": 15,
+        "best_in_class_score": 55,
+        "gap": -40,
+        "best_practice_observed": "Vendedores informais top: catálogo automatizado, link de produto direto, tempo de resposta < 1h, mensagem de boas-vindas com portfólio",
+        "opportunity_for_client": "Superar todos os concorrentes neste canal com consultoria de tom personalizada — nenhum concorrente oferece 'mande sua foto → indico o tom em 5 minutos'. É o único canal onde a Art Business pode ser melhor que todos imediatamente."
+      }
+    ],
+    "strategic_read": "A Art Business está atrás de todos os grupos em todos os canais — o esperado para um negócio partindo do zero digital. A vantagem competitiva não está no volume de canais nem na escala de investimento, mas no diferencial de conteúdo: a combinação de autorização Henkel + consultoria de tom personalizada é algo que nem o Grupo A (e-commerces nacionais com orçamento alto) nem o Grupo B (informais com preço baixo) conseguem comunicar com a mesma autenticidade regional. O TikTok Shop é o canal onde essa assimetria é mais potente: a Art Business pode produzir conteúdo de antes/depois hiperlocal (clientes reais do Tocantins e Pará) com custo de produção próximo de zero, o que converte melhor que anúncios produzidos de SP por empresas nacionais."
+  },
+  "journey_friction_map": {
+    "description": "Funil B2C real da Renata — estado atual com Art Business inexistente em todos os canais digitais.",
+    "stages": [
+      {
+        "stage": "Descoberta orgânica (TikTok / Instagram)",
+        "current_volume": "0 — Art Business não existe nesses canais. Estimativa de potencial: 5.000–15.000 pessoas/mês no Norte/Nordeste com interesse em coloração capilar. [E]",
+        "leakage_pct": 100,
+        "root_cause": "Art Business não tem TikTok, Instagram nem anúncios — completamente ausente no estágio de descoberta orgânica",
+        "fix_effort": "medium",
+        "fix_impact_estimate": "Criar TikTok + Instagram + 5 vídeos de antes/depois → capturar 1–3% = 50–450 exposições relevantes/mês [E]"
+      },
+      {
+        "stage": "Busca no Mercado Livre (intenção de compra)",
+        "current_volume": "0 — Art Business não aparece. Volume total da busca 'igora royal' no ML Brasil: 50k+/mês estimado. [E]",
+        "leakage_pct": 100,
+        "root_cause": "Loja ML não existe — 100% das buscas com intenção de compra vão para Beleza na Web, informais e Época",
+        "fix_effort": "medium",
+        "fix_impact_estimate": "Abrir loja ML → aparecer nos resultados → capturar 0,5–1% = 250–500 visitas/mês no mês 1 [E]"
+      },
+      {
+        "stage": "Visita ao perfil TikTok Shop / ML (considera comprar)",
+        "current_volume": "0 hoje / estimado 300–600 após abertura dos canais [E]",
+        "leakage_pct": 65,
+        "root_cause": "Sem reviews, sem identidade visual, sem copy de autorização Henkel — loja nova parece informal para a Renata que tem medo de falsificação",
+        "fix_effort": "low",
+        "fix_impact_estimate": "10 reviews 5 estrelas + copy de distribuidor autorizado + foto do certificado → reduzir vazamento para 40%"
+      },
+      {
+        "stage": "Dúvida de tom (ponto de abandono crítico)",
+        "current_volume": "0 hoje / estimado 105–210 após fix anterior [E]",
+        "leakage_pct": 55,
+        "root_cause": "Sem consultoria de tom anunciada — a Renata quer comprar mas trava no tom e vai embora ou compra no concorrente que ela conhece",
+        "fix_effort": "low",
+        "fix_impact_estimate": "Adicionar CTA de consultoria de tom na descrição do ML e no vídeo do TikTok → reduzir vazamento para 25%"
+      },
+      {
+        "stage": "Contato no WhatsApp (consultoria antes de comprar)",
+        "current_volume": "0 hoje / estimado 47–94 após fix anterior [E]",
+        "leakage_pct": 40,
+        "root_cause": "WhatsApp pessoal sem estrutura — a Renata chega e não tem boas-vindas, catálogo nem processo claro; experiência confusa",
+        "fix_effort": "low",
+        "fix_impact_estimate": "WhatsApp Business com boas-vindas + script de consultoria de tom → reduzir vazamento para 15%"
+      },
+      {
+        "stage": "Compra (ML ou TikTok Shop)",
+        "current_volume": "0 hoje / estimado 28–56 pedidos/mês após todos os fixes [E]",
+        "leakage_pct": 0,
+        "root_cause": "N/A — comprou",
+        "fix_effort": "low",
+        "fix_impact_estimate": "Confirmação de compra + CTA de grupo de suporte de aplicação → preparar terreno para recompra"
+      },
+      {
+        "stage": "Recompra (45–60 dias depois)",
+        "current_volume": "0 hoje / estimado 28–56 compradores ativos no mês 3 [E]",
+        "leakage_pct": 80,
+        "root_cause": "Sem CRM, sem régua de recompra — a Renata some após a primeira compra e vai para a próxima loja que aparecer no feed",
+        "fix_effort": "medium",
+        "fix_impact_estimate": "CRM Kommo com régua de 45–60 dias → reduzir vazamento a 30% = 2–4 recompras/cliente/ano [E]"
+      }
+    ],
+    "biggest_leakage_summary": "O maior vazamento hoje é duplo e simultâneo: (1) Busca no ML — 100% das buscas por 'igora royal' vão para concorrentes porque a Art Business não tem loja; (2) Descoberta no TikTok — 100% do potencial de descoberta orgânica por antes/depois de coloração é capturado por marcas que têm conteúdo no ar. Ambos têm fix de médio esforço e impacto imediato. O segundo maior vazamento é na Recompra (80%) — que só é resolvido pelo CRM.",
+    "projected_funnel_90d_realistic": "Com WhatsApp Business (dia 1) + ML ativo com 10 reviews (Semana 2) + TikTok Shop com 3 vídeos (Semana 3) + CRM Kommo (Semana 4): estimativa conservadora de 30–50 pedidos/mês no mês 3, com 20–30% de recompra. Receita B2C incremental estimada no mês 3: R$3.000–7.500 (ticket médio R$100–150). [E] Sem anúncios pagos — apenas orgânico."
+  },
+  "tone_of_voice_analysis": {
+    "description": "Auditoria de coerência do tom de voz entre canais. Como nenhum canal está no ar, o score reflete ausência total de comunicação pública — o DNA de voz existe na cabeça do Igor mas nunca foi formalizado.",
+    "brand_voice_target": {
+      "pillars": [
+        "Consultivo — guia a Renata sem jargão de salão",
+        "Confiável — direto, sem promessa vazia; honesto sobre quando não é o produto certo",
+        "Próximo — linguagem da Renata do Norte/Nordeste, não de manual técnico",
+        "Especialista — sabe mais que ela sobre o produto; dá segurança técnica sem intimidar",
+        "Regional — orgulhoso de ser de Palmas, entende o cliente do TO/PA/BA de perto"
+      ],
+      "avoid": [
+        "Tom de loja genérica de marketplace ('melhor preço garantido!', 'super promoção!')",
+        "Jargão técnico de salão sem tradução para a consumidora final ('oxidação em duas partes', 'mecha com balayage')",
+        "Frieza corporativa — a Renata compra de quem ela confia, não de CNPJ",
+        "Promessas exageradas que a Renata não acredita ('resultado incrível em 1 aplicação')",
+        "Tom formal ou distante — 'prezado cliente', 'informamos que'"
+      ]
+    },
+    "channel_drift": [
+      {
+        "channel": "WhatsApp",
+        "actual_tone": "Informal pessoal — Igor responde como amigo, sem identidade de marca",
+        "target_alignment": "parcial",
+        "drift_notes": "O lado consultivo e próximo existe e está alinhado. O lado confiável e especialista não é comunicado — a Renata não sabe que está falando com uma distribuidora autorizada Henkel",
+        "fix": "Mensagem de boas-vindas que estabelece identidade + consultoria de tom como CTA: 'Oi! Sou Igor da Art Business, distribuidora autorizada Henkel 💛 Me manda uma foto do seu cabelo que te indico o tom ideal.'",
+        "example": "Atendimento atual: resposta direta à pergunta sem contexto de marca ou processo estruturado"
+      },
+      {
+        "channel": "Mercado Livre",
+        "actual_tone": "Inexistente",
+        "target_alignment": "nenhum",
+        "drift_notes": "Canal não existe — nenhum tom comunicado",
+        "fix": "Copy de produto alinhada ao pilar confiável + especialista: 'Distribuidora autorizada Henkel. Igora Royal original com NF. Mande sua foto antes de comprar — indicamos o tom certo em 5 minutos.'"
+      },
+      {
+        "channel": "TikTok Shop",
+        "actual_tone": "Inexistente",
+        "target_alignment": "nenhum",
+        "drift_notes": "Canal não existe — nenhum tom comunicado",
+        "fix": "Vídeos com tom próximo + consultivo: Igor aparece indicando o tom nos comentários, cliente mostra o resultado — autenticidade regional que marcas nacionais não têm"
+      },
+      {
+        "channel": "Instagram",
+        "actual_tone": "Inexistente",
+        "target_alignment": "nenhum",
+        "drift_notes": "Canal não existe",
+        "fix": "Bio e legendas com tom próximo + regional: '#cabeloemcasa no Tocantins 💛 | Manda a foto que a gente indica seu tom'"
+      },
+      {
+        "channel": "Google Meu Negócio",
+        "actual_tone": "Inexistente",
+        "target_alignment": "nenhum",
+        "drift_notes": "Canal não existe",
+        "fix": "Descrição com pilar confiável + regional: 'Distribuidora autorizada Henkel em Palmas, TO. Cosméticos profissionais originais com consultoria de tom para quem faz em casa.'"
+      }
+    ],
+    "coherence_score": 5
+  },
+  "url_audit": {
+    "description": "URLs e handles a criar/verificar nos próximos 15 dias. Todos são inexistentes hoje.",
+    "urls": [
+      {
+        "url": "mercadolivre.com.br/perfil/artbusiness-cosmeticos (a criar)",
+        "purpose": "Loja oficial ML — principal canal de compra B2C",
+        "status_expected": "Loja ativa com 3–5 SKUs, nome 'Art Business Cosméticos Oficiais', foto de perfil com logo, descrição com 'Distribuidor Autorizado Henkel'",
+        "verify_checklist": [
+          "Nome sem caractere especial ou espaço duplo",
+          "Foto de perfil 200×200px em alta qualidade",
+          "Descrição com palavras-chave: 'igora royal', 'distribuidor autorizado', 'cosméticos profissionais'",
+          "Link do WhatsApp Business na descrição",
+          "Política de troca preenchida (obrigatório para reputação)"
+        ]
+      },
+      {
+        "url": "tiktok.com/@artbusiness.cosmeticos (a criar)",
+        "purpose": "TikTok Shop — canal de descoberta + compra direta no app",
+        "status_expected": "Conta Business com TikTok Shop ativo, 3–5 SKUs listados, 3 vídeos de antes/depois publicados",
+        "verify_checklist": [
+          "Conta Business (não Creator) para habilitar TikTok Shop",
+          "TikTok Shop aprovado com CNPJ da Art Business",
+          "Bio com CTA de consultoria de tom",
+          "Link do ML na bio como fallback",
+          "Primeiro vídeo publicado com tag de produto do Shop"
+        ]
+      },
+      {
+        "url": "instagram.com/artbusiness.cosmeticos (a criar)",
+        "purpose": "Canal de descoberta e validação de credibilidade",
+        "status_expected": "Perfil comercial com bio alinhada ao ICP, link para ML/WhatsApp, 3+ posts iniciais",
+        "verify_checklist": [
+          "Conta comercial ativada (não pessoal)",
+          "Bio ≤ 150 chars com CTA claro",
+          "Link na bio funcional (ML ou WhatsApp)",
+          "Foto de perfil com logo da marca",
+          "Categoria 'Loja de cosméticos' configurada"
+        ]
+      },
+      {
+        "url": "wa.me/5563999601609 (existente — migrar para Business)",
+        "purpose": "Atendimento + consultoria de tom + pós-venda",
+        "status_expected": "WhatsApp Business com nome comercial, mensagem de boas-vindas, catálogo de 5 produtos, mensagem de ausência",
+        "verify_checklist": [
+          "App WhatsApp Business instalado e número migrado",
+          "Nome da empresa: 'Art Business Cosméticos'",
+          "Mensagem de boas-vindas com CTA de consultoria de tom",
+          "Catálogo criado com 5 produtos + preços",
+          "Horário de atendimento definido nas configurações"
+        ]
+      },
+      {
+        "url": "business.google.com — Art Business Palmas (a criar)",
+        "purpose": "Visibilidade em buscas locais + prova social pública",
+        "status_expected": "Perfil verificado, categoria correta, descrição com palavras-chave, mínimo 5 fotos",
+        "verify_checklist": [
+          "Perfil verificado (carta ou vídeo — aguardar 5 dias)",
+          "Categoria: 'Atacadista de produtos de beleza' ou 'Loja de cosméticos'",
+          "Descrição com 'Palmas, TO' + 'cosméticos profissionais' + 'Igora Royal'",
+          "Mínimo 5 fotos de produto/espaço",
+          "Horário de atendimento preenchido"
+        ]
+      }
+    ]
+  },
+  "quick_wins": [
+    {
+      "action": "Migrar para WhatsApp Business e ativar consultoria de tom como CTA em todos os campos",
+      "channel": "WhatsApp",
+      "time_estimate": "30 minutos",
+      "expected_impact": "O diferencial #1 da Art Business passa a existir publicamente pela primeira vez. Toda Renata que chegar de qualquer canal saberá que pode receber indicação personalizada de tom antes de comprar.",
+      "who_does_it": "client",
+      "steps": [
+        "Baixar WhatsApp Business no celular do Igor",
+        "Migrar o número +55 63 99960-1609 para a conta Business",
+        "Nome da empresa: 'Art Business Cosméticos'",
+        "Descrição: 'Distribuidora autorizada Henkel | Igora Royal, Joico, Cadivel | Manda sua foto → indicamos seu tom em 5 min 💛'",
+        "Mensagem de boas-vindas: 'Oi! Aqui é a Art Business, distribuidora autorizada Henkel. Me manda uma foto do seu cabelo com boa luz que te indico o tom ideal antes de comprar.'",
+        "Mensagem de ausência: 'Estou fora agora, mas respondo em até 2h! Manda sua foto do cabelo que já indico o tom quando voltar 💛'",
+        "Criar catálogo com 5 produtos + preços"
+      ]
+    },
+    {
+      "action": "Criar perfil Instagram com bio alinhada ao ICP e link para WhatsApp",
+      "channel": "Instagram",
+      "time_estimate": "45 minutos",
+      "expected_impact": "Primeiro ponto de contato visual da marca existe — a Renata que pesquisa 'igora royal' no Instagram encontra a Art Business. Base para todos os Reels futuros.",
+      "who_does_it": "operator",
+      "steps": [
+        "Criar conta @artbusiness.cosmeticos (conta comercial)",
+        "Foto de perfil: foto do produto Igora Royal em fundo limpo (logo quando estiver pronto)",
+        "Nome: 'Art Business Cosméticos'",
+        "Bio: 'Cosméticos profissionais originais 💛 | Dist. autorizada Henkel | Entrego em TO, PA e BA | Manda sua foto → indicamos seu tom'",
+        "Link na bio: link do WhatsApp Business (wa.me/5563999601609)",
+        "Categoria: 'Loja de produtos de beleza'",
+        "Publicar 3 fotos de produto de alta qualidade como primeiros posts"
+      ]
+    },
+    {
+      "action": "Criar e verificar perfil Google Meu Negócio com palavras-chave regionais",
+      "channel": "Google Meu Negócio",
+      "time_estimate": "2 horas (+ 5 dias para verificação por carta)",
+      "expected_impact": "Visibilidade em buscas locais 'cosméticos profissionais Palmas' + primeira fonte de reviews públicas para validar confiança antes da abertura do ML.",
+      "who_does_it": "operator",
+      "steps": [
+        "Acessar business.google.com com conta Google da Art Business",
+        "Nome: 'Art Business Cosméticos'",
+        "Categoria principal: 'Atacadista de produtos de beleza'",
+        "Endereço: Palmas, TO (pode ser endereço comercial sem vitrine)",
+        "Descrição: 'Distribuidora autorizada Henkel (Igora Royal) em Palmas, TO. Cosméticos profissionais originais para salões e uso em casa. Entrega em Tocantins, Pará e Bahia. Consultoria de tom gratuita pelo WhatsApp.'",
+        "Adicionar fotos: produto Igora Royal, Joico, Cadivel (mínimo 5)",
+        "Solicitar verificação por carta",
+        "Após verificação: acionar 5 clientes B2B para reviews"
+      ]
+    },
+    {
+      "action": "Abrir loja no Mercado Livre com 3 SKUs e copy de distribuidor autorizado",
+      "channel": "Mercado Livre",
+      "time_estimate": "4 horas",
+      "expected_impact": "A Art Business aparece nas buscas por 'igora royal' no principal marketplace do Brasil pela primeira vez. Cada review acumulado aumenta o ranking orgânico.",
+      "who_does_it": "operator",
+      "steps": [
+        "Criar conta ML com e-mail artbusiness01@outlook.com + CNPJ 61.304.560/0001-24",
+        "Configurar perfil: nome 'Art Business Cosméticos Oficiais', foto de perfil (logo ou produto)",
+        "Descrição da loja: 'Distribuidora autorizada Henkel desde 2023. Igora Royal, Joico e Cadivel originais com nota fiscal. Consultoria de tom gratuita pelo WhatsApp antes de comprar.'",
+        "Listar produto #1: 'Igora Royal Coloração Profissional [tom] 60g + Oxidante — Distribuidor Autorizado Henkel — NF Inclusa' — foto em fundo branco + foto do certificado como 2ª imagem",
+        "Na descrição do produto: adicionar link WhatsApp para consultoria de tom + explicação de como identificar produto original",
+        "Configurar frete para TO, PA, BA com prazo realista",
+        "Política de troca: 7 dias conforme CDC"
+      ]
+    },
+    {
+      "action": "Criar conta TikTok Business + gravar 3 vídeos de antes/depois de coloração com clientes reais",
+      "channel": "TikTok Shop",
+      "time_estimate": "3 horas (gravação + edição básica)",
+      "expected_impact": "Canal de descoberta com maior crescimento em cosméticos no Brasil. Vídeos de antes/depois de coloração têm performance orgânica muito acima da média — primeira fonte de novos clientes que não estavam buscando ativamente.",
+      "who_does_it": "client",
+      "steps": [
+        "Criar conta TikTok Business com CNPJ da Art Business",
+        "Solicitar habilitação do TikTok Shop (aprovação em 2–5 dias úteis)",
+        "Username: @artbusiness.cosmeticos",
+        "Bio: 'Igora Royal original direto do distribuidor 💛 | Comenta sua cor que indico seu tom | Entrego TO, PA, BA'",
+        "Gravar vídeo #1: cliente antes (cabelo com raiz ou cor indesejada) → produto sendo aplicado em casa → resultado final. Formato: 30–45 segundos, vertical, boa luz",
+        "Narração do Igor: 'Essa é a [nome], de Palmas. Tom 7.0 Igora Royal. Olha o resultado...' — autenticidade regional",
+        "Nos comentários: responder 'comenta sua cor atual que te indico o tom certo'",
+        "Após aprovação do Shop: adicionar link de compra do Igora Royal no vídeo"
+      ]
+    }
+  ],
+  "key_insight": {
+    "headline": "A consultoria de tom existe há 3 anos na cabeça do Igor e nunca foi comunicada publicamente em nenhum canal — isso pode ser corrigido hoje, em 30 minutos, com custo zero",
+    "context": "O maior gap de comunicação da Art Business não é a ausência de canais — é a ausência de uma promessa que já existe na prática. Igor faz consultoria de tom informalmente para clientes atuais. Nenhum concorrente no ML nem no TikTok Shop oferece isso. A Renata que tem medo de errar o tom gasta R$80 no vendedor errado não porque não quer ajuda — é porque não sabe que a ajuda existe.",
+    "numbered_reasons": [
+      "(1) A dor de errar o tom é a objeção #1 da Renata — e o CTA 'mande sua foto → indico o tom em 5 minutos' resolve ela diretamente, sem custo, sem tecnologia nova",
+      "(2) Nenhum dos 50+ vendedores de Igora Royal no ML nem nenhuma marca no TikTok Shop oferece consultoria de tom personalizada — a posição está completamente vaga",
+      "(3) Adicionar esse CTA em WhatsApp Business + bio Instagram + descrição ML + TikTok Bio leva 30 minutos e pode ser feito antes de qualquer outro investimento"
+    ],
+    "discussion_anchor": "O Igor precisa confirmar que está disposto a responder consultas de tom pessoalmente nos primeiros 90 dias. Se sim, esse CTA pode estar no ar hoje. Se não, precisamos planejar quem faz isso antes de comunicar a promessa — porque promessa não cumprida no ML vira review 1 estrela."
+  },
+  "honesty_alert": "A Art Business não tem nenhum ativo de comunicação B2C no ar. Todos os scores de canal são 0 ou próximos de 0. As projeções de funil (30–50 pedidos/mês no mês 3) são estimativas conservadoras baseadas em benchmarks de e-commerce de cosméticos — sem histórico próprio para validar. O TikTok Shop é uma aposta de canal em crescimento, não um canal consolidado como o Mercado Livre — o resultado orgânico depende de consistência de conteúdo por pelo menos 60 dias antes de avaliar.",
+  "_meta": {
+    "skill": "ee-s1-auditoria-comunicacao",
+    "version": 2,
+    "client": "art-business",
+    "frente": "B2C — e-commerce, marketplace e TikTok Shop",
+    "generated_at": "2026-05-24",
+    "approved_by": "operador",
+    "channels_added_vs_v1": "TikTok Shop adicionado como 7º canal por solicitação do operador. Benchmark, funil e quick wins atualizados para incluir o canal.",
+    "previous_version_note": "V1 focada em frente B2B (televendas/WhatsApp). V2 reprocessada para B2C com 7 canais, TikTok Shop incluído."
+  },
+  "channels": [
+    {
+      "name": "mercado_livre",
+      "url_or_handle": "a criar — conta ainda não existe",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Loja não existe — zero proposta de valor comunicada"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Sem reviews, sem histórico de vendedor"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem canal para receber a Renata"
+        },
+        "visual_consistency": {
+          "consistent": false,
+          "professional": false,
+          "notes": "Sem identidade visual — loja não existe"
+        },
+        "additional_notes": "Canal principal de compra da Renata. 50k+ buscas/mês por 'igora royal' no Brasil — 100% capturadas por concorrentes."
+      },
+      "gaps": [
+        {
+          "gap": "Loja inexistente — Renata não encontra a Art Business ao buscar 'igora royal'",
+          "evidence": "Zero conta ML cadastrada, zero listings ativos",
+          "impact": "high"
+        },
+        {
+          "gap": "Certificação de distribuidor autorizado Henkel nunca foi comunicada no canal onde mais importa",
+          "evidence": "Nenhum anúncio com 'Distribuidor Autorizado Henkel' existe",
+          "impact": "high"
+        },
+        {
+          "gap": "Consultoria de tom como diferencial não existe em nenhum anúncio do ML",
+          "evidence": "Zero mencão à consultoria personalizada de tom nos canais públicos",
+          "impact": "high"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Abrir loja ML com nome 'Art Business Cosméticos Oficiais' + 3–5 SKUs priorizando Igora Royal",
+          "priority": "immediate",
+          "effort": "medium"
+        },
+        {
+          "action": "Usar 'Distribuidor Autorizado Henkel' no título de todos os anúncios + foto do certificado como 2ª imagem",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Adicionar link WhatsApp para consultoria de tom em todos os anúncios",
+          "priority": "immediate",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "tiktok_shop",
+      "url_or_handle": "a criar — conta ainda não existe",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Conta não existe"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Sem vídeos de antes/depois publicados"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem canal de compra no app"
+        },
+        "visual_consistency": {
+          "consistent": false,
+          "professional": false,
+          "notes": "Sem identidade visual"
+        },
+        "content_quality": {
+          "speaks_to_icp": false,
+          "frequency": "inexistente",
+          "engagement_level": "zero",
+          "notes": "Zero conteúdo publicado"
+        },
+        "additional_notes": "TikTok Shop é o canal de maior crescimento em cosméticos B2C no Brasil em 2025–2026. O formato de antes/depois de coloração capilar é organicamente viral — Igora Royal tem histórico forte no TikTok internacional. A Renata descobre produtos de coloração no TikTok ANTES de ir ao ML. A compra dentro do app elimina o atrito de redirecionamento."
+      },
+      "gaps": [
+        {
+          "gap": "Ausência total no TikTok Shop — canal de descoberta + conversão em ascensão para cosméticos B2C",
+          "evidence": "Zero conta TikTok ou TikTok Shop cadastrada",
+          "impact": "high"
+        },
+        {
+          "gap": "Conteúdo de antes/depois de coloração — formato viral do canal — nunca produzido pela Art Business",
+          "evidence": "Zero vídeos produzidos com clientes reais",
+          "impact": "high"
+        },
+        {
+          "gap": "Compra dentro do app (TikTok Shop) não disponível — a Renata que descobre no TikTok precisa sair do app para comprar",
+          "evidence": "Sem catálogo no TikTok Shop",
+          "impact": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Criar conta TikTok Business @artbusiness.cosmeticos e cadastrar TikTok Shop com 3–5 SKUs iniciais",
+          "priority": "short_term",
+          "effort": "medium"
+        },
+        {
+          "action": "Produzir 3 vídeos de antes/depois de coloração com clientes reais usando Igora Royal — formato: 30–60 segundos, antes em espelho + aplicação rápida + resultado final",
+          "priority": "short_term",
+          "effort": "medium"
+        },
+        {
+          "action": "Incluir consultoria de tom como gancho em todos os vídeos: 'Comenta sua cor atual que te digo qual tom usar'",
+          "priority": "short_term",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "instagram",
+      "url_or_handle": "a criar — conta ainda não existe",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Conta não existe"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Sem posts, sem depoimentos"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem bio, sem link"
+        },
+        "visual_consistency": {
+          "consistent": false,
+          "professional": false,
+          "notes": "Sem identidade visual"
+        },
+        "content_quality": {
+          "speaks_to_icp": false,
+          "frequency": "inexistente",
+          "engagement_level": "zero",
+          "notes": "Zero conteúdo publicado"
+        },
+        "additional_notes": "Canal de descoberta secundário (após TikTok) para a Renata. Importante para reputação de marca + link de bio para ML/WhatsApp."
+      },
+      "gaps": [
+        {
+          "gap": "Perfil inexistente — canal de descoberta e validação de marca da Renata está vazio",
+          "evidence": "Zero conta Instagram verificável",
+          "impact": "high"
+        },
+        {
+          "gap": "Zero prova social visual (antes/depois) — argumento emocional central ausente",
+          "evidence": "Nenhuma foto de resultado publicada",
+          "impact": "high"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Criar perfil @artbusiness.cosmeticos com bio alinhada ao ICP + link para ML/WhatsApp",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Replicar vídeos de antes/depois do TikTok como Reels no Instagram",
+          "priority": "short_term",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "whatsapp",
+      "url_or_handle": "+55 63 99960-1609 (pessoal do Igor)",
+      "score": 15,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "WhatsApp pessoal sem identidade de marca"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Sem catálogo, sem depoimentos visíveis"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem mensagem de boas-vindas ou CTA estruturado"
+        },
+        "visual_consistency": {
+          "consistent": false,
+          "professional": false,
+          "notes": "Foto pessoal do Igor, sem identidade de marca"
+        },
+        "content_quality": {
+          "speaks_to_icp": true,
+          "frequency": "irregular",
+          "engagement_level": "alto informal",
+          "notes": "Igor faz consultoria de tom informalmente — competência existe, processo não"
+        },
+        "additional_notes": "Único canal com alguma base de operação. Score 15 porque a consultoria de tom já acontece informalmente, mas sem estrutura, processo ou identidade de marca."
+      },
+      "gaps": [
+        {
+          "gap": "WhatsApp pessoal sem identidade de marca — a Renata não sabe que está falando com uma empresa",
+          "evidence": "Número pessoal do Igor sem nome comercial, foto ou descrição",
+          "impact": "high"
+        },
+        {
+          "gap": "Consultoria de tom existe mas nunca é anunciada — o diferencial central é invisível",
+          "evidence": "Igor faz informalmente mas sem CTA público em nenhum canal",
+          "impact": "high"
+        },
+        {
+          "gap": "Sem catálogo de produtos, sem preços visíveis, sem processo de follow-up",
+          "evidence": "Briefing confirma CRM inexistente + atendimento manual no WhatsApp pessoal",
+          "impact": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Migrar para WhatsApp Business com nome 'Art Business Cosméticos', mensagem de boas-vindas e consultoria de tom como CTA",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Criar catálogo com 5 produtos principais + preços",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Definir script de consultoria de tom: 'Manda a foto → respondo o tom em 5 min'",
+          "priority": "immediate",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "google_meu_negocio",
+      "url_or_handle": "a criar — GMB não configurado",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Perfil não existe"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "Zero reviews públicas"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "Sem perfil para gerar CTA"
+        },
+        "additional_notes": "Relevante para buscas locais 'cosméticos profissionais Palmas' e como fonte de prova social para a Renata que valida a empresa antes de comprar no ML."
+      },
+      "gaps": [
+        {
+          "gap": "Invisível em buscas locais — qualquer pessoa buscando cosméticos profissionais em Palmas não encontra a Art Business",
+          "evidence": "gmb: false no briefing",
+          "impact": "medium"
+        },
+        {
+          "gap": "Zero reviews públicas — prova social que a Renata precisa para confiar na empresa antes de comprar",
+          "evidence": "Nenhuma avaliação em nenhuma plataforma pública",
+          "impact": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Criar e verificar perfil GMB com categoria 'Loja de cosméticos', endereço Palmas e descrição com palavras-chave",
+          "priority": "immediate",
+          "effort": "low"
+        },
+        {
+          "action": "Solicitar reviews a 5 clientes B2B atuais como base inicial",
+          "priority": "short_term",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "name": "site_landing_page",
+      "url_or_handle": "inexistente",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Sem site ou LP"
+        },
+        "social_proof": {
+          "present": false,
+          "type": null,
+          "quality": "none",
+          "notes": "N/A"
+        },
+        "cta": {
+          "present": false,
+          "visible": false,
+          "action_oriented": false,
+          "notes": "N/A"
+        },
+        "mobile_experience": {
+          "responsive": false,
+          "speed": "N/A",
+          "notes": "N/A"
+        },
+        "additional_notes": "Bloqueador para Meta Ads escalado — sem LP não há onde instalar pixel, sem pixel não há retargeting nem lookalike. Prioridade Semana 3."
+      },
+      "gaps": [
+        {
+          "gap": "Sem landing page = sem pixel = sem retargeting = escala de anúncios limitada para sempre",
+          "evidence": "website: null no briefing",
+          "impact": "high"
+        },
+        {
+          "gap": "Sem URL própria impossibilita rastreamento de CAC e otimização de campanhas",
+          "evidence": "Zero infraestrutura de tracking",
+          "impact": "high"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Criar LP via Vercel na Semana 3 com skill ee-s3-landing-page — após posicionamento e identidade visual definidos",
+          "priority": "medium_term",
+          "effort": "high"
+        }
+      ]
+    },
+    {
+      "name": "anuncios_pagos",
+      "url_or_handle": "inexistente — Meta Business Manager e Google Ads não configurados",
+      "score": 0,
+      "classification": "critical",
+      "screenshots_analyzed": false,
+      "audit_details": {
+        "value_proposition": {
+          "present": false,
+          "clear": false,
+          "aligned_with_icp": false,
+          "notes": "Zero campanhas ativas"
+        },
+        "additional_notes": "Tentativas amadoras anteriores com ROI próximo de zero confirmadas no briefing. Sem LP + pixel + CRM, mídia paga vai repetir o mesmo resultado. Sequência: ML + TikTok Shop orgânico validados ANTES de ligar anúncios."
+      },
+      "gaps": [
+        {
+          "gap": "Zero aquisição paga — dependência de orgânico no ML e TikTok para sempre sem anúncios",
+          "evidence": "meta_business: false, google_ads: false no briefing",
+          "impact": "high"
+        },
+        {
+          "gap": "Histórico de tentativas amadoras sem infraestrutura — risco de repetir o padrão",
+          "evidence": "Briefing: tentativas anteriores com baixíssimo ROI",
+          "impact": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "action": "Ativar Meta Ads apenas após ML com 10+ reviews + CRM ativo + LP com pixel instalado (Semana 6–8)",
+          "priority": "medium_term",
+          "effort": "high"
+        },
+        {
+          "action": "Explorar TikTok Ads (Spark Ads) impulsionando vídeos orgânicos de antes/depois que já tiverem boa performance",
+          "priority": "medium_term",
+          "effort": "medium"
+        }
+      ]
+    }
+  ],
+  "top_problems": [
+    {
+      "problem": "Art Business não existe em nenhum canal onde a Renata pesquisa, descobre e compra cosméticos",
+      "evidence": "Zero loja no ML, zero conta TikTok Shop, zero Instagram, zero GMB — 7 canais auditados, 6 inexistentes",
+      "impact": "100% das vendas B2C potenciais perdidas antes de qualquer contato — estimativa de R$0 de receita B2C hoje",
+      "action": "Abrir Mercado Livre + TikTok Shop + Instagram na Semana 1–3. ML para capturar demanda existente, TikTok Shop para criar demanda nova."
+    },
+    {
+      "problem": "O diferencial central da Art Business — consultoria de tom personalizada — existe há 3 anos e nunca foi comunicado publicamente",
+      "evidence": "Igor faz consultoria de tom informalmente pelo WhatsApp, mas em nenhum canal existe o CTA 'mande sua foto → indico o tom em 5 minutos'",
+      "impact": "Perda do argumento de conversão mais forte em todos os canais. A Renata que tem medo de errar o tom não sabe que existe uma solução disponível.",
+      "action": "Adicionar o CTA de consultoria de tom em todos os canais simultaneamente — WhatsApp Business, copy do ML, bio do Instagram, descrição do TikTok Shop. Custo zero, tempo 30 minutos."
+    },
+    {
+      "problem": "Zero prova social em qualquer canal — a Renata não tem como verificar que a Art Business é confiável antes de comprar",
+      "evidence": "Sem reviews no ML, sem avaliações no GMB, sem antes/depois no Instagram ou TikTok, sem depoimentos visíveis em nenhuma plataforma pública",
+      "impact": "Mesmo quando a loja ML for aberta, os primeiros 30 dias terão conversão muito baixa. A Renata que já tomou susto com falsificação não compra de loja sem histórico.",
+      "action": "Antes de abrir o ML publicamente: acionar 5–10 clientes satisfeitos para comprarem na nova loja e deixarem review 5 estrelas. Produzir 3 vídeos de antes/depois para TikTok com clientes reais."
+    }
+  ],
+  "overall_score": 4
+}

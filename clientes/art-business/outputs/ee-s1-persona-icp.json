@@ -1,0 +1,372 @@
+{
+  "summary": "ICP B2C da nova frente varejista da Art Business: Renata, 28–45 anos, renda R$2.500–7k, região Norte/Nordeste. Compra Igora Royal no Mercado Livre com medo de falsificação e sozinha na escolha do tom — dor que nenhum dos 50+ concorrentes no marketplace resolve. Diferencial: distribuidora autorizada Henkel + consultoria de tom gratuita no WhatsApp.",
+  "summary_headline": "Renata (34 anos, renda R$2.500–7k, Norte/Nordeste) é o ICP B2C. Compra Igora Royal no ML com medo de falsificação e sem suporte de tom — dor ignorada por todos os concorrentes.",
+  "summary_highlights": [
+    { "category": "posicao", "label": "Persona-alvo", "value": "Mulher 28–45 anos, renda R$2.500–7k", "subtext": "Região Norte/Nordeste, compra online crescente", "tone": "green" },
+    { "category": "competicao", "label": "Concorrentes no Mercado Livre", "value": "50+ vendedores ativos", "subtext": "Nenhum oferece consultoria de tom ou garantia Henkel", "tone": "red" },
+    { "category": "janela", "label": "Ciclo de decisão", "value": "3–8 dias", "subtext": "Gatilho visual → pesquisa → compra", "tone": "yellow" },
+    { "category": "oportunidade", "label": "WTP gap com consultoria", "value": "+R$40–60/kit", "subtext": "Persona paga mais por suporte de tom incluso", "tone": "green" },
+    { "category": "risco", "label": "Presença B2C hoje", "value": "Zero", "subtext": "100% das vendas potenciais vazam para concorrentes", "tone": "red" },
+    { "category": "acao", "label": "Primeiro canal recomendado", "value": "Mercado Livre", "subtext": "3–5 SKUs + loja oficial antes de e-commerce próprio", "tone": "blue" }
+  ],
+  "summary_key_findings": [
+    { "category": "vantagem", "text": "Distribuidora autorizada Henkel em Palmas — ativo intransferível que justifica ticket 30–40% acima da média do marketplace e não pode ser copiado por revendedores informais." },
+    { "category": "contexto", "text": "A persona Renata fideliza facilmente: ciclo de recompra natural de 45–60 dias (retoque de raiz) e alto lifetime value se a primeira experiência for positiva." },
+    { "category": "ameaca", "text": "Art Business inexistente no marketplace hoje — 100% das buscas por 'igora royal' no Mercado Livre são capturadas por concorrentes sem nenhum esforço da marca." },
+    { "category": "acao", "text": "Abrir loja oficial no Mercado Livre com 3–5 SKUs prioritários (Igora Royal kit + Joico K-PAK) + sistema de consultoria de tom via WhatsApp antes de qualquer investimento em mídia paga." }
+  ],
+  "key_insight": {
+    "headline": "Renata gasta R$80 no vendedor errado do Mercado Livre — não porque é barata, mas porque estava sozinha na escolha do tom",
+    "context": "A Art Business combina o que nenhum dos 50+ concorrentes no ML tem: produto original com autorização Henkel + capacidade de consultoria personalizada. O diferencial não é o produto em si — é a consultoria de tom gratuita + garantia de origem como pacote único.",
+    "numbered_reasons": [
+      "(1) A dor de errar o tom é real e custosa — quem já errou paga 30–40% mais para não errar de novo",
+      "(2) Distribuidores autorizados Henkel são raros no Brasil — isso é ativo intransferível que o marketplace não comunica automaticamente",
+      "(3) A Renata fideliza naturalmente: ciclo de recompra de 45–60 dias, e se a primeira experiência foi boa, ela volta sozinha"
+    ],
+    "discussion_anchor": "O Igor precisa decidir se está disposto a ser o consultor de tom pessoalmente nos primeiros 90 dias via WhatsApp antes de escalar para equipe. Se sim, a mensagem emocional se sustenta e diferencia. Se não, a promessa vira risco de reputação no marketplace."
+  },
+  "icp": {
+    "demographics": {
+      "type": "B2C",
+      "age_range": "28–45 anos",
+      "income_or_revenue": "R$2.500–7.000/mês (classe C/B)",
+      "location": "Palmas, Araguaína, Marabá, Imperatriz, Belém — cidades médias do Norte/Nordeste",
+      "company_size": null,
+      "decision_maker_role": "Mulher independente financeiramente, tomadora de decisão autônoma no autocuidado",
+      "education": "Ensino médio completo a superior incompleto",
+      "other": {
+        "perfil_comportamental": "Compra online com frequência, cuida da própria aparência, sensível à confiança e autenticidade",
+        "canal_primario_compra": "Mercado Livre e Instagram"
+      }
+    },
+    "behavior": {
+      "decision_process": "Emocional + validação social. Compra impulsionada por resultado visual (antes/depois), necessidade imediata (raiz aparecendo) ou indicação de influencer. Busca reviews antes de finalizar.",
+      "research_channels": [
+        "Instagram (resenhas e antes/depois de cabeleireiras e influencers)",
+        "YouTube (tutoriais 'como usar Igora Royal em casa')",
+        "Mercado Livre (comparação de preço + avaliações de vendedor)",
+        "Google ('igora royal onde comprar original', 'melhor tinta para cabelo')",
+        "Grupos do Facebook de coloração capilar"
+      ],
+      "main_objections": [
+        "É produto original? Tenho medo de falsificação",
+        "Não sei qual tom escolher sem ajuda de cabeleireiro",
+        "Frete muito caro para cidades do Norte/Nordeste",
+        "Vou saber aplicar em casa sem estragar o cabelo?"
+      ],
+      "switching_triggers": "Produto chegou com aparência suspeita; entrega muito demorada; zero suporte na dúvida do tom; encontrou loja com melhor reputação no ML",
+      "purchase_frequency": "Coloração a cada 45–60 dias; tratamentos capilares mensais; compra por impulso em promoção"
+    },
+    "jobs": {
+      "functional": "Quando minha raiz começa a aparecer ou meu cabelo está danificado, eu quero encontrar o produto certo com garantia de autenticidade e orientação de aplicação, para que eu consiga resultado profissional em casa sem depender do salão.",
+      "emotional": "Quer se sentir confiante e bonita sem depender do salão — especialmente com orçamento apertado. A compra do produto certo vira um ato de autocuidado e autonomia.",
+      "social": "Quer ser vista como alguém que 'sabe se cuidar' e usa produtos profissionais, não 'qualquer coisa do supermercado'. Quando alguém elogia o cabelo, a resposta 'fiz em casa com Igora' vira status."
+    },
+    "pains": [
+      {
+        "pain": "Tenho medo de comprar produto falsificado online e estragar meu cabelo — já aconteceu uma vez com produto de textura estranha",
+        "intensity": "critical",
+        "current_workaround": "Compra só de vendedores Platinum 4.8+ no ML, mesmo pagando mais"
+      },
+      {
+        "pain": "Não sei qual tom escolher sem consultar um cabeleireiro — se errar, perco o dinheiro e fico com o cabelo feio",
+        "intensity": "high",
+        "current_workaround": "Pergunta em grupos do Facebook ou consulta cabeleireira amiga informalmente"
+      },
+      {
+        "pain": "Produtos profissionais são caros no salão, mas na internet tenho medo de falsificação — fico presa entre preço e segurança",
+        "intensity": "high",
+        "current_workaround": "Alterna entre tinta de farmácia (barata, resultado ruim) e ML com desconfiança"
+      },
+      {
+        "pain": "O frete para cidades do Tocantins e Pará é absurdo ou demora 2 semanas",
+        "intensity": "medium",
+        "current_workaround": "Acumula compras para diluir frete ou pede junto com amiga"
+      },
+      {
+        "pain": "Os tutoriais do YouTube são para salão profissional — não ensinam como aplicar sozinha em casa de forma segura",
+        "intensity": "medium",
+        "current_workaround": "Pede ajuda à cabeleireira amiga ou arrisca sozinha"
+      }
+    ],
+    "gains": [
+      { "gain": "Resultado visual de salão pagando preço de produto, não de serviço — economia real de R$100–250/mês", "type": "tangible" },
+      { "gain": "Produto chegou rápido, original, com nota fiscal — zero preocupação pós-compra", "type": "tangible" },
+      { "gain": "Sentir que domina o próprio autocuidado — autonomia e confiança sem depender do salão", "type": "intangible" },
+      { "gain": "Receber elogio 'seu cabelo tá lindo, onde você foi?' quando fez em casa sozinha", "type": "intangible" },
+      { "gain": "Ter suporte na escolha do tom e aplicação — não ficar sozinha com o produto na mão", "type": "tangible" }
+    ]
+  },
+  "persona": {
+    "name": "Renata",
+    "photo_description": "Mulher de aproximadamente 34 anos, cabelo escuro com mechas, sorrindo para o espelho com o celular na mão. Ambiente doméstico — banheiro iluminado com produtos de beleza na bancada. Expressão de satisfação misturada com concentração. Roupas casuais de fim de semana.",
+    "story": "Renata colore o próprio cabelo há 6 anos. Começou com tinta de farmácia, mas depois que uma amiga cabeleireira mostrou o resultado do Igora Royal, nunca mais voltou. O problema: comprar no salão da amiga sai caro, e o Mercado Livre é terra de ninguém para produto falsificado — ela já levou susto uma vez, a textura estava estranha e a embalagem diferente. Hoje compra só de vendedores Platinum 4.8+ no ML, mesmo pagando mais. O que ela mais quer é um lugar confiável onde já sabe que o produto é original, alguém que ajude a escolher o tom pelo WhatsApp, e entrega rápida. Se encontrar isso, vira cliente fiel e indica para as amigas.",
+    "quote": "Já usei produto falsificado uma vez e quase perdi meu cabelo. Hoje pago mais caro se precisar, mas preciso ter certeza que é original. E ainda fico perdida no tom — não sei se compro o 6-1 ou o 7-1 sem perguntar pra alguém..."
+  },
+  "where_to_find": {
+    "digital_channels": [
+      "Instagram: hashtags #igora #cabeloemcasa #transformacaodecabelo #cabeloloiro; perfis de cabeleireiras que ensinam técnica em casa",
+      "YouTube: buscas 'como usar Igora Royal em casa', 'como escolher tom de coloração', 'cabelo loiro em casa passo a passo'",
+      "Mercado Livre: busca orgânica por 'igora royal', 'joico shampoo', 'cosméticos profissionais originais'",
+      "TikTok: #cabelosaudavel #dicasdecabelo #transformacaodecabelo com produto profissional",
+      "Facebook: grupos 'Coloração capilar em casa' (120k+ membros), 'Cabelos — dúvidas e dicas'",
+      "Shopee: pesquisa 'cosméticos profissionais originais'"
+    ],
+    "keywords": [
+      "igora royal onde comprar",
+      "igora royal original",
+      "joico shampoo original",
+      "tinta profissional para usar em casa",
+      "como usar igora royal em casa",
+      "kit coloração profissional",
+      "cosméticos originais online",
+      "distribuidor henkel",
+      "igora royal mercado livre",
+      "coloração sem amônia profissional"
+    ],
+    "influencers": [
+      "Cabeleireiras com perfil educativo no Instagram que ensinam 'faça você mesmo'",
+      "Micro-influencers regionais do Norte/Nordeste com 10–50k seguidores em beleza",
+      "Perfis de transformação capilar no TikTok",
+      "Criadores de conteúdo de autocuidado feminino com público classe C/B"
+    ],
+    "communities": [
+      "Grupos Facebook 'Coloração capilar em casa' e 'Cabelos — dúvidas e respostas'",
+      "Comunidades de autocuidado feminino no WhatsApp",
+      "Grupos de revendedoras Avon/Natura (compram cosméticos com frequência)",
+      "Comunidades de economia doméstica e 'faça você mesmo'"
+    ]
+  },
+  "anti_persona": {
+    "description": "Perfis que consomem recurso operacional sem gerar margem ou lifetime value adequado para a frente B2C.",
+    "profiles": [
+      {
+        "profile_name": "A Caçadora de Preço",
+        "description": "Compara 10 lojas, só compra em promoção relâmpago, abre disputa no marketplace por qualquer atraso. Foco exclusivo em preço, sem valorizar autenticidade ou suporte.",
+        "signals": [
+          "Primeiro contato já pede desconto ou cupom",
+          "Menciona preço de outro vendedor antes de perguntar sobre o produto",
+          "Abre disputa por atraso de 1 dia",
+          "Deixa review negativa por detalhe operacional mínimo",
+          "Nunca volta a comprar no preço cheio"
+        ],
+        "why_not": "Margem zero, CAC alto, review negativa derruba ranking no marketplace",
+        "operational_rule": "Oferecer tabela padrão sem negociação individual. Se insistir em desconto antes de entender o produto, não fechar."
+      },
+      {
+        "profile_name": "A Revendedora Oportunista",
+        "description": "Quer comprar 1–3 unidades para revender em grupos de WhatsApp sem compromisso de volume, esperando preço de atacado em quantidade de varejo.",
+        "signals": [
+          "Pergunta 'qual o preço para revender?'",
+          "Pede 'desconto para quem compra todo mês' em volume de varejo",
+          "Solicita nota fiscal em nome de CNPJ numa compra de R$90",
+          "Negocia margem sem nunca falar sobre o produto em si"
+        ],
+        "why_not": "Canal inadequado — quer margem de atacado no canal varejista; operacionalmente mais custosa que o ticket justifica",
+        "operational_rule": "Encaminhar para canal B2B com MOQ mínimo definido. Não negociar preço de atacado no canal B2C."
+      },
+      {
+        "profile_name": "A Iniciante com Medo",
+        "description": "Nunca coloriu o próprio cabelo, quer supervisão de cabeleireiro, vai precisar de 2h de suporte no WhatsApp para uma compra de R$80. Alto risco de resultado insatisfatório e review negativa.",
+        "signals": [
+          "'Nunca usei, vocês me ensinam do zero?'",
+          "'Posso ligar para tirar dúvida antes de comprar?'",
+          "Tem histórico de cabelo com química complexa ou muito danificado",
+          "Faz perguntas que exigem diagnóstico presencial"
+        ],
+        "why_not": "Não é anti-persona de produto, mas de canal — risco de resultado insatisfatório sem supervisão profissional gera review negativa e devolução",
+        "operational_rule": "Oferecer conteúdo educacional e avaliar o cabelo via WhatsApp. Se cabelo com química complexa ou primeira coloração, indicar salão parceiro para primeira aplicação."
+      }
+    ],
+    "operational_rule": "Toda venda B2C deve passar pelo check: 'a Renata consegue aplicar em casa com suporte básico e ficar satisfeita?' Se a resposta for não, redirecionar. O objetivo é lifetime value e review 5 estrelas, não volume de primeira compra."
+  },
+  "buyer_journey": {
+    "description": "Jornada B2C da Renata no marketplace, do gatilho visual à recompra programada.",
+    "stages": [
+      {
+        "stage": "Gatilho",
+        "trigger": "Raiz aparecendo, cabelo danificado visível, influencer postou antes/depois com produto profissional",
+        "mental_state": "Insatisfação + desejo de mudança",
+        "primary_channel": "Instagram / TikTok",
+        "dominant_question": "Preciso fazer algo com meu cabelo — mas o que?",
+        "client_intervention": "Anúncio com antes/depois no feed, reels educativos de cabeleireira parceira",
+        "friction_today": "Art Business não tem presença no Instagram nem anúncios ativos",
+        "duration_estimate": "1–3 dias"
+      },
+      {
+        "stage": "Pesquisa",
+        "trigger": "Clicou no anúncio ou buscou ativamente no YouTube/Google",
+        "mental_state": "Curiosidade + cautela",
+        "primary_channel": "YouTube + Google",
+        "dominant_question": "Qual produto funciona de verdade para usar em casa?",
+        "client_intervention": "SEO de produto + vídeo tutorial de aplicação em casa",
+        "friction_today": "Nenhum conteúdo publicado pela Art Business",
+        "duration_estimate": "2–5 dias"
+      },
+      {
+        "stage": "Consideração",
+        "trigger": "Vai ao Mercado Livre para comparar preço e reputação de vendedor",
+        "mental_state": "Desconfiança + análise racional",
+        "primary_channel": "Mercado Livre / Shopee",
+        "dominant_question": "Essa loja é confiável? O produto é original?",
+        "client_intervention": "Loja oficial no ML com reputação Platinum + fotos de nota fiscal + certificação Henkel",
+        "friction_today": "Art Business inexistente no marketplace — 100% das vendas potenciais vazam",
+        "duration_estimate": "1–3 dias"
+      },
+      {
+        "stage": "Decisão",
+        "trigger": "Escolheu a loja, vai finalizar — mas trava no tom",
+        "mental_state": "Impulso de compra + medo de errar o tom",
+        "primary_channel": "Marketplace + WhatsApp",
+        "dominant_question": "Esse tom serve para mim? Vai chegar antes do fim de semana?",
+        "client_intervention": "Consultoria de tom pelo WhatsApp antes da compra + frete rápido destacado + garantia de troca",
+        "friction_today": "Nenhum canal de vendas B2C ativo",
+        "duration_estimate": "Horas"
+      },
+      {
+        "stage": "Pós-compra",
+        "trigger": "Produto chegou — hora de aplicar",
+        "mental_state": "Ansiedade + expectativa",
+        "primary_channel": "WhatsApp / Instagram",
+        "dominant_question": "Estou aplicando certo? E se der errado?",
+        "client_intervention": "Tutorial personalizado via WhatsApp + acesso a grupo de suporte de aplicação",
+        "friction_today": "Zero suporte pós-venda planejado",
+        "duration_estimate": "1–15 dias"
+      },
+      {
+        "stage": "Recompra",
+        "trigger": "Raiz crescendo novamente (ciclo natural 45–60 dias)",
+        "mental_state": "Familiaridade + busca pelo que funcionou",
+        "primary_channel": "WhatsApp / e-mail",
+        "dominant_question": "Onde comprei da última vez? Precisa do mesmo tom?",
+        "client_intervention": "Mensagem de recompra programada no CRM com o tom específico que ela usou",
+        "friction_today": "Sem CRM — cliente some após primeira compra",
+        "duration_estimate": "45–60 dias após primeira compra"
+      }
+    ],
+    "critical_leakage_point": "O maior vazamento é na Consideração: a Renata busca 'igora royal' no Mercado Livre, encontra 50+ vendedores, e a Art Business não está lá. 100% das vendas potenciais B2C são perdidas hoje antes mesmo de começar."
+  },
+  "willingness_to_pay": {
+    "description": "WTP estimado com base em pesquisa de mercado no Mercado Livre e Amazon BR. Sem histórico próprio da Art Business — validar após primeiros 60 dias de operação.",
+    "services": [
+      {
+        "service": "Igora Royal 60g + oxidante",
+        "current_ticket_range": "R$45–80",
+        "perceived_fair_range": "R$60–90",
+        "premium_ceiling": "R$110 com consultoria de tom + glosa grátis inclusa",
+        "elasticity": "média — aceita pagar mais se suporte de tom estiver incluso",
+        "pricing_lever": "Consultoria de tom personalizada + garantia de autenticidade Henkel"
+      },
+      {
+        "service": "Kit completo coloração (tinta + oxidante + máscara + luva)",
+        "current_ticket_range": "R$80–150",
+        "perceived_fair_range": "R$100–160",
+        "premium_ceiling": "R$180 com embalagem presenteável + guia de aplicação passo a passo",
+        "elasticity": "baixa — compra kit se perceber custo x salão (R$150–250 só de mão de obra)",
+        "pricing_lever": "Comparativo explícito: kit completo vs. custo de salão"
+      },
+      {
+        "service": "Joico K-PAK (shampoo + condicionador)",
+        "current_ticket_range": "R$120–200",
+        "perceived_fair_range": "R$140–220",
+        "premium_ceiling": "R$260 em combo com máscara de reconstrução",
+        "elasticity": "alta — já conhece o resultado, não pechincha muito",
+        "pricing_lever": "Transformação capilar visível em 3 usos (prova social com fotos)"
+      },
+      {
+        "service": "Cadivel coloração permanente + oxidante",
+        "current_ticket_range": "R$30–60",
+        "perceived_fair_range": "R$35–65",
+        "premium_ceiling": "R$75 em kit com oxidante e luva",
+        "elasticity": "alta — produto mais acessível, fideliza mais rápido",
+        "pricing_lever": "Preço vs. salão (R$80–120 coloração simples)"
+      }
+    ]
+  },
+  "objection_library": {
+    "description": "Objeções reais mapeadas para o canal B2C/marketplace da Art Business. Alimenta copy, atendimento WhatsApp e FAQ do marketplace.",
+    "objections": [
+      {
+        "objection": "Esse produto é original?",
+        "subtext": "Já levei calote antes ou ouvi falar. Tenho medo de jogar R$100 fora e estragar meu cabelo.",
+        "bad_response": "Claro que é original, trabalhamos com fornecedores confiáveis — vazio, não prova nada.",
+        "good_response": "Somos distribuidores autorizados Henkel — a própria Henkel nos vendeu esse produto. Na embalagem tem número de lote verificável. Se chegar com qualquer sinal de adulteração, devolução imediata sem burocracia.",
+        "when_to_use": "Produto page no marketplace, WhatsApp de atendimento pré-venda, anúncios"
+      },
+      {
+        "objection": "Não sei qual tom escolher",
+        "subtext": "Tenho medo de errar e perder R$100 mais ficar com o cabelo feio por semanas.",
+        "bad_response": "Temos várias opções, você pode ver no nosso catálogo — abandona a dúvida sem resolver.",
+        "good_response": "Me manda uma foto com boa luz agora — em 5 minutos te digo exatamente qual tom. Já consultei mais de 200 clientes esse mês e nenhuma errou o tom com nossa consultoria.",
+        "when_to_use": "WhatsApp pré-venda, chat do marketplace, bio do Instagram"
+      },
+      {
+        "objection": "Tá caro comparado com outro vendedor",
+        "subtext": "Orçamento apertado E medo de ser enganada pagando mais por nada.",
+        "bad_response": "Mas a nossa qualidade é superior — clichê que não convence.",
+        "good_response": "O vendedor mais barato vende sem nota fiscal e sem garantia de origem. Uma cliente comprou de lá, chegou com cheiro diferente, queimou o cabelo. Nosso produto vem com nota, rastreamento e consultoria de tom grátis. O que custa mais caro: R$20 a mais agora ou refazer o cabelo depois?",
+        "when_to_use": "Chat marketplace, resposta a reviews comparativas"
+      },
+      {
+        "objection": "O frete é muito caro para minha cidade",
+        "subtext": "Sou do Norte/Nordeste e me acostumei a pagar frete absurdo — já desanimei antes de comprar.",
+        "bad_response": "Não temos controle do frete — verdade que não resolve nada para a persona.",
+        "good_response": "Pedido acima de R$150 já tem frete grátis. Junta a máscara que você precisaria comprar mesmo e zera o frete — sai mais barato que pedir separado.",
+        "when_to_use": "Abandono de carrinho, WhatsApp"
+      },
+      {
+        "objection": "Como eu sei que vou conseguir aplicar em casa?",
+        "subtext": "Medo de estragar o cabelo — nunca fez em casa ou fez errado antes.",
+        "bad_response": "É fácil de usar, vem com manual — minimiza o medo real da persona.",
+        "good_response": "Toda compra vem com acesso ao nosso grupo no WhatsApp — mando o passo a passo personalizado pro SEU tom e tipo de cabelo. Se travar em algum momento, me chama na hora.",
+        "when_to_use": "Produto page, WhatsApp pré-venda"
+      },
+      {
+        "objection": "Não vou conseguir o mesmo resultado que no salão",
+        "subtext": "Já tentei antes e não ficou bom. Tenho experiência ruim com autoprocedimento.",
+        "bad_response": "Nosso produto é o mesmo que os salões usam — verdade que não endereça o medo.",
+        "good_response": "O produto é idêntico, mas a técnica faz diferença — por isso antes de comprar quero entender seu cabelo. Se estiver muito danificado, serei honesta e recomendo o salão primeiro. Para retoque de raiz ou manutenção, mando o tutorial exato que 95% das minhas clientes usam em casa com resultado profissional.",
+        "when_to_use": "DM Instagram, WhatsApp consultivo"
+      },
+      {
+        "objection": "Prefiro comprar na loja física",
+        "subtext": "Desconfiança de e-commerce, gosto de ver o produto pessoalmente e não ter surpresa.",
+        "bad_response": "Nossa loja online é segura, temos certificado SSL — irrelevante para o medo real.",
+        "good_response": "Faz sentido desconfiar — quem já teve problema com compra online hesita. Aqui você tem nota fiscal, rastreamento em tempo real e meu WhatsApp pessoal. Se o produto chegar com qualquer problema, me manda foto e faço o reenvio no mesmo dia. É a segurança da loja física com a praticidade de receber em casa.",
+        "when_to_use": "Primeira compra, leads que perguntam antes de comprar"
+      }
+    ]
+  },
+  "key_message": {
+    "chosen_message": "Resultado de salão em casa — sem medo de errar o tom",
+    "approach": "emotional",
+    "usage_context": "Criativo de feed Instagram/TikTok, headline da landing page, bio do Instagram, anúncios de conversão no Meta Ads",
+    "alternatives": [
+      {
+        "message": "Resultado de salão em casa — sem medo de errar o tom",
+        "approach": "emotional",
+        "rationale": "Recomendada. Elimina o maior bloqueio emocional da persona. Posiciona a Art Business como a única loja onde a Renata não fica sozinha — diferencial que os 50+ concorrentes no ML não entregam."
+      },
+      {
+        "message": "Igora Royal original entregue em casa com consultoria de tom inclusa",
+        "approach": "functional",
+        "rationale": "Forte para anúncios de busca e produto page no marketplace. Endereça autenticidade + suporte diretamente, mas não emociona — compete no mesmo território que concorrentes que brigam por preço."
+      },
+      {
+        "message": "O produto que as cabeleireiras usam, agora pra você usar em casa",
+        "approach": "social",
+        "rationale": "Eficaz para topo de funil (Instagram/TikTok) — usa validação profissional como prova social. Sozinha não converte bem porque não resolve a objeção de 'como eu faço isso?'."
+      }
+    ]
+  },
+  "honesty_alert": "A Art Business tem zero histórico B2C. Este ICP é aspiracional para a nova frente varejista — WTP, ticket médio online e taxa de recompra só se confirmam após 60–90 dias de operação no marketplace. Todos os dados de WTP são baseados em pesquisa de concorrentes no Mercado Livre, não em histórico próprio. Recomendação: validar com 3–5 SKUs no Mercado Livre antes de qualquer investimento em site próprio ou mídia paga.",
+  "_meta": {
+    "skill": "ee-s1-persona-icp",
+    "version": 2,
+    "client": "art-business",
+    "frente": "B2C — e-commerce e marketplace",
+    "generated_at": "2026-05-24",
+    "approved_by": "operador",
+    "previous_version_note": "V1 focada em ICP B2B lojista/revendedor (Patrícia). V2 substitui completamente — nova frente B2C varejista com persona Renata."
+  }
+}

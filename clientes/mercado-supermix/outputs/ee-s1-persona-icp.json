@@ -1,0 +1,382 @@
+{
+  "summary": {
+    "headline": "A compradora de reposição de Arniqueira, 32–50 anos, classe média com filhos, ignora o Super Mix no digital porque ele não existe lá — mas é sua primeira escolha quando está a dois quarteirões de casa.",
+    "highlights": [
+      {
+        "category": "posicao",
+        "label": "Perfil ICP",
+        "value": "Mulher 32–50 anos",
+        "subtext": "Renda familiar R$ 5k–11k, mãe com filhos, moradora de até 1,5 km",
+        "tone": "blue"
+      },
+      {
+        "category": "posicao",
+        "label": "Frequência potencial",
+        "value": "3–5 visitas/semana",
+        "subtext": "Benchmark bairro — hoje não mensurada pelo Super Mix",
+        "tone": "yellow"
+      },
+      {
+        "category": "janela",
+        "label": "Janela de decisão",
+        "value": "< 5 minutos",
+        "subtext": "Compra de impulso/necessidade imediata — não planeja",
+        "tone": "blue"
+      },
+      {
+        "category": "oportunidade",
+        "label": "WTP premium",
+        "value": "+10–15% vs Ultrabox",
+        "subtext": "Aceita pagar mais pela proximidade + frescor + atendimento",
+        "tone": "green"
+      },
+      {
+        "category": "risco",
+        "label": "Leakage crítico",
+        "value": "1–2 visitas/semana perdidas",
+        "subtext": "Hesita e vai para Dona Mercado ou delivery porque não sabe o que tem no Super Mix sem ir até lá",
+        "tone": "red"
+      },
+      {
+        "category": "competicao",
+        "label": "Concorrentes com app/fidelidade",
+        "value": "2 de 3",
+        "subtext": "Bellavia (app próprio) e Dona Mercado (delivery) já têm canal digital com a mesma Cláudia",
+        "tone": "red"
+      }
+    ],
+    "key_findings": [
+      {
+        "category": "vantagem",
+        "text": "O atendimento pelo nome e a padaria própria são diferenciais que redes como Bellavia (13 lojas) não conseguem replicar na mesma escala — e nenhum dos dois aparece na comunicação digital do Super Mix hoje."
+      },
+      {
+        "category": "ameaca",
+        "text": "A ausência de WhatsApp Business e de conteúdo de estoque/promoções faz a Cláudia hesitar na etapa de Lembrança — em ~30% das hesitações ela resolve o jantar com delivery ou vai à Dona Mercado, enfraquecendo o hábito que o Super Mix já construiu fisicamente."
+      },
+      {
+        "category": "acao",
+        "text": "A mensagem-chave aprovada é a emocional: 'Tudo fresco. Todo dia. Do jeito que família precisa.' — ancora o diferencial de produto fresco (padaria, açougue, hortifrúti) e evita a briga de preço com o Ultrabox."
+      },
+      {
+        "category": "contexto",
+        "text": "O ICP não compete com o Ultrabox no abastecimento do mês — esses são momentos de compra diferentes. A Cláudia vai aos dois. O trabalho do Super Mix é maximizar a frequência e o ticket na compra de reposição, não substituir o atacarejo."
+      }
+    ]
+  },
+  "client": "Mercado Super Mix",
+  "slug": "mercado-supermix",
+  "skill": "ee-s1-persona-icp",
+  "generated_at": "2026-06-09",
+  "selected_message": "emocional",
+  "icp": {
+    "demographics": {
+      "age_range": "32–50 anos",
+      "gender": "Predominantemente feminino",
+      "income": "Renda familiar R$ 5.000–11.000/mês",
+      "location": "Arniqueira e extremo sul de Águas Claras — raio de até 1,5 km do Super Mix",
+      "marital_status": "Casadas ou em união estável, com filhos (1–3 filhos, idades 4–16)",
+      "education": "Ensino médio completo a superior incompleto",
+      "occupation": "Trabalha fora em meio período, home office, autônoma ou gestora do lar"
+    },
+    "behavior": {
+      "decision_style": "Individual e imediata — impulso/necessidade do dia, não planejamento",
+      "research_channels": ["Google Maps (busca local)", "Grupos de WhatsApp do condomínio/rua", "Memória e hábito"],
+      "main_objections": [
+        "No Ultrabox é mais barato",
+        "Não sabia que vocês tinham isso",
+        "Às vezes falta o que eu preciso"
+      ],
+      "churn_triggers": ["Falta recorrente de produto específico", "Atendimento ruim", "Concorrente com delivery ativo"],
+      "frequency": "3–5 visitas/semana (reposição) + 1 visita/mês no atacarejo (abastecimento — momento diferente)"
+    },
+    "jtbd": {
+      "functional": "Quando chego do trabalho às 18h e percebo que não tem carne para o jantar e o pão acabou, quero um mercado a 5 minutos de casa que tenha hortifrúti fresco, açougue e padaria, para que eu resolva o jantar da família sem pegar carro, enfrentar fila e gastar 1 hora da minha noite.",
+      "emotional": "Quero me sentir a mãe/dona de casa que cuida da família com comida de verdade e de qualidade — sem a culpa de ter mandado pedir delivery de novo ou servido algo industrializado porque 'não tinha tempo'.",
+      "social": "Quero ser reconhecida no meu bairro como alguém que conhece os melhores fornecedores locais — 'a carne do Super Mix é a melhor daqui' — não como alguém que compra tudo no atacadão embalado e sem cara."
+    },
+    "pains": [
+      {
+        "rank": 1,
+        "pain": "Não sabe o que tem no Super Mix antes de ir — liga, não atende; sem WhatsApp, sem story de estoque",
+        "intensity": "alta"
+      },
+      {
+        "rank": 2,
+        "pain": "Faltou o produto certo no dia errado — quebra o hábito e abre espaço para o concorrente",
+        "intensity": "alta"
+      },
+      {
+        "rank": 3,
+        "pain": "Paga igual toda vez, não ganha nada por ser cliente frequente — a Bellavia já tem app com pontos",
+        "intensity": "média"
+      },
+      {
+        "rank": 4,
+        "pain": "Em dia de chuva ou criança doente, não consegue ir — e não tem delivery",
+        "intensity": "média"
+      },
+      {
+        "rank": 5,
+        "pain": "Fica sabendo das promoções só quando já chegou na loja — não consegue planejar",
+        "intensity": "baixa"
+      }
+    ],
+    "gains": [
+      "Resolver a reposição do dia em menos de 15 minutos, porta a porta",
+      "Produtos frescos diariamente — pão quentinho, fruta sem murcha, carne com cor boa",
+      "Ser atendida por alguém que a conhece pelo nome",
+      "Acumular pontos ou desconto por ser cliente frequente",
+      "Receber promoções da semana no WhatsApp antes de precisar ir"
+    ]
+  },
+  "persona": {
+    "name": "Cláudia Santos",
+    "age": 41,
+    "photo_description": "Mulher aparentando 39–42 anos, sorriso natural (não posado), segurando uma sacola de mercado na frente de casa. Cabelo preso de forma casual, camiseta simples. Contexto de fim de tarde, luz quente. Transmite praticidade e simpatia — não é modelo, é vizinha.",
+    "story": "Cláudia tem 41 anos, mora numa das casas de Arniqueira há 7 anos com o marido e dois filhos (8 e 14 anos). Trabalha meio período como assistente administrativa em home office e cuida da logística da casa no restante do tempo. Ela vai ao Ultrabox no começo do mês para abastecer — arroz, feijão, produtos de limpeza, itens de giro. Mas de terça a domingo, é no Super Mix que ela resolve: a fruta do lanche das crianças, a carne do jantar que o marido pediu, o pão quentinho que ela pega a caminho de casa depois de levar os filhos na escola. Ela conhece o Vinícius pelo nome e o Vinícius a chama de 'dona Cláudia'. Quando chove forte ou um filho fica doente, ela abre o iFood e descobre que o 'Mercado Vizinho' do bairro ao lado entrega em 30 minutos. Não sabe por que o Super Mix não entrega também.",
+    "quote": "Eu gosto dali porque eles me conhecem. Mas às vezes eu ligo antes de ir pra ver se tem o que preciso e o telefone não atende. Aí acabo indo em outro lugar por preguiça."
+  },
+  "channels": {
+    "digital": [
+      "Instagram: contas de mães do DF, grupos de Arniqueira/Águas Claras, hashtags #AguasClarasDF #ArniqueiraBrasilia",
+      "WhatsApp: grupos de condomínio/rua de Arniqueira",
+      "Facebook: grupos 'Moro em Águas Claras' e 'Arniqueira - Comunidade'",
+      "Google Maps: buscas por 'mercado perto de mim', 'supermercado Arniqueira', 'açougue Águas Claras'"
+    ],
+    "keywords": [
+      "mercado Arniqueira",
+      "supermercado perto de mim Águas Claras",
+      "açougue Arniqueira Brasília",
+      "padaria Arniqueira",
+      "mercado delivery Águas Claras"
+    ],
+    "references": [
+      "Grupos de WhatsApp de mães e moradores do bairro (principal canal de indicação)",
+      "Google Maps — lê avaliações antes de ir a lugar novo",
+      "Perfis de nutricionistas no Instagram com dicas de compras saudáveis"
+    ],
+    "communities": [
+      "Grupos de WhatsApp de condomínio e rua (mais ativos para indicações de comércio local)",
+      "Grupos de escola/creche dos filhos",
+      "AMAAP (Associação de Moradores de Arniqueira)"
+    ]
+  },
+  "anti_personas": [
+    {
+      "profile_name": "O Caçador do Ofertão",
+      "description": "Só vai ao Super Mix quando vê uma promoção melhor que o Ultrabox. Não tem vínculo com o bairro. Compra volume quando está barato, some quando volta ao preço normal.",
+      "signals": [
+        "Pergunta o preço antes de entrar",
+        "Compara foto do Ultrabox no celular",
+        "Pede desconto para levar quantidade maior",
+        "Não é morador da área"
+      ],
+      "why_not": "Não gera recorrência. Pressiona margem. LTV zero.",
+      "operational_rule": "Honrar o preço sem desconto adicional; não criar promoções desenhadas para atrair volume avulso"
+    },
+    {
+      "profile_name": "O Abastecedor Mensal",
+      "description": "Quer fazer a compra grande do mês num lugar só. Compra 40+ itens, quer variedade de marca e preço de atacarejo. Reclama de opções limitadas.",
+      "signals": [
+        "Chega com lista longa",
+        "Reclama de não ter 'a marca X'",
+        "Pergunta por que não tem mais tamanhos",
+        "Compara tudo com Carrefour ou Atacadão"
+      ],
+      "why_not": "O formato ~350 m² não comporta abastecimento completo. Cliente vai insatisfeito e não volta.",
+      "operational_rule": "Orientar gentilmente para o Ultrabox para a compra grande, reforçar o posicionamento de reposição"
+    },
+    {
+      "profile_name": "O Visitante de Passagem",
+      "description": "Não mora no bairro, entrou por necessidade pontual. Não forma hábito, não indica para ninguém da região.",
+      "signals": ["Não conhece o bairro", "Compra item único de urgência", "Pergunta pelo endereço de volta"],
+      "why_not": "LTV zero. Não responde a programa de fidelidade.",
+      "operational_rule": "Atender bem (pode gerar avaliação no Google), mas não investir energia de personalização"
+    }
+  ],
+  "buyer_journey": {
+    "stages": [
+      {
+        "stage": "Gatilho",
+        "trigger": "Falta item na geladeira / fim do dia / pedido do filho",
+        "mental_state": "Urgência leve + cansaço pós-trabalho",
+        "primary_channel": "Cozinha / geladeira",
+        "dominant_question": "O que está faltando para o jantar?",
+        "intervention": "—",
+        "friction_today": "Nenhum",
+        "duration_estimate": "< 1 minuto"
+      },
+      {
+        "stage": "Lembrança",
+        "trigger": "Associa necessidade com o Super Mix — ou hesita por falta de informação",
+        "mental_state": "Piloto automático (hábito) ou dúvida ('tem lá?')",
+        "primary_channel": "Memória / WhatsApp do grupo de rua",
+        "dominant_question": "O Super Mix tem o que preciso hoje?",
+        "intervention": "Instagram Stories com 'chegou hoje' + lista de transmissão WhatsApp com encarte",
+        "friction_today": "Sem canal de confirmação de estoque — liga, não atende",
+        "duration_estimate": "1–3 minutos"
+      },
+      {
+        "stage": "Deslocamento",
+        "trigger": "Decisão de ir a pé ou de carro",
+        "mental_state": "Pressa / praticidade",
+        "primary_channel": "Rua / carro",
+        "dominant_question": "Vale a pena ir ou peço delivery?",
+        "intervention": "Delivery futuro / horário de funcionamento correto no GMB",
+        "friction_today": "Sem delivery; horário não confirmado no Google Maps",
+        "duration_estimate": "5–10 minutos"
+      },
+      {
+        "stage": "Compra",
+        "trigger": "Entra na loja",
+        "mental_state": "Satisfação (encontrou) ou frustração (faltou item)",
+        "primary_channel": "Loja física",
+        "dominant_question": "Tem o que eu preciso? O preço está ok?",
+        "intervention": "Atendimento próximo + produtos frescos visíveis + padaria perfumada",
+        "friction_today": "Falta de sinalização de promoções; caixa sem leitura de pontos de fidelidade",
+        "duration_estimate": "10–20 minutos"
+      },
+      {
+        "stage": "Pós-compra",
+        "trigger": "Chegou em casa, usou o produto",
+        "mental_state": "Satisfação ou decepção",
+        "primary_channel": "Cozinha / grupo de WhatsApp",
+        "dominant_question": "Foi uma boa escolha? Vale indicar?",
+        "intervention": "—",
+        "friction_today": "Não há canal para o cliente registrar satisfação ou reclamação",
+        "duration_estimate": "Imediato"
+      },
+      {
+        "stage": "Recompra / Hábito",
+        "trigger": "Próxima necessidade de reposição",
+        "mental_state": "Hábito formado ('meu mercadinho') ou deriva para concorrente",
+        "primary_channel": "Rotina diária",
+        "dominant_question": "Onde vou hoje?",
+        "intervention": "Programa de fidelização + notificação de promoção no WhatsApp",
+        "friction_today": "Sem programa de pontos; sem comunicação pró-ativa",
+        "duration_estimate": "Diário"
+      }
+    ],
+    "critical_leakage_point": "O maior vazamento é no estágio de Lembrança — a Cláudia pensa no Super Mix mas não consegue confirmar se tem o que precisa sem ir até lá. Em ~30% das hesitações, ela decide pedir delivery ou vai à Dona Mercado. Estima-se que 1–2 visitas/semana sejam perdidas por esse atrito, representando R$ 30–80/semana por cliente — multiplicado pela base de clientes frequentes, é o maior gap de receita endereçável no curto prazo."
+  },
+  "willingness_to_pay": [
+    {
+      "service": "Açougue — carne fresca por compra",
+      "current_ticket_range": "R$ 30–60",
+      "perceived_fair_range": "R$ 25–55",
+      "premium_ceiling": "R$ 75 com corte especial e embalagem rotulada",
+      "elasticity": "baixa — paga mais por frescor e atendimento que indica o corte certo",
+      "pricing_lever": "Qualidade visível + exposição + atendente especializado"
+    },
+    {
+      "service": "Padaria (pão + salgado + bolo)",
+      "current_ticket_range": "R$ 8–20",
+      "perceived_fair_range": "R$ 8–18",
+      "premium_ceiling": "R$ 30 com variedade ampliada e horário de saída do forno comunicado",
+      "elasticity": "muito baixa — produto diferenciado, sem substituto igual no raio de 1,5 km",
+      "pricing_lever": "Frescor, horário de saída do forno, variedade de sabores"
+    },
+    {
+      "service": "Hortifrúti",
+      "current_ticket_range": "R$ 15–35",
+      "perceived_fair_range": "R$ 12–30",
+      "premium_ceiling": "R$ 45 com comunicação de procedência ou 'selecionado pelo Vinícius'",
+      "elasticity": "média — compara visualmente com Ultrabox, mas aceita pagar mais por frescor visível",
+      "pricing_lever": "Apresentação do produto + comunicação de procedência"
+    },
+    {
+      "service": "Compra de reposição mista (frios + laticínios + básicos)",
+      "current_ticket_range": "R$ 40–90",
+      "perceived_fair_range": "R$ 35–80",
+      "premium_ceiling": "R$ 110 com cashback/pontos no programa de fidelidade",
+      "elasticity": "alta — esse item migra facilmente para Ultrabox sem fidelização ativa",
+      "pricing_lever": "Programa de fidelidade com desconto acumulado"
+    },
+    {
+      "service": "Kits temáticos (ex: 'kit churrasco do fim de semana')",
+      "current_ticket_range": "Não existe hoje",
+      "perceived_fair_range": "R$ 80–150",
+      "premium_ceiling": "R$ 180 com curadoria e entrega futura",
+      "elasticity": "indefinida — oportunidade não explorada",
+      "pricing_lever": "Bundle de valor + conveniência de 'já está montado'"
+    }
+  ],
+  "objection_library": [
+    {
+      "objection": "No Ultrabox é mais barato.",
+      "subtext": "Está comparando contextos incomparáveis: atacarejo exige quantidade mínima, sem frescor, a 15 min de carro",
+      "bad_response": "Mas aqui é mais perto! — fraco, não resolve a objeção de preço",
+      "good_response": "Pra fazer a compra do mês, o atacado ganha mesmo. Mas aqui você pega 500g de carne fresca pra hoje, sem comprar 3kg que você não precisa. No final do mês a reposição sai mais barata do que parece.",
+      "when_to_use": "Resposta automática no WhatsApp Business; copy de anúncio; atendimento na loja"
+    },
+    {
+      "objection": "Não sabia que vocês tinham isso.",
+      "subtext": "A cliente quer comprar, mas o Super Mix não comunica o mix disponível",
+      "bad_response": "Silêncio / esperar ela descobrir na loja",
+      "good_response": "Post diário no Instagram + story 'chegou hoje': 'Chegou filé mignon em promoção, quantidade limitada 🥩. Passa cedo!' — criar FOMO de produto fresco",
+      "when_to_use": "Instagram Stories + WhatsApp + encarte semanal"
+    },
+    {
+      "objection": "Às vezes falta o que eu preciso.",
+      "subtext": "A cliente já foi e voltou sem o item — quebra o hábito",
+      "bad_response": "Pode ligar antes! — o telefone não atende",
+      "good_response": "WhatsApp Business com catálogo + 'se quiser reservar, manda mensagem que a gente separa pra você'",
+      "when_to_use": "Mensagem de boas-vindas no WhatsApp; atendimento na loja"
+    },
+    {
+      "objection": "Não tem delivery, em dia de chuva não consigo ir.",
+      "subtext": "Quer continuar cliente mas as circunstâncias impedem a visita",
+      "bad_response": "A gente ainda não tem, mas em breve! — vago",
+      "good_response": "Para Arniqueira, a gente faz entrega por WhatsApp pra pedidos acima de R$ 50. Manda mensagem com sua lista e a gente combina.",
+      "when_to_use": "Bio do Instagram; resposta no WhatsApp; atendimento na loja"
+    },
+    {
+      "objection": "Não me avisam das promoções.",
+      "subtext": "Quer economizar mas não está no fluxo de informação do Super Mix",
+      "bad_response": "Postar o encarte com 1 dia de validade",
+      "good_response": "Entra no nosso grupo do WhatsApp — toda quarta a gente manda as promoções do fim de semana. Já te coloco?",
+      "when_to_use": "Abordagem no caixa; bio Instagram; story"
+    },
+    {
+      "objection": "Pago a mesma coisa toda vez, não ganho nada por ser fiel.",
+      "subtext": "A lealdade frequente não é reconhecida — a Bellavia já tem app com pontos",
+      "bad_response": "A gente dá desconto quando pode — informal e inconsistente",
+      "good_response": "Tá chegando nosso clube de clientes — quem compra R$ 50/semana vai ter desconto fixo e promoções exclusivas. Deixa seu número e te aviso quando lançar.",
+      "when_to_use": "Atendimento no caixa; WhatsApp; Instagram"
+    }
+  ],
+  "messages": {
+    "selected": "emocional",
+    "options": [
+      {
+        "type": "funcional",
+        "message": "O mercado que resolve seu jantar em 10 minutos, sem sair do bairro.",
+        "why": "Ataca diretamente o Job Funcional — urgência do fim do dia + proximidade",
+        "where": "Anúncios Google (busca local), bio Instagram, sinalização externa da loja"
+      },
+      {
+        "type": "emocional",
+        "message": "Tudo fresco. Todo dia. Do jeito que família precisa.",
+        "why": "Ancora o diferencial de produto fresco (padaria, açougue, hortifrúti) e evita briga de preço com o atacarejo",
+        "where": "Criativos de anúncio Meta, embalagem da padaria, posts de produto"
+      },
+      {
+        "type": "social",
+        "message": "Seu mercadinho de bairro. Aqui te conhecem pelo nome.",
+        "why": "Ativa o Job Social e o diferencial de atendimento próximo — o que as redes não replicam",
+        "where": "Campanha de fidelização, avaliação Google Maps, WhatsApp de boas-vindas"
+      }
+    ]
+  },
+  "key_insight": {
+    "headline": "A Cláudia já é cliente fiel — o Super Mix só precisa parar de ser invisível no momento que ela hesita",
+    "context": "O Super Mix não precisa conquistar a Cláudia — ela já vai lá 3–5 vezes por semana. O trabalho é eliminar as 1–2 visitas/semana perdidas porque ela não sabe o que tem lá sem ir até lá. WhatsApp Business com catálogo e story de 'chegou hoje' resolve esse vazamento sem custo de mídia.",
+    "numbered_reasons": [
+      "(1) A dor mais intensa não é preço — é falta de informação de estoque antes de sair de casa",
+      "(2) O leakage crítico acontece no estágio de Lembrança, não na loja — é um problema de comunicação, não de produto",
+      "(3) Resolver esse gap pode recuperar R$ 30–80/semana por cliente frequente sem nenhum aumento de investimento em mídia"
+    ],
+    "discussion_anchor": "Antes de qualquer anúncio pago, o Super Mix precisa ativar o WhatsApp Business e o Instagram Stories como canais de comunicação de estoque. Isso é a intervenção de menor custo e maior retorno imediato — e valida a mensagem 'Tudo fresco. Todo dia.' com evidência real."
+  }
+}

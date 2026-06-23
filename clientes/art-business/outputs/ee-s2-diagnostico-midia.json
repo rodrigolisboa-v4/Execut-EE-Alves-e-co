@@ -1,0 +1,843 @@
+{
+  "_meta": {
+    "version": 1,
+    "frente": "B2C — e-commerce e marketplace",
+    "generated_at": "2026-05-24",
+    "mode": "plano_lancamento",
+    "mode_note": "Art Business tem zero histórico de mídia paga. Output adaptado para Plano de Lançamento de Mídia B2C em vez de diagnóstico. Todos os valores de performance são estimativas de benchmark [E]. Dados reais disponíveis após Mês 1 de operação."
+  },
+  "summary": "Art Business tem R$0 investido em mídia paga e zero histórico de campanhas. O plano de lançamento prioriza ML Ads (canal com maior intenção de compra) antes de Meta Ads, com investimento iniciando apenas no Mês 2 após a loja ML estar ativa e com primeiros reviews — evitando repetir o histórico de 'tentativas amadoras com baixíssimo ROI' documentado no briefing.",
+  "summary_headline": "Art Business: R$0 em mídia hoje — plano de lançamento B2C em 3 fases prioriza ML Ads (ROAS estimado 4-6x) antes de Meta Ads, evitando investir em tráfego sem vitrine.",
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Investimento atual em mídia",
+      "value": "R$0/mês",
+      "subtext": "Zero campanhas ativas — budget disponível R$5k/mês aguardando estrutura",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Risco de ativar mídia agora",
+      "value": "Alto sem vitrine",
+      "subtext": "Sem loja ML + sem criativos = repetir as tentativas amadoras anteriores",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "ROAS estimado ML Ads Mês 2",
+      "value": "4–6x",
+      "subtext": "ML Ads tem intenção de compra direta vs Meta Ads (awareness) [E]",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Cenário B (realista) Mês 3",
+      "value": "R$8–15k B2C/mês",
+      "subtext": "Com ML Ads + Meta Ads ativos após reviews iniciais [E]",
+      "tone": "blue"
+    },
+    {
+      "category": "janela",
+      "label": "Pré-requisitos antes de qualquer mídia",
+      "value": "3 itens obrigatórios",
+      "subtext": "Loja ML ativa + 10 reviews + 3 criativos before/after",
+      "tone": "yellow"
+    },
+    {
+      "category": "risco",
+      "label": "Google Ads — fase 1",
+      "value": "Não recomendado",
+      "subtext": "Sem LP, sem pixel, sem histórico — CAC imprevisível nos primeiros 90 dias",
+      "tone": "gray"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "contexto",
+      "text": "O briefing registra 'tentativas amadoras anteriores com baixíssimo ROI' em mídia paga. O plano de lançamento foi desenhado para evitar o mesmo erro: não investir em tráfego antes de ter loja ML ativa, reviews iniciais e criativos de before/after produzidos. Mídia sem vitrine é CAC infinito."
+    },
+    {
+      "category": "vantagem",
+      "text": "ML Ads é o canal de entrada ideal para Art Business B2C: intenção de compra máxima (Renata já está buscando 'igora royal'), custo por clique estimado R$0,50-1,50 [E], ROAS potencial 4-6x [E] — e a tag 'Distribuidor Autorizado Henkel' no título da listagem diferencia organicamente antes mesmo de qualquer anúncio pago."
+    },
+    {
+      "category": "ameaca",
+      "text": "Meta Ads sem criativos de before/after tende a CPM alto e CTR baixo para cosméticos profissionais. A hipótese H3 (consultoria de tom como hook) é o ângulo com maior potencial de diferenciação — mas exige vídeo de 15-30s do Igor orientando uma cliente, que precisa ser produzido antes de qualquer anúncio Meta."
+    },
+    {
+      "category": "acao",
+      "text": "Sequência de ativação de mídia: Mês 1 = orgânico puro (loja ML + reviews + conteúdo). Mês 2 = ML Ads R$1.500. Mês 3 = ML Ads + Meta Ads R$4.000. Google Ads e TikTok Ads apenas após Mês 3 com dados de conversão reais."
+    }
+  ],
+  "data_status": {
+    "mode": "plano_lancamento",
+    "v4mos_connected": true,
+    "v4mos_data": "Workspace conectado. Connectors fetched em 2026-05-08. Zero campanhas Google Ads e Facebook Ads — confirma ausência total de histórico de mídia paga.",
+    "google_ads_history": false,
+    "meta_ads_history": false,
+    "period": null,
+    "missing_data": [
+      "Conta Meta Business Manager — não criada",
+      "Conta Google Ads — não criada",
+      "Pixel Meta — não instalado em nenhum canal",
+      "Loja Mercado Livre — não aberta",
+      "GA4 — não configurado"
+    ],
+    "prerequisites_before_any_media": [
+      "Loja ML ativa com 3-5 SKUs e fotos profissionais",
+      "Mínimo 10 reviews no ML (seed via base B2B existente)",
+      "3 criativos before/after produzidos (vídeos 15-30s)",
+      "WhatsApp Business configurado com script de consultoria de tom",
+      "Meta Business Manager criado + Pixel instalado na LP ou via ML pixel"
+    ]
+  },
+  "google_ads": {
+    "integration": "Não conectado — sem histórico",
+    "budget_monthly_declared": 0,
+    "budget_monthly_actual": 0,
+    "total_campaigns": 0,
+    "active_campaigns": 0,
+    "paused_campaigns": 0,
+    "status": "not_started",
+    "score": 0,
+    "score_classification": "not_applicable",
+    "total_spend_90d": 0,
+    "total_clicks_90d": 0,
+    "total_impressions_90d": 0,
+    "total_conversions_90d": 0,
+    "avg_cpa": null,
+    "avg_ctr": null,
+    "strategic_diagnosis": "Google Ads NÃO está recomendado para os primeiros 90 dias da Art Business B2C. Motivos: (1) sem landing page ou site para receber o tráfego — destino é ML, que não aceita pixel Google; (2) sem histórico de conversão para treinar campanhas de Performance Max ou Smart; (3) o orçamento de R$5k/mês tem ROAS esperado muito maior no ML Ads e Meta Ads (intenção mais alta, funil mais curto). Revisão no Mês 4 quando ML já tiver dados de conversão e uma LP simples estiver no ar.",
+    "launch_recommendation": {
+      "activate_in": "Mês 4+ (após LP ativa e histórico ML com conversões)",
+      "initial_budget": "R$800-1.200/mês",
+      "campaign_type_recommended": "Search — keywords 'igora royal comprar original', 'distribuidora henkel norte'",
+      "prerequisite": "Landing page com GA4 + pixel funcionando"
+    }
+  },
+  "meta_ads": {
+    "integration": "Meta Business Manager não criado — plano de lançamento",
+    "budget_monthly_declared": 0,
+    "budget_monthly_actual": 0,
+    "total_campaigns": 0,
+    "total_ads": 0,
+    "total_creatives": 0,
+    "status": "launch_plan",
+    "score": 0,
+    "score_classification": "not_applicable",
+    "total_spend_90d": 0,
+    "total_clicks_90d": 0,
+    "total_impressions_90d": 0,
+    "total_reach_90d": 0,
+    "avg_ctr": null,
+    "avg_cpm": null,
+    "strategic_diagnosis": "Meta Ads é o canal de escala B2C para Art Business — mas apenas a partir do Mês 2, após os pré-requisitos estarem no lugar. O ângulo de comunicação 'Sem medo de errar o tom' + criativos de before/after capilar tem CTR estimado 1.5-2.5% e CPM esperado R$10-15 [E] no segmento de cosméticos (benchmark: R$11,34/CPM para beleza Brasil). O público-alvo Renata (mulheres 28-45, interesses cabelo/beleza/Schwarzkopf, Norte/Nordeste) tem tamanho suficiente para R$2k/mês sem saturação. O maior risco é ativar sem criativos de qualidade — Meta Ads com foto de produto sem identidade visual é CPM desperdiçado.",
+    "benchmark_segment": "E-commerce beleza/cosméticos — Brasil",
+    "benchmarks": {
+      "cpc_meta": {
+        "min": 1.0,
+        "max": 3.0,
+        "target": 1.5,
+        "currency": "BRL"
+      },
+      "ctr_meta": {
+        "min": 1.0,
+        "max": 2.5,
+        "target": 1.5,
+        "unit": "pct"
+      },
+      "cpm_meta": {
+        "min": 8.0,
+        "max": 15.0,
+        "target": 11.0,
+        "currency": "BRL"
+      },
+      "roas_meta": {
+        "min": 3.0,
+        "max": 6.0,
+        "target": 4.0
+      },
+      "cac": {
+        "min": 30,
+        "max": 80,
+        "target": 50,
+        "currency": "BRL"
+      }
+    },
+    "projected_month_2": {
+      "budget": 2000,
+      "estimated_reach": 180000,
+      "estimated_clicks": 2000,
+      "estimated_cpm": 11.0,
+      "estimated_ctr": 1.5,
+      "estimated_cpc": 1.0,
+      "estimated_conversions_ml": 60,
+      "estimated_roas": 4.0,
+      "estimated_revenue": 8000,
+      "note": "Projeções [E] baseadas em benchmarks do segmento. Validar com dados reais após 14 dias de campanha ativa.",
+      "estimated": true
+    }
+  },
+  "marketplace_ads": {
+    "platform": "Mercado Livre Ads",
+    "priority": 1,
+    "note": "Canal prioritário para Art Business B2C — intenção de compra máxima (Renata já está na plataforma buscando o produto). NÃO é Google Ads nem Meta Ads, mas é o canal de mídia mais importante para os primeiros 60 dias.",
+    "product_types": [
+      "Product Ads (anúncios de produto no feed ML)",
+      "Brand Ads (quando disponível para vendedores certificados)"
+    ],
+    "budget_month_2": 1500,
+    "budget_month_3": 2000,
+    "benchmarks_ml_ads_cosmeticos": {
+      "roas": {
+        "min": 4.0,
+        "max": 8.0,
+        "target": 5.0,
+        "note": "[E] — ML Ads tem intenção de compra direta, ROAS tende a ser mais alto que Meta Ads"
+      },
+      "cpc": {
+        "min": 0.5,
+        "max": 1.5,
+        "target": 0.8,
+        "currency": "BRL"
+      },
+      "conversion_rate": {
+        "min": 3.0,
+        "max": 6.0,
+        "target": 4.0,
+        "unit": "pct"
+      }
+    },
+    "activation_prerequisites": [
+      "Loja ML ativa com pelo menos 3 anúncios de produto",
+      "Fotos profissionais de produto (fundo branco + ângulos múltiplos)",
+      "Mínimo 5 reviews (preferencial 10+)",
+      "Descrição de produto otimizada com 'Distribuidor Autorizado Henkel'"
+    ],
+    "initial_skus": [
+      "Igora Royal Creme Coloração (top SKU por volume de busca)",
+      "Kit Igora Royal + Oxidante (bundle exclusivo)",
+      "Joico K-PAK Color Therapy (tratamento pós-coloração — cross-sell natural)"
+    ],
+    "estimated": true
+  },
+  "metrics_vs_benchmarks": {
+    "note": "Comparação projetada para Mês 2-3 de operação vs benchmark de e-commerce de cosméticos. Dados reais disponíveis após 30 dias de campanhas ativas.",
+    "table": [
+      {
+        "metric": "CPC Meta Ads",
+        "current": "N/A",
+        "benchmark": "R$1,00–3,00",
+        "target_month3": "R$1,50",
+        "status": "launch_plan"
+      },
+      {
+        "metric": "CTR Meta Ads",
+        "current": "N/A",
+        "benchmark": "1,0–2,5%",
+        "target_month3": "1,5%",
+        "status": "launch_plan"
+      },
+      {
+        "metric": "CPM Meta Ads",
+        "current": "N/A",
+        "benchmark": "R$8–15",
+        "target_month3": "R$11",
+        "status": "launch_plan"
+      },
+      {
+        "metric": "ROAS Meta Ads",
+        "current": "N/A",
+        "benchmark": "3–6x",
+        "target_month3": "4x",
+        "status": "launch_plan"
+      },
+      {
+        "metric": "ROAS ML Ads",
+        "current": "N/A",
+        "benchmark": "4–8x [E]",
+        "target_month3": "5x",
+        "status": "launch_plan"
+      },
+      {
+        "metric": "CAC B2C",
+        "current": "N/A",
+        "benchmark": "R$30–80",
+        "target_month3": "R$50",
+        "status": "launch_plan"
+      },
+      {
+        "metric": "Taxa Conversão ML (orgânico)",
+        "current": "N/A",
+        "benchmark": "3–6%",
+        "target_month2": "4%",
+        "status": "launch_plan"
+      }
+    ],
+    "estimated": true
+  },
+  "keyword_clusters": [
+    {
+      "cluster": "Produto — Igora Royal (core)",
+      "keywords": [
+        "igora royal",
+        "igora royal comprar",
+        "igora royal original",
+        "schwarzkopf igora royal",
+        "tinta igora royal",
+        "igora royal coloração",
+        "igora royal preço"
+      ],
+      "intent": "transacional",
+      "budget_allocation_pct": 40,
+      "expected_cpc_range": "R$0,60–1,20",
+      "bid_strategy": "CPA alvo após 30 dias de dados (início manual)",
+      "copy_angle": "'Igora Royal Original | Distribuidor Autorizado Henkel | Consultoria de Tom Grátis'",
+      "risk": "Competição com Beleza na Web + informais no mesmo keyword — diferenciar no copy com 'autorizado'",
+      "opportunity_keywords": [
+        {
+          "keyword": "igora royal distribuidor autorizado",
+          "intent": "transacional",
+          "volume_estimate": "alto",
+          "expected_cpc": 0.5,
+          "rationale": "Renata que já teve susto com falsificação busca especificamente esse termo — volume menor mas conversão altíssima"
+        },
+        {
+          "keyword": "comprar igora royal norte",
+          "intent": "transacional",
+          "volume_estimate": "médio",
+          "expected_cpc": 0.4,
+          "rationale": "Geolocalização reduz concorrência e aumenta relevância para o público-alvo regional"
+        },
+        {
+          "keyword": "igora royal original ou falsificado",
+          "intent": "informacional",
+          "volume_estimate": "médio",
+          "expected_cpc": 0.3,
+          "rationale": "Renata em fase de pesquisa com medo de falsificação — topo de funil perfeito para Art Business"
+        }
+      ]
+    },
+    {
+      "cluster": "Categoria — Coloração Profissional",
+      "keywords": [
+        "coloração capilar profissional comprar",
+        "tinta de cabelo profissional online",
+        "schwarzkopf coloração permanente",
+        "tinta profissional cabelo casa",
+        "coloração permanente profissional preço"
+      ],
+      "intent": "comercial",
+      "budget_allocation_pct": 25,
+      "expected_cpc_range": "R$0,80–1,80",
+      "bid_strategy": "Máx. conversões com teto de CPC R$2,00",
+      "copy_angle": "'Coloração Profissional Original | Resultado de Salão em Casa | Distribuidora Autorizada'",
+      "risk": "Concorrência maior com keywords genéricas — usar extensões de anúncio com 'Norte/Nordeste' para filtrar",
+      "opportunity_keywords": [
+        {
+          "keyword": "como escolher tom igora royal em casa",
+          "intent": "informacional",
+          "volume_estimate": "alto",
+          "expected_cpc": 0.4,
+          "rationale": "Alinha exatamente com o diferencial de consultoria de tom — captura Renata no momento da dúvida mais crítica"
+        },
+        {
+          "keyword": "tinta de cabelo profissional frete rápido norte",
+          "intent": "transacional",
+          "volume_estimate": "baixo",
+          "expected_cpc": 0.3,
+          "rationale": "Combinação de urgência + geolocalização = alta intenção de compra com baixa concorrência"
+        }
+      ]
+    },
+    {
+      "cluster": "Produto — Joico + Cadivel",
+      "keywords": [
+        "joico k-pak comprar",
+        "joico k-pak tratamento capilar",
+        "cadivel cosméticos",
+        "tratamento capilar profissional online",
+        "reconstrução capilar profissional comprar"
+      ],
+      "intent": "transacional",
+      "budget_allocation_pct": 15,
+      "expected_cpc_range": "R$0,50–1,20",
+      "bid_strategy": "Máx. cliques até ter dados (primeiros 30 dias)",
+      "copy_angle": "'Joico + Igora Royal | Kit Coloração + Tratamento | Uma Loja, Dois Resultados'",
+      "risk": "Volume menor que Igora Royal — priorizar como bundle cross-sell",
+      "opportunity_keywords": [
+        {
+          "keyword": "joico k-pak pós coloração",
+          "intent": "transacional",
+          "volume_estimate": "médio",
+          "expected_cpc": 0.6,
+          "rationale": "Captura Renata que já usa Igora Royal e precisa de tratamento — LTV maior via cross-sell"
+        }
+      ]
+    },
+    {
+      "cluster": "Problema — Cabelo Danificado/Dúvida",
+      "keywords": [
+        "como tirar dúvida de tom de cabelo online",
+        "coloração para cabelo danificado",
+        "tinta de cabelo que não danifica",
+        "como escolher tom de cabelo sem cabeleireiro"
+      ],
+      "intent": "informacional",
+      "budget_allocation_pct": 10,
+      "expected_cpc_range": "R$0,30–0,70",
+      "bid_strategy": "Orçamento reduzido — topo de funil para construção de audiência",
+      "copy_angle": "'Com dúvida do tom? A gente orienta antes de você comprar — de graça'",
+      "risk": "Intenção informacional = conversão baixa imediata; valor está no retargeting da audiência",
+      "opportunity_keywords": [
+        {
+          "keyword": "como saber meu tom de cabelo para igora royal",
+          "intent": "informacional",
+          "volume_estimate": "médio",
+          "expected_cpc": 0.25,
+          "rationale": "Renata mais hesitante — hook da consultoria gratuita é o CTA ideal para converter essa busca"
+        }
+      ]
+    },
+    {
+      "cluster": "Marca + Local (Brand Safety)",
+      "keywords": [
+        "art business cosméticos",
+        "art business palmas",
+        "distribuidora cosméticos palmas to",
+        "distribuidora henkel palmas"
+      ],
+      "intent": "navegacional",
+      "budget_allocation_pct": 10,
+      "expected_cpc_range": "R$0,20–0,50",
+      "bid_strategy": "CPC manual baixo — proteção de marca",
+      "copy_angle": "'Art Business — Distribuidora Autorizada Henkel | Palmas/TO | Norte do Brasil'",
+      "risk": "Volume muito baixo no início (marca desconhecida). Crescerá proporcionalmente à awareness."
+    }
+  ],
+  "budget_reallocation_scenarios": {
+    "scenario_a_conservative": {
+      "name": "A. Conservador — Orgânico + ML Ads",
+      "total_budget_monthly": 3000,
+      "google_split": 0,
+      "meta_split": 1000,
+      "marketplace_split": 2000,
+      "expected_orders_monthly": 30,
+      "expected_cpl": 30,
+      "expected_roas": 3.5,
+      "risk_assessment": "Baixo risco financeiro, mas crescimento lento. Sem Meta Ads, brand awareness não cresce — Art Business permanece dependente de quem já busca no ML. Recomendado apenas se Igor não tiver capacidade para atender volume maior de consultoria.",
+      "confidence": "alta",
+      "effort_weeks": 3,
+      "campaigns_structure": [
+        {
+          "campaign": "ML Ads — Igora Royal Product Ads",
+          "platform": "Mercado Livre",
+          "budget_monthly": 1500,
+          "objective": "Vendas diretas no ML"
+        },
+        {
+          "campaign": "ML Ads — Joico + Bundle Kit",
+          "platform": "Mercado Livre",
+          "budget_monthly": 500,
+          "objective": "Cross-sell e ticket médio"
+        },
+        {
+          "campaign": "Meta — Before/After Capilar (Traffic para ML)",
+          "platform": "Meta Ads",
+          "budget_monthly": 1000,
+          "objective": "Awareness + cliques para ML"
+        }
+      ],
+      "delta_orders": "+30 pedidos vs hoje (partindo de zero)",
+      "estimated": true
+    },
+    "scenario_b_realistic": {
+      "name": "B. Realista — ML Ads + Meta Ads Completo (RECOMENDADO)",
+      "total_budget_monthly": 5000,
+      "google_split": 0,
+      "meta_split": 2000,
+      "marketplace_split": 2000,
+      "tiktok_split": 500,
+      "reserved_testing": 500,
+      "expected_orders_monthly": 65,
+      "expected_cpl": 22,
+      "expected_roas": 4.5,
+      "risk_assessment": "Risco médio — exige criativos de qualidade (before/after) prontos antes de ativar. Se criativos forem genéricos, CTR baixo e CPM alto desperdiçam o orçamento Meta. ML Ads tem menor risco de execução.",
+      "confidence": "média",
+      "effort_weeks": 6,
+      "campaigns_structure": [
+        {
+          "campaign": "ML Ads — Igora Royal (core)",
+          "platform": "Mercado Livre",
+          "budget_monthly": 1500,
+          "objective": "Vendas diretas no ML"
+        },
+        {
+          "campaign": "ML Ads — Kit Bundles + Joico",
+          "platform": "Mercado Livre",
+          "budget_monthly": 500,
+          "objective": "Ticket médio elevado"
+        },
+        {
+          "campaign": "Meta — Before/After Capilar (Conversão para ML)",
+          "platform": "Meta Ads",
+          "budget_monthly": 1200,
+          "objective": "Conversão — Renata 28-45 Norte/Nordeste"
+        },
+        {
+          "campaign": "Meta — Consultoria de Tom (Awareness)",
+          "platform": "Meta Ads",
+          "budget_monthly": 800,
+          "objective": "Awareness + captura WhatsApp"
+        },
+        {
+          "campaign": "TikTok — Before/After Orgânico Boosted",
+          "platform": "TikTok Ads",
+          "budget_monthly": 500,
+          "objective": "Amplificar vídeos orgânicos before/after"
+        },
+        {
+          "campaign": "Reserva de Teste A/B (criativos)",
+          "platform": "Meta/TikTok",
+          "budget_monthly": 500,
+          "objective": "Teste de ângulos e formatos"
+        }
+      ],
+      "delta_orders": "+65 pedidos vs hoje (partindo de zero)",
+      "estimated": true
+    },
+    "scenario_c_aggressive": {
+      "name": "C. Agressivo — Full Stack B2C",
+      "total_budget_monthly": 8000,
+      "google_split": 800,
+      "meta_split": 3500,
+      "marketplace_split": 3000,
+      "tiktok_split": 700,
+      "expected_orders_monthly": 110,
+      "expected_cpl": 18,
+      "expected_roas": 5.5,
+      "risk_assessment": "Alto risco no primeiro mês sem histórico de dados. Sem pixel maduro e sem lookalike audiences, o Meta Ads de R$3.500 pode ter CPM alto e ROAS < benchmark nas primeiras 2-3 semanas. Recomendado apenas a partir do Mês 3 quando houver dados reais de conversão para otimização.",
+      "confidence": "baixa",
+      "effort_weeks": 8,
+      "campaigns_structure": [
+        {
+          "campaign": "ML Ads — Portfolio completo",
+          "platform": "Mercado Livre",
+          "budget_monthly": 3000,
+          "objective": "Dominância de busca no ML para Igora Royal + Joico"
+        },
+        {
+          "campaign": "Meta — Full Funnel B2C",
+          "platform": "Meta Ads",
+          "budget_monthly": 3500,
+          "objective": "ToFu awareness + MoFu consideration + BoFu conversion"
+        },
+        {
+          "campaign": "TikTok — Before/After Scale",
+          "platform": "TikTok Ads",
+          "budget_monthly": 700,
+          "objective": "Amplificação de virais orgânicos"
+        },
+        {
+          "campaign": "Google Ads Search — Brand + Produto",
+          "platform": "Google Ads",
+          "budget_monthly": 800,
+          "objective": "Capturar busca ativa ('igora royal distribuidor autorizado')"
+        }
+      ],
+      "delta_orders": "+110 pedidos vs hoje (partindo de zero)",
+      "prerequisite": "Ativar apenas no Mês 3, após ML Ads e Meta Ads maturados com dados reais",
+      "estimated": true
+    }
+  },
+  "creative_testing_hypotheses": {
+    "hypotheses": [
+      {
+        "id": "H1",
+        "hypothesis": "Se mostrarmos antes/depois de cabelo tingido com Igora Royal em casa + texto 'Resultado de salão em casa', então CTR > 1,8% e ROAS > 4x, porque resolve o Job Funcional da Renata de forma visual e imediata.",
+        "angle": "Resultado emocional — transformação capilar real",
+        "format": "Reels 15-30s (TikTok e Meta) + Imagem estática carrossel (before/after lado a lado)",
+        "hook": "ANTES: cabelo opaco, raiz aparecendo. DEPOIS: cor rica, uniforme. Texto: 'Em casa. Com Igora Royal original.'",
+        "body": "Resultado de salão — sem precisar sair de casa. Com produto original de distribuidora autorizada Henkel. Consultoria de tom gratuita antes de comprar.",
+        "cta": "Ver na loja → (link para listagem ML)",
+        "target_audience": "Mulheres 28-42, interesses em cabelo/beleza/coloração, Norte e Nordeste, dispositivos mobile",
+        "success_criteria": "CTR > 1,5% em Meta Ads E ROAS > 3,5x em 14 dias",
+        "testing_budget": 400,
+        "testing_duration_days": 14,
+        "priority": 1
+      },
+      {
+        "id": "H2",
+        "hypothesis": "Se mostrarmos o certificado de distribuidor autorizado Henkel + comparação visual com produto duvidoso, então CTR > 1,2% entre Renatas que já tiveram experiência com produto suspeito, porque endereça a dor crítica #1 (medo de falsificação).",
+        "angle": "Prova de autenticidade — trust e segurança",
+        "format": "Imagem estática + legenda longa (texto de prova social) + Reels 20s mostrando o certificado físico",
+        "hook": "Você sabe se o Igora Royal que comprou era original? [Pausa] A gente garante que o nosso é.",
+        "body": "Art Business é distribuidora autorizada Henkel — o que significa nota fiscal de origem, produto rastreável e garantia de autenticidade. Os 50+ vendedores de Igora Royal no ML não têm isso.",
+        "cta": "Comprar com garantia → (link ML)",
+        "target_audience": "Mulheres 30-45, histórico de compra de cosméticos no ML, Norte e Nordeste",
+        "success_criteria": "CTR > 1,0% E CPC < R$2,00 em 14 dias (lead de qualidade, não volume)",
+        "testing_budget": 300,
+        "testing_duration_days": 14,
+        "priority": 2
+      },
+      {
+        "id": "H3",
+        "hypothesis": "Se o Igor aparecer no vídeo orientando uma cliente a escolher o tom ('Me manda uma foto que eu te ajudo antes de comprar'), então CTR > 2,0% e taxa de captura WhatsApp > 5%, porque humaniza a marca e ativa o diferencial consultivo como proposta de ação imediata.",
+        "angle": "Consultoria de tom — diferencial humano e único",
+        "format": "Reels 20-30s, estilo 'tutorial responsivo' — Igor falando direto para câmera",
+        "hook": "Ficou na dúvida do tom? Me manda uma foto que eu te oriento antes de você comprar.",
+        "body": "Distribuidora autorizada Henkel. Igora Royal original. Consultoria de tom gratuita pelo WhatsApp antes de qualquer pedido — para você nunca mais errar a cor.",
+        "cta": "Falar com Igor → WhatsApp",
+        "target_audience": "Mulheres 28-40 com comportamento de pesquisa de beleza, Norte e Nordeste",
+        "success_criteria": "CTR > 1,8% E taxa de clique para WhatsApp > 4% em 14 dias",
+        "testing_budget": 400,
+        "testing_duration_days": 14,
+        "priority": 3,
+        "note": "Este hipótese exige que Igor grave um vídeo de 20-30s falando para câmera — produção simples, iPhone + luz natural. Maior potencial de diferenciação se bem executado."
+      },
+      {
+        "id": "H4",
+        "hypothesis": "Se oferecermos um 'Kit Coloração Completo' (Igora Royal + Joico K-PAK pós-coloração) com benefício de bundle, então ticket médio > R$150 e ROAS > 5x, porque a Renata que colore o cabelo profissionalmente também precisa de tratamento — e ninguém mais oferece esse bundle no ML.",
+        "angle": "Bundle exclusivo — cross-sell natural que aumenta ticket",
+        "format": "Imagem estática carrossel (Produto 1 → Produto 2 → Resultado) + anúncio produto ML",
+        "hook": "Coloração + Tratamento no mesmo pedido. Só quem tem os dois na prateleira pode fazer isso.",
+        "body": "Kit Art Business: Igora Royal [tom escolhido por você] + Joico K-PAK Color Therapy. Tudo original, de distribuidora autorizada. Um pedido, entrega rápida, resultado completo.",
+        "cta": "Montar meu kit → (link ML bundle)",
+        "target_audience": "Compradoras de Igora Royal (retargeting de visitantes ML) + Lookalike de compradores existentes",
+        "success_criteria": "Ticket médio > R$140 E ROAS > 4,5x em 21 dias",
+        "testing_budget": 350,
+        "testing_duration_days": 21,
+        "priority": 4
+      },
+      {
+        "id": "H5",
+        "hypothesis": "Se usarmos depoimento real de cliente B2B (cabeleireira de salão parceiro) mostrando o resultado antes/depois de uma cliente do salão com Igora Royal, então CTR > 2,2% e CPC < R$1,00, porque UGC de profissional de beleza tem CTR significativamente maior que conteúdo de marca no nicho.",
+        "angle": "UGC profissional — prova social de especialista",
+        "format": "Reels 15-20s gravado pela cabeleireira no salão (estilo orgânico, não produção) + legenda de depoimento",
+        "hook": "Como cabeleireira, só recomendo Igora Royal de distribuidora autorizada. Sei de onde vem e o resultado fala por si.",
+        "body": "[Depoimento da profissional em primeira pessoa] + menção a Art Business como distribuidora",
+        "cta": "Comprar o mesmo produto → (link ML)",
+        "target_audience": "Mulheres 25-40 que seguem cabeleireiras ou perfis de beleza no Instagram, Norte e Nordeste",
+        "success_criteria": "CTR > 2,0% E CPC < R$1,20 em 14 dias",
+        "testing_budget": 300,
+        "testing_duration_days": 14,
+        "priority": 5,
+        "note": "Depende de parceria com pelo menos 1 salão cliente da Art Business para gravar o vídeo. Igor pode convidar os melhores salões B2B como parceiros."
+      }
+    ]
+  },
+  "testing_budget_total_week_1": 1750,
+  "daypart_optimization": {
+    "adjustments": [
+      {
+        "day_time": "Sábado 09h–20h",
+        "bid_adjustment_pct": 30,
+        "rationale": "Pico de pesquisa de beleza para consumo B2C. Renata tem mais tempo livre e budget mental para compras pessoais nos fins de semana. Maior browse de ML e Instagram nos sábados."
+      },
+      {
+        "day_time": "Domingo 10h–18h",
+        "bid_adjustment_pct": 20,
+        "rationale": "Segundo pico semanal. Compras de beleza programadas para a semana. Menor competição de anunciantes = CPM potencialmente menor."
+      },
+      {
+        "day_time": "Segunda-Sexta 19h–22h",
+        "bid_adjustment_pct": 20,
+        "rationale": "Após trabalho, mobile browsing de beleza e lifestyle. Horário de maior engajamento no Instagram e TikTok para o público feminino 28-45."
+      },
+      {
+        "day_time": "Segunda-Sexta 09h–12h",
+        "bid_adjustment_pct": 10,
+        "rationale": "Renata que trabalha de casa ou tem rotina mais flexível pesquisa produtos pela manhã. Volume menor que fins de semana, mas intenção de compra real."
+      },
+      {
+        "day_time": "Segunda-Sexta 12h–18h",
+        "bid_adjustment_pct": 0,
+        "rationale": "Horário padrão — Renata em trabalho. Volume médio de browse, sem ajuste necessário. Monitorar após dados reais."
+      },
+      {
+        "day_time": "Todos os dias 22h–06h",
+        "bid_adjustment_pct": -50,
+        "rationale": "Volume muito baixo. CPM não compensa. Exceção: campanhas de retargeting (Renata que viu o produto mas não comprou) podem ser mantidas com orçamento mínimo durante a madrugada."
+      }
+    ]
+  },
+  "action_plan_30_days": [
+    {
+      "rank": 1,
+      "action": "Criar Meta Business Manager + conta de anúncios (sem ativar ainda)",
+      "priority": "alta",
+      "impact": "Pré-requisito para qualquer mídia Meta — levanta barreira de estrutura",
+      "responsible": "Operador",
+      "deadline": "Semana 1",
+      "effort": "low"
+    },
+    {
+      "rank": 2,
+      "action": "Abrir loja Mercado Livre com 3 SKUs iniciais + fotos profissionais",
+      "priority": "alta",
+      "impact": "Pré-requisito para ML Ads e canal de conversão B2C",
+      "responsible": "Cliente (Igor) + Operador suportando listagem",
+      "deadline": "Semana 1-2",
+      "effort": "medium"
+    },
+    {
+      "rank": 3,
+      "action": "Acionar 15-20 clientes B2B satisfeitos para comprar via ML e deixar review",
+      "priority": "alta",
+      "impact": "10 reviews iniciais = vantagem de algoritmo ML desde o dia 1",
+      "responsible": "Igor",
+      "deadline": "Semana 2-3",
+      "effort": "low"
+    },
+    {
+      "rank": 4,
+      "action": "Produzir 3 vídeos before/after capilares (H1 + H3) — produção com iPhone",
+      "priority": "alta",
+      "impact": "Viabiliza Meta Ads e TikTok Ads — sem criativo, não há campanha",
+      "responsible": "Igor + equipe do cliente",
+      "deadline": "Semana 2-3",
+      "effort": "low"
+    },
+    {
+      "rank": 5,
+      "action": "Instalar pixel Meta na LP (Semana 3 — quando LP estiver no ar)",
+      "priority": "media",
+      "impact": "Inicia coleta de dados para futuras lookalike e retargeting",
+      "responsible": "Operador",
+      "deadline": "Semana 3-4",
+      "effort": "low"
+    },
+    {
+      "rank": 6,
+      "action": "Ativar ML Ads no SKU Igora Royal (budget R$50/dia)",
+      "priority": "media",
+      "impact": "Primeiro canal de mídia pago — validação do ROAS ML antes de escalar Meta",
+      "responsible": "Operador",
+      "deadline": "Semana 3-4 (após 10+ reviews)",
+      "effort": "low"
+    },
+    {
+      "rank": 7,
+      "action": "Ativar Meta Ads H1 (before/after) com R$400 de teste por 14 dias",
+      "priority": "media",
+      "impact": "Validação de CTR e CPM antes de escalar budget completo",
+      "responsible": "Operador",
+      "deadline": "Semana 4 (após criativo pronto)",
+      "effort": "medium"
+    }
+  ],
+  "realistic_goal_90d": {
+    "current_cpl": null,
+    "target_cpl": 22,
+    "current_cac": null,
+    "target_cac": 50,
+    "current_leads_month": 0,
+    "target_leads_month": 65,
+    "current_orders_month_b2c": 0,
+    "target_orders_month_b2c": 65,
+    "target_revenue_b2c_month3": 7800,
+    "target_roas_month3": 4.5,
+    "premissas": [
+      "Loja ML aberta com 3 SKUs e fotos profissionais até Semana 2",
+      "10+ reviews orgânicos coletados via base B2B existente até Semana 3",
+      "3 criativos before/after produzidos antes de qualquer Meta Ads",
+      "ML Ads ativo com R$1.500/mês a partir do Mês 2",
+      "Meta Ads ativo com R$2.000/mês a partir do Mês 2",
+      "Igor mantém SLA de resposta WhatsApp consultoria < 4h (diferencial de posicionamento)"
+    ],
+    "note": "Projeções [E] baseadas em benchmarks de e-commerce cosméticos. Validar e recalibrar após 30 dias de ML Ads ativo.",
+    "estimated": true
+  },
+  "key_insight": {
+    "headline": "A mídia da Art Business precisa começar no ML — não no Meta. Investir em tráfego social antes de ter vitrine no marketplace é repetir o ciclo de ROI zero das tentativas anteriores.",
+    "context": "O histórico do briefing é explícito: 'tentativas amadoras anteriores com baixíssimo ROI'. O padrão desse erro é sempre o mesmo: investir em Meta Ads sem landing page de qualidade e sem histórico de conversão. Para Art Business B2C, o primeiro canal de mídia pago deve ser ML Ads — onde Renata já está com intenção de compra declarada, onde a tag 'Distribuidor Autorizado Henkel' diferencia organicamente, e onde R$1.500/mês pode gerar ROAS 4-6x antes de qualquer construção de audiência.",
+    "numbered_reasons": [
+      "(1) ML Ads tem intenção de compra direta: Renata que digita 'igora royal' no ML já decidiu comprar — só está escolhendo de quem. Meta Ads precisa criar a intenção primeiro (ROAS menor, tempo de maturação maior).",
+      "(2) Sequência correta reduz risco de CAC negativo: ML Ads → primeiros dados de conversão real → lookalike audiences para Meta Ads → escala. Fazer o inverso é gastar em awareness sem funil de conversão.",
+      "(3) O diferencial de posicionamento ('Distribuidor Autorizado') funciona organicamente no ML antes mesmo do primeiro anúncio — o título da listagem já diferencia. No Meta, esse diferencial precisa de criativo para existir, e criativo leva 2-3 semanas para produzir e testar."
+    ],
+    "discussion_anchor": "A pergunta para o Igor é: 'Em quanto tempo conseguimos ter a loja ML no ar com fotos profissionais?' Se a resposta for '2 semanas', o plano de lançamento de mídia pode começar no Mês 2 exatamente como planejado. Se a resposta for '2 meses', precisamos acelerar a produção de fotos ou começar com menos SKUs."
+  },
+  "honesty_alert": "Todas as projeções de performance (ROAS 4-6x ML Ads, CTR 1,5% Meta, CAC R$50) são estimativas baseadas em benchmarks do segmento de e-commerce de cosméticos [E]. Art Business tem zero histórico de mídia paga — os números reais podem ser 30-50% melhores ou piores nos primeiros 30 dias, dependendo da qualidade dos criativos e da otimização das listagens ML. O plano deve ser revisado completamente após os primeiros 14 dias de ML Ads ativo com dados reais de impressão, clique e conversão.",
+  "realistic_goal": {
+    "target_cpl": 22,
+    "target_roas": 4.5,
+    "justification": "Benchmark e-commerce cosméticos Brasil: ROAS 3-6x Meta, 4-8x ML Ads. Posicionando entre o benchmarks conservador e médio para ano de entrada sem histórico.",
+    "assumptions": [
+      "Criativos de before/after prontos antes de ativar Meta Ads",
+      "ML com mínimo 10 reviews antes de ML Ads",
+      "Igor mantendo SLA de consultoria via WA"
+    ],
+    "risk_factors": [
+      "Criativos de baixa qualidade = CTR < 0,8% e CPM > R$18 (revisar budget Meta)",
+      "Demora na abertura da loja ML = atraso de todo o plano de lançamento",
+      "Pico de consultorias via WA sem suporte de equipe = reputação negativa antes de escalar"
+    ]
+  },
+  "action_plan": [
+    {
+      "rank": 1,
+      "action": "Criar Meta Business Manager + conta de anúncios (sem ativar ainda)",
+      "priority": "alta",
+      "impact": "Pré-requisito para qualquer mídia Meta — levanta barreira de estrutura",
+      "responsible": "Operador",
+      "deadline": "Semana 1",
+      "effort": "low"
+    },
+    {
+      "rank": 2,
+      "action": "Abrir loja Mercado Livre com 3 SKUs iniciais + fotos profissionais",
+      "priority": "alta",
+      "impact": "Pré-requisito para ML Ads e canal de conversão B2C",
+      "responsible": "Cliente (Igor) + Operador suportando listagem",
+      "deadline": "Semana 1-2",
+      "effort": "medium"
+    },
+    {
+      "rank": 3,
+      "action": "Acionar 15-20 clientes B2B satisfeitos para comprar via ML e deixar review",
+      "priority": "alta",
+      "impact": "10 reviews iniciais = vantagem de algoritmo ML desde o dia 1",
+      "responsible": "Igor",
+      "deadline": "Semana 2-3",
+      "effort": "low"
+    },
+    {
+      "rank": 4,
+      "action": "Produzir 3 vídeos before/after capilares (H1 + H3) — produção com iPhone",
+      "priority": "alta",
+      "impact": "Viabiliza Meta Ads e TikTok Ads — sem criativo, não há campanha",
+      "responsible": "Igor + equipe do cliente",
+      "deadline": "Semana 2-3",
+      "effort": "low"
+    },
+    {
+      "rank": 5,
+      "action": "Instalar pixel Meta na LP (Semana 3 — quando LP estiver no ar)",
+      "priority": "media",
+      "impact": "Inicia coleta de dados para futuras lookalike e retargeting",
+      "responsible": "Operador",
+      "deadline": "Semana 3-4",
+      "effort": "low"
+    },
+    {
+      "rank": 6,
+      "action": "Ativar ML Ads no SKU Igora Royal (budget R$50/dia)",
+      "priority": "media",
+      "impact": "Primeiro canal de mídia pago — validação do ROAS ML antes de escalar Meta",
+      "responsible": "Operador",
+      "deadline": "Semana 3-4 (após 10+ reviews)",
+      "effort": "low"
+    },
+    {
+      "rank": 7,
+      "action": "Ativar Meta Ads H1 (before/after) com R$400 de teste por 14 dias",
+      "priority": "media",
+      "impact": "Validação de CTR e CPM antes de escalar budget completo",
+      "responsible": "Operador",
+      "deadline": "Semana 4 (após criativo pronto)",
+      "effort": "medium"
+    }
+  ]
+}

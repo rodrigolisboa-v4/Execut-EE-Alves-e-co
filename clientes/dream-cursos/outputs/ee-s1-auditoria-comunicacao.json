@@ -1,0 +1,493 @@
+{
+  "client_name": "Dream Cursos e Profissões",
+  "summary": "Dream Cursos tem 5 canais ativos com score médio de 33/100 e coerência de voz de 40/100. Maior problema imediato: FAQ com Lorem Ipsum e depoimentos vazios no site — destruindo credibilidade no exato momento em que Carlos e Sandra estão decidindo se é golpe. GMB (70/100) é o único canal sólido. Site gerenciado por terceiros — quick wins de site precisam ser roteados. Projeção com quick wins: 40-55 vendas/mês vs. 25-30 atuais sem aumentar mídia.",
+
+  "summary_headline": "Dream Cursos tem 5 canais ativos e coerência de voz de 40/100 — FAQ com Lorem Ipsum e depoimentos vazios destroem credibilidade no momento de decisão de compra",
+
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Score médio canais",
+      "value": "33/100",
+      "subtext": "5 canais auditados — coerência de voz: 40/100",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Maior vazamento",
+      "value": "Consideração → WA",
+      "subtext": "40% dos leads somem — FAQ Lorem Ipsum e depoimentos vazios",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Quick win #1",
+      "value": "FAQ + depoimentos",
+      "subtext": "Estimativa: +50-80 leads/mês no funil — 30min a 2h",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "GMB — ativo subutilizado",
+      "value": "70/100 · 4,6★",
+      "subtext": "142 reviews que nenhum outro canal menciona",
+      "tone": "blue"
+    },
+    {
+      "category": "competicao",
+      "label": "Gap vs Microlins (site)",
+      "value": "-42 pts",
+      "subtext": "30 vs 72/100 — FAQ, depoimentos, hero segmentado",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Site — terceiros",
+      "value": "⚠ Dependência",
+      "subtext": "Manutenção por empresa externa — adiciona fricção aos quick wins",
+      "tone": "yellow"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "ameaca",
+      "text": "FAQ da página de Trânsito tem Lorem Ipsum (placeholder não substituído) — quando Carlos ou Sandra abrem para tirar dúvidas sobre legitimidade, encontram texto latino e concluem que o site é fake ou inacabado."
+    },
+    {
+      "category": "ameaca",
+      "text": "Seção de depoimentos existe na homepage mas está completamente vazia. A Dream tem 142 reviews 4,6★ no GMB e vídeos espontâneos de alunos — nenhum aparece no site."
+    },
+    {
+      "category": "vantagem",
+      "text": "GMB com 4,6★ e 142 avaliações é o maior ativo digital da Dream — mas não é mencionado em nenhum outro canal (site, Instagram, anúncios, WhatsApp)."
+    },
+    {
+      "category": "contexto",
+      "text": "Site gerenciado por terceiros — quick wins que envolvem alteração de conteúdo precisam ser roteados pela empresa de manutenção, o que adiciona tempo e custo às correções."
+    },
+    {
+      "category": "acao",
+      "text": "Prioridade imediata: acionar empresa de manutenção do site para (1) preencher FAQ de Trânsito e (2) inserir reviews do GMB na seção de depoimentos da homepage. Estimativa: 2-4h de trabalho técnico."
+    }
+  ],
+
+  "channel_scores": [
+    {
+      "channel": "site",
+      "score": 30,
+      "classification": "critical",
+      "highlight": "Hero foca em Máquinas Pesadas (1 de 5 produtos), FAQ com Lorem Ipsum, depoimentos vazios, sem preços, sem prova social",
+      "site_maintenance": "terceiros — alterações precisam ser solicitadas à empresa de manutenção",
+      "details": {
+        "strengths": [
+          "Todos os CTAs direcionam para WhatsApp — funil correto",
+          "Estrutura de navegação clara com páginas por produto",
+          "Página de Trânsito tem 4 depoimentos e seção de processo"
+        ],
+        "weaknesses": [
+          "Hero da homepage foca em Máquinas Pesadas — invisibiliza EJA e Trânsito para quem busca esses produtos",
+          "Seção de depoimentos da homepage completamente vazia",
+          "FAQ da página de Trânsito com Lorem Ipsum — crítico para credibilidade",
+          "Página EJA sem nenhuma prova social",
+          "Sem menção ao GMB 4,6★ / 142 avaliações em nenhuma página",
+          "Sem menção à carteira B2B (Cargill, Petrobras, Vale)",
+          "Sem preços em nenhuma página",
+          "Sem contador de alunos formados ou anos de mercado destacados",
+          "Número de WhatsApp no site (77) diverge do contato comercial (73) — verificar",
+          "CTAs com linguagem de urgência artificial ('GARANTA JÁ SEU FUTURO!') — inconsistente com tom profissional"
+        ]
+      }
+    },
+    {
+      "channel": "instagram",
+      "score": 20,
+      "classification": "critical",
+      "highlight": "Postagem esporádica sem estratégia, prova social orgânica forte (vídeos de alunos) não aproveitada",
+      "details": {
+        "strengths": [
+          "Alunos mandam vídeos espontâneos de emprego — prova social genuína disponível",
+          "Alessandro tem autoridade técnica real para criar conteúdo"
+        ],
+        "weaknesses": [
+          "Postagem esporádica sem calendário editorial",
+          "Criativos da agência eram genéricos (confundiam máquinas com CNH)",
+          "Vídeos de alunos não estão salvos em destaques",
+          "Bio não verificada — provavelmente sem CTA e sem palavras-chave do ICP",
+          "Sem reels com histórias de transformação de alunos",
+          "Frequência insuficiente para manter alcance orgânico"
+        ]
+      }
+    },
+    {
+      "channel": "anuncios",
+      "score": 30,
+      "classification": "low",
+      "highlight": "R$1.500/mês sem rastreamento de origem — criativos genéricos confundiam produtos",
+      "details": {
+        "strengths": [
+          "Presença em Meta + Google — duas plataformas corretas",
+          "Melhora recente após Dream sugerir ajustes na agência",
+          "~300 leads/mês chegando (evidência de que os anúncios geram atenção)"
+        ],
+        "weaknesses": [
+          "Sem pixel/rastreamento — impossível atribuir conversões por canal",
+          "Criativos sem prova social (sem vídeo de aluno, sem GMB rating)",
+          "Campanhas segmentadas apenas localmente — sub-aproveitamento do alcance nacional",
+          "Sem remarketing nem lookalike audience",
+          "Agência em rescisão — situação de transição de gestão"
+        ]
+      }
+    },
+    {
+      "channel": "gmb",
+      "score": 70,
+      "classification": "good",
+      "highlight": "4,6★ com 142 avaliações — maior ativo digital da Dream, subutilizado nos demais canais",
+      "details": {
+        "strengths": [
+          "4,6★ com 142 avaliações — excelente para o segmento local",
+          "Endereço, categoria e informações básicas configuradas",
+          "Volume de avaliações superior à maioria dos concorrentes locais"
+        ],
+        "weaknesses": [
+          "Posts ativos não verificados — checar frequência",
+          "Fotos atualizadas não verificadas",
+          "Respostas às avaliações não verificadas",
+          "Nenhum outro canal menciona ou linka para o GMB"
+        ]
+      }
+    },
+    {
+      "channel": "whatsapp",
+      "score": 15,
+      "classification": "critical",
+      "highlight": "100% manual sem script nem automação — Micaele é o único ponto de falha",
+      "details": {
+        "strengths": [
+          "Micaele faz atendimento dedicado e conhece os produtos",
+          "Atendimento humanizado é diferencial vs automações genéricas"
+        ],
+        "weaknesses": [
+          "Sem mensagem de boas-vindas automática",
+          "Sem mensagem de ausência fora do horário comercial",
+          "Sem catálogo de produtos configurado",
+          "Sem etiquetas por estágio de lead",
+          "Sem script de triagem e qualificação",
+          "Sem follow-up padronizado (D+1, D+3, D+7)",
+          "Gargalo humano: tudo depende da disponibilidade de Micaele"
+        ]
+      }
+    }
+  ],
+
+  "gap_matrix": [
+    {"rank": 1, "channel": "site", "gap": "FAQ com Lorem Ipsum na página de Trânsito — destrói credibilidade", "impact": "alto", "effort": "medio", "action": "Solicitar à empresa de manutenção preenchimento das 4 respostas do FAQ (usar biblioteca de objeções do ICP)", "note": "Site gerenciado por terceiros"},
+    {"rank": 2, "channel": "site", "gap": "Seção de depoimentos vazia na homepage", "impact": "alto", "effort": "medio", "action": "Solicitar inserção de 3-4 reviews reais do GMB + selo '4,6★ · 142 avaliações' com link", "note": "Site gerenciado por terceiros"},
+    {"rank": 3, "channel": "whatsapp", "gap": "Sem mensagem de boas-vindas e ausência configuradas", "impact": "alto", "effort": "baixo", "action": "Configurar no WhatsApp Business — não depende de terceiros, Micaele faz em 30min"},
+    {"rank": 4, "channel": "site", "gap": "Hero da homepage invisibiliza EJA e Trânsito", "impact": "alto", "effort": "medio", "action": "Reescrever hero para headline guarda-chuva com acesso rápido por produto — solicitar a terceiros"},
+    {"rank": 5, "channel": "site", "gap": "Sem menção ao GMB 4,6★ nem à carteira B2B", "impact": "alto", "effort": "medio", "action": "Adicionar selo GMB + logos B2B acima do fold — solicitar a terceiros"},
+    {"rank": 6, "channel": "instagram", "gap": "Vídeos de alunos não salvos em destaques", "impact": "alto", "effort": "baixo", "action": "Criar destaque 'Alunos Empregados' com vídeos espontâneos — Alessandro/Micaele fazem sozinhos"},
+    {"rank": 7, "channel": "anuncios", "gap": "Sem pixel/rastreamento de conversão", "impact": "alto", "effort": "medio", "action": "Instalar Pixel Meta + tag Google Ads no site — solicitar a terceiros + agência/novo gestor de tráfego"},
+    {"rank": 8, "channel": "site", "gap": "Página EJA sem prova social", "impact": "alto", "effort": "medio", "action": "Adicionar 2 depoimentos EJA + frase Diário Oficial com explicação — solicitar a terceiros"},
+    {"rank": 9, "channel": "whatsapp", "gap": "Sem follow-up para leads que não fecham no D+0", "impact": "alto", "effort": "medio", "action": "Criar cadência de 3 mensagens template (D+1, D+3, D+7) — Micaele usa manualmente até ter CRM"},
+    {"rank": 10, "channel": "anuncios", "gap": "Criativos sem prova social", "impact": "medio", "effort": "medio", "action": "Criar 1 anúncio com vídeo de aluno empregado — asset existe, precisa de edição básica"},
+    {"rank": 11, "channel": "gmb", "gap": "Reviews sem resposta (não verificado)", "impact": "medio", "effort": "baixo", "action": "Responder todas as avaliações — Alessandro faz diretamente no GMB"},
+    {"rank": 12, "channel": "site", "gap": "Sem âncora de preço", "impact": "medio", "effort": "baixo", "action": "Adicionar 'a partir de R$200' por produto — solicitar a terceiros"}
+  ],
+
+  "competitor_benchmark": {
+    "groups": [
+      {
+        "name": "Nacionais EAD",
+        "members": ["Microlins", "SENAC online"],
+        "positioning": "Carreira no próximo nível — foco em progressão profissional, metodologia declarada, múltiplos cursos em sequência"
+      },
+      {
+        "name": "Institucionais com autoridade",
+        "members": ["SENAI", "SENAR", "SEST SENAT"],
+        "positioning": "Autoridade institucional built-in — nome já resolve objeção de golpe, parceria com sindicatos e governo"
+      },
+      {
+        "name": "Concorrentes locais diretos",
+        "members": ["IEOB", "outros locais de Barreiras"],
+        "positioning": "Preço + presença local — conhecimento regional, atendimento presencial"
+      }
+    ],
+    "benchmark_by_channel": [
+      {
+        "channel": "site",
+        "client_score": 30,
+        "best_in_class_score": 72,
+        "gap": -42,
+        "best_practice_observed": "Microlins: FAQ preenchido, depoimentos com foto+resultado+cidade, hero segmentado por perfil de aluno (iniciando na carreira / buscando promoção / liderança), metodologia SER explicada",
+        "opportunity_for_client": "Preencher FAQ (30min via terceiros), inserir reviews GMB na seção vazia (2h), criar hero com 3 perfis de aluno (Carlos, Sandra, B2B) — máximo impacto com menor investimento"
+      },
+      {
+        "channel": "instagram",
+        "client_score": 20,
+        "best_in_class_score": 65,
+        "gap": -45,
+        "best_practice_observed": "SENAC digital: reels com histórias antes/depois de alunos, frequência 4-5x/semana, destaques organizados por curso e por perfil de dúvida",
+        "opportunity_for_client": "Usar vídeos espontâneos já existentes de alunos como reels — a Dream tem o ativo, falta execução. Destaque 'Alunos Empregados' fecha o gap principal"
+      },
+      {
+        "channel": "anuncios",
+        "client_score": 30,
+        "best_in_class_score": 60,
+        "gap": -30,
+        "best_practice_observed": "Microlins: anúncio com depoimento em vídeo (nome+cidade+resultado), CTA específico por produto ('Quero o certificado de [X]'), rastreamento de conversão configurado",
+        "opportunity_for_client": "1 vídeo de aluno dizendo 'Fiz o curso em 3 dias e entrei na empresa' — Dream tem esses vídeos espontâneos. Instalar pixel antes de escalar"
+      },
+      {
+        "channel": "gmb",
+        "client_score": 70,
+        "best_in_class_score": 75,
+        "gap": -5,
+        "best_practice_observed": "SENAI Barreiras: posts semanais com fotos de turmas, respostas a todas as avaliações (mesmo negativas), fotos de instalações e certificados",
+        "opportunity_for_client": "Dream está próxima — adicionar posts semanais e responder reviews fecha o gap. É o canal com menor esforço para chegar ao topo"
+      },
+      {
+        "channel": "whatsapp",
+        "client_score": 15,
+        "best_in_class_score": 55,
+        "gap": -40,
+        "best_practice_observed": "Escolas regionais com automação básica: saudação automática com menu de cursos, mensagem de ausência com prazo de retorno, catálogo de produtos configurado, etiquetas de lead",
+        "opportunity_for_client": "Configurar WhatsApp Business básico (30min, Micaele faz sozinha) + criar 3 templates de follow-up — recupera leads que somem no D+0"
+      }
+    ],
+    "strategic_read": "A Dream Cursos está muito atrás nos canais que ela controla inteiramente (site, WhatsApp, Instagram) — e a causa é falta de execução, não falta de ativo. Tem reviews, tem vídeos de alunos, tem 16 anos de história — nada disso está sendo usado. O GMB é a exceção positiva: está perto do melhor da classe com 4,6★ e 142 reviews, e representa o único lugar onde a credibilidade real da empresa aparece. A janela de oportunidade está na agilidade: os concorrentes institucionais (SENAI, SENAC) não conseguem ser tão próximos e responsivos no WhatsApp quanto a Dream pode ser — esse território de 'empresa séria e ágil' ainda está desocupado."
+  },
+
+  "journey_friction_map": {
+    "stages": [
+      {
+        "stage": "Exposição (anúncio ou busca)",
+        "current_volume": "~3.000 pessoas/mês [E]",
+        "leakage_pct": 90,
+        "root_cause": "Budget baixo (R$1.500/mês), segmentação só local, criativos genéricos sem prova social",
+        "fix_effort": "alto",
+        "fix_impact_estimate": "+200 leads/mês com expansão de segmentação nacional + criativos com vídeo de aluno"
+      },
+      {
+        "stage": "Pesquisa (Google / GMB / Instagram)",
+        "current_volume": "~300 chegam ao GMB ou site [E]",
+        "leakage_pct": 30,
+        "root_cause": "Site não converte — hero errado para EJA/Trânsito, FAQ Lorem Ipsum, depoimentos vazios",
+        "fix_effort": "medio",
+        "fix_impact_estimate": "+90 leads/mês com quick wins de site (via empresa de manutenção)"
+      },
+      {
+        "stage": "Consideração (lê site / perfil / GMB)",
+        "current_volume": "~210 consideram [E]",
+        "leakage_pct": 40,
+        "root_cause": "Depoimentos vazios + FAQ Lorem Ipsum confirmam medo de golpe — faltam provas de legitimidade concentradas num só lugar",
+        "fix_effort": "medio",
+        "fix_impact_estimate": "+84 leads/mês se site tiver depoimentos GMB + carteira B2B + FAQ preenchido"
+      },
+      {
+        "stage": "WhatsApp click (CTA)",
+        "current_volume": "~126 leads/mês [E]",
+        "leakage_pct": 0,
+        "root_cause": "CTAs funcionam — todos direcionam para WhatsApp corretamente",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "Sem leakage neste estágio"
+      },
+      {
+        "stage": "Atendimento (Micaele responde)",
+        "current_volume": "~126 conversas [E]",
+        "leakage_pct": 50,
+        "root_cause": "Sem script de qualificação, sem boas-vindas automática, leads que não fecham no D+0 somem sem follow-up",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "+63 leads/mês mantidos no funil com follow-up D+1/D+3"
+      },
+      {
+        "stage": "Proposta e fechamento",
+        "current_volume": "~63 conversas ativas [E]",
+        "leakage_pct": 60,
+        "root_cause": "Objeção de preço e medo de golpe não resolvidos sistematicamente no atendimento — sem script de objeções",
+        "fix_effort": "medio",
+        "fix_impact_estimate": "+25 vendas/mês com script de objeções (biblioteca do ICP) + prova social no chat"
+      },
+      {
+        "stage": "Compra efetivada",
+        "current_volume": "~25-30 vendas/mês",
+        "leakage_pct": 0,
+        "root_cause": null,
+        "fix_effort": null,
+        "fix_impact_estimate": null
+      }
+    ],
+    "biggest_leakage_summary": "O estágio crítico é Consideração→WhatsApp: 40% dos leads (~84/mês) somem porque chegam ao site com intenção de compra e encontram FAQ com Lorem Ipsum e seção de depoimentos vazia — os dois maiores sinais de empresa inacabada ou fraudulenta. Site gerenciado por terceiros adiciona fricção à correção, mas o impacto justifica priorizar a solicitação imediata.",
+    "projected_funnel_90d_realistic": "Com quick wins aplicados (FAQ preenchido + depoimentos + WhatsApp Business básico + destaque Instagram): estimativa de 40-55 vendas/mês vs. 25-30 atuais — sem aumentar orçamento de mídia."
+  },
+
+  "tone_of_voice_analysis": {
+    "brand_voice_target": {
+      "pillars": ["profissional", "confiança", "rapidez", "praticidade"],
+      "avoid": ["urgência artificial", "jargão técnico inacessível", "tom frio/corporativo", "linguagem de golpe"]
+    },
+    "channel_drift": [
+      {
+        "channel": "site",
+        "actual_tone": "Informal com urgência artificial",
+        "target_alignment": "parcial",
+        "drift_notes": "CTAs como 'GARANTA JÁ SEU FUTURO!' soam como landing page genérica de produto financeiro — não refletem o tom profissional e de confiança da empresa",
+        "fix": "Reescrever CTAs para linguagem direta e específica: 'Falar sobre o certificado de Trânsito' em vez de 'GARANTA JÁ SEU FUTURO!'",
+        "example": "'GARANTA JÁ SEU FUTURO!' — imperativo exagerado que contradiz a proposta de confiança"
+      },
+      {
+        "channel": "instagram",
+        "actual_tone": "Inconsistente — ora genérico, ora técnico",
+        "target_alignment": "baixa",
+        "drift_notes": "Conteúdo da agência não tinha voz própria da Dream. Sem critério editorial, cada post soava diferente",
+        "fix": "Definir 3 pilares de conteúdo (prova social de alunos, bastidores da operação, dúvidas frequentes) com tom profissional mas próximo",
+        "example": "Criativos confundindo cursos de máquinas com CNH — desalinhamento de produto e voz simultaneamente"
+      },
+      {
+        "channel": "anuncios",
+        "actual_tone": "Genérico / sem identidade",
+        "target_alignment": "baixa",
+        "drift_notes": "Criativos não refletem os 16 anos de mercado nem a autoridade B2B — soam como empresa de 6 meses",
+        "fix": "Criativos com: nome da empresa + anos de mercado + rating GMB + depoimento real = ancoragem de credibilidade",
+        "example": "Ausência total de menção ao GMB, anos de mercado ou carteira B2B nos anúncios"
+      },
+      {
+        "channel": "gmb",
+        "actual_tone": "Neutro/positivo (voz dos clientes)",
+        "target_alignment": "boa",
+        "drift_notes": "Reviews dos clientes naturalmente refletem confiança e satisfação — alinhado com a proposta. Mas posts ativos não verificados",
+        "fix": "Manter frequência de posts no tom profissional e próximo — não corporativo",
+        "example": "Reviews dos clientes: 'Serviço excelente, certificado chegou rápido' — tom orgânico alinhado"
+      },
+      {
+        "channel": "whatsapp",
+        "actual_tone": "Pessoal/direto (varia por Micaele)",
+        "target_alignment": "parcial",
+        "drift_notes": "Quando Micaele está no seu melhor, é o canal mais alinhado. Mas sem script = inconsistência total entre dias e leads",
+        "fix": "Criar script base com saudação, qualificação e respostas de objeções no tom profissional + próximo",
+        "example": "Sem padrão documentado — cada atendimento é diferente"
+      }
+    ],
+    "coherence_score": 40
+  },
+
+  "url_audit": [
+    {
+      "url": "https://dreamcursosonline.com.br",
+      "purpose": "Homepage — entrada principal de tráfego",
+      "status_expected": "Hero com proposta guarda-chuva, depoimentos preenchidos, links por produto, GMB rating visível",
+      "verify_checklist": [
+        "Hero menciona os 3 produtos principais (máquinas, trânsito, EJA)?",
+        "Seção de depoimentos tem conteúdo real (não vazia)?",
+        "CTA visível sem scroll no mobile?",
+        "Número de WhatsApp (77) é a linha de atendimento correta ou deve ser (73)?",
+        "Menciona '4,6★ no Google · 142 avaliações'?"
+      ]
+    },
+    {
+      "url": "https://dreamcursosonline.com.br/curso-de-transito",
+      "purpose": "LP Trânsito — produto com 4 depoimentos mas FAQ Lorem Ipsum",
+      "status_expected": "FAQ com respostas reais, depoimentos com resultado, processo Detran explicado, sem Lorem Ipsum",
+      "verify_checklist": [
+        "FAQ tem respostas reais (não Lorem Ipsum)?",
+        "Depoimentos têm nome + cidade + resultado concreto?",
+        "Menciona integração CNH Digital?",
+        "Processo Detran está explicado (quem vai, como funciona, quem acompanha)?",
+        "CTA menciona prazo de conclusão (7 dias)?"
+      ]
+    },
+    {
+      "url": "https://dreamcursosonline.com.br/eja",
+      "purpose": "LP EJA — zero prova social atualmente",
+      "status_expected": "2+ depoimentos de alunas EJA, menção ao Diário Oficial com link de exemplo, processo 4 etapas claro",
+      "verify_checklist": [
+        "Tem pelo menos 2 depoimentos de perfil Sandra (adulta que precisava do diploma)?",
+        "Menciona publicação no Diário Oficial — com link de exemplo ou print?",
+        "Responde 'é golpe?' diretamente em algum elemento da página?",
+        "Prazo de 10-15 dias está destacado visualmente?",
+        "CTA menciona o próximo passo concreto?"
+      ]
+    },
+    {
+      "url": "https://instagram.com/dreamcursosbarreiras",
+      "purpose": "Instagram — canal de prova social e alcance",
+      "status_expected": "Bio com proposta clara, destaque 'Alunos Empregados', posts regulares",
+      "verify_checklist": [
+        "Bio menciona o que faz + para quem (não só 'cursos profissionalizantes')?",
+        "Link na bio vai para LP ou WhatsApp direto?",
+        "Tem destaque 'Alunos Empregados' com vídeos de alunos?",
+        "Última publicação tem menos de 7 dias?",
+        "Destaques cobrem pelo menos os 3 produtos principais?"
+      ]
+    },
+    {
+      "url": "GMB — Dream Cursos Barreiras (buscar no Google Maps)",
+      "purpose": "Google Meu Negócio — maior ativo de credibilidade local",
+      "status_expected": "Posts ativos, fotos atualizadas, respostas a todas as avaliações",
+      "verify_checklist": [
+        "Tem post publicado nos últimos 7 dias?",
+        "Fotos incluem interior, certificados e alunos (não só logo)?",
+        "Todas as avaliações têm resposta do proprietário?",
+        "Horário de atendimento atualizado?",
+        "Categoria principal está correta (escola profissionalizante / escola técnica)?"
+      ]
+    }
+  ],
+
+  "quick_wins": [
+    {
+      "rank": 1,
+      "action": "Solicitar à empresa de manutenção do site: preencher as 4 respostas do FAQ da página de Trânsito com respostas reais (usar biblioteca de objeções do ICP: validade do certificado, processo Detran, prazo, golpe)",
+      "channel": "site",
+      "estimated_time": "30min de briefing ao terceiro + 2-4h de execução deles",
+      "expected_impact": "Elimina o maior destruidor de credibilidade — Carlos que abre o FAQ e vê Lorem Ipsum fecha imediatamente",
+      "who": "Operador aciona empresa de manutenção com o briefing das respostas"
+    },
+    {
+      "rank": 2,
+      "action": "Solicitar à empresa de manutenção: inserir 3-4 reviews reais do GMB na seção de depoimentos vazia da homepage + adicionar selo '4,6★ no Google · 142 avaliações' com link para o GMB acima do fold",
+      "channel": "site",
+      "estimated_time": "15min de briefing + 2h de execução",
+      "expected_impact": "Converte a seção vazia (que gera desconfiança ativa) no maior ativo de legitimidade da empresa",
+      "who": "Operador envia print dos reviews + instrução à empresa de manutenção"
+    },
+    {
+      "rank": 3,
+      "action": "Configurar WhatsApp Business: (1) mensagem de boas-vindas ('Olá! Aqui é a Dream Cursos, especialistas em certificação há 16 anos. Em que posso ajudar?') + (2) mensagem de ausência com prazo de retorno + (3) etiquetas por estágio (Novo Lead, Em Atendimento, Proposta Enviada, Não Fechou, Reciclagem Vencendo)",
+      "channel": "whatsapp",
+      "estimated_time": "30 minutos",
+      "expected_impact": "Profissionaliza o primeiro contato e garante que nenhum lead fique sem resposta automática — Micaele faz sozinha sem depender de terceiros",
+      "who": "Micaele (não depende de terceiros)"
+    },
+    {
+      "rank": 4,
+      "action": "Criar destaque 'Alunos Empregados' no Instagram: selecionar 5-10 vídeos que alunos já mandaram espontaneamente pelo WhatsApp → pedir permissão → publicar como stories → salvar no destaque com ícone de check verde",
+      "channel": "instagram",
+      "estimated_time": "1-2 horas",
+      "expected_impact": "Transforma o canal mais fraco num portfólio de prova social real — ativo já existe, só precisa ser organizado",
+      "who": "Alessandro + Micaele (não depende de terceiros)"
+    },
+    {
+      "rank": 5,
+      "action": "Responder todas as avaliações do GMB — especialmente as mais recentes e as negativas (se houver). Tom: profissional e pessoal, mencionar o produto especificamente",
+      "channel": "gmb",
+      "estimated_time": "1-2 horas (uma vez) + 10min/semana de manutenção",
+      "expected_impact": "Fecha o gap de 5 pontos vs melhor da classe no GMB + sinaliza para o algoritmo do Google que o perfil está ativo",
+      "who": "Alessandro (acesso direto ao GMB)"
+    }
+  ],
+
+  "key_insight": {
+    "headline": "O FAQ com Lorem Ipsum e os depoimentos vazios estão destruindo conversão agora — e a correção está a 1 e-mail para a empresa de manutenção do site",
+    "context": "Carlos e Sandra passam 1-3 dias procurando provas de que a Dream não é golpe. Quando chegam ao site — o destino de todos os CTAs, anúncios e buscas — encontram: seção de depoimentos vazia e FAQ com texto latino. Dois sinais que, para o ICP desconfiante, confirmam que a empresa é fake ou inacabada. A Dream tem 142 reviews reais e vídeos de alunos — nada disso aparece no site.",
+    "numbered_reasons": [
+      "O FAQ com Lorem Ipsum na página de Trânsito é verificável agora — qualquer lead que clicar nele para tirar a dúvida 'é golpe?' vai encontrar texto de exemplo em latim.",
+      "A seção de depoimentos da homepage existe no layout mas está completamente vazia — o equivalente a uma prateleira de troféus vazia: mais prejudicial que não ter a prateleira.",
+      "Ambas as correções dependem da empresa de manutenção do site, mas o briefing para elas pode ser enviado hoje: respostas do FAQ (30min de briefing) + print de 4 reviews do GMB (15min)."
+    ],
+    "discussion_anchor": "Antes de aumentar qualquer investimento em mídia, Alessandro precisa saber que o site está ativamente destruindo credibilidade. Cada R$1 de anúncio que leva um lead ao FAQ Lorem Ipsum é R$1 desperdiçado."
+  },
+
+  "honesty_alert": "Site gerenciado por terceiros cria dependência para correções críticas — quick wins de site que seriam de 30min passam a ter lead time de dias ou semanas dependendo da disponibilidade e custo da empresa de manutenção. Recomenda-se que Alessandro negocie acesso ao painel de gestão do site (WordPress, Wix, etc.) para que operador ou time V4 possa fazer ajustes de conteúdo sem intermediário."
+}

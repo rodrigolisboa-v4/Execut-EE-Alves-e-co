@@ -1,0 +1,427 @@
+{
+  "summary": {
+    "headline": "Mercado Super Mix tem 5 canais mapeados e score médio de 14/100 — maior vazamento na Consideração: a Cláudia hesita porque não sabe o que tem lá, e o GMB não mostra a loja nova.",
+    "highlights": [
+      {
+        "category": "maturidade",
+        "label": "Score médio (5 canais)",
+        "value": "14/100",
+        "subtext": "Todos abaixo do mínimo funcional para varejo de bairro em 2026",
+        "tone": "red"
+      },
+      {
+        "category": "maturidade",
+        "label": "Coherence Score (tom de voz)",
+        "value": "18/100",
+        "subtext": "Marca promete 'acolhedor' mas comunica 'ofertão' em todos os canais digitais",
+        "tone": "red"
+      },
+      {
+        "category": "risco",
+        "label": "Vazamento mensal estimado",
+        "value": "~480 visitas/mês perdidas",
+        "subtext": "R$ 14k–28k/mês escoam antes de a pessoa entrar na loja — causa: silêncio digital",
+        "tone": "red"
+      },
+      {
+        "category": "oportunidade",
+        "label": "Quick wins disponíveis",
+        "value": "5 ações esta semana",
+        "subtext": "GMB + WhatsApp + bio + stories + avaliações — custo zero de mídia",
+        "tone": "green"
+      },
+      {
+        "category": "oportunidade",
+        "label": "Maior ativo subutilizado",
+        "value": "GMB 4,9/5 · 39 avaliações",
+        "subtext": "Melhor rating da região — sem fotos da nova loja, sem posts, sem respostas",
+        "tone": "yellow"
+      },
+      {
+        "category": "competicao",
+        "label": "Gap vs. Dona Mercado (melhor local)",
+        "value": "−25 pts no GMB · −36 pts no Instagram",
+        "subtext": "Dona Mercado e Bellavia já têm delivery, app e presença digital ativa",
+        "tone": "red"
+      }
+    ],
+    "key_findings": [
+      {
+        "category": "ameaca",
+        "text": "60% das oportunidades de venda somem antes da Cláudia sair de casa — não por preço, mas por silêncio digital: GMB desatualizado, WhatsApp inexistente, Instagram sem conteúdo de estoque."
+      },
+      {
+        "category": "vantagem",
+        "text": "GMB 4,9/5 com 39 avaliações é superior a todos os concorrentes mapeados na região — um ativo de reputação real que pode virar motor de aquisição local orgânica com 3h de trabalho."
+      },
+      {
+        "category": "acao",
+        "text": "Escalar mídia antes de resolver o silêncio digital é desperdiçar orçamento: a Cláudia vai ver o anúncio, tentar confirmar no WhatsApp, não encontrar canal e comprar em outro lugar. QW1–QW5 precisam vir antes."
+      },
+      {
+        "category": "contexto",
+        "text": "O único lugar onde o tom de marca declarado (acolhedor, honesto, confiável) existe é na loja física. O trabalho da Semana 3 é transportar o que acontece atrás do balcão para o digital."
+      }
+    ]
+  },
+  "client": "Mercado Super Mix",
+  "slug": "mercado-supermix",
+  "skill": "ee-s1-auditoria-comunicacao",
+  "generated_at": "2026-06-09",
+  "icp_reference": "Cláudia Santos, 41 anos, compradora de reposição 3–5x/semana, moradora de Arniqueira",
+  "key_message_reference": "Tudo fresco. Todo dia. Do jeito que família precisa.",
+  "channel_scores": {
+    "site": {
+      "score": 0,
+      "classification": "Não existe",
+      "summary": "Nenhuma presença web — zero rastreamento, zero SEO, zero conversão digital",
+      "gaps": ["Site inexistente", "Sem pixel/tracking", "Sem SEO orgânico", "Sem landing page de destino para anúncios"]
+    },
+    "instagram": {
+      "score": 22,
+      "classification": "Baixo",
+      "handle": "@mercado_supermix03",
+      "summary": "Ativo mas 100% encartes de preço sem estratégia — tom de atacarejo, bio fraca, sem link estruturado",
+      "gaps": [
+        "Bio sem proposta de valor, sem CTA, sem link para WhatsApp",
+        "100% conteúdo de preço/encarte — posiciona como atacarejo",
+        "Zero conteúdo de produto fresco (padaria, açougue, hortifrúti)",
+        "Sem Stories regulares",
+        "Sem destaques organizados",
+        "Frequência irregular (só fins de semana)"
+      ],
+      "sub_scores": {
+        "bio_perfil": 15,
+        "feed_visual": 20,
+        "conteudo_icp": 10,
+        "stories_destaques": 25
+      }
+    },
+    "anuncios_meta": {
+      "score": 10,
+      "classification": "Crítico",
+      "summary": "Boost direto pelo app — sem pixel, sem segmentação, sem mensuração, sem Gerenciador",
+      "monthly_investment": "R$ 1.000–1.500",
+      "gaps": [
+        "Sem Meta Business Manager — apenas boost pelo aplicativo",
+        "Sem pixel instalado — R$ 18k/ano sem acumular dado acionável",
+        "Sem segmentação de audiência estruturada",
+        "Sem objetivo de campanha configurado",
+        "Sem mensuração de resultado (CPA, alcance, conversão)"
+      ]
+    },
+    "gmb": {
+      "score": 35,
+      "classification": "Baixo — maior potencial imediato",
+      "rating": "4.9/5",
+      "reviews_count": 39,
+      "summary": "Melhor ativo digital do Super Mix — mas sem fotos da nova loja, sem posts, sem respostas, sem catálogo",
+      "gaps": [
+        "Sem fotos da loja nova (~350 m² ampliada)",
+        "Descrição provavelmente vazia ou genérica",
+        "Sem respostas às 39 avaliações",
+        "Sem posts/atualizações semanais",
+        "Sem catálogo de produtos",
+        "Horários precisam ser confirmados e atualizados",
+        "Sem categorias secundárias (Padaria, Açougue, Hortifrúti)"
+      ]
+    },
+    "whatsapp": {
+      "score": 5,
+      "classification": "Crítico — não existe",
+      "number": "(61) 98598-1614",
+      "summary": "Número pessoal/comercial informal — sem WhatsApp Business, sem saudação, sem catálogo, não atende ligações",
+      "gaps": [
+        "Não existe WhatsApp Business — número pessoal",
+        "Sem mensagem de saudação automática",
+        "Sem mensagem de ausência",
+        "Sem catálogo de produtos",
+        "Telefone não atende (confirmado pela persona e no kick-off)",
+        "Sem link direto a partir do Instagram"
+      ]
+    }
+  },
+  "gaps_matrix": [
+    {"rank": 1, "canal": "GMB", "gap": "Sem fotos da loja nova — perfil transmite loja antiga", "impact": "alto", "effort": "baixo", "action": "Fotografar a nova loja (15+ fotos) e subir no GMB"},
+    {"rank": 2, "canal": "WhatsApp", "gap": "Não existe WhatsApp Business — canal de confirmação de estoque está morto", "impact": "alto", "effort": "baixo", "action": "Criar conta WhatsApp Business + saudação + catálogo básico + link na bio"},
+    {"rank": 3, "canal": "Instagram", "gap": "Bio sem proposta de valor e sem link funcional", "impact": "alto", "effort": "baixo", "action": "Reescrever bio em 3 linhas com CTA e link para WhatsApp"},
+    {"rank": 4, "canal": "Instagram", "gap": "100% conteúdo de preço — tom de atacarejo, não de bairro", "impact": "alto", "effort": "baixo", "action": "Iniciar story diário 'chegou hoje' com padaria, açougue, hortifrúti"},
+    {"rank": 5, "canal": "GMB", "gap": "Sem respostas às 39 avaliações — relacionamento desperdiçado", "impact": "alto", "effort": "baixo", "action": "Responder todas as 39 avaliações + solicitar novas no caixa"},
+    {"rank": 6, "canal": "Anúncios Meta", "gap": "Boost sem pixel — R$ 18k/ano sem acumular dado", "impact": "alto", "effort": "médio", "action": "Criar Meta Business Manager + pixel + migrar budget"},
+    {"rank": 7, "canal": "GMB", "gap": "Sem posts semanais", "impact": "médio", "effort": "baixo", "action": "1 post/semana no GMB com promoção ou novidade"},
+    {"rank": 8, "canal": "GMB", "gap": "Sem descrição com diferenciais", "impact": "médio", "effort": "baixo", "action": "Escrever descrição 750 chars com palavras-chave e diferenciais"},
+    {"rank": 9, "canal": "Instagram", "gap": "Sem destaques organizados", "impact": "médio", "effort": "baixo", "action": "Criar 3 destaques: 'Nossa loja', 'Promoções', 'Fale conosco'"},
+    {"rank": 10, "canal": "Site", "gap": "Inexistente — zero rastreamento e SEO", "impact": "alto", "effort": "alto", "action": "Landing Page básica (Semana 3)"}
+  ],
+  "competitor_benchmark": {
+    "groups": [
+      {
+        "name": "Concorrentes diretos de bairro",
+        "members": ["Dona Mercado", "Bellavia Supermercados"],
+        "positioning": "Supermercado de bairro moderno com delivery, app e fidelização"
+      },
+      {
+        "name": "Grandes redes (referência aspiracional)",
+        "members": ["Pão de Açúcar Vizinho", "Carrefour Bairro"],
+        "positioning": "Rede confiável, conveniência urbana, variedade"
+      },
+      {
+        "name": "Atacarejo local",
+        "members": ["Ultrabox"],
+        "positioning": "Menor preço para qualquer um, sem restrições"
+      }
+    ],
+    "by_channel": [
+      {
+        "channel": "Site/LP",
+        "client_score": 0,
+        "best_in_class_score": 65,
+        "gap": -65,
+        "best_practice_observed": "Dona Mercado tem página por loja com horários, fotos, link para pedido delivery integrado",
+        "opportunity_for_client": "Landing Page simples (Semana 3) com WhatsApp e localização fecha 80% do gap funcional"
+      },
+      {
+        "channel": "Instagram",
+        "client_score": 22,
+        "best_in_class_score": 58,
+        "gap": -36,
+        "best_practice_observed": "Bellavia: feed consistente com identidade visual, encartes digitais, Stories diários, link para catálogo Instabuy",
+        "opportunity_for_client": "Mudar tom de encarte de preço para conteúdo de produto fresco — diferencia do que a Bellavia faz e ancora 'Tudo fresco. Todo dia.'"
+      },
+      {
+        "channel": "Anúncios",
+        "client_score": 10,
+        "best_in_class_score": 55,
+        "gap": -45,
+        "best_practice_observed": "Bellavia: campanhas no Gerenciador com raio local, segmentação por interesses, objetivo de alcance",
+        "opportunity_for_client": "Migrar o budget atual (R$ 1k–1.5k/mês) do boost para o Gerenciador já coloca o Super Mix na mesma base técnica sem aumentar investimento"
+      },
+      {
+        "channel": "GMB",
+        "client_score": 35,
+        "best_in_class_score": 60,
+        "gap": -25,
+        "best_practice_observed": "Dona Mercado: posts semanais com promoções, respostas a todas as avaliações, fotos profissionais da nova unidade",
+        "opportunity_for_client": "O Super Mix tem 4,9/5 vs. concorrentes com 4,3–4,6 — só precisar ativar o que já tem; o rating é uma vantagem competitiva real"
+      },
+      {
+        "channel": "WhatsApp",
+        "client_score": 5,
+        "best_in_class_score": 55,
+        "gap": -50,
+        "best_practice_observed": "Bellavia: catálogo integrado, saudação automática com link para pedido, resposta < 10 min",
+        "opportunity_for_client": "Criar WhatsApp Business esta semana fecha o maior gap de contato imediato — ação de maior ROI/hora de toda a auditoria"
+      }
+    ],
+    "strategic_read": "O Super Mix está atrás dos concorrentes diretos em todos os 5 canais, mas a diferença é principalmente de ativação — os ativos existem (GMB com reputação excelente, Instagram ativo, número de WhatsApp), falta configuração e estratégia. A grande virada: o GMB 4,9/5 é superior à Dona Mercado (4,7) e à Bellavia (4,4) — vantagem competitiva real que pode ser convertida em tráfego local orgânico sem custo de mídia, desde que o perfil seja ativado. Frente ao Ultrabox, o Super Mix não compete em preço mas pode dominar em proximidade + frescor + relacionamento — território que o atacarejo estruturalmente não ocupa e que a Bellavia, com 13 lojas, não consegue replicar com a mesma autenticidade."
+  },
+  "journey_friction_map": {
+    "stages": [
+      {
+        "stage": "Exposição",
+        "current_volume": "~2.000 impressões/mês",
+        "leakage_pct": 60,
+        "root_cause": "GMB não aparece otimizado; sem posts ativos; sem presença além do Maps e Instagram",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "+30–40% de cliques no perfil com otimização GMB"
+      },
+      {
+        "stage": "Consideração",
+        "current_volume": "~800",
+        "leakage_pct": 35,
+        "root_cause": "Não consegue confirmar estoque/horário; WhatsApp não existe; Instagram não ajuda a decidir",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "Recuperar ~280 visitas/mês com WhatsApp Business + stories de 'chegou hoje'"
+      },
+      {
+        "stage": "Deslocamento",
+        "current_volume": "~520",
+        "leakage_pct": 10,
+        "root_cause": "Distância, chuva, criança doente — sem delivery",
+        "fix_effort": "alto",
+        "fix_impact_estimate": "Delivery artesanal via WhatsApp no curto prazo; delivery estruturado no médio"
+      },
+      {
+        "stage": "Compra",
+        "current_volume": "~468",
+        "leakage_pct": 8,
+        "root_cause": "Faltou produto específico / experiência inconsistente",
+        "fix_effort": "médio",
+        "fix_impact_estimate": "Consistência de estoque + comunicação prévia via WhatsApp"
+      },
+      {
+        "stage": "Pós-compra",
+        "current_volume": "~430",
+        "leakage_pct": 20,
+        "root_cause": "Sem canal de relacionamento; sem pedido de feedback; sem motivo para indicar ativamente",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "WhatsApp + pedido de avaliação no Google = motor de reputação ativo"
+      },
+      {
+        "stage": "Recompra / Hábito",
+        "current_volume": "~344",
+        "leakage_pct": 15,
+        "root_cause": "Sem fidelização; sem comunicação pró-ativa; concorrente oferece delivery ou promoção específica",
+        "fix_effort": "médio",
+        "fix_impact_estimate": "Programa de fidelização via Lume = aumentar frequência e reduzir churn de hábito"
+      }
+    ],
+    "biggest_leakage_summary": "Estágios de Exposição + Consideração respondem por ~65% das oportunidades perdidas mensais (~480 visitas/mês). Custo estimado: R$ 14k–28k/mês em receita que escoa antes de a pessoa entrar na loja. Causa-raiz: comunicação e configuração, não produto ou preço.",
+    "projected_funnel_90d_realistic": "Aplicando QW1–QW5 (GMB + WhatsApp + bio + stories + avaliações), estima-se recuperação de 20–30% do leakage = +R$ 3k–8k/mês sem aumento de investimento em mídia"
+  },
+  "tone_of_voice_analysis": {
+    "brand_voice_target": {
+      "pillars": ["acolhedor", "honesto", "confiável", "informal com profissionalismo"],
+      "avoid": ["tom de atacarejo (ofertão, vermelho agressivo, caixa alta)", "frieza corporativa", "impessoalidade"]
+    },
+    "channel_drift": [
+      {
+        "channel": "Instagram",
+        "actual_tone": "Encartes de oferta, letras em caixa alta, foco exclusivo em preço — mesmo tom do Ultrabox",
+        "target_alignment": "desalinhado",
+        "drift_notes": "Comunica o antagônico ao posicionamento de bairro acolhedor",
+        "fix": "Mudar 70% do conteúdo para produto fresco, bastidores e comunidade; manter 30% para promoções com tom de vizinho",
+        "example": "FILÉ MIGNON R$ X/KG 🔥 CORRE QUE É LIMITADO"
+      },
+      {
+        "channel": "GMB",
+        "actual_tone": "Neutro — sem posts, sem respostas a avaliações",
+        "target_alignment": "nenhum",
+        "drift_notes": "Presença sem voz; não comunica nenhum atributo da marca",
+        "fix": "1 post/semana + responder todas as avaliações com tom pessoal do Vinícius",
+        "example": "Ausência total de comunicação pró-ativa"
+      },
+      {
+        "channel": "WhatsApp",
+        "actual_tone": "Não existe",
+        "target_alignment": "nenhum",
+        "drift_notes": "Canal morto",
+        "fix": "Criar WhatsApp Business com mensagem de saudação no tom de vizinho de bairro",
+        "example": "N/A"
+      },
+      {
+        "channel": "Anúncios",
+        "actual_tone": "Encartes boostados — mesmo tom de ofertão do feed",
+        "target_alignment": "desalinhado",
+        "drift_notes": "Reforça posicionamento de atacarejo em mídia paga",
+        "fix": "Quando migrar para Gerenciador, usar criativos de produto fresco com mensagem-chave aprovada",
+        "example": "Mesmo visual de encarte impulsionado sem ajuste de tom"
+      },
+      {
+        "channel": "Loja física",
+        "actual_tone": "Acolhedor, pessoal, 'dona Cláudia' — o Vinícius conhece clientes pelo nome",
+        "target_alignment": "alinhado",
+        "drift_notes": "Tom prometido existe na operação presencial — só não existe no digital",
+        "fix": "Transportar para o digital: stories do Vinícius, respostas pessoais no GMB, mensagem de saudação no WhatsApp com nome",
+        "example": "O Vinícius me conhece pelo nome — frase real da persona"
+      }
+    ],
+    "coherence_score": 18
+  },
+  "url_audit": [
+    {
+      "url": "instagram.com/mercado_supermix03",
+      "purpose": "Perfil principal + ponto de contato Instagram",
+      "status_expected": "Ativo",
+      "verify_checklist": [
+        "Bio tem CTA com link para WhatsApp?",
+        "Link na bio funciona e aponta para WhatsApp Business?",
+        "Foto de perfil é a logo atual?",
+        "Categoria está como 'Supermercado'?",
+        "Botão de contato mostra endereço correto?"
+      ]
+    },
+    {
+      "url": "Google Maps — buscar 'Mercado Super Mix Arniqueira'",
+      "purpose": "GMB — descoberta local orgânica",
+      "status_expected": "Ativo (não otimizado)",
+      "verify_checklist": [
+        "Horários estão corretos e atualizados?",
+        "Tem pelo menos 10 fotos da loja nova?",
+        "Descrição preenchida com diferenciais (padaria, açougue, hortifrúti)?",
+        "Pelo menos 5 avaliações respondidas?",
+        "Endereço correto com pin no mapa?"
+      ]
+    },
+    {
+      "url": "wa.me/5561985981614",
+      "purpose": "WhatsApp Business (a criar)",
+      "status_expected": "Não existe — a criar",
+      "verify_checklist": [
+        "Número está no WhatsApp Business (não pessoal)?",
+        "Saudação automática configurada com horário e CTA?",
+        "Mensagem de ausência configurada fora do horário?",
+        "Catálogo criado com pelo menos 5 produtos principais?",
+        "Link direto funciona a partir da bio do Instagram?"
+      ]
+    },
+    {
+      "url": "Meta Business Manager (a criar)",
+      "purpose": "Gerenciador de anúncios — base para mídia estruturada",
+      "status_expected": "Não existe — a criar",
+      "verify_checklist": [
+        "Conta criada e verificada?",
+        "Instagram conectado ao Business Manager?",
+        "Pixel instalado e disparando eventos básicos?",
+        "Permissões corretas para o operador?",
+        "Campanha de alcance local configurada (raio 3km)?"
+      ]
+    }
+  ],
+  "quick_wins": [
+    {
+      "rank": 1,
+      "action": "Fotografar a nova loja e atualizar o GMB com 15+ fotos",
+      "channel": "Google Meu Negócio",
+      "time_estimate": "3h total (2h foto + 1h subir e legendar)",
+      "expected_impact": "GMB passa de ~35 para ~55/100; aparece com mais relevância nas buscas locais; Cláudia vê a loja nova e confirma que está ativa",
+      "who": "Vinícius fotografa com celular; operador sobe no GMB"
+    },
+    {
+      "rank": 2,
+      "action": "Criar WhatsApp Business + mensagem de saudação + catálogo básico (10–15 itens)",
+      "channel": "WhatsApp",
+      "time_estimate": "2h",
+      "expected_impact": "Elimina o atrito de Lembrança — a Cláudia passa a ter canal de confirmação de estoque; recupera 1–2 visitas/semana por cliente frequente",
+      "who": "Operador configura; Vinícius ativa no celular"
+    },
+    {
+      "rank": 3,
+      "action": "Reescrever bio do Instagram: linha 1 = produto fresco, linha 2 = localização/horário, linha 3 = CTA + link WhatsApp",
+      "channel": "Instagram",
+      "time_estimate": "30 minutos",
+      "expected_impact": "Visitante do perfil entende em 5 segundos o que tem no Super Mix + tem canal de contato imediato",
+      "who": "Operador"
+    },
+    {
+      "rank": 4,
+      "action": "Iniciar story diário de 'chegou hoje' — padaria, açougue, hortifrúti. Tom de vizinho, não encarte.",
+      "channel": "Instagram Stories",
+      "time_estimate": "5–10 min/dia (foto + texto simples)",
+      "expected_impact": "Começa a construir 'Tudo fresco. Todo dia.' antes dos materiais da Semana 3; incentiva Cláudia a verificar o Instagram antes de decidir onde comprar",
+      "who": "Vinícius (foto) + template simples no Canva criado pelo operador"
+    },
+    {
+      "rank": 5,
+      "action": "Responder as 39 avaliações do GMB (personalizadas, não copy-paste) + pedir novas avaliações no caixa",
+      "channel": "Google Meu Negócio",
+      "time_estimate": "2h (backlog) + prática contínua",
+      "expected_impact": "Mostra que a loja está ativa; sobe ranking local; avaliações respondidas aumentam confiança da Cláudia na etapa de Consideração",
+      "who": "Operador responde o backlog; Vinícius aplica no caixa"
+    }
+  ],
+  "key_insight": {
+    "headline": "60% das oportunidades do Super Mix somem antes da Cláudia sair de casa — causa: silêncio digital, não preço",
+    "context": "O maior vazamento do funil está nos estágios de Exposição e Consideração — quando a Cláudia já tem a necessidade mas não decide ir. O Super Mix não fala com ela nesse momento: GMB com loja antiga, WhatsApp inexistente, Instagram sem conteúdo de estoque. Ela hesita, abre o iFood ou vai à Dona Mercado. Isso acontece toda semana, com cada cliente frequente.",
+    "numbered_reasons": [
+      "(1) GMB aparece nas buscas mas com perfil desatualizado — sem as fotos da loja nova, sem posts recentes; a Dona Mercado ao lado aparece mais ativa",
+      "(2) Frase-citação da Cláudia é a evidência direta: 'às vezes eu ligo antes de ir e o telefone não atende — aí acabo indo em outro lugar'",
+      "(3) QW1–QW5 têm custo zero de mídia e podem ser executados esta semana — antes de qualquer entregável da Semana 3 e antes de escalar mídia paga"
+    ],
+    "discussion_anchor": "Escalar mídia antes de resolver esse silêncio digital é desperdiçar orçamento. A Cláudia vai ver o anúncio, lembrar do Super Mix, tentar confirmar no WhatsApp, não encontrar canal, e comprar em outro lugar. GMB e WhatsApp Business precisam estar funcionando antes de R$ 1 ser investido em mídia estruturada."
+  },
+  "honesty_alert": {
+    "message": "Score médio 14/100 — todos os canais abaixo do mínimo funcional. Mas nenhum dos gaps exige produção cara ou tempo longo: são todos de configuração e ativação. O GMB 4,9/5 é o ativo mais valioso — uma semana de trabalho pode transformá-lo no maior motor de aquisição do negócio.",
+    "risk": "Bellavia e Dona Mercado já têm delivery, app e fidelização ativas. A janela para se diferenciar pelo relacionamento digital (WhatsApp, stories pessoais, GMB ativo) está aberta — mas não por muito tempo."
+  }
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Cursos e Profissões — Dashboard</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0a0a0a; color: #e5e2e1; padding: 2rem; }
+  h1 { font-size: 1.5rem; margin-bottom: 0.5rem; color: #fff; }
+  .meta { color: #888; margin-bottom: 1.5rem; font-size: 0.9rem; }
+  .week { background: #1a1a1a; border: 1px solid #333; border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; }
+  .week-title { font-weight: 700; margin-bottom: 0.75rem; color: #FB2E0A; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.05em; }
+  .skill-row { display: flex; justify-content: space-between; align-items: center; padding: 0.4rem 0; border-bottom: 1px solid #222; font-size: 0.875rem; }
+  .skill-row:last-child { border-bottom: none; }
+  .status-completed { color: #4ade80; font-weight: 600; }
+  .status-in_progress { color: #facc15; font-weight: 600; }
+  .status-pending { color: #555; }
+</style>
+</head>
+<body>
+<h1>Dream Cursos e Profissões</h1>
+<div class="meta">Semana 2 · Início: 2026-06-06</div>
+<div id="weeks"></div>
+<script>
+const state = {
+  "name": "Dream Cursos e Profissões",
+  "current_week": 2,
+  "created_at": "2026-06-06",
+  "skills": {
+    "ee-s1-diagnostico-maturidade": {
+      "status": "completed",
+      "checkpoint": 1,
+      "started_at": "2026-06-06T00:00:00Z",
+      "completed_at": "2026-06-06T20:00:00Z"
+    },
+    "ee-s1-swot": {
+      "status": "completed",
+      "checkpoint": 1,
+      "started_at": "2026-06-06T21:00:00Z",
+      "completed_at": "2026-06-06T21:30:00Z"
+    },
+    "ee-s1-persona-icp": {
+      "status": "completed",
+      "checkpoint": 1,
+      "started_at": "2026-06-06T20:00:00Z",
+      "completed_at": "2026-06-06T20:30:00Z"
+    },
+    "ee-s1-auditoria-comunicacao": {
+      "status": "completed",
+      "checkpoint": 1,
+      "started_at": "2026-06-06T20:30:00Z",
+      "completed_at": "2026-06-06T21:00:00Z"
+    },
+    "ee-s2-pesquisa-mercado": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-posicionamento": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-midia": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-criativos": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s2-diagnostico-cro": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-identidade-visual": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-brandbook": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-landing-page": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-copy-anuncios": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-criativos-anuncios": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-crm-setup": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-forecast-midia": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    },
+    "ee-s3-gmb-otimizacao": {
+      "status": "pending",
+      "checkpoint": 0,
+      "started_at": null,
+      "completed_at": null
+    }
+  }
+};
+const skills = state.skills || {};
+const rows = Object.entries(skills).map(([id, s]) => `
+  <div class="skill-row">
+    <span>${id.replace('ee-s','S').replace(/-/g,' ')}</span>
+    <span class="status-${s.status}">${s.status}</span>
+  </div>`).join('');
+document.getElementById('weeks').innerHTML = `<div class="week"><div class="week-title">Skills</div>${rows}</div>`;
+</script>
+</body>
+</html>

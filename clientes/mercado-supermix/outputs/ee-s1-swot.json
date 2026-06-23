@@ -1,0 +1,408 @@
+{
+  "summary": {
+    "headline": "Mercado Super Mix tem localização única e GMB 4,9/5 subutilizados — janela de 90 dias para dominar Arniqueira digitalmente antes que Bellavia expanda o app para o bairro.",
+    "highlights": [
+      {
+        "category": "posicao",
+        "label": "SWOT líquido",
+        "value": "6 forças · 6 fraquezas · 6 oportunidades · 5 ameaças",
+        "subtext": "Forças são reais e defensáveis; fraquezas são todas de ativação, não de produto",
+        "tone": "yellow"
+      },
+      {
+        "category": "oportunidade",
+        "label": "Melhor ROI disponível",
+        "value": "GMB + WhatsApp Business",
+        "subtext": "R$ 0 de investimento · impacto imediato · payback no mesmo dia",
+        "tone": "green"
+      },
+      {
+        "category": "risco",
+        "label": "Ameaça sistêmica",
+        "value": "Zero fidelização vs. Bellavia com app",
+        "subtext": "Cada mês sem programa de pontos é churn silencioso invisível",
+        "tone": "red"
+      },
+      {
+        "category": "janela",
+        "label": "Janela estratégica",
+        "value": "Migração Lume ERP — agora",
+        "subtext": "Implantar fidelização do zero junto com o ERP; não vai ter segunda chance com base limpa",
+        "tone": "yellow"
+      },
+      {
+        "category": "competicao",
+        "label": "Vantagem competitiva intransferível",
+        "value": "Localização no miolo + GMB 4,9/5 + Vinícius pelo nome",
+        "subtext": "Nenhuma rede com 13 lojas consegue replicar os três juntos",
+        "tone": "green"
+      }
+    ],
+    "key_findings": [
+      {
+        "category": "vantagem",
+        "text": "GMB 4,9/5 é o melhor rating de supermercado da região (Dona Mercado 4,7 · Bellavia 4,4) — ativo real que trabalha sem investimento, hoje dormindo porque ninguém fotografou a nova loja."
+      },
+      {
+        "category": "ameaca",
+        "text": "A combinação zero fidelização (W2) + Bellavia com app (T3) + Ultrabox 24h (T1) é o risco existencial — se o Super Mix não implantar programa de pontos nos próximos 60 dias, vai perder clientes frequentes silenciosamente para quem tem fidelização ativa."
+      },
+      {
+        "category": "acao",
+        "text": "Estratégia dos 90 dias: Fase 1 (semanas 1-2) — ativar o que existe: GMB + WhatsApp + stories de produto fresco. Fase 2 (semanas 3-6) — fidelização no Lume + lista WhatsApp. Fase 3 (meses 2-3) — Meta Business Manager + pixel + campanhas estruturadas."
+      },
+      {
+        "category": "contexto",
+        "text": "O Super Mix não tem problema de produto nem de localização — tem problema de invisibilidade no exato momento em que a Cláudia decide onde comprar. Cada semana sem WhatsApp Business e GMB otimizado custa R$ 14k-28k em receita que escoa antes de a pessoa entrar na loja."
+      }
+    ]
+  },
+  "client": "Mercado Super Mix",
+  "slug": "mercado-supermix",
+  "skill": "ee-s1-swot",
+  "generated_at": "2026-06-09",
+  "strengths": [
+    {
+      "id": "F1",
+      "title": "GMB 4,9/5 com 39 avaliações — melhor rating de supermercado da região",
+      "description": "Dona Mercado 4,7 · Bellavia 4,4 · Ultrabox ~4,2. Reputação quantificável superior a todos os concorrentes mapeados em Arniqueira e Águas Claras.",
+      "strategic_implication": "Ativar com fotos e otimização: vira motor de aquisição orgânica que trabalha permanentemente sem custo de mídia."
+    },
+    {
+      "id": "F2",
+      "title": "Padaria própria em expansão — razão de visita diária que atacarejo e rede não têm",
+      "description": "Confirmado no kick-off como diferencial em crescimento. Produto fresco que cria hábito de visita diária — pão às 7h é gatilho que o Ultrabox estruturalmente não tem.",
+      "strategic_implication": "Comunicar diariamente via Stories ('pão saindo do forno agora') cria o hábito 'vou buscar o pão e aproveito o jantar' — frequência sem custo de mídia."
+    },
+    {
+      "id": "F3",
+      "title": "Localização no miolo das quadras de Arniqueira — impossível de replicar",
+      "description": "SHA Conjunto 1, Chácara 61 — dentro do setor residencial. Raio de 1,5 km com clientela cativa. Sem concorrente de bairro idêntico nessa posição.",
+      "strategic_implication": "A Bellavia fica na avenida. O Super Mix está onde a Cláudia mora. Diferencial geográfico intransferível que precisa ser comunicado explicitamente."
+    },
+    {
+      "id": "F4",
+      "title": "Loja recém-ampliada (~350 m²) com mix completo: hortifrúti + açougue + padaria",
+      "description": "Kick-off confirma ampliação recente — praticamente dobrou. Mix de perecíveis que o atacarejo não concorre em frescor.",
+      "strategic_implication": "Capacidade física suporta crescimento até R$ 600-700k/mês sem obra. O problema não é estrutura — é visibilidade e fidelização."
+    },
+    {
+      "id": "F5",
+      "title": "Vinícius conhece clientes pelo nome — nível de personalização impossível para redes",
+      "description": "Frase-citação da persona: 'eu gosto dali porque eles me conhecem'. A Bellavia com 13 lojas e funcionários rotativos não pode oferecer isso.",
+      "strategic_implication": "Transportar para o digital: respostas pessoais no GMB, saudação no WhatsApp com nome, stories com o Vinícius — vantagem competitiva que nenhuma rede compra."
+    },
+    {
+      "id": "F6",
+      "title": "4 anos de operação: base de clientes frequentes real, porém não mensurada",
+      "description": "Faturamento R$ 380-400k/mês vindo principalmente de compras de reposição recorrentes. A base existe — só é invisível por falta de CRM.",
+      "strategic_implication": "Quando o Lume for ativado com fidelização, existem clientes comprando há anos prontos para ser 'oficialmente' cadastrados — terreno cultivado, colheita pendente."
+    }
+  ],
+  "weaknesses": [
+    {
+      "id": "W1",
+      "title": "Maturidade digital 14/100 — R$ 18k/ano em mídia sem gerar nenhum dado acionável",
+      "description": "Todos os 5 pilares em nível Crítico no diagnóstico. Boost sem pixel = cada real gasto some sem rastro.",
+      "strategic_implication": "Sem resolver a estrutura (Gerenciador + pixel), qualquer aumento de budget multiplica o desperdício. A prioridade é arquitetura, não verba."
+    },
+    {
+      "id": "W2",
+      "title": "Zero CRM e zero fidelização — cliente de 5x/semana vale o mesmo que visitante único",
+      "description": "Sem CRM, sem clube de pontos, sem base de contatos. Churn silencioso invisível.",
+      "strategic_implication": "Quando a Cláudia vai 2x/semana em vez de 4x, ninguém sabe e ninguém reage. Com fidelização no Lume, isso aparece nos dados em 7 dias."
+    },
+    {
+      "id": "W3",
+      "title": "WhatsApp Business inexistente — canal de confirmação de estoque morto",
+      "description": "Score WhatsApp 5/100. Frase da persona: 'ligo antes de ir, não atende — acabo indo em outro lugar'.",
+      "strategic_implication": "1-2 visitas/semana perdidas por cliente frequente = R$ 14k-28k/mês escoando antes de a pessoa entrar na loja. Custo de resolver: 2 horas."
+    },
+    {
+      "id": "W4",
+      "title": "Instagram 100% encartes de preço — comunica atacarejo, antagoniza o posicionamento aprovado",
+      "description": "Coherence score 18/100. Toda peça comunica 'OFERTA 🔥 PREÇO BAIXO' — mesmo tom do Ultrabox. Mensagem aprovada 'Tudo fresco. Todo dia.' é invisível.",
+      "strategic_implication": "O boost paga para mostrar à Cláudia que o Super Mix é um atacarejo de bairro. Cada real gasto reforça o posicionamento errado."
+    },
+    {
+      "id": "W5",
+      "title": "Vinícius acumula DP + RH + marketing + operação — gargalo de execução para consistência digital",
+      "description": "Kick-off: 'operação enxuta, Vinícius acumula tudo'. Stories diários exigem 10 min/dia às 7h — no horário mais cheio do dia.",
+      "strategic_implication": "Qualquer rotina digital precisa ser mínima e automática. Se for complexo, não vai acontecer. Estratégia de mínimo esforço, máximo impacto."
+    },
+    {
+      "id": "W6",
+      "title": "Migração SIS → Lume em curso — instabilidade operacional paralela ao projeto",
+      "description": "Migração em andamento no início do projeto. Cadastro de produtos do zero. Risco de atraso no programa de fidelização.",
+      "strategic_implication": "A migração é a maior oportunidade E o maior risco do projeto ao mesmo tempo. Acompanhar de perto a decisão sobre módulo de fidelização do Lume."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "O1",
+      "title": "Varejo de proximidade no lado certo da 'ampulheta' — macro favorece o formato",
+      "description": "74 visitas/ano por cliente em mercados de bairro; Águas Claras crescendo 8%/ano; sem grande rede no entorno imediato de Arniqueira.",
+      "strategic_implication": "O vento está a favor. Cada mês de fidelização e presença digital composta é vantagem acumulada difícil de reverter."
+    },
+    {
+      "id": "O2",
+      "title": "GMB 4,9/5 como motor de aquisição orgânica de custo zero — 1 semana de trabalho, impacto permanente",
+      "description": "Melhor rating da região. Concorrentes com ratings inferiores. Buscas 'mercado perto de mim' crescendo com adoção do Google Maps no mobile.",
+      "strategic_implication": "Fotografar + preencher + responder = aparecer como primeiro resultado nas buscas de Arniqueira. Custo: 3 horas. Duração: permanente."
+    },
+    {
+      "id": "O3",
+      "title": "Migração para Lume ERP — janela única para fidelização desde o dia zero com base limpa",
+      "description": "Lume tem módulo nativo ou integração com ferramentas de fidelidade. Cadastro do zero = oportunidade de estruturar dados corretamente desde o início.",
+      "strategic_implication": "Cada dia de atraso = cliente frequente não registrado. A janela fecha quando o Lume estiver rodando sem o módulo de pontos."
+    },
+    {
+      "id": "O4",
+      "title": "Padaria como âncora de frequência diária — diferencial que nenhum concorrente em Arniqueira tem igual",
+      "description": "Perecíveis como âncora de fidelidade confirmado na pesquisa setorial. Padaria integrada cria visita diária. Dona Mercado tem adega — Super Mix tem padaria própria.",
+      "strategic_implication": "'Chegou pão fresquinho às 7h' todo dia no Stories = campanha de frequência permanente de custo zero."
+    },
+    {
+      "id": "O5",
+      "title": "WhatsApp como canal de fidelização de baixo custo — menos de 20% dos mercadinhos usam",
+      "description": "Bellavia usa mas independentes raramente. A Cláudia já usa WhatsApp para grupos de rua, escola, compras cotidianas.",
+      "strategic_implication": "Lista de transmissão semanal com 'promoções de quarta para o fim de semana' chega no bolso da Cláudia antes da decisão de onde comprar — R$ 0 de mídia."
+    },
+    {
+      "id": "O6",
+      "title": "4 lojas no grupo — estruturar esta cria o playbook para as outras 3",
+      "description": "Vinícius quer expandir após resultado comprovado. Processos digitais replicáveis (template de stories, GMB, fidelização) valem para as outras unidades.",
+      "strategic_implication": "Upsell natural para a V4 após Semana 5: expandir o modelo para as 3 outras lojas."
+    }
+  ],
+  "threats": [
+    {
+      "id": "T1",
+      "title": "Ultrabox: 2 unidades em Águas Claras (1 aberta 24h) capturando o abastecimento do mês",
+      "description": "24 unidades no DF, 6 abertas/ano. Posicionamento 'preço de atacado para qualquer um, sem CNPJ'. Unidade 24h a menos de 15 min do Super Mix.",
+      "strategic_implication": "Cada visita ao Ultrabox é oportunidade de roubar a reposição também. Fidelização no Super Mix é a resposta — mas precisa existir."
+    },
+    {
+      "id": "T2",
+      "title": "Dona Mercado com delivery ativo e 24h — captura toda visita que distância ou chuva impossibilita",
+      "description": "Site com delivery integrado, unidade 24h em Águas Claras. Frase da Cláudia: 'quando chove, abre o iFood e vai em outro'.",
+      "strategic_implication": "Cada chuva, cada filho doente, cada domingo à noite é uma brecha para a Dona Mercado conquistar hábito que pertencia ao Super Mix."
+    },
+    {
+      "id": "T3",
+      "title": "Bellavia com app próprio, 13 lojas e presença digital estruturada — escala que o independente não tem",
+      "description": "App Google Play, delivery via Instabuy, WhatsApp Business, 2 unidades em Águas Claras/Arniqueira.",
+      "strategic_implication": "Se a Bellavia lançar promoção via app para Arniqueira, o Super Mix não tem canal para reagir. A assimetria digital cresce a cada mês sem ação."
+    },
+    {
+      "id": "T4",
+      "title": "Mentalidade de preço arraigada — consolida posicionamento de atacarejo que perdeu",
+      "description": "Kick-off: 'preço traz gente, sempre'. Instagram 100% encartes. Cada mês assim torna a reversão 3x mais cara.",
+      "strategic_implication": "Mudar o tom esta semana, antes que consolide. Após 12 meses de encartes, a Cláudia vai precisar de muito mais evidência para acreditar que o Super Mix é diferente do Ultrabox."
+    },
+    {
+      "id": "T5",
+      "title": "iFood e apps normalizando o 'mercado virtual' — o Super Mix não existe nesse canal",
+      "description": "Frase da Cláudia: 'abre o iFood e descobre que o Mercado Vizinho entrega em 30 minutos'. Sem delivery próprio, o Super Mix é invisível quando cliente não pode sair.",
+      "strategic_implication": "Sem delivery mesmo que artesanal (WhatsApp + entrega própria para 1km), perde ~10% das visitas mensais para apps."
+    }
+  ],
+  "tows": {
+    "so": [
+      {
+        "id": "SO1",
+        "strategy": "Ativar o GMB 4,9/5 com fotos da nova loja e respostas pessoais para dominar buscas locais de Arniqueira",
+        "rationale": "O Super Mix já tem o melhor rating — só precisa de ativação para aparecer como primeiro resultado quando a Cláudia busca 'mercado perto de mim'",
+        "expected_outcome": "Aumento de 30-40% nos cliques no perfil GMB em 30 dias; novas visitas sem custo de mídia"
+      },
+      {
+        "id": "SO2",
+        "strategy": "Usar o relacionamento pelo nome via WhatsApp Business para criar lista de transmissão com clientes frequentes",
+        "rationale": "A Cláudia já confia no Super Mix — WhatsApp é o canal que transforma essa confiança em comunicação proativa antes da decisão de compra semanal",
+        "expected_outcome": "100-200 clientes em lista de transmissão em 30 dias; encarte semanal com custo zero de mídia"
+      },
+      {
+        "id": "SO3",
+        "strategy": "Comunicar a nova loja ampliada + padaria em expansão como 'relançamento digital'",
+        "rationale": "A loja dobrou de tamanho mas ninguém sabe digitalmente. A ampliação é o gatilho para apresentar o Super Mix novo",
+        "expected_outcome": "Campanha de stories 2 semanas + pedido de avaliações no caixa = narrativa de 'vem conhecer a nova loja'"
+      }
+    ],
+    "wo": [
+      {
+        "id": "WO1",
+        "strategy": "Criar WhatsApp Business antes da migração Lume para que o canal já exista quando o programa de fidelização lançar",
+        "rationale": "O WhatsApp é a ponte entre o hoje (sem fidelização) e o amanhã (Lume com pontos). Quem entra na lista agora já está captado quando o programa lançar",
+        "expected_outcome": "Base de 50-100 contatos prontos para o lançamento da fidelização"
+      },
+      {
+        "id": "WO2",
+        "strategy": "Substituir encartes de preço por stories de produto fresco para construir posicionamento antes dos materiais da Semana 3",
+        "rationale": "Mudar o tom agora evita que a produção da Semana 3 precise lutar contra 4 anos de posicionamento de preço já consolidado",
+        "expected_outcome": "Em 30 dias de stories de produto, o Instagram começa a comunicar o diferencial real sem custo de criação"
+      },
+      {
+        "id": "WO3",
+        "strategy": "Configurar Meta Business Manager + pixel sem aumentar budget para que cada real gaste gere dado acionável",
+        "rationale": "O mesmo R$ 1-1.5k/mês passa a gerar audiência acumulável, pixel com dados, e retargeting futuro",
+        "expected_outcome": "Primeiro mês: audiência inicial de 1.000-3.000 pessoas alcançadas com tracking real"
+      }
+    ],
+    "st": [
+      {
+        "id": "ST1",
+        "strategy": "Usar GMB 4,9/5 + relacionamento pessoal para criar diferenciação emocional que Ultrabox e Bellavia não conseguem replicar",
+        "rationale": "Rede e atacarejo não conseguem ser 'o mercado que te conhece pelo nome'. Isso é defensável infinitamente.",
+        "expected_outcome": "Posicionamento 'seu mercadinho' defendido no GMB, WhatsApp e stories — impossível de copiar por quem tem 13 lojas"
+      },
+      {
+        "id": "ST2",
+        "strategy": "Criar delivery artesanal via WhatsApp para raio de 1km enquanto sistema formal não existe",
+        "rationale": "Impede que Dona Mercado e iFood capturem os dias de impossibilidade de visita da Cláudia",
+        "expected_outcome": "10-20 entregas/semana artesanais = R$ 3k-8k/mês de receita que hoje vai para o concorrente"
+      },
+      {
+        "id": "ST3",
+        "strategy": "Usar a base de clientes de 4 anos para implantar fidelização antes que Bellavia expanda o app para Arniqueira",
+        "rationale": "Fidelização é mais difícil de conquistar quando o concorrente chegou primeiro. O Super Mix tem a vantagem de já ser 'o mercadinho de sempre'",
+        "expected_outcome": "Programa de pontos ativo com 200+ clientes cadastrados em 60 dias"
+      }
+    ],
+    "wt": [
+      {
+        "id": "WT1",
+        "strategy": "Não escalar o budget de mídia enquanto pixel não estiver instalado e WhatsApp não estiver ativo",
+        "rationale": "Aumentar de R$ 1.5k para R$ 3k em boost sem estrutura duplica o desperdício. Congelar o aumento até a Fase 2.",
+        "expected_outcome": "Preservar R$ 1.5k-3k/mês que seriam gastos de forma ineficaz"
+      },
+      {
+        "id": "WT2",
+        "strategy": "Parar imediatamente conteúdo 100% de preço que reforça mentalidade de preço antes que consolide",
+        "rationale": "Se 6 meses de encartes criou a associação 'Super Mix = preço', mais 6 meses vai tornar a reversão 3x mais cara",
+        "expected_outcome": "Nos próximos 30 dias: 70% posts de produto fresco + 30% promoções com tom de vizinho"
+      }
+    ]
+  },
+  "priority_actions": [
+    {
+      "rank": 1,
+      "action": "Otimizar GMB completo: 15+ fotos da nova loja + descrição com diferenciais + responder 39 avaliações + horários corretos",
+      "swot_basis": "Alavanca F1+F4 · Captura O2 · Executa SO1",
+      "impact": "alto",
+      "timeline": "Semana 1",
+      "financial_impact": {
+        "investment": 0,
+        "expected_return_90d": 10000,
+        "payback_days": 7,
+        "roi_multiple": null,
+        "note": "Estimativa conservadora de +R$ 6k-15k em receita adicional por novas visitas orgânicas. ROI matematicamente infinito (custo zero)."
+      },
+      "risk_adjusted_score": {"impact": 9, "probability_of_success": 9, "reversibility": 10, "score": 9.2}
+    },
+    {
+      "rank": 2,
+      "action": "Criar WhatsApp Business + mensagem de saudação + catálogo básico + delivery artesanal para 1km via WhatsApp",
+      "swot_basis": "Resolve W3 · Captura O5 · Executa WO1 + ST2",
+      "impact": "alto",
+      "timeline": "Semana 1",
+      "financial_impact": {
+        "investment": 0,
+        "expected_return_90d": 8000,
+        "payback_days": 7,
+        "roi_multiple": null,
+        "note": "Estimativa de +R$ 4k-10k em visitas recuperadas (1-2 visitas/semana por cliente frequente × base estimada). ROI infinito (custo zero)."
+      },
+      "risk_adjusted_score": {"impact": 9, "probability_of_success": 9, "reversibility": 10, "score": 9.0}
+    },
+    {
+      "rank": 3,
+      "action": "Implantar fidelização no Lume ERP desde o dia zero da migração (módulo nativo ou integração como Fidelizi)",
+      "swot_basis": "Resolve W2 · Captura O3 · Executa WO1 + ST3",
+      "impact": "alto",
+      "timeline": "Semana 2-3",
+      "financial_impact": {
+        "investment": 500,
+        "expected_return_90d": 25000,
+        "payback_days": 30,
+        "roi_multiple": 50,
+        "note": "Benchmark: fidelização aumenta frequência de visita em 30-50% por cliente ativo. Com base de 200 clientes frequentes e ticket médio R$ 50, impacto de +R$ 15k-30k/mês."
+      },
+      "risk_adjusted_score": {"impact": 10, "probability_of_success": 7, "reversibility": 8, "score": 8.8}
+    },
+    {
+      "rank": 4,
+      "action": "Mudar tom do Instagram: iniciar stories diários de 'chegou hoje' (padaria, açougue, hortifrúti) — parar encartes como conteúdo principal",
+      "swot_basis": "Alavanca F2+F5 · Captura O4 · Executa WO2 + WT2",
+      "impact": "alto",
+      "timeline": "Semana 1 (imediato)",
+      "financial_impact": {
+        "investment": 0,
+        "expected_return_90d": 5000,
+        "payback_days": 30,
+        "roi_multiple": null,
+        "note": "Impacto não mensurável diretamente no curto prazo, mas ancora todo posicionamento da Semana 3. Evita custo de 3x mais para reverter posicionamento de preço consolidado."
+      },
+      "risk_adjusted_score": {"impact": 8, "probability_of_success": 9, "reversibility": 10, "score": 8.5}
+    },
+    {
+      "rank": 5,
+      "action": "Configurar Meta Business Manager + pixel + migrar budget atual (R$ 1-1.5k/mês) de boost para campanha estruturada com raio de 3km",
+      "swot_basis": "Resolve W1 · Captura O2 · Executa WO3 + WT1",
+      "impact": "alto",
+      "timeline": "Semana 2",
+      "financial_impact": {
+        "investment": 0,
+        "expected_return_90d": 6000,
+        "payback_days": 60,
+        "roi_multiple": 4,
+        "note": "Mesmo orçamento de R$ 1-1.5k/mês, mas agora com pixel e audiência acumulável. Retorno estimado em 3x o investimento após 60 dias de dados."
+      },
+      "risk_adjusted_score": {"impact": 8, "probability_of_success": 8, "reversibility": 9, "score": 7.8}
+    },
+    {
+      "rank": 6,
+      "action": "Campanha ativa de novas avaliações Google Maps: QR Code no caixa + pedido verbal de clientes frequentes",
+      "swot_basis": "Alavanca F1+F5 · Captura O2 · Executa SO1",
+      "impact": "médio",
+      "timeline": "Semana 1-2",
+      "financial_impact": {
+        "investment": 0,
+        "expected_return_90d": 3000,
+        "payback_days": 30,
+        "roi_multiple": null,
+        "note": "100+ avaliações em 60 dias consolida posição dominante nas buscas locais. Impacto indireto em aquisição."
+      },
+      "risk_adjusted_score": {"impact": 7, "probability_of_success": 8, "reversibility": 10, "score": 7.5}
+    },
+    {
+      "rank": 7,
+      "action": "Lista de transmissão WhatsApp com encarte semanal (promoções de quarta para o fim de semana)",
+      "swot_basis": "Alavanca F6 · Captura O5 · Executa SO2",
+      "impact": "médio",
+      "timeline": "Semana 2",
+      "financial_impact": {
+        "investment": 0,
+        "expected_return_90d": 4000,
+        "payback_days": 30,
+        "roi_multiple": null,
+        "note": "Estimativa de +R$ 2k-5k/mês em visitas adicionais de clientes que seriam perdidos para concorrentes na decisão semanal de compra."
+      },
+      "risk_adjusted_score": {"impact": 7, "probability_of_success": 8, "reversibility": 10, "score": 7.2}
+    }
+  ],
+  "strategic_synthesis": {
+    "so_paragraph": "O Super Mix tem dois ativos que nenhum concorrente pode comprar: a localização no miolo de Arniqueira (F3) e o relacionamento pessoal do Vinícius com cada cliente (F5). Combinados com o GMB 4,9/5 subutilizado (F1) e a migração para o Lume em curso (O3), a aposta mais assimétrica é ativar o que já existe antes de criar o que não existe. A janela do Lume é a mais urgente: configurar fidelização desde o dia zero, com base de clientes limpa, é uma oportunidade que não volta.",
+    "wt_paragraph": "A combinação mais perigosa é W2 (zero fidelização) × T3 (Bellavia com app) × T1 (Ultrabox 24h). A Cláudia compra no Super Mix por hábito e proximidade — mas hábito se rompe quando o concorrente tem app que manda notificação de promoção no momento exato da decisão. Sem programa de pontos e comunicação proativa, o Super Mix depende de que nenhum concorrente faça um movimento digital agressivo em Arniqueira. A fraqueza W4 (Instagram de atacarejo) amplifica T4 (mentalidade de preço) — cada mês de encartes torna a reversão 3x mais cara.",
+    "recommended_strategy_90d": "Fase 1 (semanas 1-2): ativar o que existe — GMB completo + WhatsApp Business + bio com link + stories diários de produto fresco. Custo: zero. Impacto: elimina o maior vazamento do funil. Fase 2 (semanas 3-6): fidelização no Lume + lista de transmissão WhatsApp + mudança de tom no Instagram. Custo: tempo de configuração. Impacto: começa a mensurar e recompensar lealdade. Fase 3 (meses 2-3): Meta Business Manager + pixel + campanhas estruturadas com o mesmo orçamento atual — R$ 1k-1.5k/mês passa a gerar dado acionável pela primeira vez."
+  },
+  "key_insight": {
+    "headline": "O Super Mix tem o melhor GMB da região há 4 anos e nunca fotografou a nova loja — a vantagem mais fácil de ativar em todo o projeto está dormindo",
+    "context": "O 4,9/5 com 39 avaliações é genuíno, difícil de replicar e superior a todos os concorrentes. É o único ativo digital que trabalha mesmo sem investimento. Mas está dormindo porque ninguém fez 3 horas de trabalho para fotografar a loja nova e preencher o perfil. A Dona Mercado tem 4,7. A Bellavia tem 4,4. O Super Mix tem 4,9 e está perdendo para eles nas buscas locais porque o perfil parece abandonado.",
+    "numbered_reasons": [
+      "(1) Buscas 'mercado perto de mim' no Maps crescem com adoção mobile — o Super Mix aparece mas com a loja antiga",
+      "(2) O custo total de ativação é 3 horas — sem custo de mídia, sem dependência de fornecedor, sem aprovação de budget",
+      "(3) O impacto é permanente e composto — cada nova avaliação e cada novo post melhora o ranking indefinidamente"
+    ],
+    "discussion_anchor": "O Vinícius precisa entender que o 4,9/5 que ele construiu em 4 anos de atendimento pessoal está para virar o maior canal de aquisição do negócio — mas só se alguém fotografar a nova loja essa semana. É a ação de maior ROI do projeto inteiro."
+  }
+}

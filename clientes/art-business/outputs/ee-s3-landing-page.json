@@ -1,0 +1,264 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-17",
+    "inputs_used": [
+      "client.json briefing",
+      "ee-s1-persona-icp.json v2 (Persona Renata)",
+      "ee-s1-swot.json v2",
+      "ee-s2-posicionamento.json v1",
+      "ee-s2-diagnostico-cro.json v1 (wireframe greenfield)",
+      "ee-s3-identidade-visual.json v1",
+      "ee-s3-brandbook.json v1"
+    ]
+  },
+  "summary": "Landing page B2C da Art Business criada do zero (modo greenfield — LP inexistente antes desta skill). Página única em HTML puro, mobile-first, paleta oficial da identidade visual, tipografia Cormorant Garamond, 8 seções completas: hero + trust bar + problema + solução + como funciona + prova social (placeholder) + FAQ com 5 objeções reais da Renata + CTA duplo. CTA principal: WhatsApp consultoria de tom. Estrutura otimizada para conversão B2C no contexto Norte/Nordeste, baseada em diagnóstico CRO greenfield.",
+  "summary_headline": "LP da Art Business criada do zero — 8 seções, copy 100% baseado em dados reais da Renata, FAQ responde as 5 objeções reais, hero 'Sem medo de errar o tom' com badge Henkel.",
+  "summary_highlights": [
+    {
+      "category": "entregavel",
+      "label": "Modo de criação",
+      "value": "Greenfield — LP inexistente",
+      "subtext": "Primeira presença digital B2C da Art Business fora do ML",
+      "tone": "green"
+    },
+    {
+      "category": "conversao",
+      "label": "CTA principal",
+      "value": "WhatsApp consultoria de tom",
+      "subtext": "Link direto com mensagem pré-preenchida para reduzir fricção",
+      "tone": "green"
+    },
+    {
+      "category": "confianca",
+      "label": "Trust bar",
+      "value": "Henkel + Joico + Cadivel",
+      "subtext": "Logos oficiais das marcas distribuídas — primeira prova de autoridade",
+      "tone": "green"
+    },
+    {
+      "category": "objecoes",
+      "label": "FAQ completo",
+      "value": "5 objeções reais da Renata",
+      "subtext": "Falsificação, tom, frete Norte, aplicação caseira, preço vs. ML",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Prova social",
+      "value": "Placeholder — sem depoimentos B2C",
+      "subtext": "Igor não tem testimonials B2C ainda — estrutura preparada para coleta",
+      "tone": "yellow"
+    },
+    {
+      "category": "tecnico",
+      "label": "Pixel / Tracking",
+      "value": "Não instalado",
+      "subtext": "Meta Pixel + GTM são pré-requisitos antes de escalar anúncios",
+      "tone": "red"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "O diferencial competitivo mais forte da Art Business — consultoria de tom antes da compra via WhatsApp — nunca foi comunicado digitalmente. Esta LP é o primeiro lugar onde Renata encontra esse argumento de forma estruturada, o que cria barreira imediata contra vendedores informais no ML."
+    },
+    {
+      "category": "acao",
+      "text": "Antes de escalar qualquer tráfego pago para esta LP, instalar obrigatoriamente: Meta Pixel, Google Tag Manager e CMP de LGPD. Sem tracking, é impossível otimizar e o budget de mídia será desperdiçado."
+    },
+    {
+      "category": "ameaca",
+      "text": "A seção de prova social está em modo placeholder. Conversão estimada da LP otimizada é 8% [E] vs. 2–4% do ML nativo — mas esse número depende diretamente de testimonials reais. Igor deve coletar os primeiros 5 depoimentos B2C antes de ativar Meta Ads para esta URL."
+    },
+    {
+      "category": "contexto",
+      "text": "FAQ foi construído com as 5 objeções reais levantadas no diagnóstico de persona (Renata). Nenhuma é genérica: falsificação, dúvida de tom, frete Norte/Nordeste, aplicação caseira e justificativa de preço premium vs. informais no ML são as barreiras reais que impedem a compra hoje."
+    }
+  ],
+  "key_insight": {
+    "headline": "Consultoria de tom grátis antes da compra é o maior diferencial da Art Business — e nenhum concorrente oferece isso digitalmente.",
+    "context": "Renata tem medo duplo: comprar produto falsificado e escolher o tom errado. A Art Business resolve os dois ao mesmo tempo, porque é distribuidora autorizada Henkel (elimina falsificação) e oferece orientação via WhatsApp antes da compra (elimina dúvida de tom). Nenhum vendedor no ML, nenhuma grande rede de e-commerce de São Paulo, faz isso para quem está no Norte do Brasil.",
+    "numbered_reasons": [
+      "Autorização Henkel é verificável — Renata pode confirmar no site da marca, diferente de vendedores informais",
+      "Consultoria de tom via WhatsApp é grátis e acontece antes de qualquer pagamento — reduz percepção de risco",
+      "Atendimento regional (Palmas, TO) com WhatsApp ativo significa prazo de resposta real, não call center genérico",
+      "Nota fiscal de distribuidor autorizado resolve a ansiedade de devolução — Renata sabe que tem respaldo"
+    ],
+    "discussion_anchor": "A landing page deve sempre comunicar os dois diferenciais juntos — produto original + consultoria. Separados, nenhum deles é suficiente para vencer concorrentes maiores."
+  },
+  "honesty_alert": "ATENÇÃO — 2 pré-requisitos críticos antes de escalar tráfego pago para esta LP: (1) PROVA SOCIAL AUSENTE — Igor não tem ainda depoimentos de clientes B2C. A seção de testimonials está em placeholder. Coletar mínimo 5 depoimentos reais (foto + nome + cidade + resultado) antes de ativar Meta Ads. (2) TRACKING INEXISTENTE — Meta Pixel, Google Tag Manager e banner LGPD devem ser instalados antes do primeiro real de anúncio. Sem pixel, qualquer campanha para esta URL é budget desperdiçado — impossível criar audiências personalizadas, medir conversão ou fazer retargeting.",
+  "sections": [
+    {
+      "name": "hero",
+      "headline": "Sem medo de errar o tom.",
+      "subheadline": "A única distribuidora autorizada Henkel no Norte que te ajuda a escolher o tom certo — antes de você comprar.",
+      "cta_primary": "Quero consultoria de tom grátis",
+      "cta_secondary": "Ver produtos"
+    },
+    {
+      "name": "trust_bar",
+      "items": [
+        {
+          "label": "Distribuidora Autorizada",
+          "brand": "Henkel"
+        },
+        {
+          "label": "Distribuidor Oficial",
+          "brand": "Joico"
+        },
+        {
+          "label": "Distribuidor Oficial",
+          "brand": "Cadivel"
+        },
+        {
+          "label": "Nota fiscal garantida",
+          "brand": "em cada pedido"
+        },
+        {
+          "label": "Consultoria gratuita",
+          "brand": "via WhatsApp"
+        }
+      ]
+    },
+    {
+      "name": "problem",
+      "headline": "Você já passou por uma dessas situações?",
+      "cards": [
+        {
+          "title": "Tom completamente diferente do esperado",
+          "body": "Você comprou o tom 7.0, esperava um loiro natural e ficou com laranja. Sem ter alguém para perguntar antes, o erro é quase certo."
+        },
+        {
+          "title": "Produto que não parece original",
+          "body": "A embalagem estava um pouco diferente, o cheiro era estranho. Você não tem como saber se pagou por um produto falsificado ou adulterado."
+        },
+        {
+          "title": "Frete absurdo para o Norte e Nordeste",
+          "body": "Encontrou o produto num e-commerce de São Paulo, mas o frete para Palmas ou Belém saiu quase o preço do produto. Não faz sentido."
+        }
+      ]
+    },
+    {
+      "name": "solution",
+      "headline": "Art Business resolve as 3 ao mesmo tempo.",
+      "benefits": [
+        {
+          "icon": "✅",
+          "title": "Produto 100% original, com nota fiscal",
+          "body": "Somos distribuidora autorizada Henkel — o único nível de parceria que garante produto legítimo com nota fiscal de distribuidor. Você pode confirmar no site oficial da Henkel."
+        },
+        {
+          "icon": "🎨",
+          "title": "Consultoria de tom grátis antes de comprar",
+          "body": "Manda uma foto do seu cabelo atual e o resultado que você quer no WhatsApp. Igor te diz exatamente qual tom comprar — sem custo, sem compromisso."
+        },
+        {
+          "icon": "📦",
+          "title": "Entrega para todo o Norte e Nordeste",
+          "body": "Estamos em Palmas, Tocantins — do mesmo lado do Brasil que você. Enviamos para Tocantins, Pará, Bahia e todo o Norte e Nordeste com prazo real."
+        }
+      ]
+    },
+    {
+      "name": "how_it_works",
+      "headline": "Como funciona a consultoria de tom",
+      "steps": [
+        {
+          "number": 1,
+          "title": "Manda uma foto do seu cabelo atual",
+          "body": "Foto no WhatsApp mesmo — não precisa ser profissional. Cabelo molhado ou seco, com ou sem maquiagem. Quanto mais real, melhor."
+        },
+        {
+          "number": 2,
+          "title": "Conta o resultado que você quer",
+          "body": "Quer cobrir o branco? Clarear alguns tons? Manter a cor e dar brilho? Fala com a gente em linguagem normal — a gente traduz para o tom técnico certo."
+        },
+        {
+          "number": 3,
+          "title": "Recebe a indicação exata de tom e produto",
+          "body": "Te enviamos qual linha Igora Royal usar, o número de tom, a quantidade certa para o seu comprimento e como aplicar em casa com segurança."
+        }
+      ]
+    },
+    {
+      "name": "deliverables",
+      "headline": "O que você recebe ao comprar pela Art Business",
+      "items": [
+        {
+          "title": "Produto original Henkel com nota fiscal",
+          "benefit": "Compra segura, rastreável e com respaldo para devolução se necessário"
+        },
+        {
+          "title": "Consultoria de tom personalizada",
+          "benefit": "Antes da compra — grátis, via WhatsApp, com especialista regional"
+        },
+        {
+          "title": "Guia de aplicação em casa",
+          "benefit": "Passo a passo para aplicar o produto com segurança, sem precisar de cabeleireiro"
+        },
+        {
+          "title": "Suporte pós-compra",
+          "benefit": "Dúvida depois de receber o produto? A gente continua no WhatsApp até o resultado final"
+        }
+      ]
+    },
+    {
+      "name": "social_proof_placeholder",
+      "headline": "Mulheres do Norte que pararam de adivinhar o tom",
+      "testimonial_structure": "PLACEHOLDER — Igor ainda não tem depoimentos de clientes B2C. Estrutura preparada para receber: nome, cidade, estado, foto (opcional), resultado obtido, frase espontânea de 2 a 4 linhas sobre a experiência com consultoria de tom + produto original. Coletar mínimo 5 antes de ativar Meta Ads para esta página.",
+      "stats": [
+        {
+          "number": "3+",
+          "label": "anos como distribuidora autorizada Henkel"
+        },
+        {
+          "number": "100%",
+          "label": "dos produtos com nota fiscal de distribuidor"
+        },
+        {
+          "number": "TO · PA · BA",
+          "label": "regiões atendidas no Norte e Nordeste"
+        }
+      ]
+    },
+    {
+      "name": "final_cta",
+      "headline": "Pronta para escolher o tom certo?",
+      "subheadline": "Consultoria grátis no WhatsApp. Você manda a foto, a gente te diz o tom exato — antes de qualquer compra.",
+      "cta": "Quero consultoria de tom agora"
+    }
+  ],
+  "faq": [
+    {
+      "question": "O produto é original? Tenho medo de receber falsificado.",
+      "answer": "Sim, e você pode verificar isso antes de comprar. A Art Business é distribuidora autorizada Henkel — o nível mais alto de parceria com a marca. Isso significa que compramos direto da Henkel, recebemos nota fiscal de distribuidor autorizado e repassamos essa mesma nota para você. Você pode confirmar nossa autorização no site oficial da Henkel a qualquer momento. Vendedores informais no Mercado Livre não têm essa comprovação."
+    },
+    {
+      "question": "Não sei qual tom escolher. Como faço sem um cabeleireiro?",
+      "answer": "É exatamente para isso que a consultoria de tom existe. Antes de você comprar qualquer coisa, manda uma foto do seu cabelo atual e conta o resultado que quer (mais claro, cobrir branco, manter cor). A gente te diz qual linha da Igora Royal usar, o número de tom exato e a quantidade certa para o seu comprimento. Grátis, no WhatsApp, antes de qualquer pagamento."
+    },
+    {
+      "question": "O frete não vai sair mais caro do que o produto para cidades do Norte e Nordeste?",
+      "answer": "Entendemos esse medo — e é por isso que estamos em Palmas, Tocantins. Não somos uma loja de São Paulo vendendo para o Norte. Operamos e despachamos de dentro da região, o que torna o frete real e compatível com o produto. Antes de fechar o pedido, calculamos o frete juntos no WhatsApp para você decidir com todas as informações na mão."
+    },
+    {
+      "question": "Vou conseguir aplicar em casa sem estragar meu cabelo?",
+      "answer": "Sim — com orientação certa, isso é completamente possível. Junto com a consultoria de tom, enviamos um guia passo a passo de aplicação feito especificamente para quem faz em casa. E se surgir dúvida no meio do processo, a gente está no WhatsApp. Importante: a consultoria de tom inclui verificar se o seu cabelo está em condições de receber a coloração — evitamos que você faça um procedimento que pode machucar o fio."
+    },
+    {
+      "question": "Por que pagar mais do que outros vendedores no Mercado Livre?",
+      "answer": "Porque com outros vendedores você está comprando sozinha — sem saber se o produto é original, sem saber se o tom vai funcionar no seu cabelo, e sem ninguém para te ajudar se der errado. O preço da Art Business inclui produto original verificável + consultoria de tom antes da compra + suporte pós-compra + nota fiscal de distribuidor autorizado. A diferença de preço é o custo de ter certeza — não de ter sorte."
+    }
+  ],
+  "meta": {
+    "title": "Art Business — Distribuidora Autorizada Henkel | Consultoria de Tom Grátis",
+    "description": "Produto original garantido + consultoria de tom grátis. Única distribuidora autorizada Henkel no Norte. Entrega para TO, PA, BA e Nordeste.",
+    "og_title": "Sem medo de errar o tom — Art Business",
+    "og_description": "Distribuidora autorizada Henkel no Norte. Produto original + consultoria de tom grátis via WhatsApp. Entrega para todo o Norte/Nordeste.",
+    "og_type": "website"
+  },
+  "whatsapp_link": "https://wa.me/5563999601609?text=Oi%21+Quero+orienta%C3%A7%C3%A3o+de+tom+antes+de+comprar",
+  "deploy_url": null,
+  "page_code": "<!DOCTYPE html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Art Business — Distribuidora Autorizada Henkel | Consultoria de Tom Grátis</title>\n  <meta name=\"description\" content=\"Compre cosméticos Igora Royal com produto original garantido e consultoria de tom grátis antes de comprar. Única distribuidora autorizada Henkel no Norte. Atende TO, PA, BA e todo o Norte/Nordeste.\" />\n  <meta property=\"og:title\" content=\"Sem medo de errar o tom — Art Business\" />\n  <meta property=\"og:description\" content=\"Distribuidora autorizada Henkel no Norte. Produto original + consultoria de tom grátis via WhatsApp antes de comprar.\" />\n  <meta property=\"og:type\" content=\"website\" />\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\n  <link href=\"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap\" rel=\"stylesheet\" />\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n  <style>\n    :root {\n      --cobre-arte: #B87333;\n      --cacau-solido: #3D2411;\n      --areia-consultiva: #D4A87A;\n      --creme-puro: #F5EEE0;\n      --carvao-elegante: #1C1410;\n    }\n    body {\n      font-family: 'Cormorant Garamond', Georgia, serif;\n      background-color: var(--creme-puro);\n      color: var(--carvao-elegante);\n    }\n    .bg-cobre { background-color: var(--cobre-arte); }\n    .bg-cacau { background-color: var(--cacau-solido); }\n    .bg-areia { background-color: var(--areia-consultiva); }\n    .bg-creme { background-color: var(--creme-puro); }\n    .bg-carvao { background-color: var(--carvao-elegante); }\n    .text-cobre { color: var(--cobre-arte); }\n    .text-cacau { color: var(--cacau-solido); }\n    .text-areia { color: var(--areia-consultiva); }\n    .text-creme { color: var(--creme-puro); }\n    .text-carvao { color: var(--carvao-elegante); }\n    .border-cobre { border-color: var(--cobre-arte); }\n    .border-areia { border-color: var(--areia-consultiva); }\n    .btn-primary {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.5rem;\n      background-color: var(--cobre-arte);\n      color: var(--creme-puro);\n      font-family: 'Cormorant Garamond', serif;\n      font-weight: 600;\n      font-size: 1.1rem;\n      padding: 0.9rem 2rem;\n      border-radius: 4px;\n      text-decoration: none;\n      transition: background-color 0.2s ease, transform 0.1s ease;\n      letter-spacing: 0.02em;\n    }\n    .btn-primary:hover {\n      background-color: var(--cacau-solido);\n      transform: translateY(-1px);\n    }\n    .btn-secondary {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.5rem;\n      background-color: transparent;\n      color: var(--creme-puro);\n      font-family: 'Cormorant Garamond', serif;\n      font-weight: 500;\n      font-size: 1rem;\n      padding: 0.8rem 1.8rem;\n      border: 1.5px solid var(--areia-consultiva);\n      border-radius: 4px;\n      text-decoration: none;\n      transition: background-color 0.2s ease;\n      letter-spacing: 0.02em;\n    }\n    .btn-secondary:hover {\n      background-color: rgba(212,168,122,0.15);\n    }\n    .section-title {\n      font-size: clamp(1.8rem, 4vw, 2.8rem);\n      font-weight: 600;\n      line-height: 1.2;\n      letter-spacing: -0.01em;\n    }\n    .faq-item {\n      border-bottom: 1px solid var(--areia-consultiva);\n    }\n    .faq-question {\n      width: 100%;\n      text-align: left;\n      padding: 1.25rem 0;\n      font-family: 'Cormorant Garamond', serif;\n      font-size: 1.15rem;\n      font-weight: 600;\n      color: var(--carvao-elegante);\n      background: none;\n      border: none;\n      cursor: pointer;\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      gap: 1rem;\n    }\n    .faq-question:hover { color: var(--cobre-arte); }\n    .faq-answer {\n      max-height: 0;\n      overflow: hidden;\n      transition: max-height 0.35s ease, padding 0.25s ease;\n      font-size: 1rem;\n      line-height: 1.75;\n      color: #4a3a2e;\n    }\n    .faq-answer.open {\n      max-height: 400px;\n      padding-bottom: 1.25rem;\n    }\n    .faq-icon {\n      flex-shrink: 0;\n      width: 1.5rem;\n      height: 1.5rem;\n      border: 1.5px solid var(--cobre-arte);\n      border-radius: 50%;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 1.1rem;\n      color: var(--cobre-arte);\n      transition: transform 0.3s ease;\n    }\n    .faq-icon.open { transform: rotate(45deg); }\n    .badge-henkel {\n      display: inline-flex;\n      align-items: center;\n      gap: 0.4rem;\n      background-color: rgba(255,255,255,0.12);\n      border: 1px solid rgba(212,168,122,0.5);\n      border-radius: 999px;\n      padding: 0.4rem 1rem;\n      font-size: 0.85rem;\n      font-weight: 600;\n      letter-spacing: 0.04em;\n      color: var(--areia-consultiva);\n      text-transform: uppercase;\n    }\n    .step-number {\n      width: 2.5rem;\n      height: 2.5rem;\n      border-radius: 50%;\n      background-color: var(--cobre-arte);\n      color: var(--creme-puro);\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 1.1rem;\n      font-weight: 700;\n      flex-shrink: 0;\n    }\n    .divider {\n      width: 3rem;\n      height: 2px;\n      background-color: var(--cobre-arte);\n      margin: 1rem 0;\n    }\n    .placeholder-box {\n      border: 2px dashed var(--areia-consultiva);\n      border-radius: 8px;\n      padding: 2rem;\n      text-align: center;\n      background-color: rgba(212,168,122,0.06);\n    }\n    .whatsapp-float {\n      position: fixed;\n      bottom: 1.5rem;\n      right: 1.5rem;\n      z-index: 50;\n      background-color: #25D366;\n      color: white;\n      border-radius: 50%;\n      width: 3.5rem;\n      height: 3.5rem;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      box-shadow: 0 4px 16px rgba(37,211,102,0.4);\n      transition: transform 0.2s;\n      text-decoration: none;\n    }\n    .whatsapp-float:hover { transform: scale(1.08); }\n  </style>\n</head>\n<body>\n\n  <!-- Floating WhatsApp Button -->\n  <a href=\"https://wa.me/5563999601609?text=Oi%21+Quero+orienta%C3%A7%C3%A3o+de+tom+antes+de+comprar\" class=\"whatsapp-float\" target=\"_blank\" rel=\"noopener\" aria-label=\"Abrir WhatsApp\">\n    <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z\"/><path d=\"M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.046 21.54a.5.5 0 0 0 .618.618l4.374-1.392A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z\" fill-rule=\"evenodd\" clip-rule=\"evenodd\"/></svg>\n  </a>\n\n  <!-- HERO -->\n  <section class=\"bg-carvao\" style=\"min-height: 92vh; display: flex; align-items: center;\">\n    <div style=\"max-width: 900px; margin: 0 auto; padding: 5rem 1.5rem 4rem;\">\n      <div style=\"margin-bottom: 1.5rem;\">\n        <span class=\"badge-henkel\">✔ Distribuidora Autorizada Henkel</span>\n      </div>\n      <h1 style=\"font-size: clamp(3rem, 8vw, 5.5rem); font-weight: 700; color: var(--creme-puro); line-height: 1.05; letter-spacing: -0.02em; margin-bottom: 1.5rem;\">\n        Sem medo de<br/><span class=\"text-areia\">errar o tom.</span>\n      </h1>\n      <p style=\"font-size: clamp(1.1rem, 2.5vw, 1.4rem); color: #c4b09a; max-width: 560px; line-height: 1.65; margin-bottom: 2.5rem; font-weight: 400;\">\n        A única distribuidora autorizada Henkel no Norte que te ajuda a escolher o tom certo — antes de você comprar.\n      </p>\n      <div style=\"display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;\">\n        <a href=\"https://wa.me/5563999601609?text=Oi%21+Quero+orienta%C3%A7%C3%A3o+de+tom+antes+de+comprar\" class=\"btn-primary\" target=\"_blank\" rel=\"noopener\">\n          <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z\"/><path d=\"M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.046 21.54a.5.5 0 0 0 .618.618l4.374-1.392A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z\"/></svg>\n          Quero consultoria de tom grátis\n        </a>\n        <a href=\"#como-funciona\" class=\"btn-secondary\">Ver como funciona</a>\n      </div>\n      <p style=\"margin-top: 2rem; font-size: 0.85rem; color: #7a6858; letter-spacing: 0.03em;\">Palmas, Tocantins · Entrega para TO, PA, BA e todo o Norte e Nordeste</p>\n    </div>\n  </section>\n\n  <!-- TRUST BAR -->\n  <section class=\"bg-cacau\" style=\"padding: 1.5rem;\">\n    <div style=\"max-width: 900px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; align-items: center;\">\n      <div style=\"display: flex; align-items: center; gap: 0.5rem;\">\n        <span style=\"color: var(--cobre-arte); font-size: 1.1rem;\">✔</span>\n        <span style=\"color: var(--areia-consultiva); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;\">Distribuidora Autorizada Henkel</span>\n      </div>\n      <span style=\"color: #4a3a2e;\">|</span>\n      <div style=\"display: flex; align-items: center; gap: 0.5rem;\">\n        <span style=\"color: var(--cobre-arte); font-size: 1.1rem;\">✔</span>\n        <span style=\"color: var(--areia-consultiva); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;\">Joico Oficial</span>\n      </div>\n      <span style=\"color: #4a3a2e;\">|</span>\n      <div style=\"display: flex; align-items: center; gap: 0.5rem;\">\n        <span style=\"color: var(--cobre-arte); font-size: 1.1rem;\">✔</span>\n        <span style=\"color: var(--areia-consultiva); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;\">Cadivel Oficial</span>\n      </div>\n      <span style=\"color: #4a3a2e;\">|</span>\n      <div style=\"display: flex; align-items: center; gap: 0.5rem;\">\n        <span style=\"color: var(--cobre-arte); font-size: 1.1rem;\">✔</span>\n        <span style=\"color: var(--areia-consultiva); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;\">Nota Fiscal Garantida</span>\n      </div>\n      <span style=\"color: #4a3a2e;\">|</span>\n      <div style=\"display: flex; align-items: center; gap: 0.5rem;\">\n        <span style=\"color: var(--cobre-arte); font-size: 1.1rem;\">✔</span>\n        <span style=\"color: var(--areia-consultiva); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;\">Consultoria Grátis via WhatsApp</span>\n      </div>\n    </div>\n  </section>\n\n  <!-- PROBLEMA -->\n  <section class=\"bg-creme\" style=\"padding: 5rem 1.5rem;\">\n    <div style=\"max-width: 900px; margin: 0 auto;\">\n      <h2 class=\"section-title text-cacau\" style=\"margin-bottom: 0.5rem;\">Você já passou por uma dessas situações?</h2>\n      <div class=\"divider\"></div>\n      <div style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 2.5rem;\">\n        <div style=\"background: white; border-radius: 8px; padding: 2rem; border-top: 3px solid var(--cobre-arte); box-shadow: 0 2px 16px rgba(28,20,16,0.06);\">\n          <div style=\"font-size: 2rem; margin-bottom: 1rem;\">😟</div>\n          <h3 style=\"font-size: 1.2rem; font-weight: 700; color: var(--cacau-solido); margin-bottom: 0.75rem;\">Tom completamente diferente do esperado</h3>\n          <p style=\"color: #5a4535; line-height: 1.7; font-size: 0.98rem;\">Você comprou o tom 7.0, esperava um loiro natural e ficou com laranja. Sem ter alguém para perguntar antes, o erro é quase certo.</p>\n        </div>\n        <div style=\"background: white; border-radius: 8px; padding: 2rem; border-top: 3px solid var(--cobre-arte); box-shadow: 0 2px 16px rgba(28,20,16,0.06);\">\n          <div style=\"font-size: 2rem; margin-bottom: 1rem;\">🤔</div>\n          <h3 style=\"font-size: 1.2rem; font-weight: 700; color: var(--cacau-solido); margin-bottom: 0.75rem;\">Produto que não parece original</h3>\n          <p style=\"color: #5a4535; line-height: 1.7; font-size: 0.98rem;\">A embalagem estava um pouco diferente, o cheiro era estranho. Você não tem como saber se pagou por um produto falsificado ou adulterado.</p>\n        </div>\n        <div style=\"background: white; border-radius: 8px; padding: 2rem; border-top: 3px solid var(--cobre-arte); box-shadow: 0 2px 16px rgba(28,20,16,0.06);\">\n          <div style=\"font-size: 2rem; margin-bottom: 1rem;\">📦</div>\n          <h3 style=\"font-size: 1.2rem; font-weight: 700; color: var(--cacau-solido); margin-bottom: 0.75rem;\">Frete absurdo para o Norte e Nordeste</h3>\n          <p style=\"color: #5a4535; line-height: 1.7; font-size: 0.98rem;\">Encontrou o produto num e-commerce de São Paulo, mas o frete para Palmas ou Belém saiu quase o preço do produto. Não faz sentido.</p>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- SOLUÇÃO -->\n  <section class=\"bg-carvao\" style=\"padding: 5rem 1.5rem;\">\n    <div style=\"max-width: 900px; margin: 0 auto;\">\n      <h2 class=\"section-title text-creme\" style=\"margin-bottom: 0.5rem;\">Art Business resolve as 3 ao mesmo tempo.</h2>\n      <div class=\"divider\"></div>\n      <div style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin-top: 2.5rem;\">\n        <div style=\"padding: 2rem; border: 1px solid rgba(212,168,122,0.25); border-radius: 8px; background: rgba(255,255,255,0.03);\">\n          <div style=\"font-size: 2.2rem; margin-bottom: 1rem;\">✅</div>\n          <h3 style=\"font-size: 1.2rem; font-weight: 700; color: var(--areia-consultiva); margin-bottom: 0.75rem;\">Produto 100% original, com nota fiscal</h3>\n          <p style=\"color: #c4b09a; line-height: 1.7; font-size: 0.98rem;\">Somos distribuidora autorizada Henkel — o único nível de parceria que garante produto legítimo com nota fiscal de distribuidor. Você pode confirmar no site oficial da Henkel.</p>\n        </div>\n        <div style=\"padding: 2rem; border: 1px solid rgba(212,168,122,0.25); border-radius: 8px; background: rgba(255,255,255,0.03);\">\n          <div style=\"font-size: 2.2rem; margin-bottom: 1rem;\">🎨</div>\n          <h3 style=\"font-size: 1.2rem; font-weight: 700; color: var(--areia-consultiva); margin-bottom: 0.75rem;\">Consultoria de tom grátis antes de comprar</h3>\n          <p style=\"color: #c4b09a; line-height: 1.7; font-size: 0.98rem;\">Manda uma foto do seu cabelo atual e o resultado que você quer no WhatsApp. Igor te diz exatamente qual tom comprar — sem custo, sem compromisso.</p>\n        </div>\n        <div style=\"padding: 2rem; border: 1px solid rgba(212,168,122,0.25); border-radius: 8px; background: rgba(255,255,255,0.03);\">\n          <div style=\"font-size: 2.2rem; margin-bottom: 1rem;\">📦</div>\n          <h3 style=\"font-size: 1.2rem; font-weight: 700; color: var(--areia-consultiva); margin-bottom: 0.75rem;\">Entrega para todo o Norte e Nordeste</h3>\n          <p style=\"color: #c4b09a; line-height: 1.7; font-size: 0.98rem;\">Estamos em Palmas, Tocantins — do mesmo lado do Brasil que você. Enviamos para TO, PA, BA e todo o Norte e Nordeste com prazo real.</p>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- COMO FUNCIONA -->\n  <section id=\"como-funciona\" class=\"bg-creme\" style=\"padding: 5rem 1.5rem;\">\n    <div style=\"max-width: 720px; margin: 0 auto;\">\n      <h2 class=\"section-title text-cacau\" style=\"margin-bottom: 0.5rem;\">Como funciona a consultoria de tom</h2>\n      <div class=\"divider\"></div>\n      <p style=\"color: #6b4f38; margin-bottom: 3rem; font-size: 1.05rem; line-height: 1.65;\">Antes de você gastar um real, a gente garante que você vai comprar o tom certo para o seu cabelo.</p>\n      <div style=\"display: flex; flex-direction: column; gap: 2rem;\">\n        <div style=\"display: flex; gap: 1.25rem; align-items: flex-start;\">\n          <div class=\"step-number\">1</div>\n          <div>\n            <h3 style=\"font-size: 1.15rem; font-weight: 700; color: var(--cacau-solido); margin-bottom: 0.5rem;\">Manda uma foto do seu cabelo atual</h3>\n            <p style=\"color: #5a4535; line-height: 1.7; font-size: 0.98rem;\">Foto no WhatsApp mesmo — não precisa ser profissional. Cabelo molhado ou seco, com ou sem maquiagem. Quanto mais real, melhor.</p>\n          </div>\n        </div>\n        <div style=\"display: flex; gap: 1.25rem; align-items: flex-start;\">\n          <div class=\"step-number\">2</div>\n          <div>\n            <h3 style=\"font-size: 1.15rem; font-weight: 700; color: var(--cacau-solido); margin-bottom: 0.5rem;\">Conta o resultado que você quer</h3>\n            <p style=\"color: #5a4535; line-height: 1.7; font-size: 0.98rem;\">Quer cobrir o branco? Clarear alguns tons? Manter a cor e dar brilho? Fala em linguagem normal — a gente traduz para o tom técnico certo.</p>\n          </div>\n        </div>\n        <div style=\"display: flex; gap: 1.25rem; align-items: flex-start;\">\n          <div class=\"step-number\">3</div>\n          <div>\n            <h3 style=\"font-size: 1.15rem; font-weight: 700; color: var(--cacau-solido); margin-bottom: 0.5rem;\">Recebe a indicação exata de tom e produto</h3>\n            <p style=\"color: #5a4535; line-height: 1.7; font-size: 0.98rem;\">Qual linha da Igora Royal, o número de tom, a quantidade certa para o seu comprimento e como aplicar em casa com segurança — tudo antes de qualquer pagamento.</p>\n          </div>\n        </div>\n      </div>\n      <div style=\"margin-top: 3rem; text-align: center;\">\n        <a href=\"https://wa.me/5563999601609?text=Oi%21+Quero+orienta%C3%A7%C3%A3o+de+tom+antes+de+comprar\" class=\"btn-primary\" target=\"_blank\" rel=\"noopener\">\n          <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z\"/><path d=\"M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.046 21.54a.5.5 0 0 0 .618.618l4.374-1.392A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z\"/></svg>\n          Quero minha consultoria grátis agora\n        </a>\n      </div>\n    </div>\n  </section>\n\n  <!-- O QUE VOCÊ RECEBE -->\n  <section style=\"background: linear-gradient(135deg, var(--cacau-solido) 0%, #2a1a0d 100%); padding: 5rem 1.5rem;\">\n    <div style=\"max-width: 900px; margin: 0 auto;\">\n      <h2 class=\"section-title text-creme\" style=\"margin-bottom: 0.5rem;\">O que você recebe ao comprar pela Art Business</h2>\n      <div class=\"divider\"></div>\n      <div style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2.5rem;\">\n        <div style=\"text-align: center; padding: 1.75rem 1.25rem;\">\n          <div style=\"font-size: 2.5rem; margin-bottom: 0.75rem;\">📋</div>\n          <h3 style=\"font-size: 1rem; font-weight: 700; color: var(--areia-consultiva); margin-bottom: 0.5rem;\">Produto original com nota fiscal</h3>\n          <p style=\"color: #9a8070; font-size: 0.9rem; line-height: 1.6;\">Compra segura, rastreável e com respaldo para devolução</p>\n        </div>\n        <div style=\"text-align: center; padding: 1.75rem 1.25rem;\">\n          <div style=\"font-size: 2.5rem; margin-bottom: 0.75rem;\">💬</div>\n          <h3 style=\"font-size: 1rem; font-weight: 700; color: var(--areia-consultiva); margin-bottom: 0.5rem;\">Consultoria de tom personalizada</h3>\n          <p style=\"color: #9a8070; font-size: 0.9rem; line-height: 1.6;\">Antes da compra — grátis, via WhatsApp, com especialista regional</p>\n        </div>\n        <div style=\"text-align: center; padding: 1.75rem 1.25rem;\">\n          <div style=\"font-size: 2.5rem; margin-bottom: 0.75rem;\">📖</div>\n          <h3 style=\"font-size: 1rem; font-weight: 700; color: var(--areia-consultiva); margin-bottom: 0.5rem;\">Guia de aplicação em casa</h3>\n          <p style=\"color: #9a8070; font-size: 0.9rem; line-height: 1.6;\">Passo a passo para aplicar com segurança, sem precisar de cabeleireiro</p>\n        </div>\n        <div style=\"text-align: center; padding: 1.75rem 1.25rem;\">\n          <div style=\"font-size: 2.5rem; margin-bottom: 0.75rem;\">🤝</div>\n          <h3 style=\"font-size: 1rem; font-weight: 700; color: var(--areia-consultiva); margin-bottom: 0.5rem;\">Suporte pós-compra</h3>\n          <p style=\"color: #9a8070; font-size: 0.9rem; line-height: 1.6;\">Dúvida depois de receber? A gente continua no WhatsApp até o resultado final</p>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- PROVA SOCIAL (PLACEHOLDER) -->\n  <section class=\"bg-creme\" style=\"padding: 5rem 1.5rem;\">\n    <div style=\"max-width: 900px; margin: 0 auto;\">\n      <h2 class=\"section-title text-cacau\" style=\"margin-bottom: 0.5rem;\">Mulheres do Norte que pararam de adivinhar o tom</h2>\n      <div class=\"divider\"></div>\n      <div style=\"margin-top: 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem;\">\n        <div class=\"placeholder-box\">\n          <div style=\"font-size: 2rem; margin-bottom: 1rem;\">⭐⭐⭐⭐⭐</div>\n          <p style=\"color: #9a8070; font-style: italic; font-size: 1rem; line-height: 1.7; margin-bottom: 1rem;\">\"Depoimento real a ser coletado — nome, cidade, estado, resultado obtido com a consultoria de tom.\"</p>\n          <p style=\"color: var(--cobre-arte); font-size: 0.85rem; font-weight: 600;\">— Nome · Cidade, UF</p>\n        </div>\n        <div class=\"placeholder-box\">\n          <div style=\"font-size: 2rem; margin-bottom: 1rem;\">⭐⭐⭐⭐⭐</div>\n          <p style=\"color: #9a8070; font-style: italic; font-size: 1rem; line-height: 1.7; margin-bottom: 1rem;\">\"Depoimento real a ser coletado — experiência com produto original Henkel e processo de compra segura.\"</p>\n          <p style=\"color: var(--cobre-arte); font-size: 0.85rem; font-weight: 600;\">— Nome · Cidade, UF</p>\n        </div>\n        <div class=\"placeholder-box\">\n          <div style=\"font-size: 2rem; margin-bottom: 1rem;\">⭐⭐⭐⭐⭐</div>\n          <p style=\"color: #9a8070; font-style: italic; font-size: 1rem; line-height: 1.7; margin-bottom: 1rem;\">\"Depoimento real a ser coletado — resultado em casa após seguir orientação de aplicação.\"</p>\n          <p style=\"color: var(--cobre-arte); font-size: 0.85rem; font-weight: 600;\">— Nome · Cidade, UF</p>\n        </div>\n      </div>\n      <div style=\"margin-top: 3rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 3rem;\">\n        <div style=\"text-align: center;\">\n          <div style=\"font-size: 2.5rem; font-weight: 700; color: var(--cobre-arte);\">3+</div>\n          <div style=\"font-size: 0.9rem; color: #7a6858; margin-top: 0.25rem;\">anos como distribuidora autorizada Henkel</div>\n        </div>\n        <div style=\"text-align: center;\">\n          <div style=\"font-size: 2.5rem; font-weight: 700; color: var(--cobre-arte);\">100%</div>\n          <div style=\"font-size: 0.9rem; color: #7a6858; margin-top: 0.25rem;\">dos produtos com nota fiscal de distribuidor</div>\n        </div>\n        <div style=\"text-align: center;\">\n          <div style=\"font-size: 2.5rem; font-weight: 700; color: var(--cobre-arte);\">TO · PA · BA</div>\n          <div style=\"font-size: 0.9rem; color: #7a6858; margin-top: 0.25rem;\">regiões atendidas no Norte e Nordeste</div>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- FAQ -->\n  <section class=\"bg-carvao\" style=\"padding: 5rem 1.5rem;\">\n    <div style=\"max-width: 720px; margin: 0 auto;\">\n      <h2 class=\"section-title text-creme\" style=\"margin-bottom: 0.5rem;\">Perguntas frequentes</h2>\n      <div class=\"divider\"></div>\n      <p style=\"color: #9a8070; margin-bottom: 3rem; font-size: 1.05rem;\">Respondendo as dúvidas reais de quem está pensando em comprar.</p>\n      <div id=\"faq-container\">\n        <div class=\"faq-item\" style=\"border-color: rgba(212,168,122,0.2);\">\n          <button class=\"faq-question\" onclick=\"toggleFaq(this)\">\n            <span>O produto é original? Tenho medo de receber falsificado.</span>\n            <span class=\"faq-icon\">+</span>\n          </button>\n          <div class=\"faq-answer\">\n            Sim, e você pode verificar isso antes de comprar. A Art Business é distribuidora autorizada Henkel — o nível mais alto de parceria com a marca. Isso significa que compramos direto da Henkel, recebemos nota fiscal de distribuidor autorizado e repassamos essa mesma nota para você. Você pode confirmar nossa autorização no site oficial da Henkel a qualquer momento. Vendedores informais no Mercado Livre não têm essa comprovação.\n          </div>\n        </div>\n        <div class=\"faq-item\" style=\"border-color: rgba(212,168,122,0.2);\">\n          <button class=\"faq-question\" onclick=\"toggleFaq(this)\">\n            <span>Não sei qual tom escolher. Como faço sem um cabeleireiro?</span>\n            <span class=\"faq-icon\">+</span>\n          </button>\n          <div class=\"faq-answer\">\n            É exatamente para isso que a consultoria de tom existe. Antes de você comprar qualquer coisa, manda uma foto do seu cabelo atual e conta o resultado que quer. A gente te diz qual linha da Igora Royal usar, o número de tom exato e a quantidade certa para o seu comprimento. Grátis, no WhatsApp, antes de qualquer pagamento.\n          </div>\n        </div>\n        <div class=\"faq-item\" style=\"border-color: rgba(212,168,122,0.2);\">\n          <button class=\"faq-question\" onclick=\"toggleFaq(this)\">\n            <span>O frete não vai sair mais caro do que o produto para cidades do Norte e Nordeste?</span>\n            <span class=\"faq-icon\">+</span>\n          </button>\n          <div class=\"faq-answer\">\n            Entendemos esse medo — e é por isso que estamos em Palmas, Tocantins. Não somos uma loja de São Paulo vendendo para o Norte. Operamos e despachamos de dentro da região, o que torna o frete real e compatível com o produto. Antes de fechar o pedido, calculamos o frete juntos no WhatsApp para você decidir com todas as informações na mão.\n          </div>\n        </div>\n        <div class=\"faq-item\" style=\"border-color: rgba(212,168,122,0.2);\">\n          <button class=\"faq-question\" onclick=\"toggleFaq(this)\">\n            <span>Vou conseguir aplicar em casa sem estragar meu cabelo?</span>\n            <span class=\"faq-icon\">+</span>\n          </button>\n          <div class=\"faq-answer\">\n            Sim — com orientação certa, isso é completamente possível. Junto com a consultoria de tom, enviamos um guia passo a passo de aplicação feito especificamente para quem faz em casa. E se surgir dúvida no meio do processo, a gente está no WhatsApp. Importante: a consultoria inclui verificar se seu cabelo está em condições de receber a coloração — evitamos que você faça um procedimento que pode machucar o fio.\n          </div>\n        </div>\n        <div class=\"faq-item\" style=\"border-color: rgba(212,168,122,0.2); border-bottom: none;\">\n          <button class=\"faq-question\" onclick=\"toggleFaq(this)\">\n            <span>Por que pagar mais do que outros vendedores no Mercado Livre?</span>\n            <span class=\"faq-icon\">+</span>\n          </button>\n          <div class=\"faq-answer\">\n            Porque com outros vendedores você está comprando sozinha — sem saber se o produto é original, sem saber se o tom vai funcionar no seu cabelo, e sem ninguém para te ajudar se der errado. O preço da Art Business inclui produto original verificável + consultoria de tom antes da compra + suporte pós-compra + nota fiscal de distribuidor autorizado. A diferença de preço é o custo de ter certeza — não de ter sorte.\n          </div>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- FINAL CTA -->\n  <section class=\"bg-cobre\" style=\"padding: 5rem 1.5rem; text-align: center;\">\n    <div style=\"max-width: 640px; margin: 0 auto;\">\n      <h2 style=\"font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; color: var(--creme-puro); line-height: 1.1; margin-bottom: 1.25rem; letter-spacing: -0.01em;\">Pronta para escolher o tom certo?</h2>\n      <p style=\"font-size: 1.15rem; color: rgba(245,238,224,0.85); line-height: 1.65; margin-bottom: 2.5rem;\">Consultoria grátis no WhatsApp. Você manda a foto, a gente te diz o tom exato — antes de qualquer compra.</p>\n      <a href=\"https://wa.me/5563999601609?text=Oi%21+Quero+orienta%C3%A7%C3%A3o+de+tom+antes+de+comprar\" class=\"btn-primary\" target=\"_blank\" rel=\"noopener\" style=\"background-color: var(--carvao-elegante); font-size: 1.15rem; padding: 1rem 2.2rem;\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z\"/><path d=\"M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.046 21.54a.5.5 0 0 0 .618.618l4.374-1.392A9.956 9.956 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z\"/></svg>\n        Quero consultoria de tom agora\n      </a>\n      <p style=\"margin-top: 1.5rem; font-size: 0.85rem; color: rgba(245,238,224,0.6);\">Art Business · Distribuidora Autorizada Henkel · Palmas, Tocantins<br/>Atende TO, PA, BA e todo o Norte e Nordeste</p>\n    </div>\n  </section>\n\n  <!-- FOOTER -->\n  <footer class=\"bg-carvao\" style=\"padding: 2.5rem 1.5rem; text-align: center; border-top: 1px solid rgba(212,168,122,0.1);\">\n    <div style=\"max-width: 720px; margin: 0 auto;\">\n      <p style=\"color: var(--areia-consultiva); font-size: 1.1rem; font-weight: 600; letter-spacing: 0.05em; margin-bottom: 0.5rem;\">Art Business</p>\n      <p style=\"color: #5a4535; font-size: 0.85rem; line-height: 1.6;\">MC Comércio e Representação LTDA · CNPJ 61.304.560/0001-24<br/>Palmas, Tocantins · <a href=\"https://wa.me/5563999601609\" style=\"color: var(--cobre-arte); text-decoration: none;\">+55 63 99960-1609</a></p>\n      <p style=\"color: #3a2a20; font-size: 0.8rem; margin-top: 1rem;\">A Arte de Cuidar de Você!</p>\n    </div>\n  </footer>\n\n  <script>\n    function toggleFaq(btn) {\n      var answer = btn.nextElementSibling;\n      var icon = btn.querySelector('.faq-icon');\n      var isOpen = answer.classList.contains('open');\n      // Close all\n      document.querySelectorAll('.faq-answer').forEach(function(a) { a.classList.remove('open'); });\n      document.querySelectorAll('.faq-icon').forEach(function(i) { i.classList.remove('open'); i.textContent = '+'; });\n      // Open clicked if it was closed\n      if (!isOpen) {\n        answer.classList.add('open');\n        icon.classList.add('open');\n        icon.textContent = '+';\n      }\n    }\n    // Smooth scroll for anchor links\n    document.querySelectorAll('a[href^=\"#\"]').forEach(function(a) {\n      a.addEventListener('click', function(e) {\n        var target = document.querySelector(this.getAttribute('href'));\n        if (target) {\n          e.preventDefault();\n          target.scrollIntoView({ behavior: 'smooth', block: 'start' });\n        }\n      });\n    });\n  </script>\n\n</body>\n</html>"
+}

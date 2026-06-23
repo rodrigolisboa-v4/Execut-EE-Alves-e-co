@@ -1,0 +1,164 @@
+{
+  "summary": "Revisão semanas 1–3 da Parioca: 3 evoluções estratégicas mapeadas, 2 divergências factuais identificadas (1 crítica: WhatsApp DDD divergente na LP — pendente de confirmação do operador), 3 gaps narrativos. 2 de 5 atualizações aceitas e aplicadas (U2, U5). U1 rejeitada/pendente confirmação do número correto. U3 e U4 rejeitadas.",
+
+  "summary_headline": "Semanas 1–3 revisadas: 3 evoluções mapeadas (origem narrativa = ativo inimitável), 1 divergência crítica aberta (WhatsApp DDD 21 vs 22 na LP), 2 correções aplicadas.",
+
+  "semanas_revisadas": [1, 2, 3],
+
+  "evolucao_estrategica": [
+    {
+      "id": "E1",
+      "tema": "Canais / onde investir",
+      "hipotese_inicial": {
+        "conteudo": "Ceticismo sobre 'marketing digital genérico'. Investimento em digital: R$0. Aquisição 100% fluxo físico e boca a boca.",
+        "origem": "client.json.briefing.context.operator_notes",
+        "camada": "briefing"
+      },
+      "evidencia_diagnostico": {
+        "conteudo": "GMB inexistente = maior vazamento de ICP2. Score 11/100. 44% do feed motivacional sem valor comercial. 473 seguidores em 2,4 anos.",
+        "origem": "ee-s1-diagnostico-maturidade.json, ee-s2-diagnostico-organico-ig.json",
+        "camada": "semana_1_2"
+      },
+      "decisao_atual": {
+        "conteudo": "Estrutura digital completa centrada em WhatsApp: LP deployada com CTA único WhatsApp, GMB otimizado, CRM no LM Informática existente, Forecast Meta+Google R$1.000/mês com Pixel como pré-requisito.",
+        "origem": "todos os outputs S3",
+        "camada": "decisao"
+      },
+      "impacto_estrategico": "A estratégia honrou o ceticismo do Luiz — nenhum 'marketing digital genérico'. Cada entrega tem âncora no varejo presencial.",
+      "narrativa_sugerida": "O cliente chegou com R$0 em digital e ceticismo. O diagnóstico revelou que GMB (R$0) era a ação de maior retorno imediato. A Semana 3 entregou estrutura completa sem jamais sair do território 'varejo de bairro': LP → WhatsApp, GMB → descoberta local, CRM → LM que já tem os dados."
+    },
+    {
+      "id": "E2",
+      "tema": "Diferencial / proposta de valor",
+      "hipotese_inicial": {
+        "conteudo": "Exclusividade geográfica funcional: sem concorrentes em raio de 6km. Mix completo. Bom atendimento.",
+        "origem": "client.json.briefing.competition.real_differential",
+        "camada": "briefing"
+      },
+      "evidencia_diagnostico": {
+        "conteudo": "Pesquisa confirmou monopólio e quantificou: SOM R$3,2M, captura 47%, GAP R$1,7M/ano, janela 6–12 meses. Origem 'Parioca = Paraense + Carioca' descoberta no kickoff (mai/13) — não constava no briefing de venda.",
+        "origem": "ee-s2-pesquisa-mercado.json, base-de-conhecimento/kickoff-transcript-20260513.md",
+        "camada": "semana_2"
+      },
+      "decisao_atual": {
+        "conteudo": "Barreira narrativa: Parioca = Paraense + Carioca, coração das bandeiras como ícone digital. Backbone de toda a identidade, copy e criativos S3. Barreira que concorrente não pode replicar.",
+        "origem": "ee-s3-identidade-visual.json, ee-s3-brandbook.json, ee-s3-criativos-anuncios.json",
+        "camada": "decisao"
+      },
+      "impacto_estrategico": "Muda o posicionamento de 'único porque está perto' (replicável em 12 meses) para 'único porque tem uma história que não pode ser copiada' (durável).",
+      "narrativa_sugerida": "No briefing, o diferencial era geográfico e funcional. O kickoff revelou a origem 'Parioca = Paraense + Carioca' — não estava no material de venda. Essa história se tornou o backbone de toda a S3 e é a única barreira de longo prazo que nenhum novo entrante pode copiar."
+    },
+    {
+      "id": "E3",
+      "tema": "Maturidade digital / autoavaliação",
+      "hipotese_inicial": {
+        "conteudo": "Autoavaliação: 'Entre Básico e DRO'",
+        "origem": "client.json.briefing.context.maturity_level",
+        "camada": "briefing"
+      },
+      "evidencia_diagnostico": {
+        "conteudo": "Score real: 11/100 (Crítico). Média do setor: 31/100. Todos os 5 pilares em nível crítico.",
+        "origem": "ee-s1-diagnostico-maturidade.json",
+        "camada": "semana_1"
+      },
+      "decisao_atual": {
+        "conteudo": "Priorização mudada: GMB e CRM antes de mídia paga. S3 atacou estrutura básica, não escala. Forecast começa em Jul/26 apenas após LP + Pixel no ar.",
+        "origem": "ee-s3-forecast-midia.json, ee-s3-gmb-otimizacao.json, ee-s3-crm-setup.json",
+        "camada": "decisao"
+      },
+      "impacto_estrategico": "A diferença entre 11/100 e 'Básico/DRO' é a diferença entre 'construir fundação' vs 'escalar o que já existe'. Sem esse diagnóstico, a tendência seria Meta Ads sem LP, sem Pixel, sem CRM.",
+      "narrativa_sugerida": "O cliente se autoavaliava como 'Entre Básico e DRO'. O diagnóstico revelou score 11/100, 20 pontos abaixo da média do setor. Isso reordenou toda a estratégia S2/S3 — estrutura antes de escala."
+    }
+  ],
+
+  "divergencias_factuais": [
+    {
+      "id": "D1",
+      "campo": "ee-s3-landing-page.json > whatsapp_link",
+      "valor_atual": "wa.me/5521980221052 (DDD 21 — Rio de Janeiro capital)",
+      "valor_recomendado": "Pendente confirmação do operador: DDD 21 (+55 21 98022-1052) ou DDD 22 (+55 22 99217-6477 — Região dos Lagos, número que aparece no Instagram da loja)",
+      "fonte_de_verdade": "client.json.briefing.identification.whatsapp = DDD 21 / ee-s2-diagnostico-organico-ig.json + ee-s2-diagnostico-midia.json = DDD 22",
+      "arquivos_afetados": ["outputs/ee-s3-landing-page.json", "landing-page/pages/index.tsx"],
+      "severidade": "critica",
+      "status": "pendente_confirmacao"
+    },
+    {
+      "id": "D2",
+      "campo": "client.json > history[9].decision",
+      "valor_antigo": "azul #009C3B",
+      "valor_recomendado": "azul #0077B6",
+      "fonte_de_verdade": "ee-s3-identidade-visual.json > color_palette[1].hex = #0077B6 (todos os prompts de criativo usam #0077B6)",
+      "arquivos_afetados": ["client.json"],
+      "severidade": "media",
+      "status": "aplicada_U2"
+    }
+  ],
+
+  "gaps_narrativos": [
+    {
+      "tipo": "lacuna",
+      "localizacao": "consolidated.md",
+      "descricao": "Documento gerado em 2026-05-13 (Semana 1). Seções ICP, Mercado, Posicionamento, Mídia, Marca mostram 'ainda não definido'. 5 semanas desatualizado.",
+      "status": "resolvido_via_portal"
+    },
+    {
+      "tipo": "evolucao_ausente",
+      "localizacao": "ee-s3-brandbook.json, ee-s3-identidade-visual.json",
+      "descricao": "A origem 'Paraense+Carioca' não registra quando/como foi descoberta. O arco briefing → kickoff → S3 está invisível.",
+      "status": "rejeitado_pelo_operador"
+    },
+    {
+      "tipo": "transicao",
+      "localizacao": "client.json.history[7]",
+      "descricao": "History jun/10 diz 'LP dispensada', history jun/19 registra LP deployada — parece contradição.",
+      "status": "rejeitado_pelo_operador"
+    }
+  ],
+
+  "atualizacoes_propostas": [
+    {
+      "id": "U1", "arquivo": "ee-s3-landing-page.json", "campo": "whatsapp_link",
+      "acao": "substituir", "valor_antigo": "wa.me/5521980221052", "valor_novo": "pendente_confirmacao",
+      "severidade": "critica", "status": "rejeitada_pendente_confirmacao_numero",
+      "motivo": "Operador não confirmou qual número é o correto para a LP. Divergência DDD 21 vs DDD 22 permanece aberta."
+    },
+    {
+      "id": "U2", "arquivo": "client.json", "campo": "history[9].decision (hex azul)",
+      "acao": "substituir", "valor_antigo": "azul #009C3B", "valor_novo": "azul #0077B6",
+      "severidade": "media", "status": "aplicada",
+      "motivo": "#009C3B é verde, não azul. Todos os outputs de execução usam #0077B6 (Azul Rio)."
+    },
+    {
+      "id": "U3", "arquivo": "ee-s3-brandbook.json", "campo": "evolution_note (adição)",
+      "acao": "adicionar", "valor_antigo": null, "valor_novo": null,
+      "severidade": "media", "status": "rejeitada",
+      "motivo": "Operador optou por não adicionar."
+    },
+    {
+      "id": "U4", "arquivo": "ee-s3-identidade-visual.json", "campo": "evolution_note (adição)",
+      "acao": "adicionar", "valor_antigo": null, "valor_novo": null,
+      "severidade": "media", "status": "rejeitada",
+      "motivo": "Operador optou por não adicionar."
+    },
+    {
+      "id": "U5", "arquivo": "ee-s3-copy-anuncios.json", "campo": "summary_highlights[0].subtext",
+      "acao": "substituir",
+      "valor_antigo": "12 topo + 12 meio + 12 fundo + 6 Google Search",
+      "valor_novo": "4×3 estágios Meta Ads + 15 headlines + 4 descriptions + 8 keywords Google Search",
+      "severidade": "baixa", "status": "aplicada",
+      "motivo": "Subtext contradiz o conteúdo real do JSON: 4 variações por estágio, não 12."
+    }
+  ],
+
+  "_refinement_history": [
+    {
+      "ts": "2026-06-19T00:00:00Z",
+      "review": "ee-revisao-semanal",
+      "semanas": [1, 2, 3],
+      "updates_aplicadas": ["U2", "U5"],
+      "updates_rejeitadas": ["U1_pendente", "U3", "U4"],
+      "evolutions_mapped": ["E1", "E2", "E3"],
+      "note": "Revisão final das semanas 1–3. Divergência crítica D1 (WhatsApp DDD) permanece aberta para confirmação do operador antes de ligar campanhas. Portal regenerado."
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-17",
+    "skill": "ee-s3-crm-setup",
+    "client": "art-business"
+  },
+
+  "summary": "Configuração completa do Kommo CRM para organizar o funil B2C da Art Business, automatizar consultoria de tom e capturar o ciclo natural de recompra de 45-60 dias — o maior gap atual do processo.",
+  "summary_headline": "CRM como sistema de consultoria e recompra: cada Renata que entra pelo ML sai como cliente recorrente — ou recebe motivo claro de por que não comprou.",
+
+  "summary_highlights": [
+    {
+      "category": "funil",
+      "label": "Etapas do pipeline",
+      "value": "7 etapas",
+      "subtext": "Modeladas no ciclo real B2C da Art Business, do lead ML até recompra",
+      "tone": "positive"
+    },
+    {
+      "category": "automação",
+      "label": "Sequência de boas-vindas",
+      "value": "3 mensagens",
+      "subtext": "Tom pessoal do Igor — não parece robô. Máx 5 min para primeira resposta.",
+      "tone": "positive"
+    },
+    {
+      "category": "recompra",
+      "label": "Régua de recompra",
+      "value": "45 + 60 dias",
+      "subtext": "Ciclo natural de retoque de raiz capturado automaticamente",
+      "tone": "positive"
+    },
+    {
+      "category": "nutrição",
+      "label": "Sequência de nutrição",
+      "value": "4 semanas",
+      "subtext": "Para leads frios que não converteram na primeira semana",
+      "tone": "neutral"
+    },
+    {
+      "category": "tags",
+      "label": "Sistema de tags",
+      "value": "5 dimensões",
+      "subtext": "Origem, score, produto, temperatura e etapa B2C",
+      "tone": "positive"
+    },
+    {
+      "category": "alerta",
+      "label": "Pré-requisito técnico",
+      "value": "Kommo pago + WA Business",
+      "subtext": "Salesbot não funciona sem os dois configurados",
+      "tone": "warning"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "oportunidade",
+      "text": "O ciclo de recompra de 45-60 dias é completamente previsível — sem CRM, a Art Business está perdendo pelo menos 60-70% das Renatas que já compraram só por falta de lembrete no momento certo."
+    },
+    {
+      "category": "risco",
+      "text": "O processo atual depende 100% da memória do Igor: leads quentes esfriam entre a consultoria de tom e o pedido no ML porque não há follow-up estruturado."
+    },
+    {
+      "category": "diferencial",
+      "text": "A consultoria de tom é o principal diferencial da Art Business. O CRM deve posicionar isso como serviço, não como conversa informal — cada atendimento vira registro histórico do tom da cliente."
+    },
+    {
+      "category": "implementação",
+      "text": "A maior alavanca de curto prazo é o Salesbot de boas-vindas: responder em até 5 minutos mesmo fora do horário comercial resolve a objeção de abandono por demora."
+    },
+    {
+      "category": "atenção",
+      "text": "Kommo exige plano pago e WhatsApp Business conectado para o Salesbot funcionar. Sem isso, o pipeline funciona manualmente mas as automações ficam inativas."
+    }
+  ],
+
+  "key_insight": {
+    "headline": "A Art Business tem um produto de recompra previsível — mas está tratando cada venda como se fosse única",
+    "context": "Toda mulher que compra Igora Royal para cobrir raiz vai precisar comprar de novo em 45-60 dias. Esse é um fato biológico, não uma hipótese de marketing. O processo atual não captura esse momento — o Igor só faz follow-up quando lembra, e aí já perdeu a janela.",
+    "numbered_reasons": [
+      "Sem registro: o Igor não sabe quem comprou há 45 dias, então não tem como lembrar de avisar",
+      "Sem automação: follow-up manual é impossível de escalar quando a base crescer",
+      "Sem histórico de tom: a Renata precisa repetir qual tom usa toda vez que entra em contato",
+      "Sem qualificação: leads ML quentes e frios recebem o mesmo tratamento (nenhum automático)"
+    ],
+    "discussion_anchor": "Se o Igor conseguir capturar apenas 30% das recompras que hoje ele perde, o faturamento B2C pode crescer sem precisar de nenhum novo lead."
+  },
+
+  "honesty_alert": "ATENÇÃO: O Kommo exige assinatura paga para ativar o Salesbot (plano Base: ~USD 15/usuário/mês). Além disso, o WhatsApp Business precisa estar conectado ao Kommo via integração oficial — o Igor ainda não tem nenhum dos dois configurados. Sem o plano pago, o pipeline funciona manualmente. Sem o WhatsApp Business conectado, as mensagens automáticas não disparam. Recomendo começar pelo plano Base e conectar o número +55 63 99960-1609 antes de configurar qualquer automação.",
+
+  "pipeline_stages": [
+    {
+      "order": 1,
+      "name": "Lead novo (ML / IG / WA)",
+      "description": "Lead entrou em contato pela primeira vez — veio do Mercado Livre, Instagram, TikTok ou WhatsApp direto. Ainda não recebeu consultoria de tom.",
+      "sla_hours": 0.083,
+      "auto_actions": [
+        "Salesbot dispara mensagem de boas-vindas em até 5 minutos",
+        "Tag de origem aplicada automaticamente (ML | Instagram | WA Direto)",
+        "Score inicial definido como ⭐ Frio",
+        "Notificação para Igor no app Kommo"
+      ]
+    },
+    {
+      "order": 2,
+      "name": "Consultoria de tom enviada",
+      "description": "Igor respondeu e iniciou a consultoria — pediu foto do cabelo ou já enviou recomendação de tom.",
+      "sla_hours": 4,
+      "auto_actions": [
+        "Score atualizado para ⭐⭐⭐ Quente automaticamente",
+        "Se 24h sem resposta da cliente: Salesbot dispara follow-up leve da sequência de boas-vindas (mensagem 2)",
+        "Se 48h sem resposta: Salesbot dispara mensagem 3 (última tentativa)",
+        "Tag 'Consultoria de tom' aplicada"
+      ]
+    },
+    {
+      "order": 3,
+      "name": "Aguardando pedido ML",
+      "description": "Cliente confirmou o tom e foi orientada a fazer o pedido no Mercado Livre. Ainda não há confirmação de compra.",
+      "sla_hours": 48,
+      "auto_actions": [
+        "Se 48h sem avanço: lembrete interno para Igor verificar",
+        "Tag 'Aguardando pedido ML' aplicada",
+        "Score atualizado para ⭐⭐⭐⭐ Qualificado"
+      ]
+    },
+    {
+      "order": 4,
+      "name": "Pedido confirmado",
+      "description": "Cliente confirmou que fez o pedido no ML. Produto a caminho.",
+      "sla_hours": 0,
+      "auto_actions": [
+        "Salesbot envia mensagem de confirmação com estimativa de prazo e dica de aplicação",
+        "Data do pedido registrada no campo personalizado 'data_compra'",
+        "Tag 'Comprou' aplicada",
+        "Tarefa automática criada: 'Follow-up de resultado — 7 dias após pedido'"
+      ]
+    },
+    {
+      "order": 5,
+      "name": "Entregue — aguardando resultado",
+      "description": "Produto entregue. Janela de 7-10 dias para a cliente testar e dar feedback do resultado.",
+      "sla_hours": 168,
+      "auto_actions": [
+        "7 dias após pedido confirmado: Salesbot dispara mensagem de follow-up de resultado",
+        "Se cliente responde com resultado positivo: score atualizado para ⭐⭐⭐⭐⭐",
+        "Tag 'Entregue' aplicada"
+      ]
+    },
+    {
+      "order": 6,
+      "name": "Cliente ativa (recompra)",
+      "description": "Cliente comprou ao menos uma vez e está no ciclo de recompra. A régua de 45-60 dias começa a partir da data_compra registrada.",
+      "sla_hours": 0,
+      "auto_actions": [
+        "45 dias após data_compra: Salesbot dispara mensagem 1 da régua de recompra",
+        "60 dias sem nova compra: Salesbot dispara mensagem 2 da régua de recompra",
+        "Novo pedido confirmado: lead retorna para etapa 4 (Pedido confirmado) com histórico preservado",
+        "Tag 'Recompra' aplicada"
+      ]
+    },
+    {
+      "order": 7,
+      "name": "Perdido",
+      "description": "Lead não respondeu após 3 tentativas OU cliente disse explicitamente que não vai comprar. Manter no CRM para eventual reativação futura.",
+      "sla_hours": 0,
+      "auto_actions": [
+        "Motivo de perda registrado obrigatoriamente (campo personalizado): Frete caro | Não tinha o tom | Comprou de concorrente | Sem resposta | Outro",
+        "Score resetado para ⭐ Frio",
+        "Tag 'Perdido' aplicada",
+        "Lembrete para reativação em 90 dias"
+      ]
+    }
+  ],
+
+  "tags": {
+    "origin": [
+      "ML",
+      "Instagram",
+      "TikTok",
+      "Indicação",
+      "WhatsApp Direto",
+      "Google"
+    ],
+    "score": [
+      "⭐ Frio",
+      "⭐⭐ Morno",
+      "⭐⭐⭐ Quente",
+      "⭐⭐⭐⭐ Qualificado",
+      "⭐⭐⭐⭐⭐ Pronto pra comprar"
+    ],
+    "products": [
+      "Igora Royal",
+      "Joico K-PAK",
+      "Cadivel",
+      "Kit Bundle",
+      "Outro"
+    ],
+    "temperature": [
+      "Frio",
+      "Morno",
+      "Quente"
+    ],
+    "stage_b2c": [
+      "Consultoria de tom",
+      "Aguardando pedido",
+      "Comprou",
+      "Recompra"
+    ]
+  },
+
+  "welcome_sequence": [
+    {
+      "order": 1,
+      "timing": "imediata — dentro de 5 minutos da entrada do lead",
+      "channel": "whatsapp",
+      "message": "Oi! Que bom que você entrou em contato 😊 Me manda uma foto do seu cabelo atual — com o comprimento e se tem alguma cor anterior — que eu te oriento no tom certo antes de você comprar. Aqui trabalhamos só com Igora Royal original Henkel, distribuídora autorizada."
+    },
+    {
+      "order": 2,
+      "timing": "24h sem resposta após mensagem 1",
+      "channel": "whatsapp",
+      "message": "Oi, tudo bem? 😊 Ainda estou aqui pra te ajudar na escolha do tom. Uma dica rápida: na Igora Royal, quanto mais alto o número (ex: 7 ou 8), mais claro o resultado. Os números baixos (3, 4, 5) são para tons mais escuros. Me manda uma foto quando puder — prometo que fica mais fácil do que parece!"
+    },
+    {
+      "order": 3,
+      "timing": "48h sem resposta após mensagem 2",
+      "channel": "whatsapp",
+      "message": "Oi! Última tentativa da minha parte 😄 Se ainda tiver com dúvida sobre qual tom escolher, é só responder aqui que eu te ajudo. Se mudou de ideia, sem problema — a gente fica por aqui caso precise no futuro 👍"
+    }
+  ],
+
+  "nurture_sequence": [
+    {
+      "week": 1,
+      "trigger": "Lead com score ⭐ ou ⭐⭐ que não respondeu à sequência de boas-vindas",
+      "channel": "whatsapp",
+      "message_type": "educativo",
+      "whatsapp_message": "Dica rápida sobre Igora Royal 💡 Para saber se seu cabelo aceita bem um tom mais claro, olha se a raiz e as pontas têm cores muito diferentes — isso indica que já tem histórico de coloração, e aí a gente precisa de cuidado extra na escolha. Qualquer dúvida, é só perguntar!",
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "week": 2,
+      "trigger": "Lead ainda sem conversão após semana 1",
+      "channel": "whatsapp",
+      "message_type": "prova_social",
+      "whatsapp_message": "Uma cliente nossa aqui de Palmas ficou em dúvida entre o 7-0 e o 7-1 — mandou foto e a gente ajudou a escolher. Ela me enviou depois: 'ficou exatamente como eu queria, primeiro coloração que não deu errado em casa' 😊 Se quiser essa mesma orientação, é só mandar uma foto do seu cabelo.",
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "week": 3,
+      "trigger": "Lead ainda sem conversão após semana 2",
+      "channel": "whatsapp",
+      "message_type": "diferencial_pitch_leve",
+      "whatsapp_message": "Você sabia que a Igora Royal da Art Business é distribuição autorizada Henkel? Tem nota fiscal, garantia de originalidade e a orientação de tom que a gente dá antes de você comprar — sem custo extra. Isso não tem no ML genérico. Se ainda estiver pesquisando, faz sentido a gente conversar antes de você decidir.",
+      "email_subject": null,
+      "email_body": null
+    },
+    {
+      "week": 4,
+      "trigger": "Lead ainda sem conversão após semana 3",
+      "channel": "whatsapp",
+      "message_type": "cta_direto",
+      "whatsapp_message": "Última mensagem por ora 😊 Essa semana temos Igora Royal disponível em todas as numerações. Se você comprar nos próximos 3 dias, consigo priorizar o envio. Manda uma foto do seu cabelo agora e a gente resolve a escolha do tom em minutos — é só isso que falta pra você comprar com segurança.",
+      "email_subject": null,
+      "email_body": null
+    }
+  ],
+
+  "reorder_sequence": [
+    {
+      "trigger": "45 dias após data_compra registrada no Kommo",
+      "channel": "whatsapp",
+      "message": "Oi! Tudo bem? 😊 Sua raiz já deve estar começando a aparecer — sinal de que está chegando a hora do próximo retoque. Ainda lembro do tom que você usou! Se quiser repetir ou testar uma variação, me manda mensagem que a gente resolve. Igora Royal disponível pra envio essa semana."
+    },
+    {
+      "trigger": "60 dias sem nova compra após a primeira",
+      "channel": "whatsapp",
+      "message": "Oi! Faz um tempinho que a gente não se fala 😊 Como ficou o resultado da última vez? Já está na hora do retoque ou está esperando mais um pouco? Me conta — e se precisar de orientação pro próximo tom, é só falar."
+    }
+  ],
+
+  "kommo_setup_guide": [
+    {
+      "step": 1,
+      "title": "Criar o pipeline Art Business B2C no Kommo",
+      "instructions": [
+        "Acesse o Kommo e vá em Configurações > Pipelines",
+        "Clique em '+ Novo pipeline' e nomeie como 'Art Business B2C'",
+        "Crie as 7 etapas na ordem: '1. Lead novo (ML/IG/WA)' → '2. Consultoria de tom enviada' → '3. Aguardando pedido ML' → '4. Pedido confirmado' → '5. Entregue — aguardando resultado' → '6. Cliente ativa (recompra)' → '7. Perdido'",
+        "Configure os campos personalizados do lead: 'data_compra' (tipo data), 'tom_escolhido' (texto), 'origem_lead' (lista: ML | Instagram | TikTok | Indicação | WA Direto | Google), 'motivo_perda' (lista: Frete caro | Tom indisponível | Comprou concorrente | Sem resposta | Outro)",
+        "Salve o pipeline"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Configurar o sistema de tags",
+      "instructions": [
+        "Vá em Configurações > Tags",
+        "Crie as tags de score: '⭐ Frio', '⭐⭐ Morno', '⭐⭐⭐ Quente', '⭐⭐⭐⭐ Qualificado', '⭐⭐⭐⭐⭐ Pronto pra comprar'",
+        "Crie as tags de produto: 'Igora Royal', 'Joico K-PAK', 'Cadivel', 'Kit Bundle'",
+        "Crie as tags de etapa B2C: 'Consultoria de tom', 'Aguardando pedido', 'Comprou', 'Recompra'",
+        "Crie as tags de origem (iguais ao campo personalizado, para filtros rápidos): 'ML', 'Instagram', 'TikTok', 'Indicação', 'WA Direto', 'Google'",
+        "Organize as tags por cor: scores em amarelo/laranja/vermelho, produtos em azul, etapas B2C em verde"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Conectar o WhatsApp Business ao Kommo",
+      "instructions": [
+        "ANTES DE TUDO: verifique se o número +55 63 99960-1609 está no WhatsApp Business (não WhatsApp pessoal) — se não estiver, migre pelo app WhatsApp Business",
+        "No Kommo, vá em Configurações > Integrações > WhatsApp",
+        "Selecione 'WhatsApp Business API' (não o QR code básico — esse não suporta Salesbot)",
+        "Siga o fluxo de conexão via Meta Business Suite — você vai precisar de uma conta Business no Facebook vinculada ao CNPJ da Art Business",
+        "Após conectar, teste enviando uma mensagem de dentro do Kommo para um número seu",
+        "ATENÇÃO: esse processo pode levar 1-3 dias úteis para aprovação da Meta"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Criar o Salesbot de boas-vindas (sequência de 3 mensagens)",
+      "instructions": [
+        "Vá em Configurações > Salesbot > Criar novo bot",
+        "Nomeie como 'Boas-vindas Art Business'",
+        "Gatilho: 'Lead criado no pipeline Art Business B2C — etapa 1 (Lead novo)'",
+        "Ação 1 — imediata: enviar mensagem WA 'Oi! Que bom que você entrou em contato 😊 Me manda uma foto do seu cabelo atual — com o comprimento e se tem alguma cor anterior — que eu te oriento no tom certo antes de você comprar. Aqui trabalhamos só com Igora Royal original Henkel, distribuídora autorizada.'",
+        "Condição: se sem resposta após 24h → Ação 2: enviar mensagem WA de follow-up leve com dica de numeração",
+        "Condição: se ainda sem resposta após mais 24h → Ação 3: enviar mensagem WA de última tentativa",
+        "Após 3 mensagens sem resposta: mover lead para etapa 7 (Perdido) com motivo 'Sem resposta'",
+        "Ative o bot e teste com um número seu"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Criar o Salesbot de recompra (45 + 60 dias)",
+      "instructions": [
+        "Vá em Configurações > Salesbot > Criar novo bot",
+        "Nomeie como 'Recompra Art Business'",
+        "Gatilho: 'Lead entra na etapa 6 (Cliente ativa — recompra)' OU 'Campo data_compra preenchido'",
+        "Ação 1 — atraso de 45 dias: enviar mensagem WA 'Oi! Tudo bem? 😊 Sua raiz já deve estar começando a aparecer — sinal de que está chegando a hora do próximo retoque. Ainda lembro do tom que você usou! Se quiser repetir ou testar uma variação, me manda mensagem que a gente resolve. Igora Royal disponível pra envio essa semana.'",
+        "Condição: se sem nova compra após mais 15 dias (60 dias total) → Ação 2: enviar mensagem de segunda tentativa de recompra",
+        "Se cliente responde e confirma novo pedido: mover para etapa 4 (Pedido confirmado), atualizar data_compra, reiniciar ciclo de 45 dias",
+        "Se cliente não responde à segunda tentativa: manter em etapa 6 (não mover para Perdido — cliente ativa pode ter prazo maior)",
+        "Ative o bot e documente a data de ativação para acompanhar os primeiros 45 dias"
+      ]
+    }
+  ],
+
+  "test_checklist": [
+    {
+      "test": "Fluxo de entrada via WhatsApp",
+      "steps": [
+        "Enviar uma mensagem para o número +55 63 99960-1609 de um celular de teste",
+        "Verificar se o lead foi criado automaticamente no Kommo na etapa 1",
+        "Verificar se a mensagem de boas-vindas chegou em até 5 minutos",
+        "Verificar se a tag de origem foi aplicada corretamente"
+      ],
+      "expected_result": "Lead criado automaticamente, mensagem recebida em menos de 5 min, tag 'WA Direto' aplicada",
+      "passed": null
+    },
+    {
+      "test": "Follow-up de 24h sem resposta",
+      "steps": [
+        "Criar um lead de teste na etapa 1",
+        "Não responder por 24h",
+        "Verificar se a mensagem 2 da sequência de boas-vindas foi disparada"
+      ],
+      "expected_result": "Mensagem 2 recebida exatamente após 24h sem resposta",
+      "passed": null
+    },
+    {
+      "test": "Movimentação manual entre etapas",
+      "steps": [
+        "Criar um lead de teste",
+        "Mover manualmente da etapa 1 para etapa 2 (Consultoria de tom enviada)",
+        "Verificar se o score foi atualizado para ⭐⭐⭐ Quente",
+        "Preencher o campo 'tom_escolhido'",
+        "Mover para etapa 3 (Aguardando pedido ML)"
+      ],
+      "expected_result": "Score atualizado, campo preenchido, etapa movida sem erros",
+      "passed": null
+    },
+    {
+      "test": "Régua de recompra — 45 dias",
+      "steps": [
+        "Criar um lead de teste e mover para etapa 6 (Cliente ativa)",
+        "Preencher o campo data_compra com a data de hoje",
+        "Aguardar o disparo (ou forçar no ambiente de teste do Salesbot)",
+        "Verificar se a mensagem de recompra chegou no timing correto"
+      ],
+      "expected_result": "Mensagem de recompra recebida 45 dias após data_compra",
+      "passed": null
+    },
+    {
+      "test": "Registro de lead perdido",
+      "steps": [
+        "Mover um lead de teste para etapa 7 (Perdido)",
+        "Verificar se o campo motivo_perda é obrigatório antes de salvar",
+        "Selecionar um motivo e salvar",
+        "Verificar se o score foi resetado para ⭐ Frio"
+      ],
+      "expected_result": "Campo motivo_perda obrigatório funciona, score resetado, lead registrado corretamente",
+      "passed": null
+    },
+    {
+      "test": "Histórico de tom por cliente",
+      "steps": [
+        "Abrir o card de um lead que já passou pela consultoria",
+        "Verificar se o campo 'tom_escolhido' está preenchido e visível",
+        "Quando o mesmo lead entrar em contato para recompra, verificar se o histórico está acessível"
+      ],
+      "expected_result": "Igor consegue ver o tom anterior sem precisar perguntar para a cliente",
+      "passed": null
+    }
+  ]
+}

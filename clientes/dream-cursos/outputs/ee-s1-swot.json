@@ -1,0 +1,479 @@
+{
+  "client_name": "Dream Cursos e Profissões",
+  "summary": "Dream Cursos tem 6 forças reais lideradas por 16 anos de mercado, carteira B2B de 15+ grandes empresas e produto de reciclagem com 80% de margem — e 6 fraquezas críticas lideradas por CRM inexistente (270 leads/mês perdidos) e site com conteúdo incorreto gerenciado por terceiros. A jogada mais assimétrica é ativar a carteira B2B latente (Cargill como âncora) enquanto corrige o funil atual antes de escalar mídia. Prioridade 90 dias: arrumar a casa antes de crescer.",
+  "summary_headline": "Dream Cursos tem carteira B2B de 15+ grandes empresas sem nenhuma campanha ativa — e CRM zero que faz 270 leads/mês sumirem antes de converter",
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Forças vs Fraquezas",
+      "value": "6F · 6W · 6O · 6T",
+      "subtext": "SWOT equilibrado — mais ameaças internas (W) que externas (T) no curto prazo",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Maior ROI — Reciclagem",
+      "value": "R$15-25k/90d",
+      "subtext": "Custo zero — banco de dados de certificados vencendo já existe",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Risco principal",
+      "value": "CRM inexistente",
+      "subtext": "270 leads/mês somem — qualquer escala de mídia amplifica o desperdício",
+      "tone": "red"
+    },
+    {
+      "category": "janela",
+      "label": "Janela B2B",
+      "value": "12-18 meses",
+      "subtext": "Antes que SENAI ou EAD nacional cubra o nicho do agro do Oeste Baiano",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Top action — score",
+      "value": "9.3/10",
+      "subtext": "Reciclagem vencendo — payback imediato, custo zero, 80% de margem",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Engavetamento",
+      "value": "Risco identificado",
+      "subtext": "Alessandro+Micaele: perfil operacional — monitorar desde semana 1",
+      "tone": "red"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Carteira B2B com Cargill, Petrobras, Vale do Rio Doce e 12+ outros conquistada sem nenhuma campanha ativa — o ativo de credibilidade mais valioso da Dream que nenhum concorrente local tem e que pode virar o maior canal de alta margem do negócio."
+    },
+    {
+      "category": "ameaca",
+      "text": "CRM inexistente combinado com CPL crescente cria degradação silenciosa: a Dream paga cada vez mais por leads que chegam ao WhatsApp e somem sem follow-up. Escalar mídia sem CRM é acender mais um cano aberto."
+    },
+    {
+      "category": "contexto",
+      "text": "A meta de R$100k/mês até dezembro/2026 é possível mas não pelo caminho de 'mais mídia' — é pelo caminho de 'menos desperdício (CRM + site) + novos canais de alta margem (reciclagem recorrente + B2B estruturado)'."
+    },
+    {
+      "category": "acao",
+      "text": "Ordem de execução nos próximos 90 dias: (1) ativar reciclagem vencendo, (2) CRM mínimo, (3) rastreamento, (4) corrigir site via terceiros, (5) destaque Instagram, (6) campanha B2B, (7) expansão nacional EJA/Trânsito."
+    },
+    {
+      "category": "ameaca",
+      "text": "Risco de engavetamento do plano — identificado pelo closer Mateus na venda. Alessandro e Micaele têm perfil operacional. Ações precisam ser simples, com responsável claro e prazo definido para reduzir fricção de implementação."
+    }
+  ],
+  "strengths": [
+    {
+      "id": "F1",
+      "title": "GMB 4,6★ / 142 avaliações — maior prova de legitimidade do segmento local",
+      "description": "Nenhum concorrente direto em Barreiras tem esse volume de avaliações públicas com essa nota. É o que convence Carlos e Sandra a dar o próximo passo quando desconfiam de golpe. Ativo construído ao longo de 16 anos de entrega real.",
+      "strategic_implication": "Usar o GMB como âncora de credibilidade em todos os outros canais. Cada canal deve mencionar o rating e linkar para o perfil. Respostas ativas a reviews aumentam o algoritmo do Google."
+    },
+    {
+      "id": "F2",
+      "title": "Carteira B2B de 15+ grandes empresas sem nenhuma campanha ativa",
+      "description": "Cargill, Petrobras, Vale do Rio Doce, Coca-Cola, Caterpillar e outros 10+ já compram treinamentos por inbound, sem custo de aquisição. Nenhuma campanha foi criada para esse segmento em 16 anos de operação.",
+      "strategic_implication": "Uma campanha B2B específica para RH/SESMT do agronegócio do Oeste Baiano com Cargill como case de referência pode gerar contratos de R$5k-15k/turma com 80% de margem e recorrência anual."
+    },
+    {
+      "id": "F3",
+      "title": "Produto de reciclagem com 80% de margem e recorrência estrutural",
+      "description": "Certificações de máquinas pesadas vencem em 1-2 anos — Alessandro optou por renovação anual. Com 80% de margem e base de alunos com data de vencimento previsível, é o produto mais lucrativo e mais escalável sem custo adicional.",
+      "strategic_implication": "Banco de dados de vencimento + régua de reativação via WhatsApp = canal de receita previsível que não depende de mídia paga e protege contra sazonalidade dos dias 20-25."
+    },
+    {
+      "id": "F4",
+      "title": "Prova social orgânica genuína que nenhum concorrente pode comprar",
+      "description": "Alunos mandam vídeos espontâneos sem ser pedido — mostrando emprego conquistado, empresa contratante, promoção obtida. Fruto de 16 anos de entrega real. Impossível de replicar por concorrente novo.",
+      "strategic_implication": "Sistematizar coleta e uso desses vídeos em todos os canais (destaques Instagram, depoimentos site, criativos de anúncio) transforma ativo latente em motor de conversão e resposta à objeção de golpe."
+    },
+    {
+      "id": "F5",
+      "title": "Portfólio com alcance nacional via produtos 100% online",
+      "description": "EJA, Trânsito e Reciclagem são 100% online e já atendem SP, SC, Manaus, Fortaleza, MT. A estrutura física em Barreiras só é necessária para prática de máquinas. Volume pode dobrar sem contratar ninguém.",
+      "strategic_implication": "Expandir segmentação geográfica dos anúncios para Brasil inteiro é a alavanca de crescimento mais rápida disponível — condicionada à correção do site e instalação do rastreamento."
+    },
+    {
+      "id": "F6",
+      "title": "Operação lean com agilidade que institucionais não conseguem replicar",
+      "description": "Alessandro + Micaele = 2 pessoas que decidem e executam na hora. SENAI leva semanas para agendar turma; a Dream faz em 48h. Micaele fecha contratos no mesmo dia pelo WhatsApp — impossível para qualquer grande instituição.",
+      "strategic_implication": "Posicionar 'turma em 48h' como diferencial explícito vs concorrência — especialmente para B2B com auditoria chegando. É o território onde a Dream é imbatível."
+    }
+  ],
+  "weaknesses": [
+    {
+      "id": "W1",
+      "title": "CRM inexistente: 270 leads/mês se perdem sem rastro nem follow-up",
+      "description": "10/100 no diagnóstico de maturidade — o pior pilar. De ~300 leads/mês que chegam ao WhatsApp, 25-30 fecham. Os outros 270+ somem sem etiqueta, pipeline nem follow-up D+1/D+3/D+7.",
+      "strategic_implication": "Risco imediato: qualquer aumento de mídia amplifica o desperdício. Mitigação de custo zero: WhatsApp Business com etiquetas + planilha de follow-up — Micaele implementa em 1 dia."
+    },
+    {
+      "id": "W2",
+      "title": "Site gerenciado por terceiros com conteúdo crítico incorreto",
+      "description": "FAQ da página de Trânsito tem Lorem Ipsum. Seção de depoimentos da homepage está vazia. Lead que chega buscando provas de legitimidade encontra os dois maiores sinais de empresa fraudulenta — e a correção depende de acionar empresa externa.",
+      "strategic_implication": "Acionar terceiros imediatamente com briefing de correções. Negociar acesso ao painel do site para que operador V4 possa fazer ajustes de conteúdo sem intermediário no futuro."
+    },
+    {
+      "id": "W3",
+      "title": "Sem rastreamento de conversão — R$1.500/mês alocado no escuro",
+      "description": "Sem pixel Meta nem tag Google Ads. Alessandro não sabe se as 25-30 vendas/mês vêm do Meta (R$1.000) ou do Google (R$500). Decisão de budget sem dado nenhum.",
+      "strategic_implication": "Impossível otimizar ou escalar com segurança. Instalação do pixel é ação técnica de 2-4h via empresa de manutenção — deve preceder qualquer aumento de budget."
+    },
+    {
+      "id": "W4",
+      "title": "Gargalo humano em Micaele — operação para sem ela",
+      "description": "Todo atendimento comercial, fechamento de contratos e emissão de certificados passa por Micaele. Sem backup, sem script documentado, sem processo escrito.",
+      "strategic_implication": "Documentar script de atendimento e criar automações básicas no WhatsApp Business reduz dependência sem contratar. É também a base do CRM mínimo."
+    },
+    {
+      "id": "W5",
+      "title": "Meta de 2,5x em 6 meses vs. infraestrutura inexistente de processo",
+      "description": "R$40k → R$100k/mês até dezembro/2026 requer ~750 vendas/mês ou conversão de 8% para 30%+. Nenhum dos dois é viável com CRM zero, site sem converter e R$1.500/mês em mídia sem rastreamento.",
+      "strategic_implication": "Meta possível mas requer priorização cirúrgica e implementação efetiva. O risco de engavetamento do plano (Alessandro/Micaele com perfil operacional) precisa ser monitorado desde a semana 1."
+    },
+    {
+      "id": "W6",
+      "title": "60% do faturamento dependente de indicação passiva e não controlável",
+      "description": "Canal não escalável e altamente vulnerável. Uma crise de reputação ou redução natural na rede de contatos de Alessandro pode comprometer R$24k/mês sem aviso.",
+      "strategic_implication": "Urgência de diversificar canais (tráfego estruturado + B2B ativo + SEO local + canal de reciclagem). Criar programa formal de indicação transforma o canal passivo em ativo com métrica."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "O1",
+      "title": "Expansão nacional via tráfego pago em EJA e Trânsito",
+      "description": "Ambos os produtos são 100% online e já atendem o Brasil inteiro, mas campanhas estão segmentadas apenas localmente. O mercado nacional de adultos sem diploma (EJA) tem milhões de Sandras. Habilitação especial de trânsito tem demanda em todo o país.",
+      "strategic_implication": "Com LP dedicada por produto e segmentação nacional, a Dream pode multiplicar base de clientes sem aumentar estrutura. Condição: corrigir site e instalar rastreamento antes de escalar."
+    },
+    {
+      "id": "O2",
+      "title": "Canal de reativação de reciclagem via sistema de certificados recém adquirido",
+      "description": "O sistema de emissão de certificados contém dados de todos os alunos e datas de conclusão. Como certificação vence em 1-2 anos, há banco de dados de recompra previsível que não está sendo ativado.",
+      "strategic_implication": "Criar régua de reativação 'seu certificado vence em 30 dias' no WhatsApp gera R$10k-20k/mês em receita incremental de 80% de margem sem nenhum custo de mídia."
+    },
+    {
+      "id": "O3",
+      "title": "Frente B2B estruturada para agro e indústria do Oeste Baiano",
+      "description": "Barreiras/BA é polo do agronegócio do Oeste Baiano com Cargill já cliente. Turma fechada de 20 funcionários = R$5.000/turma com 80% de margem sem custo de atendimento individual. Modelo de receita previsível.",
+      "strategic_implication": "Campanha B2B para RH/SESMT via Google Display/LinkedIn com Cargill como case de referência. É a estratégia de maior impacto financeiro com menor objeção de legitimidade."
+    },
+    {
+      "id": "O4",
+      "title": "Exigência crescente de certificações regulatórias (NRs e Detran)",
+      "description": "Fiscalização do MTE sobre NRs e do Detran sobre habilitações especiais cresce consistentemente. Cada nova auditoria cria urgência imediata de certificação — e a Dream já é fornecedora de Cargill, Petrobras, Vale.",
+      "strategic_implication": "Posicionar a Dream como 'a empresa que resolve sua certificação antes da fiscalização chegar' — copywriting de urgência regulatória que conecta com a dor do RH B2B."
+    },
+    {
+      "id": "O5",
+      "title": "SEO local via GMB como canal de custo zero",
+      "description": "Com 4,6★ e 142 avaliações, o GMB já tem a base para ranquear no topo das buscas locais de 'curso máquinas Barreiras', 'EJA online' e similares. Posts semanais + respostas = algoritmo favorece.",
+      "strategic_implication": "2-3 posts/semana no GMB e responder todas as reviews é 30min/semana que pode gerar 20-50 leads/mês adicionais de custo zero."
+    },
+    {
+      "id": "O6",
+      "title": "Hotmart como canal de venda direta 24h sem depender de Micaele",
+      "description": "Venda via Hotmart (sem interação humana) desafoga Micaele e cria canal escalável para EJA e Trânsito. Botão de WhatsApp estava sendo adicionado no momento da reunião.",
+      "strategic_implication": "Otimizar a LP do Hotmart (copy + depoimentos + botão WhatsApp) cria segundo canal de venda que funciona 24h — especialmente relevante nos dias 20-25 de sazonalidade."
+    }
+  ],
+  "threats": [
+    {
+      "id": "T1",
+      "title": "EADs nacionais (Microlins) com budget de mídia muito superior",
+      "description": "Microlins investe estimados R$100k+/mês em mídia nacional. Se segmentarem o nicho de NRs, máquinas ou EJA com preço agressivo, podem capturar o mercado nacional antes da Dream estruturar presença.",
+      "strategic_implication": "A janela para estabelecer presença nacional em EJA e Trânsito pode ser de 12-18 meses. A agilidade de execução da Dream é o único antídoto contra o budget dos grandes players."
+    },
+    {
+      "id": "T2",
+      "title": "SENAI/SENAC com credibilidade institucional intransponível em NRs corporativas",
+      "description": "No segmento corporativo de NRs e segurança do trabalho, o nome SENAI resolve a objeção de golpe instantaneamente. Empresas médias tendem a preferir instituição conhecida mesmo pagando mais.",
+      "strategic_implication": "A Dream não compete com SENAI em NRs corporativas — não deve tentar. O diferencial é agilidade e personalização onde o SENAI é lento e burocrático: 'turma em 48h' vs 'agenda em 3 semanas'."
+    },
+    {
+      "id": "T3",
+      "title": "Risco de engavetamento do plano estratégico",
+      "description": "Mateus (closer) antecipou na reunião de fechamento que Alessandro e Micaele têm perfil operacional. O planejamento da V4 pode ser entregue e não implementado — não por má vontade, mas por falta de tempo ou priorização.",
+      "strategic_implication": "Ações recomendadas precisam ser simples, com responsável claro e prazo definido. Operador deve monitorar engajamento semanalmente. Quick wins de baixo esforço aumentam a probabilidade de implementação."
+    },
+    {
+      "id": "T4",
+      "title": "CPL crescente em Meta/Google sem rastreamento para otimizar",
+      "description": "CPL em Meta Ads cresce ~10-20% ao ano. Sem rastreamento de conversão, a Dream não consegue identificar quais anúncios e públicos convertem — tornando impossível otimizar e cada vez mais caro escalar.",
+      "strategic_implication": "Cada mês sem pixel instalado é um mês de otimização perdida. O custo de não instalar supera em muito o custo técnico de instalar (R$300-500 via terceiros)."
+    },
+    {
+      "id": "T5",
+      "title": "Dependência de 60% do faturamento em indicação passiva não controlável",
+      "description": "Um cliente insatisfeito ou a saída de Alessandro de uma rede de contatos pode impactar R$24k/mês sem aviso. O canal de indicação não tem meta, SLA nem botão de ligar.",
+      "strategic_implication": "Criar programa formal de indicação (incentivo para quem indica) transforma o canal passivo em ativo com métrica. Diversificar canais reduz a dependência gradualmente."
+    },
+    {
+      "id": "T6",
+      "title": "Sazonalidade estrutural: 8-10 dias/mês sem vendas",
+      "description": "Dias 20-25 de cada mês sem vendas (público depende de benefícios do governo). Estrutura de custo fixo não amortizada no período — e qualquer atraso de benefício do governo impacta diretamente o caixa.",
+      "strategic_implication": "Canal de reciclagem vencendo é a proteção mais eficaz: funciona em qualquer dia do mês, independente do ciclo de benefícios. É o colchão financeiro mais rápido de construir."
+    }
+  ],
+  "tows_matrix": {
+    "SO": [
+      {
+        "id": "SO1",
+        "strategy": "Usar carteira B2B + case Cargill para criar campanha de turmas fechadas no agro do Oeste Baiano",
+        "rationale": "A Dream já tem o cliente mais difícil de conquistar (Cargill). Uma campanha B2B para RH/SESMT com 'Mesma empresa que treina o time da Cargill' fecha o gap de credibilidade instantaneamente. Forças F1+F2 capturam a oportunidade O3.",
+        "expected_outcome": "Contratos de R$5k-15k/turma com 80% de margem e recorrência anual — canal de receita previsível de alta margem"
+      },
+      {
+        "id": "SO2",
+        "strategy": "Usar GMB 4,6★ + prova social orgânica como base para LP de EJA nacional com Sandra como persona central",
+        "rationale": "A Dream tem 142 reviews reais — impossíveis de fabricar. Uma LP que concentra isso + depoimentos de Sandras reais + Diário Oficial converte melhor que qualquer EAD sem história. F1+F4 capturam O1.",
+        "expected_outcome": "+50-100 vendas EJA/mês via tráfego nacional com LP dedicada e segmentação expandida"
+      },
+      {
+        "id": "SO3",
+        "strategy": "Usar sistema de certificados + produto de reciclagem para criar canal de reativação recorrente de custo zero",
+        "rationale": "Reciclagem com 80% de margem + base de dados de alunos com vencimento previsível = receita mensal sem custo de mídia. É o canal mais lucrativo e menos explorado. F3+F5 capturam O2.",
+        "expected_outcome": "R$10k-20k/mês de receita recorrente de alta margem sem investimento adicional em mídia"
+      }
+    ],
+    "WO": [
+      {
+        "id": "WO1",
+        "strategy": "Implantar CRM mínimo antes de qualquer expansão nacional",
+        "rationale": "Sem CRM, cada lead nacional que clicar no anúncio de EJA e não fechar no D+0 some para sempre. O desperdício cresce proporcionalmente ao investimento. W1 precisa ser tratado para capturar O1.",
+        "expected_outcome": "Recuperar 15-25% dos 270 leads/mês perdidos = +40-75 vendas extras/mês com o mesmo budget de mídia"
+      },
+      {
+        "id": "WO2",
+        "strategy": "Instalar rastreamento para identificar qual produto e canal performa antes de escalar",
+        "rationale": "R$1.000 no Meta e R$500 no Google sem saber qual converte. Com rastreamento, concentrar no que funciona e escalar com dados. W3 precisa ser tratado para capturar O1 com segurança.",
+        "expected_outcome": "Otimização do budget atual pode aumentar conversão em 30-50% sem aumentar gasto — e habilita escala segura"
+      },
+      {
+        "id": "WO3",
+        "strategy": "Acionar terceiros para corrigir o site e transformar LP de EJA na porta de entrada nacional",
+        "rationale": "LP de EJA tem o processo explicado mas zero prova social. Com depoimentos reais de Sandras + Diário Oficial + 4 etapas visuais, pode ser o melhor conversor nacional do portfólio. W2 trata para capturar O1.",
+        "expected_outcome": "Leakage de Consideração cai de 40% para ~20% com as correções — +84 leads/mês no funil sem aumentar mídia"
+      }
+    ],
+    "ST": [
+      {
+        "id": "ST1",
+        "strategy": "Usar prova social orgânica + 16 anos como diferencial explícito vs EADs nacionais com copy 'empresa com história, não plataforma nova'",
+        "rationale": "Microlins tem budget — a Dream tem autenticidade. Vídeos de alunos reais são impossíveis de fabricar. É o único território onde a Dream vence qualquer EAD nacional. F4+F1 neutralizam T1.",
+        "expected_outcome": "Diferenciação percebida que reduz comparação por preço e aumenta conversão de leads qualificados"
+      },
+      {
+        "id": "ST2",
+        "strategy": "Usar agilidade da operação lean para criar proposta B2B de 'turma em 48h' que nenhuma instituição consegue entregar",
+        "rationale": "SENAI leva semanas para agendar turma. A Dream faz em 2 dias. Para o RH com auditoria chegando, isso vale mais que qualquer credencial. F6 neutraliza T2 no segmento de urgência.",
+        "expected_outcome": "Converter urgência regulatória do cliente B2B em vantagem competitiva de velocidade — diferencial que SENAI não consegue copiar"
+      },
+      {
+        "id": "ST3",
+        "strategy": "Usar carteira B2B para criar programa formal de indicação que transforma canal passivo em ativo",
+        "rationale": "As 15+ empresas B2B são as maiores indicadoras de novos clientes. Um programa 'indique uma empresa parceira e ganhe X' transforma o canal de 60% do faturamento em algo mensurável. F2 neutraliza T5.",
+        "expected_outcome": "Estabilizar e aumentar o canal de indicação com custo mínimo e métrica acompanhável"
+      }
+    ],
+    "WT": [
+      {
+        "id": "WT1",
+        "strategy": "Ativar banco de dados de reciclagem vencendo como proteção contra sazonalidade e fragilidade de caixa",
+        "rationale": "Dias 20-25 sem vendas + caixa fraco: o canal de reciclagem funciona em qualquer dia do mês independente do ciclo de benefícios. É o colchão financeiro mais rápido de construir. W1 tratado mitiga T6.",
+        "expected_outcome": "R$5k-10k/mês de receita base que não depende de indicação nem de tráfego pago — reduz vulnerabilidade à sazonalidade"
+      },
+      {
+        "id": "WT2",
+        "strategy": "Documentar script de atendimento da Micaele antes da entrega do plano",
+        "rationale": "Se Micaele adoecer e não houver script, a operação para. Se o plano for entregue sem processo documentado, o risco de engavetamento aumenta. Documentar é a base do CRM e da resiliência. W4 trata T3.",
+        "expected_outcome": "Resiliência operacional + redução do risco de engavetamento — processo escrito aumenta probabilidade de implementação"
+      },
+      {
+        "id": "WT3",
+        "strategy": "Priorizar CRM antes de qualquer aumento de mídia para não amplificar desperdício em cenário de CPL crescente",
+        "rationale": "CPL crescente + sem CRM = cada R$1 extra em mídia vai mais para o lixo. Só aumentar investimento depois que o funil para de vazar. W1 tratado mitiga T4.",
+        "expected_outcome": "Budget atual de R$1.500 rende mais que R$3.000 sem CRM — eficiência antes de escala"
+      }
+    ]
+  },
+  "executive_synthesis": {
+    "so_leverage": "A combinação mais poderosa disponível para a Dream Cursos é usar sua carteira B2B existente (F2) + credibilidade de 16 anos + GMB 4,6★ (F1) para estruturar uma frente de vendas corporativas no agronegócio do Oeste Baiano (O3) enquanto paralelamente ativa o canal de reciclagem vencendo (O2). Essas duas iniciativas são de baixo custo, alta margem e não dependem de escalar mídia — o que é fundamental dado o CRM inexistente. Ao mesmo tempo, a expansão nacional de EJA e Trânsito via tráfego pago (O1) é a aposta de crescimento de médio prazo, condicionada à correção do site e instalação do rastreamento.",
+    "wt_risk": "O CRM inexistente (W1) combinado com CPL crescente (T4) cria cenário de degradação silenciosa: a Dream paga cada vez mais por leads que chegam ao WhatsApp e somem sem follow-up. Se o site com Lorem Ipsum (W2) continuar gerando desconfiança, e a indicação passiva (W6) declinar naturalmente com o crescimento, a Dream pode chegar ao final de 2026 com R$1.500/mês de mídia desperdiçada e faturamento estagnado. O risco de engavetamento do plano (T3) amplifica todos os outros.",
+    "recommended_strategy_90d": "Arrumar a casa antes de escalar. Ordem de execução: (1) Ativar reciclagem vencendo — receita de custo zero esta semana; (2) CRM mínimo no WhatsApp Business — Micaele implementa em 1 dia; (3) Instalar rastreamento — 2-4h técnicas via terceiros; (4) Corrigir site — FAQ + depoimentos — via empresa de manutenção; (5) Destaque Instagram com vídeos de alunos — Alessandro/Micaele fazem sozinhos; (6) Campanha B2B após LP pronta (semana 3-4); (7) Expansão nacional de EJA/Trânsito após rastreamento instalado e site convertendo."
+  },
+  "priority_actions": [
+    {
+      "rank": 1,
+      "action": "Ativar banco de dados de reciclagem vencendo: mapear alunos com certificação vencendo em 30-60 dias no sistema de certificados e criar mensagem WhatsApp de reativação",
+      "swot_basis": "Alavanca F3 (80% margem), captura O2, executa SO3, protege contra T6",
+      "impact": "alto",
+      "suggested_timing": "Semana 1",
+      "financial_impact": {
+        "investment": "R$0",
+        "expected_return_90d": "R$15.000-25.000",
+        "payback_days": 1,
+        "roi_multiple": 999,
+        "roi_note": "custo zero"
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 9,
+        "reversibility": 10,
+        "score": 9.3
+      },
+      "dependencies": [
+        "Acesso ao sistema de emissão de certificados (já disponível)"
+      ]
+    },
+    {
+      "rank": 2,
+      "action": "CRM mínimo: configurar WhatsApp Business com etiquetas por estágio + 3 templates de follow-up (D+1, D+3, D+7) + mensagem de boas-vindas e ausência",
+      "swot_basis": "Trata W1 e W4, executa WO1, neutraliza T4",
+      "impact": "alto",
+      "suggested_timing": "Semana 1",
+      "financial_impact": {
+        "investment": "R$0-200",
+        "expected_return_90d": "R$20.000-30.000",
+        "payback_days": 7,
+        "roi_multiple": 100
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 8,
+        "reversibility": 10,
+        "score": 8.9
+      },
+      "dependencies": []
+    },
+    {
+      "rank": 3,
+      "action": "Instalar Pixel Meta + tag Google Ads no site via empresa de manutenção + criar evento de conversão 'click no WhatsApp'",
+      "swot_basis": "Trata W3, habilita WO2, neutraliza T4",
+      "impact": "alto",
+      "suggested_timing": "Semana 2",
+      "financial_impact": {
+        "investment": "R$300-500",
+        "expected_return_90d": "R$4.500/mês em budget otimizado (×3 = R$13.500)",
+        "payback_days": 15,
+        "roi_multiple": 30
+      },
+      "risk_adjusted_score": {
+        "impact": 7,
+        "probability_of_success": 9,
+        "reversibility": 10,
+        "score": 8.3
+      },
+      "dependencies": [
+        "Empresa de manutenção do site"
+      ]
+    },
+    {
+      "rank": 4,
+      "action": "Acionar empresa de manutenção do site para: (a) preencher FAQ de Trânsito com respostas reais, (b) inserir 3-4 reviews GMB na seção de depoimentos da homepage, (c) adicionar selo 4,6★ com link",
+      "swot_basis": "Trata W2, habilita WO3, executa SO2",
+      "impact": "alto",
+      "suggested_timing": "Semana 1-2",
+      "financial_impact": {
+        "investment": "R$300-800",
+        "expected_return_90d": "R$10.000-20.000",
+        "payback_days": 30,
+        "roi_multiple": 25
+      },
+      "risk_adjusted_score": {
+        "impact": 8,
+        "probability_of_success": 7,
+        "reversibility": 9,
+        "score": 8.0
+      },
+      "dependencies": [
+        "Empresa de manutenção do site (terceiros)"
+      ]
+    },
+    {
+      "rank": 5,
+      "action": "Criar destaque 'Alunos Empregados' no Instagram + publicar 1 reel/semana com história real de aluno",
+      "swot_basis": "Alavanca F4, executa ST1, trata W6",
+      "impact": "medio",
+      "suggested_timing": "Semana 1",
+      "financial_impact": {
+        "investment": "R$0",
+        "expected_return_90d": "R$5.000-10.000",
+        "payback_days": 30,
+        "roi_multiple": 999,
+        "roi_note": "custo zero"
+      },
+      "risk_adjusted_score": {
+        "impact": 7,
+        "probability_of_success": 9,
+        "reversibility": 10,
+        "score": 7.8
+      },
+      "dependencies": []
+    },
+    {
+      "rank": 6,
+      "action": "Criar LP B2B + campanha Google Display para RH/SESMT do agronegócio do Oeste Baiano com Cargill como case de referência",
+      "swot_basis": "Alavanca F1+F2, captura O3, executa SO1",
+      "impact": "alto",
+      "suggested_timing": "Semana 3-4",
+      "financial_impact": {
+        "investment": "R$500-1.500",
+        "expected_return_90d": "R$20.000-40.000",
+        "payback_days": 45,
+        "roi_multiple": 25
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 6,
+        "reversibility": 7,
+        "score": 7.3
+      },
+      "dependencies": [
+        "LP B2B",
+        "ee-s2-posicionamento",
+        "ee-s3-landing-page"
+      ]
+    },
+    {
+      "rank": 7,
+      "action": "Expandir segmentação nacional de EJA e Trânsito via Meta/Google após rastreamento instalado e site corrigido",
+      "swot_basis": "Alavanca F5, captura O1, executa WO2+WO3",
+      "impact": "alto",
+      "suggested_timing": "Semana 4-5",
+      "financial_impact": {
+        "investment": "R$2.000-4.000/mês adicional",
+        "expected_return_90d": "R$30.000-60.000",
+        "payback_days": 60,
+        "roi_multiple": 15
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 5,
+        "reversibility": 7,
+        "score": 6.8
+      },
+      "dependencies": [
+        "Pixel instalado",
+        "Site corrigido",
+        "ee-s3-landing-page"
+      ]
+    }
+  ],
+  "key_insight": {
+    "headline": "A Dream Cursos tem uma carteira B2B de empresas que nenhum concorrente local tem — e nenhuma campanha foi criada para esse canal em 16 anos de operação",
+    "context": "Cargill, Petrobras, Vale do Rio Doce e outros 12+ já pagaram pelo serviço — por inbound, sem custo de aquisição. Uma campanha B2B específica para RH/SESMT do agronegócio do Oeste Baiano usando o Cargill como case pode gerar contratos de R$5k-15k por turma com 80% de margem, sem a objeção de golpe que bloqueia Carlos e Sandra.",
+    "numbered_reasons": [
+      "A prova de credibilidade B2B mais poderosa — Cargill como cliente — já existe e não está sendo usada em nenhuma comunicação da Dream.",
+      "A exigência crescente de NRs e certificações regulatórias cria urgência estrutural que o RH do agronegócio sente toda vez que uma auditoria se aproxima.",
+      "A janela é de 12-18 meses antes que SENAI ou algum EAD nacional crie oferta específica para esse nicho regional com escala de budget muito superior."
+    ],
+    "discussion_anchor": "Alessandro precisa decidir se quer ser 'escola de cursos' ou 'parceira de certificação das maiores empresas do Oeste Baiano'. A segunda posição tem menor volume, maior margem e é incomparavelmente mais defensável contra qualquer concorrente."
+  },
+  "honesty_alert": "A meta de R$100.000/mês até dezembro/2026 é viável matematicamente mas depende de implementação efetiva das ações identificadas — especialmente as 3 primeiras (reciclagem vencendo + CRM + rastreamento). O risco de engavetamento do plano é real e foi antecipado pela própria equipe de vendas. Sem implementação das ações de semana 1, a projeção de crescimento é significativamente mais conservadora (R$50-60k/mês até dezembro, não R$100k)."
+}

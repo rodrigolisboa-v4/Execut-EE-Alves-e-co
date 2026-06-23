@@ -1,0 +1,279 @@
+{
+  "_meta": { "version": 1, "generated_at": "2026-06-10", "status": "aprovado", "note": "Parioca não investe em mídia paga. Este output é um Plano de Lançamento de Mídia (não diagnóstico), com estrutura de primeiras campanhas, budget recomendado e criativo inicial." },
+
+  "summary": "Parioca parte do zero em mídia paga — R$0 de histórico. Plano de lançamento com orçamento confirmado de R$1.000/mês: Meta Ads R$700 (descoberta local + veranistas) + Google Search R$300 (intenção 'padaria/gelo perto de mim'). Projeção: 55 contatos/mês a CPL de R$18, ROAS 4.8x na baixa temporada — escala para R$1.500 na alta (Nov-Mar).",
+
+  "summary_headline": "Parioca: lançamento com R$1.000/mês — Meta R$700 + Google R$300, projeção de 55 contatos/mês e ROAS 4.8x. Maior janela: Nov-Mar (temporada alta, Carnaval = 600 sacos de gelo).",
+
+  "summary_highlights": [
+    { "category": "posicao", "label": "Investimento confirmado", "value": "R$ 1.000/mês", "subtext": "Meta R$700 + Google Search R$300 — plano de lançamento", "tone": "green" },
+    { "category": "oportunidade", "label": "Janela de temporada", "value": "Nov–Mar (alta)", "subtext": "Carnaval: 600 sacos de gelo — maior potencial de ROAS do ano", "tone": "blue" },
+    { "category": "oportunidade", "label": "Projeção lançamento", "value": "55 contatos/mês", "subtext": "CPL R$18, ROAS 4.8x — benchmark varejo alimentar Meta SMB", "tone": "green" },
+    { "category": "risco", "label": "Pré-requisito crítico", "value": "Pixel + LP (S3)", "subtext": "Nenhum real antes de LP + Pixel no ar — sem dado, sem otimização", "tone": "red" },
+    { "category": "janela", "label": "Fase 1 (início)", "value": "Jul–Out 2026", "subtext": "Baixa temporada: testar criativos e construir audiência antes do verão", "tone": "yellow" }
+  ],
+
+  "summary_key_findings": [
+    { "category": "contexto", "text": "Parioca parte do zero — este é um plano de lançamento, não diagnóstico. O objetivo da Fase 1 (Jul-Out, baixa temporada) é construir audiência, testar criativos e ter Pixel com dados para escalar na temporada alta. Meta Ads R$700 ataca o ICP2 (veranistas) que chega de fora; Google Search R$300 captura intenção local imediata ('gelo perto de mim', 'padaria arraial do cabo')." },
+    { "category": "oportunidade", "text": "O maior potencial de ROAS está na temporada alta (Nov-Mar): veranistas passam pela RJ-12 sem conhecer a loja. Campanha de descoberta local ('Padaria na RJ-12 entrada Arraial') captura tráfego passivo que as placas físicas já ativam parcialmente — com mídia, a cobertura digital replica a placa em escala." },
+    { "category": "ameaca", "text": "Sem Meta Pixel instalado na LP, qualquer investimento em mídia não gera dados de otimização. O Pixel precisa estar configurado quando a LP for ao ar (Semana 3) — ANTES do primeiro anúncio. Sem isso, o dinheiro é gasto sem aprendizado." },
+    { "category": "acao", "text": "Sequência obrigatória: (1) LP + Pixel instalados na S3 [pré-requisito], (2) Fase 1 Jul-Out: R$1.000/mês Meta+Google testando criativos e audiências, (3) Fase 2 Nov-Mar: escalar para R$1.500/mês com Meta R$1.100 + Google R$400 usando o que funcionou." }
+  ],
+
+  "client_name": "Parioca — Padaria e Mercearia",
+  "segment": "Varejo alimentar — padaria e mercearia de bairro, Arraial do Cabo (RJ)",
+
+  "google_ads": {
+    "integration": "Não configurado",
+    "budget_monthly_declared": 0,
+    "budget_monthly_actual": 0,
+    "total_campaigns": 0,
+    "active_campaigns": 0,
+    "paused_campaigns": 0,
+    "status": "broken",
+    "score": 0,
+    "score_classification": "critical",
+    "total_spend_90d": 0,
+    "total_clicks_90d": 0,
+    "total_impressions_90d": 0,
+    "total_conversions_90d": 0,
+    "avg_cpa": null,
+    "avg_ctr": null,
+    "strategic_diagnosis": "Parioca não tem Google Ads. Para varejo local de bairro com exclusividade geográfica, Google Search Local tem alta intenção de compra — mas como a loja ainda não tem website/LP (sendo criada na S3), Google Ads entra apenas na Fase 2 do plano. Prioridade: criar GMB otimizado primeiro (custo zero, tráfego orgânico de busca local) antes de investir em Search pago.",
+    "active_campaign": null,
+    "paused_campaigns_opportunity": [],
+    "monthly_evolution": [],
+    "day_of_week": [],
+    "gender_breakdown": [],
+    "top_keywords": []
+  },
+
+  "meta_ads": {
+    "integration": "Não configurado",
+    "budget_monthly_declared": 0,
+    "budget_monthly_actual": 0,
+    "total_campaigns": 0,
+    "total_ads": 0,
+    "total_creatives": 0,
+    "status": "broken",
+    "score": 0,
+    "score_classification": "critical",
+    "total_spend_90d": 0,
+    "total_clicks_90d": 0,
+    "total_impressions_90d": 0,
+    "total_reach_90d": 0,
+    "avg_ctr": null,
+    "avg_cpm": null,
+    "strategic_diagnosis": "Parioca não tem Meta Ads. O plano de lançamento recomenda Meta (Instagram/Facebook) como canal prioritário pela segmentação geográfica precisa (raio de 5-10km de Arraial do Cabo) e pela audiência do ICP2 (veranistas 30-50 anos que planejam viagem para a Região dos Lagos). Facebook Ads também alcança o público 40+ para ICP1 (moradores).",
+    "critical_issues": [
+      "Sem Meta Pixel instalado — pré-requisito para qualquer campanha",
+      "Sem conta de anúncios criada no Meta Business Suite",
+      "Sem criativos de anúncio produzidos (sendo criados na S3)",
+      "LP não existe ainda — destino dos anúncios precisa ser definido (LP da S3 ou WhatsApp)"
+    ],
+    "monthly_evolution": [],
+    "creative_gallery": [],
+    "creative_gallery_summary": {
+      "total_displayed": 0, "total_ads": 0, "manter": 0, "otimizar": 0, "eliminar": 0,
+      "note": "Sem histórico de anúncios — criativos iniciais serão desenvolvidos na Semana 3 (ee-s3-criativos-anuncios)"
+    }
+  },
+
+  "keyword_clusters": [
+    {
+      "cluster": "Descoberta Local — RJ-12",
+      "keywords": ["padaria arraial do cabo", "mercearia arraial do cabo", "onde comprar gelo arraial", "padaria perto de mim arraial", "supermercado arraial do cabo rj-12"],
+      "intent": "navegacional",
+      "budget_allocation_pct": 40,
+      "expected_cpc_range": "R$0,80 – R$2,00",
+      "bid_strategy": "Maximizar cliques (fase de aprendizado) → CPA alvo após 30 conversões",
+      "copy_angle": "Descoberta por localização — 'Padaria e mercearia na RJ-12, entrada de Arraial do Cabo'",
+      "risk": "Volume baixo de busca (cidade pequena) — compensar com raio geográfico de 10km incluindo Cabo Frio/região",
+      "opportunity_keywords": [
+        { "keyword": "gelo perto de mim arraial do cabo", "intent": "transacional", "volume_estimate": "sazonal (pico verão)", "expected_cpc": "R$0,60", "rationale": "Busca de urgência — pessoa no churrasco sem gelo converte com ROAS altíssimo" },
+        { "keyword": "entrega de mercado arraial do cabo", "intent": "transacional", "volume_estimate": "baixo-médio", "expected_cpc": "R$1,20", "rationale": "Serviço de delivery recém-lançado — capturar demanda que não sabe que a Parioca entrega" },
+        { "keyword": "padaria aberta domingo arraial", "intent": "transacional", "volume_estimate": "médio", "expected_cpc": "R$0,70", "rationale": "Domingos são dias de alta demanda para padaria de bairro" }
+      ]
+    },
+    {
+      "cluster": "Produtos Âncora — Sazonais",
+      "keywords": ["gelo em barra arraial do cabo", "onde comprar carvão arraial", "cerveja gelada arraial do cabo", "galão de água arraial"],
+      "intent": "transacional",
+      "budget_allocation_pct": 35,
+      "expected_cpc_range": "R$0,50 – R$1,50",
+      "bid_strategy": "Maximizar conversões (WhatsApp click como conversão)",
+      "copy_angle": "Urgência de produto específico — 'Gelo disponível agora na Parioca — RJ-12 entrada Arraial'",
+      "risk": "Volume muito sazonal — concentrar budget Nov-Mar, pausar Abr-Jun",
+      "opportunity_keywords": [
+        { "keyword": "gelo para churrasco arraial do cabo", "intent": "transacional", "volume_estimate": "alto (verão)", "expected_cpc": "R$0,60", "rationale": "Intenção de compra imediata — usuário está planejando churrasco ou já no churrasco" }
+      ]
+    }
+  ],
+
+  "budget_reallocation_scenarios": [
+    {
+      "name": "A — Conservador (Só Meta)",
+      "total_budget_monthly": 600,
+      "google_split": 0,
+      "meta_split": 600,
+      "expected_leads_monthly": 38,
+      "expected_cpl": 15.80,
+      "expected_roas": 3.1,
+      "risk_assessment": "Funciona para testar criativos e audiências sem complexidade operacional de dois canais. Limitação: não captura intenção transacional de busca ('gelo perto de mim' no Google) — topo de funil apenas. Indicado se os criativos da S3 não estiverem prontos para o Google.",
+      "delta_leads": "Baseline conservador",
+      "effort_weeks": 2,
+      "confidence": "media",
+      "campaigns_structure": [
+        { "campaign": "Descoberta Local — ICP1 Moradores (raio 3km)", "platform": "Meta", "budget_monthly": 200, "objective": "Alcance + WhatsApp Click" },
+        { "campaign": "Descoberta Veranistas — ICP2 (raio 15km + interesse litoral RJ)", "platform": "Meta", "budget_monthly": 250, "objective": "Tráfego LP ou WhatsApp" },
+        { "campaign": "Retargeting — visitantes Instagram não convertidos", "platform": "Meta", "budget_monthly": 150, "objective": "Conversão WhatsApp" }
+      ]
+    },
+    {
+      "name": "B — Realista (Meta + Google Search)",
+      "total_budget_monthly": 1000,
+      "google_split": 300,
+      "meta_split": 700,
+      "expected_leads_monthly": 55,
+      "expected_cpl": 18.18,
+      "expected_roas": 4.8,
+      "risk_assessment": "Budget confirmado de R$1.000/mês. Meta R$700 para descoberta e awareness (ICP1 moradores + ICP2 veranistas); Google Search R$300 para capturar intenção imediata ('padaria arraial', 'gelo perto de mim'). Os dois canais se complementam — Meta cria demanda, Google captura demanda. Requer LP + Pixel no ar como pré-requisito.",
+      "delta_leads": "+55 contatos/mês estimado [E]",
+      "effort_weeks": 3,
+      "confidence": "media",
+      "campaigns_structure": [
+        { "campaign": "Descoberta Local — ICP1 Moradores (raio 3km)", "platform": "Meta", "budget_monthly": 200, "objective": "Alcance + WhatsApp Click" },
+        { "campaign": "Descoberta Veranistas — ICP2 (raio 15km + interesse litoral RJ)", "platform": "Meta", "budget_monthly": 300, "objective": "Tráfego LP ou WhatsApp" },
+        { "campaign": "Retargeting Quente — visitantes IG/LP últimos 30 dias", "platform": "Meta", "budget_monthly": 200, "objective": "Conversão WhatsApp" },
+        { "campaign": "Search Local — 'padaria arraial' + 'gelo perto de mim'", "platform": "Google", "budget_monthly": 300, "objective": "Clique → LP (intenção transacional)" }
+      ]
+    },
+    {
+      "name": "C — Agressivo (Temporada Alta Nov-Mar)",
+      "total_budget_monthly": 1500,
+      "google_split": 400,
+      "meta_split": 1100,
+      "expected_leads_monthly": 105,
+      "expected_cpl": 14.28,
+      "expected_roas": 7.2,
+      "risk_assessment": "Máximo potencial na temporada alta, mas requer: (1) Pixel com mínimo 60 dias de dados, (2) LP otimizada com taxa de conversão validada, (3) criativos testados e aprovados. NÃO iniciar sem a base da Fase 1 (Cenário B) funcionando por pelo menos 2 meses.",
+      "delta_leads": "+105 contatos/mês estimado na temporada [E]",
+      "effort_weeks": 4,
+      "confidence": "alta",
+      "campaigns_structure": [
+        { "campaign": "Descoberta Veranistas Temporada Alta (sazonalidade pico)", "platform": "Meta", "budget_monthly": 450, "objective": "Alcance + Tráfego LP" },
+        { "campaign": "Gelo/Bebidas/Churrasco — Urgência Sazonal", "platform": "Meta", "budget_monthly": 350, "objective": "Conversão WhatsApp" },
+        { "campaign": "Retargeting Quente — últimos 30 dias", "platform": "Meta", "budget_monthly": 300, "objective": "Conversão" },
+        { "campaign": "Search Local pico — 'gelo arraial' + 'padaria aberta arraial'", "platform": "Google", "budget_monthly": 400, "objective": "Clique → LP (urgência de produto)" }
+      ]
+    }
+  ],
+
+  "creative_testing_hypotheses": [
+    {
+      "hypothesis": "Criativo com foto real do gelo em estoque + copy de urgência sazonal converte mais que arte vetorial com mascote",
+      "angle": "Urgência de disponibilidade + localização específica",
+      "format": "feed_quadrado",
+      "hook": "Ainda tem gelo aqui em Arraial. 🧊 (enquanto dura)",
+      "body": "Passa na Parioca na RJ-12 entrada de Arraial — ou liga no WhatsApp que a gente entrega. Gelo, cerveja, carvão e muito mais.",
+      "cta": "Fazer pedido →",
+      "target_audience": "Homens e mulheres 28-55 anos, 15km de raio de Arraial do Cabo, sem segmentação de interesse adicional",
+      "success_criteria": "CTR > 1.5% OU Cliques WhatsApp > 10/semana",
+      "testing_budget": 150,
+      "testing_duration_days": 14
+    },
+    {
+      "hypothesis": "Vídeo curto de Thais mostrando o pão saindo do forno (bastidores reais) tem maior CPM e CTR que imagem estática",
+      "angle": "Autenticidade sensorial — bastidores de produção",
+      "format": "video_curto",
+      "hook": "6h da manhã em Arraial do Cabo. (som do forno abrindo)",
+      "body": "O pão da Parioca sai do forno todo dia. Passa aqui antes do trabalho ou pede pelo WhatsApp.",
+      "cta": "Peça pelo WhatsApp",
+      "target_audience": "ICP1 — moradores 3km raio Arraial do Cabo, horário 6h-9h",
+      "success_criteria": "CPM < R$15 OU View rate > 30%",
+      "testing_budget": 100,
+      "testing_duration_days": 7
+    },
+    {
+      "hypothesis": "Copy que menciona explicitamente 'RJ-12' e 'entrada de Arraial do Cabo' tem CTR superior para ICP2 (veranistas em trânsito)",
+      "angle": "Localização de descoberta — gatilho para quem não conhece a loja",
+      "format": "stories_vertical",
+      "hook": "Passando pela RJ-12 indo para Arraial?",
+      "body": "Tem uma padaria e mercearia completa logo na entrada. Gelo, pão fresquinho, bebidas, hortifrúti. Abre às 6h.",
+      "cta": "Ver localização",
+      "target_audience": "ICP2 — adultos 28-55, raio 20km de Arraial, interesse em praias do RJ + viagem",
+      "success_criteria": "CTR > 2.0% (Stories têm CTR mais alto que Feed)",
+      "testing_budget": 120,
+      "testing_duration_days": 10
+    },
+    {
+      "hypothesis": "Post de aniversário de cliente boosted (R$30) tem engajamento e alcance orgânico superior a qualquer outro formato da conta",
+      "angle": "Comunidade e prova social real",
+      "format": "feed_quadrado",
+      "hook": "Parabéns, [Nome]! 🎂 (nome real de morador do bairro)",
+      "body": "A Parioca deseja feliz aniversário para nossa cliente querida! Está no bairro há 2,4 anos porque de vocês, moradores de Arraial.",
+      "cta": "Quer comemorar? Encomende seu bolo aqui",
+      "target_audience": "Amigos e seguidores do cliente aniversariante — segmentação geográfica Arraial do Cabo",
+      "success_criteria": "Engajamento > 5% OU alcance > 3x o número de seguidores da conta",
+      "testing_budget": 30,
+      "testing_duration_days": 3
+    }
+  ],
+
+  "daypart_optimization": [
+    {
+      "day_time": "Segunda a Sexta 6h30-9h",
+      "bid_adjustment_pct": 25,
+      "rationale": "ICP1 (morador) decide o pão do dia nesse horário — maior intenção de compra imediata para padaria de bairro"
+    },
+    {
+      "day_time": "Sexta 15h-20h",
+      "bid_adjustment_pct": 40,
+      "rationale": "ICP2 (veranistas) está chegando em Arraial nesse horário — maior janela de conversão semanal para gelo, bebidas e abastecimento"
+    },
+    {
+      "day_time": "Sábado e Domingo 8h-12h",
+      "bid_adjustment_pct": 30,
+      "rationale": "Fim de semana com veranistas presentes — café da manhã e compras do dia"
+    },
+    {
+      "day_time": "Segunda a Quinta 14h-16h",
+      "bid_adjustment_pct": -20,
+      "rationale": "Menor atividade de compra para varejo alimentar de bairro no meio da tarde de dia útil"
+    },
+    {
+      "day_time": "Domingo 14h-23h",
+      "bid_adjustment_pct": -30,
+      "rationale": "Loja fecha às 14h no domingo — pausar campanhas quando a loja está fechada"
+    }
+  ],
+
+  "realistic_goal_90d": {
+    "current_cpl": null,
+    "target_cpl": 18.18,
+    "current_cac": null,
+    "target_cac": 54.54,
+    "current_leads_month": 0,
+    "target_leads_month": 55,
+    "premissas": [
+      "LP da Semana 3 no ar com Meta Pixel instalado ANTES do início das campanhas [pré-requisito inegociável]",
+      "Budget confirmado: R$1.000/mês (Meta R$700 + Google Search R$300) a partir de julho/2026",
+      "Criativos da Semana 3 (ee-s3-criativos-anuncios) prontos para os primeiros anúncios",
+      "WhatsApp Business com catálogo configurado — destino dos cliques das campanhas Meta",
+      "GMB criado e otimizado (ee-s3-gmb-otimizacao) antes do lançamento Google Search",
+      "Fase 1 (Jul-Out): foco em aprendizado e construção de audiência — dados reais para escalar na temporada alta (Nov-Mar)"
+    ]
+  },
+
+  "realistic_goal": {
+    "target_cpl": 18.18,
+    "target_roas": 4.8,
+    "justification": "Cenário B confirmado: R$1.000/mês (Meta R$700 + Google Search R$300), projeção de 55 contatos/mês com CPL de R$18,18 [E]. Meta combina criação de demanda (Meta awareness ICP2 veranistas) com captura de intenção (Google Search 'padaria/gelo perto de mim'). Ticket médio ponderado: R$90 (mix ICP1 R$60 semanal + ICP2 R$200 quinzenal) → ROAS 4.8x estimado. Meta conservadora para fase de aprendizado — revisão em 90 dias com dados reais do Pixel.",
+    "assumptions": ["Budget R$1.000/mês (Meta R$700 + Google R$300)", "Taxa de conversão contato→compra de 30% [E — benchmark WhatsApp varejo alimentar]", "Ticket médio ponderado R$90 (ICP1 compra semanal + ICP2 veranista quinzenal)", "Período Jul-Out: baixa temporada, metas 40-60% abaixo do potencial da temporada alta"],
+    "risk_factors": ["Sazonalidade: Jul-Out é baixa temporada — escalar para R$1.500/mês a partir de novembro com dados de otimização da Fase 1", "Lançamento do zero: estimativas variam 30-50% — primeiros 60 dias são de calibração, não de ROAS máximo", "Migração fiscal em andamento: crescimento acelerado pode atrair atenção indesejada (risco de compliance mapeado por Luiz no kickoff)"]
+  },
+
+  "honesty_alert": "Este é um plano de lançamento do zero, não um diagnóstico. Todas as estimativas de CPL, ROAS e leads são baseadas em benchmarks do segmento de varejo alimentar local no Meta Ads (SEBRAE/Meta SMB dados 2024) — NÃO em dados históricos da Parioca, que não existem. Variação esperada de 30-50% em relação às estimativas nos primeiros 60 dias. A recomendação crítica é: instalar o Pixel na LP antes do primeiro real investido. Sem Pixel, o dinheiro de mídia não gera aprendizado e as campanhas não conseguem otimizar.",
+
+  "completed_at": "2026-06-10T03:30:00Z"
+}

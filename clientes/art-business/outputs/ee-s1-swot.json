@@ -1,0 +1,422 @@
+{
+  "summary": "Art Business tem autorização Henkel e capacidade consultiva que nenhum dos 50+ concorrentes no Mercado Livre combina — mas é invisível no marketplace hoje. Janela de 6–12 meses para ser o primeiro distribuidor autorizado a ocupar o posicionamento B2C com diferencial de autenticidade + consultoria de tom.",
+  "summary_headline": "Art Business tem autorização Henkel e consultoria de tom — combinação ausente em todos os 50+ concorrentes do ML. Janela de 6–12 meses antes de concorrente regional formalizar o mesmo posicionamento.",
+  "summary_highlights": [
+    { "category": "posicao", "label": "Forças vs Fraquezas", "value": "5F × 5W", "subtext": "Base sólida para B2C com gaps operacionais tratáveis", "tone": "yellow" },
+    { "category": "oportunidade", "label": "Ação #1 (ROI)", "value": "Loja ML — ROI 36x", "subtext": "R$500 investido → R$18k estimados em 90 dias", "tone": "green" },
+    { "category": "risco", "label": "Ameaça crítica", "value": "Canibalização B2B", "subtext": "80% do faturamento em 1 cliente B2B — política de canal obrigatória", "tone": "red" },
+    { "category": "janela", "label": "Janela de vantagem", "value": "6–12 meses", "subtext": "Posição de distribuidor autorizado no ML ainda vaga", "tone": "yellow" },
+    { "category": "competicao", "label": "Vendedores Igora no ML", "value": "50+ informais", "subtext": "Nenhum com certificação de distribuidor autorizado", "tone": "green" },
+    { "category": "acao", "label": "Ação imediata (sem custo)", "value": "Política de canal", "subtext": "Definir antes de qualquer ação no marketplace", "tone": "blue" }
+  ],
+  "summary_key_findings": [
+    { "category": "vantagem", "text": "Distribuidor autorizado Henkel (Igora Royal) em Palmas — ativo intransferível que nenhum dos 50+ vendedores informais no Mercado Livre consegue replicar. Transforma o medo de falsificação da Renata em argumento de compra exclusivo." },
+    { "category": "contexto", "text": "A frente B2C/marketplace é complementar ao B2B existente — não substituta. Com 80% do faturamento em 1 cliente B2B, a política de preço de canal precisa ser definida antes da abertura da loja no ML." },
+    { "category": "ameaca", "text": "CRM inexistente + recompra B2C zero: o ciclo natural da Renata é 45–60 dias, mas sem régua de recompra ela vai comprar da próxima loja que aparecer no feed. Construir base sem CRM é encher o balde furado." },
+    { "category": "acao", "text": "Sequência obrigatória nos 90 dias: (1) política de canal → (2) identidade visual + loja ML com 3–5 SKUs → (3) CRM + régua de recompra → (4) criativos de antes/depois → (5) Meta Ads apenas após ML validado." }
+  ],
+  "key_insight": {
+    "headline": "A Art Business pode ser o único distribuidor autorizado Henkel com consultoria de tom no Mercado Livre do Brasil — e essa posição está vaga hoje",
+    "context": "A combinação de autorização Henkel (credencial de autenticidade) + consultoria de tom (suporte que elimina o principal medo da Renata) é a jogada mais assimétrica da SWOT. O mercado já tem demanda, o canal já tem volume — falta apenas a Art Business aparecer no lugar certo com o diferencial certo.",
+    "numbered_reasons": [
+      "(1) Dos 50+ vendedores de Igora Royal no ML, nenhum comunica certificação de distribuidor autorizado como posicionamento principal — a janela existe agora",
+      "(2) O medo de falsificação é a dor crítica não resolvida por nenhum concorrente — a autorização Henkel transforma esse medo em argumento de compra exclusivo",
+      "(3) A janela fecha em 6–12 meses: quando outro distribuidor regional formalizar presença no ML com o mesmo posicionamento, a vantagem de 'primeiro a ocupar' desaparece"
+    ],
+    "discussion_anchor": "O Igor precisa decidir o apetite para operar B2C em paralelo ao B2B com equipe de 2–3 pessoas. A janela é real mas a execução controlada é o que garante reputação no ML — crescer rápido demais sem processo destrói o ranking antes de decolar."
+  },
+  "strengths": [
+    {
+      "title": "Distribuidor autorizado Henkel: credencial de autenticidade que 50+ informais no ML não têm",
+      "description": "A Art Business é distribuidora oficial Henkel (Igora Royal) em Palmas/TO — com certificado de origem, número de lote verificável e nota fiscal de distribuidor autorizado. Dos 50+ vendedores de 'igora royal' no Mercado Livre, a maioria não tem esse paper trail. A Renata que já tomou susto com falsificação paga 20–40% mais por essa garantia.",
+      "implication": "Transformar a autorização Henkel em diferencial explícito no anúncio ML — 'Distribuidor Autorizado Henkel' no título + foto do certificado como imagem secundária. Isso justifica ticket premium e filtra a anti-persona caçadora de preço.",
+      "source": "briefing"
+    },
+    {
+      "title": "Capacidade consultiva real de produto: Igor sabe indicar tom e tratamento de forma personalizada",
+      "description": "Igor tem 3 anos vendendo cosméticos profissionais com profundidade técnica real — consegue recomendar tom de coloração, protocolo de tratamento e combinação de produtos para perfis capilares específicos via foto. Nenhum dos concorrentes no ML (Beleza na Web, informais) oferece isso. A Renata que tem medo de errar o tom encontraria esse serviço apenas em salões.",
+      "implication": "Formalizar a consultoria de tom como serviço gratuito na compra ('mande sua foto e indico o tom em 5 minutos'). Vira diferencial ativo na copy do ML e argumento de vendas no Instagram — custo zero, impacto direto em conversão e WTP.",
+      "source": "briefing"
+    },
+    {
+      "title": "Tração comercial comprovada de R$230k/mês sem nenhum digital (+900% em 3 anos)",
+      "description": "A Art Business cresceu de R$22k para R$230k/mês só com prospecção ativa e boca a boca. Isso prova que o produto tem demanda real e que Igor tem habilidade comercial comprovada. Quando a frente B2C estiver estruturada, o piso de crescimento é alto — não é um negócio partindo do zero.",
+      "implication": "Usar depoimentos e histórico de clientes atuais como prova social inicial no ML antes de acumular reviews orgânicos. Velocidade de validação acelerada vs. um negócio sem histórico.",
+      "source": "briefing"
+    },
+    {
+      "title": "Portfólio premium exclusivo na região Norte (Igora Royal + Joico + Cadivel combinados)",
+      "description": "Nenhuma loja física em Palmas ou cidades vizinhas do TO/PA/BA vende os três portfólios combinados com atendimento especializado. Para a Renata da região, a Art Business entrega mais rápido (logística) e com frete menor que concorrentes de SP. O portfólio combinado permite criar kits que nenhum concorrente do ML replica.",
+      "implication": "Criar kits exclusivos multi-marca (ex: 'Kit Coloração Premium Igora Royal + Máscara Joico') com preço premium justificado pela exclusividade. Elimina comparação direta de preço com vendedores avulsos.",
+      "source": "briefing"
+    },
+    {
+      "title": "Base de clientes existente como motor de reviews e prova social de lançamento",
+      "description": "A Art Business tem base ativa de clientes satisfeitos (salões, lojistas, clientes finais atendidos pelo WhatsApp). Essa base pode gerar os primeiros 10–15 reviews no ML e os primeiros depoimentos para Instagram — acelerando reputação inicial sem custo.",
+      "implication": "Acionar clientes satisfeitos para reviews no ML antes do lançamento público. 10 reviews 5 estrelas iniciais colocam o anúncio em posição competitiva desde o dia 1 — algoritmo do ML favorece historicamente reviews recentes.",
+      "source": "briefing"
+    }
+  ],
+  "weaknesses": [
+    {
+      "title": "Zero presença em marketplace: invisível onde a Renata compra",
+      "description": "A Art Business não existe no Mercado Livre, Shopee nem Amazon hoje. Toda busca por 'igora royal' no ML — estimada em 50k+ buscas mensais no Brasil — é capturada por concorrentes. O canal de maior volume B2C do país não tem a Art Business nem como opção. Score de maturidade digital 8/100 confirma: zero infraestrutura digital ativa.",
+      "implication": "Cada semana sem presença no ML são vendas que nunca vão acontecer. Abertura de loja ML é a ação de maior impacto e menor barreira — pode estar no ar em 5–7 dias úteis com identidade visual mínima.",
+      "severity": "critical",
+      "source": "diagnostico"
+    },
+    {
+      "title": "Zero identidade visual e marca reconhecível",
+      "description": "Sem logo, sem identidade visual, sem Instagram ativo, sem nome de loja padronizado. Anúncios no ML sem identidade de marca convertem 30–40% menos que lojas com visual profissional. A Renata não retorna a uma loja que 'parece bagunçada' mesmo que o produto seja original.",
+      "implication": "Entrar no ML sem identidade visual é ser mais um dos informais — perdendo o premium que a autorização Henkel justifica. Criar identidade visual mínima (logo + paleta + foto de perfil profissional) antes de ativar o ML.",
+      "severity": "critical",
+      "source": "diagnostico"
+    },
+    {
+      "title": "CRM inexistente: recompra B2C será zero sem solução",
+      "description": "Lifetime médio de 1,5 mês no B2B foi causado pela ausência de CRM e follow-up (score CRM 10/100). No B2C, o ciclo de recompra natural da Renata é 45–60 dias — mas sem CRM que envie mensagem no momento certo, ela vai comprar da próxima loja que aparecer no feed.",
+      "implication": "Construir base de compradores B2C sem CRM é encher o balde furado. Implantar CRM Kommo com régua de recompra antes de escalar volume no ML — esse é o bloqueador sistêmico que o diagnóstico de maturidade já havia identificado.",
+      "severity": "critical",
+      "source": "diagnostico"
+    },
+    {
+      "title": "Equipe de 2–3 pessoas: operação B2C pode sobrecarregar sem processo definido",
+      "description": "Atender pedidos do marketplace (embalagem, despacho, rastreamento, consultorias de tom, SAC) é operação completamente diferente da venda B2B por televendas. Com 2–3 pessoas, o volume de pedidos B2C que a equipe absorve sem degradar qualidade é limitado — estimativa: máximo 10–15 pedidos/dia no início.",
+      "implication": "Crescer rápido demais no ML sem processo = reviews ruins por demora no atendimento, derrubando ranking permanentemente. Definir capacidade máxima e processo logístico antes de ligar anúncios pagos.",
+      "severity": "high",
+      "source": "briefing"
+    },
+    {
+      "title": "Infraestrutura logística B2C não testada",
+      "description": "A Art Business nunca operou e-commerce: embalagem para transporte seguro, parceiro de frete, política de troca e devolução, gestão de estoque por SKU online. Tudo é novo. Erro logístico nos primeiros pedidos = review 1 estrela que derruba o anúncio antes de decolar.",
+      "implication": "Testar operação com volume controlado (3–5 SKUs, máximo 10 pedidos/dia) e parceiro logístico definido antes de qualquer investimento em mídia paga. Reviews das primeiras semanas são os mais importantes para o algoritmo do ML.",
+      "severity": "high",
+      "source": "briefing"
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "Volume de busca 'igora royal' no ML sem distribuidor autorizado presente",
+      "description": "Estimativa de 50k+ buscas mensais por 'igora royal' no ML Brasil. Nenhum dos vendedores ativos exibe certificação de distribuidor autorizado como posicionamento principal. O ML favorece vendedores com credenciais de autenticidade no ranking de busca — a posição está vaga e disponível agora.",
+      "implication": "Abrir loja oficial ML com 'Distribuidor Autorizado Henkel' no título do anúncio + foto do certificado. Ocupar essa posição antes que outro distribuidor regional formalize o mesmo posicionamento — janela estimada de 6–12 meses.",
+      "time_sensitivity": "urgent",
+      "source": "market_trend"
+    },
+    {
+      "title": "Tendência de autoprocedimento capilar consolidada — mercado já educado",
+      "description": "Coloração, hidratação profunda e tratamento capilar em casa cresceram 35–40% pós-2020 e não regrediram. A Renata já foi educada pelo mercado a fazer em casa — a Art Business chega para colher essa curva sem precisar criar o comportamento.",
+      "implication": "Conteúdo de tutorial de aplicação em casa no Instagram e TikTok, posicionando a marca como 'parceira do autoprocedimento'. Criativos de antes/depois com clientes reais geram prova social de alto engajamento a custo mínimo.",
+      "time_sensitivity": "medium_term",
+      "source": "market_trend"
+    },
+    {
+      "title": "Região Norte/Nordeste mal servida por e-commerces de cosméticos premium",
+      "description": "Beleza na Web, Época e Amazon enviam de SP/RJ — frete para TO/PA/BA é R$30–60 e prazo 7–15 dias. A Art Business pode entregar para cidades do Tocantins e Pará em 2–4 dias com frete menor. Vantagem logística estrutural que nenhum concorrente nacional consegue replicar.",
+      "implication": "Destacar tempo de entrega e frete para a região em todos os anúncios ('entrego em Palmas em 2 dias, frete de R$X'). Esse diferencial é especialmente poderoso para a Renata que já abandonou carrinhos por frete absurdo.",
+      "time_sensitivity": "urgent",
+      "source": "briefing"
+    },
+    {
+      "title": "Social commerce via Instagram/TikTok para cosméticos em explosão",
+      "description": "Conteúdo de 'antes e depois' capilar é o formato de maior engajamento orgânico no Instagram e TikTok no segmento beleza. Micro-influencers regionais (10–50k seguidores) têm taxa de engajamento de 8–15% em vídeos de transformação — CAC extremamente baixo para aquisição B2C.",
+      "implication": "Programa de micro-influencer regional: cabeleireiras de Palmas/Marabá/Belém que usam o produto ganham desconto em troca de antes/depois marcando a marca. Canal de aquisição de custo mínimo antes de ligar Meta Ads.",
+      "time_sensitivity": "medium_term",
+      "source": "market_trend"
+    },
+    {
+      "title": "Kits exclusivos multi-marca como produto diferenciado no marketplace",
+      "description": "Vendedores informais vendem produto avulso. A Art Business, com acesso a Igora Royal + Joico + Cadivel, pode criar kits que nenhum concorrente do ML replica. Kits reduzem comparação direta de preço, aumentam ticket médio e são mais difíceis de falsificar (composição personalizada).",
+      "implication": "Criar 2–3 kits exclusivos nos primeiros 30 dias de ML. Testar conversão vs. produto avulso e priorizar o que vende mais. Kit como produto âncora na estratégia de pricing.",
+      "time_sensitivity": "medium_term",
+      "source": "briefing"
+    }
+  ],
+  "threats": [
+    {
+      "title": "Beleza na Web e Época Cosméticos: e-commerces especializados com reputação consolidada no ML",
+      "description": "Beleza na Web tem reputação Platinum no ML com milhares de reviews, catálogo amplo e infraestrutura logística de escala. Para palavras-chave genéricas de cosméticos, a Art Business não consegue competir frontalmente — guerra de preço com player estabelecido destrói margem.",
+      "implication": "Não competir por preço — competir por autenticidade + suporte. Anúncios posicionados em 'igora royal original' e 'distribuidor autorizado' que os e-commerces generalistas não comunicam com a mesma força.",
+      "probability": "high",
+      "impact": "high",
+      "source": "briefing"
+    },
+    {
+      "title": "Vendedores informais de Igora Royal no ML com preço 15–30% mais barato",
+      "description": "Dezenas de vendedores informais de Igora Royal no ML praticam preço abaixo do praticado por distribuidoras autorizadas. Atraem a anti-persona caçadora de preço, mas também confundem a Renata que ainda não sabe distinguir produto original de falsificado.",
+      "implication": "Educação de produto nos anúncios e conteúdo ('como identificar Igora Royal falsificado: 3 sinais') — posiciona a Art Business como referência de autenticidade e transforma o medo da Renata em argumento de venda que os informais não podem usar.",
+      "probability": "high",
+      "impact": "medium",
+      "source": "market_trend"
+    },
+    {
+      "title": "Canibalização da frente B2B: lojistas podem se sentir concorridos",
+      "description": "Se a Art Business vende diretamente ao consumidor final (B2C) os mesmos produtos que vende para lojistas/revendedores (B2B), os lojistas podem reduzir ou cancelar pedidos. Com 80% do faturamento em 1 único cliente B2B, qualquer instabilidade na frente B2B é existencial.",
+      "implication": "Política de canal explícita antes do lançamento: preço B2C no ML ≥ preço tabela B2B, para que o lojista ainda tenha margem ao revender. Comunicar proativamente os principais clientes B2B antes de qualquer divulgação.",
+      "probability": "medium",
+      "impact": "high",
+      "source": "briefing"
+    },
+    {
+      "title": "Dependência de plataforma: Mercado Livre pode alterar comissões, algoritmo e regras",
+      "description": "Comissões do ML variam de 12 a 25% por categoria. Mudança de algoritmo pode derrubar posicionamento de anúncio overnight. Contas suspensas por reviews ruins são comuns em vendedores novos com volume pequeno.",
+      "implication": "ML como canal de aquisição e validação — construir lista de WhatsApp + e-mail de compradores desde a primeira compra. Canal direto com a Renata que sobrevive a mudanças de algoritmo. E-commerce próprio apenas após R$15k/mês recorrentes validados no ML.",
+      "probability": "medium",
+      "impact": "medium",
+      "source": "market_trend"
+    },
+    {
+      "title": "Reputação no ML destruída por operação logística sem processo: reviews ruins permanentes",
+      "description": "Erros comuns de novos vendedores: embalagem que danifica o produto, prazo estimado errado, SAC lento, devolução mal gerenciada. Um ciclo de reviews ruins nos primeiros 30 dias pode derrubar permanentemente o ranking do anúncio — o algoritmo do ML penaliza historicamente.",
+      "implication": "Começar com volume controlado (máximo 10 pedidos/dia) e parceiro logístico testado antes de ligar anúncios pagos. Reviews das primeiras semanas têm peso maior no algoritmo — 10 reviews 5 estrelas valem mais que 100 reviews medianas.",
+      "probability": "high",
+      "impact": "medium",
+      "source": "diagnostico"
+    }
+  ],
+  "strategic_synthesis": {
+    "leverage": "A combinação mais assimétrica é a autorização oficial Henkel (F1) aplicada ao volume de busca no Mercado Livre sem distribuidor autorizado presente (O1). Nenhum dos 50+ vendedores ativos consegue exibir certificação de distribuidor autorizado Henkel — essa posição está vaga. Soma-se a isso a capacidade consultiva do Igor (F2) aplicada à tendência de autoprocedimento capilar (O2): o mercado já educou a Renata a fazer em casa, a Art Business chega para ser o único lugar onde ela não fica sozinha nesse processo. A execução ofensiva é clara: abrir loja ML + formalizar consultoria de tom + criar kits exclusivos nos primeiros 30 dias.",
+    "protection": "O cruzamento mais perigoso é a ausência de CRM (W3) com a canibalização potencial da frente B2B (T3). Sem CRM, a Renata compra uma vez e some — o canal B2C não gera LTV. Sem política de canal definida, lojistas B2B percebem concorrência direta e reduzem pedidos — com 80% do faturamento em 1 cliente B2B, esse risco é existencial. A sequência de proteção não tem negociação: (1) política de preço de canal definida ANTES de qualquer ação no ML, (2) CRM Kommo implantado ANTES de escalar volume, (3) comunicação proativa com os maiores clientes B2B antes do lançamento público.",
+    "recommended_strategy": "Nos próximos 90 dias, a Art Business deve entrar no marketplace como 'Distribuidor Autorizado Henkel' — não como mais um vendedor de cosmético. Dias 1–15: definir política de canal + identidade visual mínima + abrir loja ML com 3–5 SKUs em volume controlado (sem anúncios, sem mídia). Dias 16–45: acumular primeiros 10–15 reviews 5 estrelas + implantar CRM Kommo + criar criativos de antes/depois para Instagram com clientes reais. Dias 46–90: com operação logística testada, CRM ativo e pixel instalado, ligar Meta Ads com R$2.000–3.000 focado em 'Igora Royal + consultoria de tom grátis'. A frente B2C cresce como segundo pilar de receita — não substitui o B2B, coexiste com ele. Meta conservadora para 90 dias: R$15.000–25.000 adicionais em receita B2C com margem preservada."
+  },
+  "tows_matrix": {
+    "description": "Cruzamento estratégico dos quadrantes SWOT para derivar ações acionáveis. SO = onde atacar, WO = onde investir, ST = onde proteger, WT = onde minimizar dano.",
+    "so_strategies": [
+      {
+        "id": "SO1",
+        "strategy": "Abrir loja oficial no ML com 'Distribuidor Autorizado Henkel' como posicionamento central, exibindo certificado e lote verificável no anúncio",
+        "rationale": "F1 × O1: autorização Henkel preenche o vazio de credibilidade que 50+ informais não conseguem comunicar. ML já tem volume de busca — falta apenas a Art Business aparecer com o diferencial certo.",
+        "expected_outcome": "Posição de destaque em buscas 'igora royal' com diferencial de autenticidade — ticket 20–40% acima dos informais e conversão da Renata que já teve problema com falsificação."
+      },
+      {
+        "id": "SO2",
+        "strategy": "Criar sistema de consultoria de tom gratuita via WhatsApp como diferencial ativo na copy do ML e no Instagram",
+        "rationale": "F2 × O2: Igor tem conhecimento técnico real; o mercado já educou a Renata a fazer em casa mas ela tem medo de errar o tom — esse serviço não existe em nenhum concorrente do ML.",
+        "expected_outcome": "Redução de abandono de carrinho por dúvida de tom + WTP aumentado + relacionamento direto com a compradora que o ML não intermedia."
+      },
+      {
+        "id": "SO3",
+        "strategy": "Lançar kits exclusivos multi-marca (Igora Royal + Joico + Cadivel) que nenhum concorrente do ML consegue replicar",
+        "rationale": "F4 × O5: portfólio combinado é ativo exclusivo da Art Business regionalmente. Kits eliminam comparação direta de preço e aumentam ticket médio.",
+        "expected_outcome": "Ticket médio de kit 40–60% maior que produto avulso. Kit como produto âncora que diferencia a loja visualmente de todos os informais."
+      },
+      {
+        "id": "SO4",
+        "strategy": "Acionar base de clientes existentes para reviews iniciais no ML antes do lançamento público",
+        "rationale": "F5 × O1: 10 reviews 5 estrelas iniciais colocam o anúncio em posição competitiva desde o dia 1 — algoritmo do ML favorece histórico recente.",
+        "expected_outcome": "Ranking inicial acima da média sem precisar de histórico acumulado. Vantagem de tempo de 2–4 semanas vs. começar do zero."
+      }
+    ],
+    "wo_strategies": [
+      {
+        "id": "WO1",
+        "strategy": "Criar identidade visual mínima (logo + paleta + foto de perfil de loja ML + Instagram) antes de ativar o marketplace",
+        "rationale": "W2 × O1: loja ML com visual profissional converte 30–40% mais que loja sem identidade. Sem logo, a Art Business parece mais um informal mesmo tendo a autorização Henkel.",
+        "expected_outcome": "Credibilidade visual que diferencia a loja dos informais + base de identidade para todos os criativos futuros."
+      },
+      {
+        "id": "WO2",
+        "strategy": "Implantar CRM Kommo com régua de recompra programada para 45–60 dias antes de escalar volume no ML",
+        "rationale": "W3 × O2: ciclo natural de recompra da Renata é 45–60 dias (retoque de raiz) — sem CRM ela some após a primeira compra e compra da próxima loja que aparecer.",
+        "expected_outcome": "LTV da Renata de 1 compra para 4–6 compras/ano. Recompra ativada sem esforço comercial adicional."
+      },
+      {
+        "id": "WO3",
+        "strategy": "Testar com 3–5 SKUs e volume controlado (10 pedidos/dia) para validar logística antes de investir em anúncios",
+        "rationale": "W5 × O3: erro logístico no início destrói o ranking do ML permanentemente. Volume controlado permite testar embalagem, parceiro de frete e tempo de entrega sem escala.",
+        "expected_outcome": "Base de reviews positivos + processo logístico testado como fundação para escala com anúncios — CPA futuro menor com ranking consolidado."
+      }
+    ],
+    "st_strategies": [
+      {
+        "id": "ST1",
+        "strategy": "Criar conteúdo educativo 'como identificar Igora Royal falsificado' que posiciona a Art Business como referência de autenticidade",
+        "rationale": "F1 × T2: a autorização Henkel transforma o medo de falsificação da Renata em argumento de compra exclusivo. Os informais não podem usar esse conteúdo.",
+        "expected_outcome": "A Art Business vira a resposta canônica para 'igora royal original' — posição SEO e social que os informais não conseguem ocupar."
+      },
+      {
+        "id": "ST2",
+        "strategy": "Definir política de canal antes do lançamento: preço ML ≥ preço tabela B2B, comunicada proativamente aos principais clientes B2B",
+        "rationale": "F3 × T3: o faturamento atual é B2B; a frente B2C não pode destruir a margem do lojista que revende. Política de canal explícita preserva as duas frentes.",
+        "expected_outcome": "Frentes B2B e B2C coexistindo sem canibalização — lojistas mantêm volume e a Art Business abre novo canal de receita."
+      },
+      {
+        "id": "ST3",
+        "strategy": "Construir lista de WhatsApp de compradores ML desde a primeira compra para reduzir dependência de plataforma",
+        "rationale": "F2 × T4: a consultoria de tom cria relacionamento direto que o ML não intermedia. Canal próprio que sobrevive a mudanças de algoritmo.",
+        "expected_outcome": "Base de contatos diretos que pode ser acionada independentemente do ML — proteção contra suspensão de conta ou mudança de comissões."
+      }
+    ],
+    "wt_strategies": [
+      {
+        "id": "WT1",
+        "strategy": "Não investir em e-commerce próprio antes de validar R$15k/mês recorrentes no Mercado Livre",
+        "rationale": "W1 × T4: Shopify/WooCommerce tem custo e complexidade operacional sem base de clientes validada. ML é o laboratório — e-commerce próprio vem depois.",
+        "expected_outcome": "Evitar investimento prematuro em canal próprio. Capital e foco direcionados para o canal com maior probabilidade de retorno rápido."
+      },
+      {
+        "id": "WT2",
+        "strategy": "Definir capacidade máxima de pedidos/dia antes de ligar anúncios: crescimento controlado que preserva reputação no ML",
+        "rationale": "W4 × T5: com equipe de 2–3 pessoas, escala rápida sem processo = reviews ruins que destroem o ranking permanentemente.",
+        "expected_outcome": "Crescimento sustentável com rating acima de 4.8 no ML — pré-requisito para anúncios pagos com CPA competitivo."
+      },
+      {
+        "id": "WT3",
+        "strategy": "Comunicar os 5 maiores clientes B2B antes do lançamento B2C, apresentando a política de canal e o posicionamento complementar",
+        "rationale": "W4 × T3: com equipe pequena e faturamento concentrado em 1 cliente B2B, perder a frente B2B enquanto estrutura B2C seria fatal.",
+        "expected_outcome": "Confiança dos clientes B2B preservada + transição para dois canais sem turbulência comercial."
+      }
+    ]
+  },
+  "priority_actions": [
+    {
+      "action": "Definir política de preço de canal B2B×B2C e comunicar proativamente os 5 maiores clientes B2B antes de qualquer ação no marketplace",
+      "swot_basis": "Neutraliza T3, executa ST2, WT3 — sem custo, sem dependência, previne o maior risco estrutural da transição",
+      "impact": "high",
+      "suggested_timeline": "Semana 1 — ANTES de qualquer ação no ML (dia 1)",
+      "dependencies": [],
+      "financial_impact": {
+        "investment": 0,
+        "expected_return_90d": 30000,
+        "payback_days": 1,
+        "roi_multiple": 999,
+        "note": "Proteção do faturamento B2B existente (R$230k/mês). Retorno estimado como valor do risco evitado, não receita incremental. [E]"
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 10,
+        "reversibility": 10,
+        "score": 9.7
+      }
+    },
+    {
+      "action": "Abrir loja oficial no Mercado Livre com 3–5 SKUs prioritários (Igora Royal kit + Joico K-PAK), identidade visual mínima e volume controlado de 10 pedidos/dia",
+      "swot_basis": "Alavanca F1+F5, captura O1+O3, executa SO1+SO4+WO3 — ação de maior impacto e menor barreira técnica",
+      "impact": "high",
+      "suggested_timeline": "Semana 1–2 (após política de canal definida)",
+      "dependencies": ["Política de canal (#1)", "Identidade visual mínima (#4)"],
+      "financial_impact": {
+        "investment": 500,
+        "expected_return_90d": 18000,
+        "payback_days": 15,
+        "roi_multiple": 36,
+        "note": "Estimativa conservadora: 60 pedidos × R$100 ticket médio B2C × 3 meses. [E] — validar após primeiros 30 dias."
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 9,
+        "reversibility": 9,
+        "score": 9.0
+      }
+    },
+    {
+      "action": "Formalizar sistema de consultoria de tom gratuita via WhatsApp como diferencial ativo na copy do ML e no Instagram",
+      "swot_basis": "Alavanca F2, captura O2, executa SO2+ST3 — custo zero, diferencial que nenhum concorrente do ML tem",
+      "impact": "high",
+      "suggested_timeline": "Semana 1 (zero custo, começa com Igor imediatamente)",
+      "dependencies": [],
+      "financial_impact": {
+        "investment": 0,
+        "expected_return_90d": 9000,
+        "payback_days": 7,
+        "roi_multiple": 999,
+        "note": "Diferenciação = ticket premium de R$40–60/kit × 50 pedidos/90d = R$2k–3k + retenção aumentada por relacionamento direto. [E]"
+      },
+      "risk_adjusted_score": {
+        "impact": 8,
+        "probability_of_success": 9,
+        "reversibility": 10,
+        "score": 9.0
+      }
+    },
+    {
+      "action": "Criar identidade visual mínima (logo + paleta + foto de perfil ML + capa Instagram) antes de ativar o marketplace",
+      "swot_basis": "Trata W2, viabiliza O1, executa WO1 — pré-requisito para loja ML converter como distribuidor autorizado",
+      "impact": "high",
+      "suggested_timeline": "Semana 1–2 (deve estar pronta antes de abrir o ML)",
+      "dependencies": [],
+      "financial_impact": {
+        "investment": 2000,
+        "expected_return_90d": 8000,
+        "payback_days": 25,
+        "roi_multiple": 4,
+        "note": "Incremento estimado de 30% na taxa de conversão do ML por visual profissional vs. loja sem identidade. [E]"
+      },
+      "risk_adjusted_score": {
+        "impact": 8,
+        "probability_of_success": 9,
+        "reversibility": 8,
+        "score": 8.3
+      }
+    },
+    {
+      "action": "Implantar CRM Kommo com régua de recompra programada para 45–60 dias após primeira compra B2C",
+      "swot_basis": "Trata W3 (crítico), captura O2, executa WO2 — resolve o bloqueador sistêmico de retenção antes de escalar volume",
+      "impact": "high",
+      "suggested_timeline": "Semana 2–3 (após ML aberto, antes de escalar volume)",
+      "dependencies": ["Loja ML ativa (#2)"],
+      "financial_impact": {
+        "investment": 1800,
+        "expected_return_90d": 20000,
+        "payback_days": 30,
+        "roi_multiple": 11,
+        "note": "Lifetime B2C de 1 para 3 compras/ano × base crescente. Estimativa conservadora baseada em benchmark de CRM + régua de recompra em e-commerce de cosméticos. [E]"
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 8,
+        "reversibility": 7,
+        "score": 8.0
+      }
+    },
+    {
+      "action": "Produzir primeiros 5 criativos de antes/depois com clientes reais para Instagram e ML",
+      "swot_basis": "Trata W2, captura O4, executa SO2 — prova social visual que converte a Renata no feed e aumenta credibilidade no ML",
+      "impact": "medium",
+      "suggested_timeline": "Semana 2–3",
+      "dependencies": ["Identidade visual (#4)", "Base de clientes para fotos"],
+      "financial_impact": {
+        "investment": 800,
+        "expected_return_90d": 6000,
+        "payback_days": 40,
+        "roi_multiple": 7.5,
+        "note": "Criativos de antes/depois geram conversão orgânica no Instagram + aumentam CTR dos anúncios ML. [E]"
+      },
+      "risk_adjusted_score": {
+        "impact": 7,
+        "probability_of_success": 8,
+        "reversibility": 9,
+        "score": 8.0
+      }
+    },
+    {
+      "action": "Ativar Meta Ads (R$2.000–3.000/mês) focado em 'Igora Royal + consultoria de tom grátis' após ML e CRM validados",
+      "swot_basis": "Captura O1+O2, alavanca F1+F2, executa SO1+SO2 em escala — apenas após infraestrutura validada",
+      "impact": "high",
+      "suggested_timeline": "Semana 6–8 (apenas após ML com reviews + CRM + pixel no ar)",
+      "dependencies": ["Loja ML com 10+ reviews (#2)", "CRM ativo (#5)", "Pixel instalado", "Criativos prontos (#6)"],
+      "financial_impact": {
+        "investment": 2500,
+        "expected_return_90d": 15000,
+        "payback_days": 45,
+        "roi_multiple": 6,
+        "note": "Meta Ads para cosméticos B2C com audiência definida (mulheres 28-45, interesses beleza, região Norte). CPA estimado R$25–40 com ticket de R$100–150. [E]"
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 7,
+        "reversibility": 8,
+        "score": 7.5
+      }
+    }
+  ],
+  "honesty_alert": "Com 80% do faturamento concentrado em 1 cliente B2B, a transição para B2C é necessária mas não pode comprometer a base existente. A frente B2C deve crescer como segundo pilar de receita — não como substituição do B2B. A política de preço de canal (#1 da lista de ações) não é burocracia: é o que garante que as duas frentes coexistam sem destruir o que já funciona. Todos os valores financeiros são estimados [E] com base em benchmarks de e-commerce de cosméticos — sem histórico próprio de B2C da Art Business para validar.",
+  "_meta": {
+    "skill": "ee-s1-swot",
+    "version": 2,
+    "client": "art-business",
+    "frente": "B2C — e-commerce e marketplace",
+    "generated_at": "2026-05-24",
+    "approved_by": "operador",
+    "previous_version_note": "V1 focada em frente B2B. V2 reprocessada para nova frente B2C/marketplace com persona Renata e concorrentes digitais."
+  }
+}

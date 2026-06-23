@@ -1,0 +1,177 @@
+{
+  "summary": "Identidade visual da Parioca construída sobre o que já existe: paleta preto+vermelho+azul das bandeiras do Pará e Rio, tipografia com personalidade de bairro, e 3 direções de logo para o operador gerar no Midjourney — tudo alinhado ao território 'Perto. Completa. Familiar.' e à origem Paraense+Carioca.",
+
+  "summary_headline": "Parioca protege e eleva identidade existente: paleta das bandeiras (preto+vermelho+azul) + tipografia de raiz + 3 prompts de logo que exploram o coração e o mascote da Thais.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Tom visual",
+      "value": "Acolhedor · Raiz · Acessível",
+      "subtext": "Reflete 'Lar do Bairro' sem cair em corporativo ou apelativo",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "Paleta de cores",
+      "value": "4 cores (preto+vermelho+azul+branco)",
+      "subtext": "Cores das bandeiras do Pará e Rio, já validadas pelo cliente",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Território visual",
+      "value": "Aberto no segmento",
+      "subtext": "Redes regionais usam paletas genéricas; Parioca é a única com narrativa de raízes",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Ativo gráfico",
+      "value": "Coração das bandeiras",
+      "subtext": "Elemento inexplorado que une Pará+Rio em um ícone só — nenhum concorrente tem",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Legibilidade",
+      "value": "Script/cursiva exige cuidado",
+      "subtext": "Logo atual pode perder legibilidade em miniatura (favicon, WhatsApp) — prompts incluem variação tipográfica alternativa",
+      "tone": "yellow"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "A Parioca já tem uma identidade visual com história real: as cores das bandeiras do Pará e Rio não foram escolhidas por acaso — são a materialização da origem da marca. Isso é um ativo que nenhum concorrente pode replicar."
+    },
+    {
+      "category": "contexto",
+      "text": "O mascote da Thais (cartoon) já aparece em 70% dos posts e é reconhecido pelos clientes. A identidade visual não precisa substituir o mascote — precisa integrá-lo de forma consistente e protegê-lo de uso descontextualizado."
+    },
+    {
+      "category": "ameaca",
+      "text": "O logo atual em script/cursiva pode perder legibilidade em tamanhos pequenos (favicon, ícone de app, WhatsApp). Sem uma versão simplificada ou ícone secundário, a marca fica dependente de um formato que não escala em todos os canais digitais."
+    },
+    {
+      "category": "acao",
+      "text": "Gerar 3 variações de logo no Midjourney/Ideogram: (1) refinamento do atual com script modernizada, (2) versão com ícone do coração como marca principal, (3) versão com mascote integrado. Selecionar a melhor e criar versões horizontal, vertical e ícone (1:1) para todos os canais."
+    }
+  ],
+
+  "key_insight": {
+    "headline": "O coração dividido com as cores das duas bandeiras é o ativo gráfico mais valioso da Parioca — e ainda não foi explorado como ícone de marca.",
+    "context": "Hoje o coração está na fachada como decoração. Nenhum cliente fora do bairro sabe que ele existe. Transformar esse coração em ícone digital (favicon, avatar do WhatsApp/Instagram, watermark dos posts) cria um símbolo reconhecível que resume a história da marca em uma imagem só: Pará + Rio = Parioca. Nenhum concorrente tem um símbolo com essa carga narrativa.",
+    "numbered_reasons": [
+      "(1) O coração é único: nenhuma outra loja na Região dos Lagos tem um símbolo que une duas origens culturais em um ícone só. Ele não pode ser copiado porque depende da história real da Thais e do Luiz.",
+      "(2) Funciona em todos os tamanhos: do favicon (32x32px) ao banner da loja (metros). O formato simples do coração dividido sobrevive em miniatura, onde o logo script/cursivo atual pode falhar.",
+      "(3) Cria identificação emocional imediata: quem é do Pará reconhece o vermelho. Quem é do Rio reconhece o azul. Quem não é de nenhum dos dois vê uma história de amor/conexão — que é exatamente o território 'Familiar'."
+    ],
+    "discussion_anchor": "Para o Luiz: a decisão não é 'qual cor escolher' — as cores já estão na fachada e no uniforme. A decisão é: vamos transformar o coração das bandeiras em um ícone que aparece no WhatsApp, no Google Maps e no Instagram, ou ele continua sendo apenas uma decoração na parede da loja?"
+  },
+
+  "honesty_alert": "O cliente tem apego emocional à identidade atual (logo script/cursiva, mascote cartoon). Mudanças radicais correm o risco de serem rejeitadas. A estratégia aqui é REFINAR e PROTEGER o que existe, não substituir. Os 3 prompts de logo exploram direções diferentes, mas todas partem do que o cliente já reconhece como 'sua cara'. Se o operador ou o Luiz sentir que nenhuma direção preserva o espírito atual, a recomendação é manter o logo existente e investir em padronização de aplicação (manual de uso, variações horizontal/vertical/ícone, paleta fixa).",
+
+  "creative_concept": "A identidade visual da Parioca é o encontro de duas raízes num só lugar: o vermelho intenso do Pará, o azul carioca do Rio, e o preto do uniforme que une tudo. Não criamos uma nova cara — organizamos e elevamos a cara que a Thais e o Luiz já deram ao bairro. O coração dividido das bandeiras vira ícone. O mascote vira guardião da marca. E o tom descontraído do balcão vira sistema visual. O resultado é uma mercearia de bairro que parece de gente — não de rede.",
+
+  "color_palette": [
+    {
+      "name": "Vermelho Pará",
+      "hex": "#C41E3A",
+      "rgb": "196, 30, 58",
+      "cmyk": "0, 85, 70, 23",
+      "role": "primary",
+      "justification": "Cor predominante da bandeira do Pará. Representa a origem da Thais, o calor do atendimento e a energia do bairro. Usado em destaques, CTAs e elementos que precisam chamar atenção (preços na TV, posts de sexta). É a cor que diferencia visualmente da frieza das redes regionais."
+    },
+    {
+      "name": "Azul Rio",
+      "hex": "#0077B6",
+      "rgb": "0, 119, 182",
+      "cmyk": "100, 35, 0, 29",
+      "justification": "Cor predominante da bandeira do Rio de Janeiro. Representa a origem do Luiz, a proximidade com o mar/lagoa e a confiança do vizinho. Usado como apoio em elementos gráficos, fundos de destaque e no coração dividido. Contrasta com o vermelho para criar o efeito visual do encontro de dois estados."
+    },
+    {
+      "name": "Preto Uniforme",
+      "hex": "#1A1A1A",
+      "rgb": "26, 26, 26",
+      "cmyk": "0, 0, 0, 90",
+      "role": "neutral",
+      "justification": "A base do uniforme da Parioca e do fundo do logo atual. Transmite solidez, raiz e autoridade de quem já está no bairro há 2 anos. Usado em textos principais, fundos escuros (TV2, stories noturnos) e como âncora que equilibra o vermelho e o azul vibrantes."
+    },
+    {
+      "name": "Branco Gelo",
+      "hex": "#F5F5F5",
+      "rgb": "245, 245, 245",
+      "cmyk": "0, 0, 0, 4",
+      "role": "background",
+      "justification": "Branco levemente quebrado que evita o branco-puro-clínico de redes de supermercado. Cria contraste limpo com o preto e deixa o vermelho e o azul vibrarem sem competir. Usado em fundos de posts, papel de sacola e backgrounds de site/LP."
+    }
+  ],
+
+  "typography": {
+    "title": {
+      "font": "Pacifico",
+      "weight": "Regular (400)",
+      "size": "36-48px digital / 24-36pt impresso",
+      "source": "Google Fonts"
+    },
+    "body": {
+      "font": "Nunito",
+      "weight": "Regular (400) e SemiBold (600)",
+      "size": "16-18px digital / 10-12pt impresso",
+      "source": "Google Fonts"
+    },
+    "highlight": {
+      "font": "Nunito",
+      "weight": "ExtraBold (800)",
+      "size": "20-24px digital / 14-16pt impresso",
+      "source": "Google Fonts"
+    },
+    "justification": "Pacifico é uma fonte script moderna e legível que respeita o DNA do logo atual (cursiva) sem ser datada ou difícil de ler em tela. Mantém o tom descontraído e próprio de bairro. Nunito é uma sans-serif arredondada — amigável, acessível e com excelente legibilidade em celular. A combinação script + arredondada transmite 'feito por gente, não por empresa' — exatamente o território 'Familiar'."
+  },
+
+  "shape_guidelines": {
+    "shapes": "Orgânicas com toque de raiz. Bordas arredondadas predominam (acolhimento, proximidade). Formas geométricas só em elementos de informação prática (horários, preços). Evitar ângulos agudos ou formas excessivamente simétricas — a marca é de gente, não de fábrica.",
+    "borders": "Arredondadas. Raio de borda entre 8px e 16px em botões e cards digitais. Em materiais impressos (encartes, sacolas), cantos levemente arredondados para evitar aparência industrial. Bordas retas só em contextos de informação (tabela de preços na TV1).",
+    "density": "Equilibrado com calor humano. Não é minimalista frio (rede regional), nem poluído (ex-social media da loja). Espaço em branco generoso em posts e encartes, com elementos gráficos concentrados em 1-2 pontos de destaque (mascote + coração).",
+    "icon_style": "Estilo cartoon/ilustrado, alinhado ao mascote da Thais. Ícones devem parecer desenhados à mão, não vetoriais perfeitos. Uso de traços levemente irregulares e preenchimento plano (flat) nas cores da paleta. Exemplo: ícone de gelo é um saco de gelo com carinha sorridente; ícone de pão é um pão francês com vapor saindo."
+  },
+
+  "logo_prompts": [
+    {
+      "direction": "Refinamento Script Modernizada",
+      "concept": "Moderniza o logo atual mantendo a essência script/cursiva e o coração das bandeiras, mas com maior legibilidade e versatilidade de aplicação.",
+      "prompt": "A modern bakery and grocery store logo for 'Parioca' in a friendly handwritten script style, circular badge composition, dark charcoal background (#1A1A1A), the word 'Parioca' in warm flowing script lettering in white with subtle red (#C41E3A) and blue (#0077B6) accent highlights, a small stylized heart split in half with red and blue colors above the text representing Para and Rio de Janeiro state flags, clean vector style, professional but approachable, suitable for signage and digital use --v 6 --ar 1:1 --no photorealistic, 3D, complex gradients, photography"
+    },
+    {
+      "direction": "Ícone Coração Dividido",
+      "concept": "Eleva o coração das bandeiras da fachada para ser o símbolo principal da marca — um ícone que resume Pará+Rio=Parioca em uma imagem só.",
+      "prompt": "A minimalist logo icon of a heart divided vertically in two halves, left half in vivid red (#C41E3A) representing Para state flag, right half in bold blue (#0077B6) representing Rio de Janeiro state flag, clean geometric heart shape with smooth curves, centered on white background, flat design, vector style, modern and memorable, suitable as app icon and favicon --v 6 --ar 1:1 --no text, letters, words, gradients, shadows, photorealistic, 3D"
+    },
+    {
+      "direction": "Mascote Integrado",
+      "concept": "Integra o mascote cartoon da Thais (já reconhecido em 70% dos posts) de forma elegante ao nome da marca, criando uma versão que humaniza ainda mais a identidade.",
+      "prompt": "A friendly cartoon mascot character of a smiling woman wearing a black grocery store apron with red and blue details, standing next to the word 'Parioca' in bold rounded sans-serif lettering, the mascot holding a warm bread loaf, color palette: black (#1A1A1A), red (#C41E3A), blue (#0077B6), white, flat illustration style, cheerful and welcoming, suitable for social media profile picture and storefront signage --v 6 --ar 1:1 --no photorealistic, 3D, complex backgrounds, gradients, photography"
+    }
+  ],
+
+  "chosen_direction": "Fusão A+B — Script 'Parioca' modernizada com coração dividido (vermelho Pará + azul Rio) como ícone principal acima do nome, circular badge em fundo preto, subtítulo 'PADARIA & MERCEARIA'. Direção aprovada pelo operador após geração no Midjourney.",
+
+  "dos_and_donts": {
+    "dos": [
+      "Sempre usar o coração dividido (vermelho/azul) como ícone secundário em avatares, favicon e watermark de posts — é o símbolo mais reconhecível da marca.",
+      "Manter o mascote da Thais presente em pelo menos 50% dos posts do Instagram — ele já é reconhecido pelos clientes e humaniza a comunicação.",
+      "Usar o preto como fundo em materiais de alta impacto (banner da loja, TV2, stories noturnos) para que o vermelho e o azul contrastem com força.",
+      "Criar sempre 3 versões do logo: horizontal (site/LP), vertical (Instagram avatar), e ícone isolado (favicon, WhatsApp, Google Maps).",
+      "Aplicar a fonte Nunito em todos os textos informativos (preços, horários, endereço) para garantir legibilidade em qualquer tamanho."
+    ],
+    "donts": [
+      "Nunca usar cores fora da paleta (preto, vermelho Pará, azul Rio, branco gelo). Verde limão, rosa, laranja ou dourado destroem a coerência da narrativa das bandeiras.",
+      "Não esticar, distorcer ou alterar as proporções do logo. Se não couber no espaço, use a versão ícone (coração) em vez de forçar o logo completo.",
+      "Nunca usar o mascote cartoon sem o nome 'Parioca' ao lado — sozinho ele não identifica a marca para quem não conhece.",
+      "Evitar fundos com textura ou padrão complexo atrás do logo. Use preto sólido, branco gelo ou cor única da paleta como fundo de aplicação.",
+      "Não aplicar efeitos de sombra, brilho, gradiente ou 3D no logo. A Parioca é plana, direta e de raiz — efeitos digitais excessivos soam artificiais e contradizem o tom 'De raiz'."
+    ]
+  }
+}

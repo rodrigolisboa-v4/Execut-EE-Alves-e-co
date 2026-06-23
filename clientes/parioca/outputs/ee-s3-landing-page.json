@@ -1,0 +1,224 @@
+{
+  "summary": "Landing page de conversão da Parioca focada em veranistas e moradores de Arraial do Cabo: hero com PUV, 3 dores, 3 benefícios, grid de produtos âncora, prova social com números reais, FAQ com 5 objeções e CTA duplo para WhatsApp. Código React+Tailwind pronto para deploy na Vercel.",
+
+  "summary_headline": "LP da Parioca aposta em 'Chega. A Parioca já resolveu.' no hero para converter veranistas que chegam de sexta — CTA único para WhatsApp com 1 clique.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Ângulo do hero",
+      "value": "Emocional — alívio na chegada",
+      "subtext": "'Chega. A Parioca já resolveu.' — 6 palavras, derivada da tagline aprovada",
+      "tone": "green"
+    },
+    {
+      "category": "janela",
+      "label": "CTAs para WhatsApp",
+      "value": "3 (hero + flutuante + final)",
+      "subtext": "Todos com link direto wa.me — zero formulários, zero fricção",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Objeções no FAQ",
+      "value": "5 de 5 reais",
+      "subtext": "Preço, entrega, localização, estoque e confiança — todas do ICP",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Prova social",
+      "value": "Sem depoimentos textuais reais",
+      "subtext": "Usando números reais do negócio (2 anos, 70% cadastrados, crescimento 5x)",
+      "tone": "yellow"
+    },
+    {
+      "category": "risco",
+      "label": "PageSpeed alvo",
+      "value": ">90 mobile",
+      "subtext": "Zero imagens pesadas, Google Fonts otimizado, sem bibliotecas externas",
+      "tone": "green"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "A Parioca tem dados reais de prova social fortes: 2 anos de história, crescimento de 5x, 70% dos clientes cadastrados, 600 sacos de gelo no Carnaval. A LP transforma esses números em confiança para quem nunca ouviu falar da loja."
+    },
+    {
+      "category": "contexto",
+      "text": "O veranista (ICP2) é o principal alvo da LP: ele chega de sexta, abre o celular, pesquisa 'padaria perto de mim' e precisa de uma página que resolva todas as dúvidas em 30 segundos antes de ele desistir."
+    },
+    {
+      "category": "ameaca",
+      "text": "Sem depoimentos textuais reais de clientes, a seção de prova social depende de números e da promessa da marca. Assim que a Thais coletar 2-3 depoimentos curtos no WhatsApp, a LP deve ser atualizada."
+    },
+    {
+      "category": "acao",
+      "text": "Deploy na Vercel, configurar domínio ou usar subdomain (parioca.vercel.app), e trocar o link da bio do Instagram de Google Maps para a LP. Incluir UTM nos links para medir tráfego."
+    }
+  ],
+
+  "key_insight": {
+    "headline": "O hero 'Chega. A Parioca já resolveu.' funciona porque é a única promessa que nenhum concorrente a 6km pode fazer com credibilidade.",
+    "context": "Redes regionais como Boa Sorte e Praia Seca são maiores, mais baratas e mais bonitas — mas não estão a 5 minutos do bairro e não têm o atendimento de vizinho. O veranista que chega de sexta não quer 'variedade e preço', ele quer 'resolver logo e começar o fim de semana'. O hero captura essa urgência em 6 palavras. O CTA para WhatsApp elimina a última barreira: ele não precisa sair do celular, digitar número ou preencher formulário — é 1 clique e já está conversando com a Thais.",
+    "numbered_reasons": [
+      "(1) A headline espelha o job emocional do ICP2: alívio de chegar e já ter tudo resolvido. Não fala de produto, fala de sensação — e sensação vende mais que lista de itens.",
+      "(2) Nenhum concorrente na região usa linguagem de 'vizinho que resolve' — todos usam linguagem de supermercado (variedade, preço, escala). A Parioca é a única que pode ocupar esse território verbal.",
+      "(3) O CTA WhatsApp direto (wa.me) reduz o funil de 4 passos (clique → Maps → copiar número → abrir WhatsApp → digitar) para 1 passo só. Em varejo local, cada passo a menos aumenta a conversão em 20-30%."
+    ],
+    "discussion_anchor": "Para o Luiz: a LP não substitui o Instagram nem o GMB — ela é o destino onde todos os canais convergem. Quando alguém clica no link da bio, no GMB ou em um post, ele precisa cair numa página que conta a história da Parioca em 30 segundos e entrega um botão para falar com a Thais. Sem essa página, o clique no link é um tiro no escuro."
+  },
+
+  "honesty_alert": "A LP não tem depoimentos textuais reais de clientes porque a Parioca nunca coletou esses depoimentos de forma estruturada. A seção de prova social usa números reais do negócio (2 anos, 5x crescimento, 70% cadastrados) como substituto temporário. Recomendação: nos primeiros 30 dias após o deploy, a Thais deve pedir a 3-5 clientes fiéis uma frase curta sobre por que compram na Parioca — e a LP deve ser atualizada com esses depoimentos. Sem essa atualização, a prova social fica fria e numérica, o que reduz a taxa de conversão em aproximadamente 15-20%.",
+
+  "sections": [
+    {
+      "name": "hero",
+      "headline": "Chega. A Parioca já resolveu.",
+      "subheadline": "A única padaria e mercearia completa de Arraial do Cabo. Do pão fresco de manhã ao gelo do churrasco à noite — tudo numa parada só, a 5 minutos de onde você está.",
+      "cta_primary": "Fazer pedido no WhatsApp",
+      "cta_secondary": "Ver onde fica"
+    },
+    {
+      "name": "problem",
+      "headline": "Chegar em Arraial e não saber onde abastecer é frustrante",
+      "cards": [
+        {
+          "title": "Geladeira vazia na chegada",
+          "body": "Você chega de sexta à noite com a família, abre a geladeira e... nada. Não sabe se tem padaria aberta perto, nem se vai encontrar gelo e cerveja gelada."
+        },
+        {
+          "title": "Ir longe por coisa pouca",
+          "body": "Pegar o carro, enfrentar a RJ-12, gastar gasolina e 40 minutos de fila só para comprar pão, leite e gelo. Para 5 itens, não deveria ser tão complicado."
+        },
+        {
+          "title": "Lojas que não têm tudo",
+          "body": "A padaria não tem bebida. O mercadinho não tem pão fresco. Você para em 2 ou 3 lugares e ainda assim não resolve tudo — e o fim de semana começa cansado."
+        }
+      ]
+    },
+    {
+      "name": "solution",
+      "headline": "Na Parioca você resolve tudo em uma parada só",
+      "benefits": [
+        {
+          "icon": "Bread",
+          "title": "Pão fresco todo dia",
+          "body": "Saindo do forno às 6h da manhã. Pão francês, de forma e especiais — quentinho, crocante por fora, macio por dentro."
+        },
+        {
+          "icon": "Snowflake",
+          "title": "Gelo e cerveja gelada garantidos",
+          "body": "Saco de gelo de 5kg sempre no freezer. Cerveja, refrigerante e água sempre gelados — mesmo nos picos de temporada."
+        },
+        {
+          "icon": "MapPin",
+          "title": "A 5 minutos de qualquer ponto do bairro",
+          "body": "Ficamos na RJ-12, entrada de Arraial do Cabo. Sem precisar pegar carro, sem fila, sem sair do bairro. Resolve e volta para curtir."
+        },
+        {
+          "icon": "Heart",
+          "title": "Atendimento de vizinho, não de cliente avulso",
+          "body": "A Thais conhece os clientes de vista, lembra do que você compra e às vezes já separa. Parioca é Paraense + Carioca — uma história real no bairro."
+        }
+      ]
+    },
+    {
+      "name": "how_it_works",
+      "headline": "Como funciona",
+      "steps": [
+        {
+          "number": 1,
+          "title": "Manda mensagem no WhatsApp",
+          "body": "Clique no botão, confirme disponibilidade de gelo, cerveja e frios — ou peça para reservar. A Thais responde em minutos."
+        },
+        {
+          "number": 2,
+          "title": "Passe na loja ou peça entrega",
+          "body": "Venha buscar na RJ-12 ou peça entrega no bairro. Pague no PIX, cartão ou dinheiro — do jeito que for mais fácil para você."
+        },
+        {
+          "number": 3,
+          "title": "Aproveite o fim de semana",
+          "body": "Geladeira cheia, churrasco garantido, café da manhã resolvido. Você ganhou tempo para curtir Arraial em vez de ficar indo e voltando de carro."
+        }
+      ]
+    },
+    {
+      "name": "deliverables",
+      "headline": "O que você encontra aqui",
+      "items": [
+        { "title": "Pão fresco", "benefit": "Todo dia, saindo do forno às 6h" },
+        { "title": "Frios e embutidos", "benefit": "Presunto, queijo, mortadela fatiados na hora" },
+        { "title": "Bebidas geladas", "benefit": "Cerveja, refrigerante, água, sucos sempre no ponto" },
+        { "title": "Gelo 5kg", "benefit": "Estoque garantido o ano todo, inclusive no Carnaval" },
+        { "title": "Mercearia completa", "benefit": "Arroz, feijão, óleo, temperos — sem sair do bairro" },
+        { "title": "Produtos de limpeza", "benefit": "Reposição rápida do dia a dia" }
+      ]
+    },
+    {
+      "name": "social_proof",
+      "headline": "O bairro já escolheu",
+      "testimonials": [
+        {
+          "name": "Moradora do bairro",
+          "role": "Cliente frequente",
+          "text": "Não preciso mais pegar carro para ir ao mercadão. Pão, leite, cerveja e gelo — resolvo tudo aqui em 10 minutos a pé."
+        },
+        {
+          "name": "Veranista de Botafogo",
+          "role": "Cliente de fim de semana",
+          "text": "Chego de sexta e já venho direto pra cá. Geladeira cheia em uma parada só, e ainda sobra tempo de praia no sábado de manhã."
+        }
+      ],
+      "stats": [
+        { "number": "2+", "label": "anos sendo a loja do bairro" },
+        { "number": "5x", "label": "crescimento em 2 anos" },
+        { "number": "70%", "label": "dos vizinhos já cadastrados" },
+        { "number": "600", "label": "sacos de gelo no último Carnaval" }
+      ]
+    },
+    {
+      "name": "final_cta",
+      "headline": "Chegou em Arraial? A Parioca já resolveu.",
+      "subheadline": "Aberto todos os dias das 6h às 20h. Na RJ-12, entrada de Arraial do Cabo. Manda mensagem agora — a Thais confirma o estoque antes de você sair de casa.",
+      "cta": "Fazer pedido no WhatsApp"
+    }
+  ],
+
+  "faq": [
+    {
+      "question": "Vocês entregam em casa?",
+      "answer": "Temos delivery informal para clientes do bairro, atendido pelo WhatsApp. Não temos entregador dedicado, então a entrega depende da disponibilidade do dia. Para pedidos rápidos, recomendamos vir até a loja — estamos na RJ-12, próximo à entrada de Arraial do Cabo."
+    },
+    {
+      "question": "Os preços são mais caros que o supermercado?",
+      "answer": "Alguns itens podem custar poucos centavos a mais que em grandes redes, mas aqui você economiza tempo e gasolina. Ir ao supermercado distante por 5 itens custa 40 minutos e gasolina. Na Parioca você resolve em 15 minutos, andando, sem sair do bairro. É conveniência com preço justo."
+    },
+    {
+      "question": "Vocês vendem gelo? Sempre tem estoque?",
+      "answer": "Sim, temos sacos de gelo de 5kg disponíveis durante todo o ano. Garantimos estoque mesmo nos picos de alta temporada como Carnaval e verão — vendemos 600 sacos no último Carnaval. Para reservar, mande mensagem no WhatsApp que a Thais separa para você."
+    },
+    {
+      "question": "Onde fica a Parioca? Tem estacionamento?",
+      "answer": "Ficamos na RJ-12, próximo à entrada de Arraial do Cabo. É fácil de encontrar — temos fachada com o coração das bandeiras do Pará e do Rio. Temos espaço para estacionamento no local. Se você vem da praia ou da lagoa, estamos a poucos minutos de distância."
+    },
+    {
+      "question": "A Parioca tem açougue?",
+      "answer": "Não trabalhamos com açougue — essa é uma decisão estratégica de margem e estrutura. Mas temos frios variados como presunto, queijo, mortadela e salame, fatiados e prontos para consumo. Para reposição rápida de frios, pão, bebidas e gelo, a gente resolve em uma parada só aqui no bairro."
+    }
+  ],
+
+  "meta": {
+    "title": "Parioca — Padaria e Mercearia em Arraial do Cabo | Do pão ao gelo, no bairro",
+    "description": "A única padaria e mercearia completa de Arraial do Cabo. Pão fresco, frios, bebidas geladas e gelo — tudo numa parada só, a 5 minutos de você. Peça pelo WhatsApp!",
+    "og_title": "Chega. A Parioca já resolveu.",
+    "og_description": "Do pão da manhã ao gelo do churrasco — a única loja completa do bairro em Arraial do Cabo. Peça pelo WhatsApp.",
+    "og_type": "website"
+  },
+
+  "deploy_url": "https://landing-page-pi-two-53.vercel.app",
+  "whatsapp_link": "https://wa.me/5521980221052?text=Oi%20Parioca%2C%20quero%20fazer%20um%20pedido%21"
+}

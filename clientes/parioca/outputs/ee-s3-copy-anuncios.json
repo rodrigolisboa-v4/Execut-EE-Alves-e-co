@@ -1,0 +1,195 @@
+{
+  "summary": "Banco de copy de anúncios da Parioca: 42 variações organizadas por funil (topo, meio, fundo) e plataforma (Meta Ads + Google Ads). Todo o copy usa o tom de voz aprovado (descontraído, próximo, direto, de raiz) e dados reis do negócio (Arraial do Cabo, RJ-12, 2 anos, gelo, pão fresco, exclusividade geográfica). Pronto para importação no Google Ads e Meta Ads Manager.",
+
+  "summary_headline": "Banco de copy com 42 variações por funil e plataforma — tom de vizinho, zero jargão, 100% dados reis da Parioca.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Variações geradas",
+      "value": "42",
+      "subtext": "4×3 estágios Meta Ads + 15 headlines + 4 descriptions + 8 keywords Google Search",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "Plataformas",
+      "value": "Meta Ads + Google Ads",
+      "subtext": "Formatos otimizados para cada plataforma",
+      "tone": "green"
+    },
+    {
+      "category": "maturidade",
+      "label": "Tom de voz",
+      "value": "Aprovado (brandbook)",
+      "subtext": "Descontraído, próximo, direto, de raiz — nenhum 'MEGA PROMOÇÃO'",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Prova social",
+      "value": "Números reais usados",
+      "subtext": "2 anos, 5x crescimento, 600 sacos gelo — sem depoimentos textuais",
+      "tone": "yellow"
+    }
+  ],
+
+  "meta_ads": {
+    "top_funnel": {
+      "objective": "Consciência de marca — apresentar a Parioca para veranistas e moradores que ainda não conhecem",
+      "target": "ICP2 (veranistas de Arraial) e ICP1 (moradores novos no bairro)",
+      "angle": "Problema + curiosidade — 'Você não sabe o que está perdendo'",
+      "variations": [
+        {
+          "headline": "Chegou em Arraial e não sabe onde abastecer?",
+          "primary_text": "A Parioca fica na RJ-12, entrada da cidade — e é a única padaria + mercearia completa do bairro. Pão fresco, gelo, cerveja gelada, frios... tudo numa parada só. A 5 minutos de onde você está.",
+          "description": "Padaria e mercearia completa em Arraial do Cabo. Do pão ao gelo, no bairro.",
+          "cta": "Saiba Mais"
+        },
+        {
+          "headline": "Tem uma loja em Arraial que resolve tudo em 15 minutos",
+          "primary_text": "Moradores e veranistas já descobriram: na Parioca você encontra pão fresco, frios, bebidas geladas e gelo — tudo numa parada só, sem precisar pegar carro. Na RJ-12, a 5 min de qualquer ponto do bairro.",
+          "description": "A única loja completa do bairro em Arraial do Cabo.",
+          "cta": "Saiba Mais"
+        },
+        {
+          "headline": "O segredo do bairro que os veranistas descobrem na 2ª visita",
+          "primary_text": "Na primeira vez, todo mundo passa direto. Na segunda, já sabe: a Parioca tem pão fresco, gelo, cerveja gelada e atendimento de vizinho — tudo na RJ-12, entrada de Arraial. Chega. A Parioca já resolveu.",
+          "description": "Padaria e mercearia completa na RJ-12. Atendimento de vizinho.",
+          "cta": "Saiba Mais"
+        },
+        {
+          "headline": "Gastar 40 min no trânsito por 5 itens não é vida",
+          "primary_text": "Ir ao mercadão pra comprar pão, leite e gelo custa gasolina, tempo e paciência. Na Parioca você resolve em 15 minutos andando — na RJ-12, a 5 min de onde mora ou está hospedado em Arraial.",
+          "description": "Conveniência de bairro em Arraial do Cabo. Do pão ao gelo.",
+          "cta": "Saiba Mais"
+        }
+      ]
+    },
+    "mid_funnel": {
+      "objective": "Consideração — mostrar que a Parioca é diferente das redes regionais",
+      "target": "Quem já ouviu falar ou viu a loja mas nunca entrou",
+      "angle": "Autoridade + diferencial — 'Por que a Parioca e não o mercado de Cabo Frio?'",
+      "variations": [
+        {
+          "headline": "2 anos sendo a parada obrigatória de Arraial do Cabo",
+          "primary_text": "De R$ 30 mil pra R$ 150 mil por mês em 2 anos — o bairro escolheu a Parioca. Por quê? Porque é a única loja completa no raio de 6km, com pão fresco, gelo garantido e atendimento que te trata como vizinho. Parioca = Paraense + Carioca.",
+          "description": "Crescimento de 5x em 2 anos. A loja do bairro em Arraial.",
+          "cta": "Ver no Mapa"
+        },
+        {
+          "headline": "A única padaria + mercearia completa em raio de 6km",
+          "primary_text": "Boa Sorte e Praia Seca são a 6km+ — grandes, bonitas, mas longe. A Parioca está aqui, na RJ-12, a 5 minutos de você. Com pão saindo do forno às 6h e gelo até às 20h. O bairro já escolheu.",
+          "description": "Mix completo + proximidade real. Sem sair do bairro.",
+          "cta": "Ver Produtos"
+        },
+        {
+          "headline": "600 sacos de gelo no Carnaval. O bairro sabe onde encontrar.",
+          "primary_text": "Quando falta gelo em toda a Região dos Lagos, a Parioca ainda tem estoque. Porque a gente se prepara. Pão fresco, cerveja gelada, frios e gelo — na RJ-12, entrada de Arraial. A única completa do bairro.",
+          "description": "Estoque garantido mesmo nos picos de temporada.",
+          "cta": "Fazer Pedido"
+        },
+        {
+          "headline": "Parioca = Paraense + Carioca — uma história real no bairro",
+          "primary_text": "Thais é do Pará, Luiz é do Rio. O nome é a mistura. O coração na fachada tem as cores das duas bandeiras. E o atendimento? É de vizinho para vizinho. Venha conhecer a Parioca na RJ-12, entrada de Arraial do Cabo.",
+          "description": "Origem real, atendimento de raiz. A loja do bairro.",
+          "cta": "Conhecer"
+        }
+      ]
+    },
+    "bottom_funnel": {
+      "objective": "Conversão — levar para WhatsApp ou PDV",
+      "target": "Quem já conhece ou está decidindo onde abastecer",
+      "angle": "Urgência + facilidade — 'Clique e resolva agora'",
+      "variations": [
+        {
+          "headline": "Chega. A Parioca já resolveu.",
+          "primary_text": "Pão fresco, gelo, cerveja gelada e frios — tudo numa parada só, a 5 min de onde você está na RJ-12. Manda mensagem no WhatsApp que a Thais confirma o estoque antes de você sair de casa. Aberto até as 20h.",
+          "description": "Pedido pelo WhatsApp. Entrega ou retirada na RJ-12.",
+          "cta": "Enviar Mensagem"
+        },
+        {
+          "headline": "Fim de semana garantido: gelo + cerveja + pão fresco",
+          "primary_text": "Sexta chegou e a geladeira tá vazia? A Parioca resolve em uma parada só. Gelo, cerveja gelada, frios pro churrasco e pão para o café da manhã. Na RJ-12, entrada de Arraial. Manda mensagem que a gente separa.",
+          "description": "Combo de fim de semana completo. WhatsApp para pedidos.",
+          "cta": "Fazer Pedido"
+        },
+        {
+          "headline": "Resolva tudo na ida e na volta da escola — sem perder meia manhã",
+          "primary_text": "Pão, leite, ovos, cerveja e gelo — tudo na Parioca, a 5 minutos a pé. Sem fila, sem trânsito, sem gasolina. Na RJ-12, a loja completa do bairro. Manda mensagem no WhatsApp e passe rapidinho.",
+          "description": "Reposição diária sem sair do bairro. WhatsApp para pedidos.",
+          "cta": "Pedir pelo WhatsApp"
+        },
+        {
+          "headline": "Aberto agora — das 6h às 20h, todos os dias",
+          "primary_text": "Precisa de gelo? De pão? De cerveja gelada? A Parioca está aberta e fica na RJ-12, entrada de Arraial. Manda mensagem no WhatsApp que a gente confirma disponibilidade e separa tudo para você vir buscar — ou entregar no bairro.",
+          "description": "Horário estendido. WhatsApp para reservas e pedidos.",
+          "cta": "Chamar no WhatsApp"
+        }
+      ]
+    }
+  },
+
+  "google_ads": {
+    "search_campaign": {
+      "objective": "Capturar intenção de busca — veranistas e moradores procurando padaria/mercado em Arraial",
+      "keywords": [
+        "padaria arraial do cabo",
+        "mercado perto de mim",
+        "onde comprar gelo arraial",
+        "padaria perto rj12",
+        "mercearia arraial do cabo",
+        "comprar cerveja gelada arraial",
+        "pão fresco arraial do cabo",
+        "loja completa bairro arraial"
+      ],
+      "headlines": [
+        "Parioca — Padaria e Mercearia",
+        "Do Pão ao Gelo, no Bairro",
+        "A Única Completa do Bairro",
+        "Chega. A Parioca Já Resolveu.",
+        "Pão Fresco Todo Dia às 6h",
+        "Gelo e Cerveja Gelada",
+        "Na RJ-12, Arraial do Cabo",
+        "Aberto das 6h às 20h",
+        "Atendimento de Vizinho",
+        "Pedido pelo WhatsApp",
+        "Entrega no Bairro",
+        "Parioca = Paraense + Carioca",
+        "Resolva em 15 Minutos",
+        "Sem Sair do Bairro",
+        "A Loja Que o Bairro Escolheu"
+      ],
+      "descriptions": [
+        "A única padaria e mercearia completa de Arraial do Cabo. Pão fresco, frios, bebidas e gelo — tudo numa parada só, a 5 minutos de você.",
+        "Do pão da manhã ao gelo do churrasco. Na RJ-12, entrada de Arraial. Pedidos pelo WhatsApp com resposta em minutos.",
+        "2 anos sendo a parada do bairro. Crescimento de 5x. Atendimento de vizinho, não de cliente avulso. Venha conhecer a Parioca.",
+        "Parioca é Paraense + Carioca. O coração das bandeiras está na fachada e o atendimento é de raiz. Mix completo na RJ-12."
+      ]
+    }
+  },
+
+  "ctas": {
+    "whatsapp": [
+      "Chamar no WhatsApp",
+      "Fazer Pedido",
+      "Enviar Mensagem",
+      "Reservar pelo WhatsApp",
+      "Pedir Agora"
+    ],
+    "visit": [
+      "Ver no Mapa",
+      "Ver Endereço",
+      "Como Chegar",
+      "Abrir no Google Maps",
+      "Ver Localização"
+    ],
+    "learn": [
+      "Saiba Mais",
+      "Conhecer",
+      "Ver Produtos",
+      "Descubra",
+      "Saiba Como Funciona"
+    ]
+  }
+}

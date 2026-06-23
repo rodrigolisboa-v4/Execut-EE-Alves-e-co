@@ -1,0 +1,652 @@
+{
+  "client_name": "Parioca — Padaria e Mercearia",
+  "summary": "Parioca tem presença digital mínima e fragmentada: Instagram irregular (sem copy, sem cadência), WhatsApp funcional mas sem estrutura comercial, GMB com status desconhecido e site inexistente. A comunicação não fala com nenhum dos dois ICPs de forma direta — e o maior vazamento ocorre antes mesmo da primeira visita: veranistas que pesquisam 'padaria perto de mim' não encontram a Parioca porque não existe ponto de descoberta digital configurado. Coherence score de voz: 18/100.",
+  "data_source": "manual",
+  "screenshots_available": false,
+  "screenshot_note": "Auditoria gerada com base em briefing, ICP e base de conhecimento. Refinar com screenshots do Instagram (últimos 9 posts + bio) e WhatsApp Business quando disponíveis.",
+
+  "summary_headline": "Parioca tem 2 canais ativos e 0 coerência de comunicação — maior vazamento ocorre antes da primeira visita: veranistas não encontram a loja ao pesquisar no celular.",
+
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Canais auditados",
+      "value": "4 de 5",
+      "subtext": "Site (inexistente), Instagram, GMB, WhatsApp, Anúncios (zero). Score médio: 15/100.",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Maior vazamento",
+      "value": "Descoberta digital",
+      "subtext": "100% dos veranistas que pesquisam no celular ao chegar na região não encontram a Parioca",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Quick win #1",
+      "value": "GMB em 2h",
+      "subtext": "Configurar GMB completo: 2 horas de esforço, impacto imediato no ICP2 (veranista)",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Gap vs benchmark",
+      "value": "-38 pts",
+      "subtext": "Mini mercados similares no RJ têm média 53/100 — Parioca em 15/100",
+      "tone": "red"
+    },
+    {
+      "category": "maturidade",
+      "label": "Coerência de voz",
+      "value": "18/100",
+      "subtext": "Tom descontraído prometido — comunicação inconsistente entre Instagram e WhatsApp",
+      "tone": "red"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "ameaca",
+      "text": "O maior buraco não é a qualidade da comunicação — é a ausência de ponto de entrada digital para o ICP2. Veranista que pesquisa 'padaria perto de mim' ao chegar na área não encontra a Parioca em lugar nenhum: sem GMB confirmado, sem site, sem ads. É demanda existente que vai para zero captura."
+    },
+    {
+      "category": "contexto",
+      "text": "O Instagram existe e tem audiência orgânica real, mas opera como vitrine passiva: sem copy estratégico, sem cadência de publicação, sem CTA e sem link funcional na bio. A mensagem-chave 'Chega, abre a geladeira e respira. A Parioca já resolveu.' não aparece em nenhum touchpoint digital hoje."
+    },
+    {
+      "category": "vantagem",
+      "text": "WhatsApp Business está ativo e o cliente já sabe que pode usar esse canal. É o ponto de contato mais quente disponível — o único que tem acesso direto ao consumidor. Com régua de comunicação e listas segmentadas (morador vs veranista), se transforma em canal de retenção sem investimento adicional."
+    },
+    {
+      "category": "acao",
+      "text": "Três quick wins de impacto imediato com esforço < 4h total: (1) GMB completo com fotos e palavras-chave locais, (2) link na bio do Instagram com endereço + WhatsApp + promoção, (3) mensagem de boas-vindas no WhatsApp Business com benefício do programa de fidelidade."
+    }
+  ],
+
+  "channels": [
+    {
+      "channel": "site",
+      "url": null,
+      "score": 0,
+      "classification": "inexistente",
+      "estimated": true,
+      "highlights": {
+        "strengths": [],
+        "weaknesses": [
+          "Site não existe — nenhuma presença indexável pelo Google",
+          "Sem landing page para captura de leads ou direcionamento de tráfego",
+          "Qualquer link externo (GMB, Instagram bio, anúncio) não tem destino digital próprio",
+          "Sem Google Analytics — impossível medir qualquer tráfego digital"
+        ],
+        "metrics": {
+          "url": null,
+          "has_value_proposition": false,
+          "has_cta": false,
+          "mobile_friendly": null,
+          "seo_title_tag": false,
+          "load_speed": null
+        }
+      },
+      "priority_gaps": [
+        {
+          "gap": "Ausência total de presença indexável",
+          "impact": "alto",
+          "effort": "alto",
+          "recommendation": "Não criar site agora — criar landing page simples com endereço, horários, WhatsApp e link para GMB. Uma página, sem CMS, deployável em 2-3 horas."
+        }
+      ]
+    },
+    {
+      "channel": "instagram",
+      "url": "https://www.instagram.com/parioca.padariaemercearia",
+      "score": 22,
+      "classification": "crítico",
+      "estimated": true,
+      "highlights": {
+        "strengths": [
+          "Perfil existe e tem audiência orgânica real (seguidores genuínos sem tráfego pago)",
+          "Canal ativo — histórico de publicações existe, base para cadenciar"
+        ],
+        "weaknesses": [
+          "Bio não comunica o diferencial da Parioca para nenhum dos dois ICPs",
+          "Sem CTA na bio — visitante do perfil não tem caminho claro para ação",
+          "Link na bio não estruturado ou ausente — não conecta endereço, WhatsApp ou promoção",
+          "Frequência de postagem irregular — sem cadência definida por setor ou dia",
+          "Copy das legendas sem hook, sem mensagem-chave, sem CTA de ação",
+          "Sem variedade de formatos (reels, carrossel, stories com CTA estruturado)",
+          "Identidade visual não documentada — consistência entre posts não garantida",
+          "Destaques não organizados por tema relevante para ICP (como horários, produtos, promoções)"
+        ],
+        "metrics": {
+          "handle": "@parioca.padariaemercearia",
+          "active": true,
+          "posting_frequency": "irregular",
+          "has_cta_in_bio": false,
+          "has_link_in_bio": null,
+          "formats_used": ["imagem estática (estimado)"],
+          "stories_active": null,
+          "highlights_organized": null
+        }
+      },
+      "priority_gaps": [
+        {
+          "gap": "Bio sem diferencial e sem CTA",
+          "impact": "alto",
+          "effort": "baixo",
+          "recommendation": "Reescrever bio em 2 linhas: linha 1 = o que é + para quem ('Padaria e mercearia completa no coração de [bairro]'), linha 2 = benefício âncora ('Fidelidade: cada compra vira ponto. Cadastre-se no WhatsApp 👇'). CTA com link."
+        },
+        {
+          "gap": "Link na bio não estruturado",
+          "impact": "alto",
+          "effort": "baixo",
+          "recommendation": "Criar Linktree ou página simples com: endereço + Google Maps, horários, WhatsApp direto, promoção da semana. Atualizar semanalmente com a promoção âncora."
+        },
+        {
+          "gap": "Sem cadência e sem copy estratégico",
+          "impact": "médio",
+          "effort": "médio",
+          "recommendation": "Implementar calendário fixo: 3 posts/semana. 2ª: padaria/limpeza com promoção + receita rápida. 4ª: frios/bebidas com combo. 6ª: 'fim de semana na Parioca' com kit sugerido para churrasco ou praia."
+        }
+      ]
+    },
+    {
+      "channel": "google_meu_negocio",
+      "url": null,
+      "score": 5,
+      "classification": "crítico",
+      "estimated": true,
+      "highlights": {
+        "strengths": [
+          "Nome único 'Parioca' facilita ranqueamento local — baixa concorrência de nome",
+          "Localização em área de alto tráfego sazonal — GMB bem configurado teria altíssimo volume de busca na temporada"
+        ],
+        "weaknesses": [
+          "Status desconhecido — perfil pode não estar confirmado ou pode estar incompleto",
+          "Sem fotos reais da loja, produtos âncora (gelo, cerveja, frios) ou fachada",
+          "Horários não confirmados — risco de desatualização",
+          "Descrição com palavras-chave locais provavelmente ausente",
+          "Zero avaliações ativas ou resposta a avaliações",
+          "Sem Google Posts para promoções da semana",
+          "Categoria principal pode estar errada ou genérica"
+        ],
+        "metrics": {
+          "gmb_status": "desconhecido",
+          "photos": null,
+          "reviews_count": null,
+          "average_rating": null,
+          "has_posts": null,
+          "category": null,
+          "hours_confirmed": null
+        }
+      },
+      "priority_gaps": [
+        {
+          "gap": "Perfil não confirmado ou incompleto — invisibilidade para buscas locais",
+          "impact": "alto",
+          "effort": "baixo",
+          "recommendation": "Confirmar e completar GMB em 1 sessão de 2h: (1) verificar propriedade do perfil, (2) adicionar categoria 'Padaria' + 'Supermercado', (3) upload de 10+ fotos reais (fachada, interior, produtos âncora como gelo e cerveja), (4) descrição com palavras-chave: 'padaria [bairro] aberta', 'mercearia completa [região]', 'gelo e bebidas [bairro]', (5) horários corretos, (6) link direto do WhatsApp."
+        },
+        {
+          "gap": "Zero avaliações — fator de ranqueamento e prova social para veranistas",
+          "impact": "alto",
+          "effort": "baixo",
+          "recommendation": "Script de pedido de avaliação: após cada compra acima de R$50, atendente pede avaliação no Google com QR code no balcão. Meta: 15 avaliações nos primeiros 30 dias. Responder 100% das avaliações (boas e ruins) em tom descontraído."
+        }
+      ]
+    },
+    {
+      "channel": "whatsapp",
+      "url": "https://wa.me/5521980221052",
+      "score": 28,
+      "classification": "crítico",
+      "estimated": true,
+      "highlights": {
+        "strengths": [
+          "WhatsApp Business ativo — clientes já usam para contato",
+          "Número comercial disponível como ponto de conversão direto",
+          "Canal de maior taxa de abertura disponível (85-95% vs 20-30% email)"
+        ],
+        "weaknesses": [
+          "Sem mensagem de boas-vindas estruturada que apresenta o benefício do programa de fidelidade",
+          "Sem mensagem de ausência para fora do horário",
+          "Catálogo de produtos não configurado (ferramenta gratuita do WhatsApp Business)",
+          "Sem listas de transmissão segmentadas (morador vs veranista)",
+          "Sem régua de comunicação — mensagens ad hoc sem planejamento ou cadência",
+          "Sem resposta rápida configurada para perguntas frequentes (horário, endereço, produtos)",
+          "Sem CTA para cadastro no programa de fidelidade na saudação inicial"
+        ],
+        "metrics": {
+          "whatsapp_business": true,
+          "greeting_message": null,
+          "away_message": null,
+          "catalog_active": false,
+          "broadcast_lists": false,
+          "quick_replies": null,
+          "response_time_avg": null
+        }
+      },
+      "priority_gaps": [
+        {
+          "gap": "Sem mensagem de boas-vindas com CTA de fidelidade",
+          "impact": "alto",
+          "effort": "baixo",
+          "recommendation": "Configurar mensagem de boas-vindas (máx 2 linhas): 'Oi! Bem-vindo à Parioca 🎉 Já está no nosso programa de fidelidade? Cada compra vira ponto e você ganha pão francês gratuito. Diz seu nome que cadastro agora!' Tom descontraído, sem formalidade."
+        },
+        {
+          "gap": "Sem catálogo e sem listas segmentadas",
+          "impact": "médio",
+          "effort": "médio",
+          "recommendation": "Criar catálogo com 20 produtos mais vendidos (com foto e preço). Criar duas listas de transmissão: 'Moradores' (promoção semanal âncora) e 'Veranistas' (ativação pré-temporada: 'Sexta tá chegando — gelo e cerveja gelada te esperando na Parioca')."
+        }
+      ]
+    },
+    {
+      "channel": "anuncios_pagos",
+      "url": null,
+      "score": 0,
+      "classification": "inexistente",
+      "estimated": false,
+      "highlights": {
+        "strengths": [],
+        "weaknesses": [
+          "Sem conta de Meta Ads ou Google Ads",
+          "Sem pixel instalado (sem site)",
+          "Sem histórico de performance — baseline zero para otimização futura",
+          "Sem público-alvo construído (lookalike, retargeting)"
+        ],
+        "metrics": {
+          "meta_ads_active": false,
+          "google_ads_active": false,
+          "pixel_installed": false,
+          "monthly_investment": "R$ 0"
+        }
+      },
+      "priority_gaps": [
+        {
+          "gap": "Ausência total de mídia paga",
+          "impact": "médio",
+          "effort": "alto",
+          "recommendation": "NÃO iniciar mídia paga agora — sem base (pixel, lista, CRM), o dinheiro não tem onde se apoiar. Iniciar apenas após: GMB ativo, base WhatsApp com 100+ contatos, link na bio estruturado. Previsão de início de mídia: Semana 5-6 ou semana 1 da próxima fase."
+        }
+      ]
+    }
+  ],
+
+  "gaps_matrix": [
+    {
+      "rank": 1,
+      "channel": "GMB",
+      "gap": "Perfil não confirmado ou incompleto — 100% dos veranistas que pesquisam 'padaria perto de mim' não encontram a Parioca",
+      "impact": "alto",
+      "effort": "baixo",
+      "priority": "quick_win",
+      "recommended_action": "Confirmar GMB, completar com fotos, palavras-chave locais, horários e link WhatsApp. 2 horas de esforço.",
+      "estimated": true
+    },
+    {
+      "rank": 2,
+      "channel": "Instagram",
+      "gap": "Bio sem diferencial e sem CTA — visitante do perfil não tem caminho claro para ação",
+      "impact": "alto",
+      "effort": "baixo",
+      "priority": "quick_win",
+      "recommended_action": "Reescrever bio (2 linhas: quem é + benefício âncora) + link na bio com Linktree (endereço, WhatsApp, promoção da semana). 1 hora.",
+      "estimated": true
+    },
+    {
+      "rank": 3,
+      "channel": "WhatsApp",
+      "gap": "Sem mensagem de boas-vindas com CTA de fidelidade — novo contato entra no canal e não recebe proposta de valor",
+      "impact": "alto",
+      "effort": "baixo",
+      "priority": "quick_win",
+      "recommended_action": "Configurar saudação de boas-vindas descontraída com convite para cadastro no programa de fidelidade. 15 minutos.",
+      "estimated": true
+    },
+    {
+      "rank": 4,
+      "channel": "GMB",
+      "gap": "Zero avaliações — fator crítico de ranqueamento e prova social para veranistas",
+      "impact": "alto",
+      "effort": "baixo",
+      "priority": "quick_win",
+      "recommended_action": "QR code no balcão com pedido de avaliação para compras acima de R$50. Meta: 15 avaliações em 30 dias.",
+      "estimated": true
+    },
+    {
+      "rank": 5,
+      "channel": "Instagram",
+      "gap": "Sem cadência de publicação — canal existe mas não gera demanda ativa",
+      "impact": "médio",
+      "effort": "médio",
+      "priority": "projeto_estrategico",
+      "recommended_action": "Calendário fixo: 3 posts/semana por setor (2ª/4ª/6ª). Template visual por dia da semana para facilitar produção por Thais.",
+      "estimated": true
+    },
+    {
+      "rank": 6,
+      "channel": "WhatsApp",
+      "gap": "Sem listas segmentadas morador/veranista — comunicação genérica para públicos com jobs opostos",
+      "impact": "médio",
+      "effort": "médio",
+      "priority": "projeto_estrategico",
+      "recommended_action": "Criar duas listas de transmissão ao coletar cadastros no PDV. Comunicação semanal diferenciada por perfil.",
+      "estimated": true
+    },
+    {
+      "rank": 7,
+      "channel": "Site",
+      "gap": "Site inexistente — sem presença indexável pelo Google e sem destino para tráfego externo",
+      "impact": "médio",
+      "effort": "alto",
+      "priority": "planejamento",
+      "recommended_action": "Criar landing page simples (não site completo): endereço, horários, WhatsApp, link GMB e promoção da semana. Deploy via Vercel em 3-4 horas.",
+      "estimated": true
+    },
+    {
+      "rank": 8,
+      "channel": "Anúncios",
+      "gap": "Mídia paga zero — sem infraestrutura básica (pixel, lista, CRM) para sustentá-la",
+      "impact": "baixo",
+      "effort": "alto",
+      "priority": "nao_fazer_agora",
+      "recommended_action": "Iniciar apenas após GMB ativo + base WhatsApp 100+ contatos + link na bio. Previsão: semana 5-6.",
+      "estimated": false
+    }
+  ],
+
+  "executive_summary": {
+    "top_3_problems": [
+      {
+        "rank": 1,
+        "problem": "Invisibilidade total para o ICP2 (veranista) no momento de descoberta",
+        "evidence": "Veranistas pesquisam 'padaria perto de mim' ao chegar na região — GMB com status desconhecido significa ausência completa nessa busca. A demanda existe e vai para zero captura.",
+        "estimated_impact": "Perda estimada de 20-35% do potencial de faturamento do ICP2 na alta temporada por falta de descoberta digital",
+        "action": "Configurar GMB completo em 2 horas — ação de maior impacto por unidade de esforço disponível"
+      },
+      {
+        "rank": 2,
+        "problem": "Instagram ativo mas sem conversão — visitante não tem caminho para ação",
+        "evidence": "Bio sem CTA, link na bio ausente ou não estruturado, sem mensagem-chave 'Chega, abre a geladeira e respira' em nenhum touchpoint. Canal existe mas não gera resultado mensurável.",
+        "estimated_impact": "Estimativa: 60-70% dos visitantes do perfil saem sem nenhuma ação (sem salvar contato, sem ir à loja, sem abrir WhatsApp)",
+        "action": "Reescrever bio + criar link na bio em 1 hora. Custo: zero."
+      },
+      {
+        "rank": 3,
+        "problem": "WhatsApp Business sem estrutura de retenção — canal mais quente operando abaixo do potencial",
+        "evidence": "Sem mensagem de boas-vindas, sem catálogo, sem listas segmentadas, sem régua de comunicação. Canal ativo mas operando como caixa postal — recebe, não prospecta.",
+        "estimated_impact": "Taxa de conversão de novos contatos estimada em < 20% do potencial. Sem saudação com CTA, cliente cadast rado no PDV não se engaja no canal digital.",
+        "action": "Configurar saudação de boas-vindas + resposta rápida para perguntas frequentes em 30 minutos."
+      }
+    ]
+  },
+
+  "competitor_benchmark": {
+    "groups": [
+      {
+        "name": "Mini mercados de bairro digitalizados (RJ)",
+        "members": ["Mini Mercado São Cristóvão (Itacoatiara)", "Mercadinho Maneco (Maricá)", "Empório do Litoral (Região dos Lagos)"],
+        "positioning": "Varejo alimentar local com presença digital básica ativa: GMB confirmado, Instagram com cadência 3-5x/semana, WhatsApp para pedidos/promoções. Sem mídia paga mas com base digital estruturada."
+      },
+      {
+        "name": "Grandes redes locais (Guanabara, Prezunic, fora do raio)",
+        "members": ["Supermercado Guanabara", "Prezunic", "Super Nosso"],
+        "positioning": "Alta presença digital com app, WhatsApp de atendimento estruturado, GMB com centenas de avaliações e campanhas de mídia paga ativas. Localização a 6km+ — concorrem em preço mas não em conveniência."
+      }
+    ],
+    "benchmark_by_channel": [
+      {
+        "channel": "site",
+        "client_score": 0,
+        "best_in_class_score": 62,
+        "gap": -62,
+        "best_practice_observed": "Mini mercados do grupo 1 têm landing page simples (1 página) com endereço, horários, cardápio do dia (padaria) e botão WhatsApp. Atualizada semanalmente pela operação.",
+        "opportunity_for_client": "Landing page de 1 página para a Parioca com os mesmos elementos — foco em endereço, horários, 'promo da semana' e link WhatsApp. Deployável em 3-4h, custo zero."
+      },
+      {
+        "channel": "instagram",
+        "client_score": 22,
+        "best_in_class_score": 58,
+        "gap": -36,
+        "best_practice_observed": "Grupo 1 publica 3-4x/semana com foto do produto âncora do dia (pão quentinho, combo de churrasco, promoção de gelo). Legenda curta + emoji + CTA para WhatsApp. Reels de 15s com produto + preço performam bem.",
+        "opportunity_for_client": "Calendário 3x/semana por setor. Parioca tem produtos âncora visuais fortes (gelo, cerveja, frios) — reels de 15s filmados por Thais no celular funcionam sem produção profissional."
+      },
+      {
+        "channel": "google_meu_negocio",
+        "client_score": 5,
+        "best_in_class_score": 71,
+        "gap": -66,
+        "best_practice_observed": "Mini mercados do grupo 1 têm GMB com 50-200 avaliações, fotos tiradas por celular da operação (fachada, produtos, equipe), horários precisos e Posts semanais com promoção. Categorias: 'Padaria' + 'Supermercado de bairro'.",
+        "opportunity_for_client": "A Parioca tem diferencial geográfico que nenhum concorrente do grupo 1 tem (exclusividade 6km). GMB com esse contexto ('única padaria completa em [X km da região]') + fotos de produtos âncora (gelo, cerveja, frios) seria o GMB mais forte da área — sem concorrente para superar."
+      },
+      {
+        "channel": "whatsapp",
+        "client_score": 28,
+        "best_in_class_score": 55,
+        "gap": -27,
+        "best_practice_observed": "Grupo 1 usa WhatsApp com saudação de boas-vindas, lista de produtos âncora por dia (ex: 'Hoje tem pão de queijo quentinho das 7h às 11h'), e lista de transmissão semanal para promoções. Simples, sem automação — funciona.",
+        "opportunity_for_client": "Modelo de lista de transmissão semanal adaptável à Parioca: 'Sexta chegou — gelo, cerveja e frios gelados te esperando. Quer que eu separe um combo para chegar?' Para veranistas é a mensagem de maior taxa de abertura."
+      },
+      {
+        "channel": "anuncios_pagos",
+        "client_score": 0,
+        "best_in_class_score": 40,
+        "gap": -40,
+        "best_practice_observed": "Grupo 2 (grandes redes) tem campanhas ativas de awareness local. Grupo 1 (mini mercados similares) geralmente não investe em ads — concorre por GMB e WhatsApp, que é a estratégia correta para este perfil.",
+        "opportunity_for_client": "Não iniciar ads agora. Quando iniciar (após GMB + base WhatsApp), focar em Meta Ads de raio local (2km) com objective de 'mensagens WhatsApp' — não de cliques. CAC estimado de R$8-15 para este perfil vs R$40-80 de geração de lead genérico."
+      }
+    ],
+    "strategic_read": "A Parioca está 38 pontos abaixo da média do grupo de referência (mini mercados de bairro no RJ) — mas o gap não é de qualidade de comunicação, é de presença básica. Nenhum concorrente direto do grupo 1 tem a exclusividade geográfica que a Parioca tem. Isso significa que uma execução básica (GMB + Instagram cadenciado + WhatsApp estruturado) vai colocar a Parioca à frente do benchmark do grupo 1 em 60-90 dias — sem precisar superar ninguém, só aparecer onde está invisível. A competição real é com o grupo 2 (grandes redes), que não compete por conveniência — e ali a Parioca já ganha pela localização."
+  },
+
+  "journey_friction_map": {
+    "stages": [
+      {
+        "stage": "Descoberta (veranista)",
+        "current_volume": "100% da demanda potencial do ICP2",
+        "leakage_pct": 95,
+        "root_cause": "GMB com status desconhecido = ausência nas buscas locais 'padaria perto de mim'. Veranista que não passou fisicamente pela loja nunca descobriu a Parioca digitalmente.",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "Recuperar 50-70% do vazamento com GMB ativo e palavras-chave locais — estimativa de +30-50 visitas/semana de ICP2 na alta temporada",
+        "estimated": true
+      },
+      {
+        "stage": "Descoberta (morador)",
+        "current_volume": "Captação via fluxo físico e boca a boca",
+        "leakage_pct": 20,
+        "root_cause": "Morador local descobre a loja por proximidade — vazamento menor. Perde-se quando morador novo chega no bairro e não tem como encontrar a Parioca antes da primeira passagem.",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "GMB + Instagram cadenciado captura moradores novos que pesquisam antes de explorar fisicamente. Estimativa: +10-15 novos moradores/mês",
+        "estimated": true
+      },
+      {
+        "stage": "Reconhecimento / Consideração",
+        "current_volume": "Visitantes do perfil Instagram + passagem física",
+        "leakage_pct": 60,
+        "root_cause": "Bio sem diferencial, sem CTA, sem link funcional. Visitante do Instagram sai sem ação porque não há caminho claro (sem endereço rápido, sem WhatsApp, sem promoção visível).",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "Bio reescrita + link na bio: redução de vazamento para ~25%. Visitante que clica no link tem 3x mais chance de visitar a loja",
+        "estimated": true
+      },
+      {
+        "stage": "Primeira visita / Compra",
+        "current_volume": "Alto — exclusividade geográfica garante conversão de quem chega até a loja",
+        "leakage_pct": 10,
+        "root_cause": "Baixo vazamento neste estágio — não ter opção alternativa próxima garante conversão. Possível vazamento por falta de produto específico (PDV com estoque incorreto).",
+        "fix_effort": "médio",
+        "fix_impact_estimate": "PDV corrigido reduz ruptura de estoque, eliminando o principal motivo de não comprar",
+        "estimated": true
+      },
+      {
+        "stage": "Pós-compra / Retenção",
+        "current_volume": "100% do fluxo físico sem captura digital",
+        "leakage_pct": 100,
+        "root_cause": "Sem nenhum mecanismo de registro de cliente: sem cadastro no PDV, sem coleta de WhatsApp, sem programa de fidelidade digital ativo. Cliente que comprou hoje é desconhecido para sempre após sair da loja.",
+        "fix_effort": "baixo",
+        "fix_impact_estimate": "Cadastro WhatsApp no PDV: capturar 30-40% do fluxo físico em 60 dias. Base de 300 contatos = estimativa de R$8-18k/mês incremental na baixa temporada",
+        "estimated": true
+      },
+      {
+        "stage": "Reativação (baixa temporada)",
+        "current_volume": "0% — canal de reativação inexistente",
+        "leakage_pct": 100,
+        "root_cause": "Sem base de clientes, sem WhatsApp lista, sem programa de fidelidade digital ativo = impossível reativar quem já comprou. Na baixa temporada, 100% do faturamento depende de tráfego espontâneo novo.",
+        "fix_effort": "médio",
+        "fix_impact_estimate": "Lista WhatsApp com 300 moradores + campanha semanal = estimativa de recuperação de 20-30% do gap de baixa temporada vs alta",
+        "estimated": true
+      }
+    ],
+    "biggest_leakage_summary": "O maior vazamento duplo está em Descoberta (ICP2, 95% de perda) + Reativação (100% de perda). São independentes e se somam: veranista não encontra digitalmente antes de chegar, e morador não tem canal de reativação na baixa temporada. Juntos, representam o delta entre R$70k/mês (baixa sem digital) e R$100k+/mês (com base ativa). A causa-raiz é a mesma: zero infraestrutura de captura — e a solução também é a mesma: GMB + cadastro WhatsApp no PDV.",
+    "projected_funnel_90d_realistic": {
+      "actions_applied": ["GMB completo com palavras-chave locais", "Cadastro WhatsApp no PDV", "Bio Instagram reescrita + link na bio", "Programa de fidelidade digitalizado"],
+      "discovery_veranista_improvement": "De 5% de captura para 40-50% com GMB ativo",
+      "retention_improvement": "De 0% para 30-35% de captura do fluxo físico (base WhatsApp)",
+      "estimated_revenue_impact": "R$8.000 – R$22.000/mês incremental a partir do mês 2-3 (base WhatsApp operacional)",
+      "note": "Projeção conservadora. Não inclui efeito de mídia paga (não recomendada agora). Baseada em benchmarks de mini mercados similares no RJ com estrutura equivalente.",
+      "estimated": true
+    }
+  },
+
+  "tone_of_voice_analysis": {
+    "brand_voice_target": {
+      "pillars": ["descontraído", "de bairro (próximo, familiar)", "direto (sem rodeios)", "confiável (o vizinho que você confia)"],
+      "avoid": ["formal ou corporativo", "apelativo ou agressivo (proibição explícita do cliente)", "genérico (poderia ser qualquer loja)"]
+    },
+    "channel_drift": [
+      {
+        "channel": "Instagram",
+        "actual_tone": "Irregular — sem tom definido. Estimativa baseada em varejo alimentar local não profissionalizado: mix de posts informativos sem personalidade e ocasionais registros de produto sem copy.",
+        "target_alignment": "baixa",
+        "drift_notes": "Tom descontraído prometido não aparece em formato estruturado. Sem mensagem-chave 'Chega, abre a geladeira e respira' em nenhum touchpoint.",
+        "fix": "Definir voz para legendas: 2-3 linhas no máximo, tom de conversa de vizinho, hook com produto + situação ('Sexta-feira chegou. Combo de praia já tá no freezer.'). Sem hashtags genéricas, sem corporativês.",
+        "example": "[Sem acesso direto ao Instagram — refinar com screenshots]",
+        "estimated": true
+      },
+      {
+        "channel": "WhatsApp",
+        "actual_tone": "Funcional/neutro — responde dúvidas e pedidos sem copy ou personalidade de marca.",
+        "target_alignment": "parcial",
+        "drift_notes": "Canal ativo mas sem voz de marca. Oportunidade de implantar o tom 'de bairro' como diferencial percebido.",
+        "fix": "Saudação de boas-vindas descontraída + respostas rápidas com emojis selecionados + assinatura de fim de mensagem ('Qualquer coisa é só chamar — a Parioca tá aqui! 🛒').",
+        "example": "[Sem acesso direto — refinar com Thais ou Luiz]",
+        "estimated": true
+      },
+      {
+        "channel": "GMB",
+        "actual_tone": "Desconhecido — perfil pode estar incompleto ou sem descrição.",
+        "target_alignment": "nenhum",
+        "drift_notes": "Se perfil estiver em branco, o tom percebido é zero. Avaliações (se existirem) podem ter tom que não reflete a marca.",
+        "fix": "Descrição do GMB escrita no tom de bairro: 'Somos a Parioca — padaria, mercearia e tudo que você precisa sem sair do bairro. Produto fresco, atendimento de vizinho. Te esperamos!'",
+        "example": "[Sem acesso ao GMB — verificar ao confirmar perfil]",
+        "estimated": true
+      },
+      {
+        "channel": "Site",
+        "actual_tone": "Inexistente.",
+        "target_alignment": "nenhum",
+        "drift_notes": "Canal não existe. Quando criado (landing page), deve carregar o tom descontraído como principal diferencial vs grandes redes com comunicação formal.",
+        "fix": "Landing page com headline emocional da mensagem-chave aprovada: 'Chega, abre a geladeira e respira. A Parioca já resolveu.'",
+        "example": null,
+        "estimated": false
+      }
+    ],
+    "coherence_score": 18,
+    "coherence_note": "Score de 18/100 — crítico. A causa não é comunicação errada, é ausência de comunicação estruturada. O tom 'descontraído e de bairro' prometido no briefing não aparece em nenhum canal de forma consistente. Prioridade editorial imediata: definir os 3 templates de mensagem (Instagram legenda, WhatsApp saudação, GMB descrição) com tom de voz explícito antes de cadenciar qualquer canal."
+  },
+
+  "url_audit": [
+    {
+      "url": "https://www.instagram.com/parioca.padariaemercearia",
+      "purpose": "Perfil principal de redes sociais",
+      "status_expected": "Bio clara, link na bio funcional, últimas 9 postagens com identidade visual consistente",
+      "verify_checklist": [
+        "Bio menciona o que a loja faz e para quem?",
+        "Link na bio está ativo e direciona para endereço/WhatsApp?",
+        "Últimos 3 posts têm CTA para WhatsApp ou visita à loja?",
+        "Destaques têm categorias relevantes (horários, promoções, fidelidade)?",
+        "Frequência: quantos posts nos últimos 30 dias?"
+      ]
+    },
+    {
+      "url": "https://wa.me/5521980221052",
+      "purpose": "Canal principal de atendimento e retenção",
+      "status_expected": "WhatsApp Business configurado com saudação, ausência e respostas rápidas",
+      "verify_checklist": [
+        "Mensagem de boas-vindas está configurada com CTA de fidelidade?",
+        "Mensagem de ausência configurada para fora do horário?",
+        "Catálogo de produtos (ao menos 10 itens) está ativo?",
+        "Existe pelo menos 1 lista de transmissão criada?",
+        "Resposta rápida para endereço/horário está configurada?"
+      ]
+    },
+    {
+      "url": "Google: 'Parioca padaria [bairro]'",
+      "purpose": "Verificação do GMB e ranqueamento local",
+      "status_expected": "Perfil do Google Meu Negócio aparece na busca com foto, horário e avaliações",
+      "verify_checklist": [
+        "Perfil aparece na busca? (verificar no celular em modo anônimo)",
+        "Categoria principal está como 'Padaria' ou 'Supermercado'?",
+        "Fotos de produto e fachada estão presentes (mínimo 10)?",
+        "Horários estão corretos e atualizados?",
+        "Existe pelo menos 1 avaliação com resposta da loja?"
+      ]
+    }
+  ],
+
+  "quick_wins": [
+    {
+      "rank": 1,
+      "action": "Configurar e completar Google Meu Negócio com fotos reais (fachada + produtos âncora), horários precisos, categoria correta e descrição com palavras-chave locais",
+      "channel": "GMB",
+      "estimated_time_hours": 2.0,
+      "expected_impact": "Parioca passa a aparecer nas buscas 'padaria perto de mim' e 'mercearia [bairro]' — captura de demanda de ICP2 (veranistas) que hoje vai para zero.",
+      "responsible": "Operador (setup inicial) + Thais (upload de fotos no celular)"
+    },
+    {
+      "rank": 2,
+      "action": "Reescrever bio do Instagram e criar link na bio (Linktree ou similar) com: endereço + Google Maps, horários, WhatsApp direto, 'promoção da semana'",
+      "channel": "Instagram",
+      "estimated_time_hours": 1.0,
+      "expected_impact": "Visitante do perfil tem caminho claro para ação — reduz vazamento de ~70% para ~30% na etapa de Reconhecimento.",
+      "responsible": "Operador (setup) — Thais atualiza promoção semanal"
+    },
+    {
+      "rank": 3,
+      "action": "Configurar mensagem de boas-vindas no WhatsApp Business com convite para programa de fidelidade: 'Oi! Bem-vindo à Parioca 🎉 Já está no nosso programa? Cada compra vira ponto e você ganha pão francês gratuito. Me diz seu nome que cadastro agora!'",
+      "channel": "WhatsApp",
+      "estimated_time_hours": 0.5,
+      "expected_impact": "Todo novo contato no WhatsApp recebe proposta de valor imediata e CTA para cadastro no programa de fidelidade. Aumenta taxa de conversão de visitante para cadastrado.",
+      "responsible": "Operador (configuração) ou Thais (com orientação)"
+    },
+    {
+      "rank": 4,
+      "action": "Solicitar QR code de avaliação Google para o Luiz/Thais posicionarem no balcão do PDV. Script: 'Adorou a compra de hoje? Nos ajuda com uma avaliação rápida no Google — leva 30 segundos!'",
+      "channel": "GMB",
+      "estimated_time_hours": 0.5,
+      "expected_impact": "Meta de 15 avaliações em 30 dias — eleva ranqueamento local e cria prova social para veranistas que pesquisam antes de visitar.",
+      "responsible": "Operador (gerar QR code) + Thais/equipe (pedir no balcão)"
+    },
+    {
+      "rank": 5,
+      "action": "Definir e documentar os 3 templates de comunicação (Instagram legenda, WhatsApp mensagem semanal, GMB resposta a avaliação) com tom 'descontraído e de bairro' — antes de cadenciar qualquer canal",
+      "channel": "Todos",
+      "estimated_time_hours": 1.5,
+      "expected_impact": "Coerência de voz sobe de 18/100 para 55+/100 em 60 dias. Thais consegue produzir conteúdo sem depender de briefing toda semana — templates reduzem fricção de execução.",
+      "responsible": "Operador (criar templates) + Thais (executar)"
+    }
+  ],
+
+  "key_insight": {
+    "headline": "95% dos veranistas que pesquisam no celular ao chegar na região nunca encontram a Parioca — e R$0 de investimento resolveria isso em 2 horas.",
+    "context": "O GMB é o único canal que captura demanda no momento exato em que ela existe: Rafael (ICP2) abre o celular ao chegar na área de veraneio e pesquisa onde comprar gelo, cerveja e frios. Sem GMB, a Parioca não existe para ele neste momento — e a decisão de onde abastecer é tomada uma única vez, pelo primeiro resultado que aparecer. A exclusividade geográfica só funciona se o cliente descobrir a loja. O GMB é o mecanismo de descoberta que ainda não existe.",
+    "numbered_reasons": [
+      "(1) Evidência do vazamento: GMB com status desconhecido = ausência total nas buscas locais 'padaria/mercado perto de mim' para ICP2 que pesquisa no celular ao chegar na região.",
+      "(2) Causa-raiz: nenhum ponto de entrada digital está configurado para o momento de descoberta do veranista. Fluxo físico captura quem já sabe da loja — digital captura quem ainda não sabe.",
+      "(3) Quick win que destrava: 2 horas para configurar GMB completo com fotos, palavras-chave locais e horários = posição #1 nas buscas locais de padaria na área, sem concorrente para superar."
+    ],
+    "discussion_anchor": "Luiz ou Thais precisam reservar 2 horas esta semana para fotografar a fachada, o interior e os produtos âncora (gelo, cerveja, frios). Esse é o único bloqueio para o GMB ir ao ar. Antes de qualquer investimento em mídia paga, esta ação precisa estar feita — porque qualquer anúncio que direcionar tráfego local vai competir com o próprio GMB que não existe ainda."
+  },
+
+  "honesty_alert": "A Parioca não tem presença digital — tem vestígios de presença. Instagram com audiência mas sem copy, WhatsApp sem estrutura, GMB desconhecido, site inexistente. Isso não é um problema de qualidade de comunicação — é um problema de ausência de comunicação estruturada. A boa notícia: os três canais mais impactantes (GMB, Instagram bio, WhatsApp saudação) podem ser corrigidos em menos de 4 horas de esforço com custo zero. A má notícia: cada semana sem GMB ativo é um veranista que comprou em outra loja porque não encontrou a Parioca no celular."
+}

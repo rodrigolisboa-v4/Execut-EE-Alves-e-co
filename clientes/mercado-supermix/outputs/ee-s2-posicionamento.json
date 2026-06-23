@@ -1,0 +1,223 @@
+{
+  "client_name": "Mercado Super Mix",
+  "summary": "O Mercado Super Mix ocupa o território 'Proximidade + Frescor + Relacionamento' — o único espaço vazio no mapa competitivo de Arniqueira. PUV: 'O mercadinho do seu bairro onde você é conhecido pelo nome e o pão sai do forno todo dia'.",
+  "summary_headline": "Mercado Super Mix ocupa 'Proximidade + Frescor + Relacionamento' — o único território vazio em Arniqueira, com janela de 12–18 meses antes que Bellavia ou Dona Mercado cheguem com fidelização.",
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Território de marca",
+      "value": "Proximidade + Frescor + Relacionamento",
+      "subtext": "3 palavras que nenhum concorrente direto combina",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Concorrente #1 — território",
+      "value": "Ultrabox: Preço + Volume",
+      "subtext": "Disputa o quadrante inferior; Super Mix não compete aqui",
+      "tone": "blue"
+    },
+    {
+      "category": "competicao",
+      "label": "Concorrente #2 — território",
+      "value": "Dona Mercado: Conveniência + Premium",
+      "subtext": "Delivery e app; impessoal por desenho",
+      "tone": "blue"
+    },
+    {
+      "category": "janela",
+      "label": "Janela de oportunidade",
+      "value": "12–18 meses",
+      "subtext": "Antes que app + fidelização de rede cheguem a Arniqueira",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "ICP principal",
+      "value": "Cláudia, 41 anos, 3–5x/semana",
+      "subtext": "Aceita pagar +10–15% por frescor + atendimento próximo",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Pior cenário",
+      "value": "Tentar competir com preço do Ultrabox",
+      "subtext": "Suicídio estratégico: perde diferencial e margem ao mesmo tempo",
+      "tone": "red"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "O quadrante 'Alto relacionamento + Frescor' está vazio — só o Super Mix pode ocupar, porque nenhum concorrente multi-unidade ou atacarejo consegue replicar atendimento pessoal + padaria artesanal no miolo do bairro."
+    },
+    {
+      "category": "contexto",
+      "text": "A mensagem 'Tudo fresco. Todo dia.' aprovada na Semana 1 já ancora o território de frescor. O trabalho agora é acrescentar 'proximidade' e 'relacionamento' para torná-la única e defensável."
+    },
+    {
+      "category": "ameaca",
+      "text": "A Dona Mercado e a Bellavia estão no quadrante superior-direito (Digital + Frescor). Se ativarem fidelização agressiva para Arniqueira, o espaço vazio do Super Mix encolhe. A janela é finita."
+    },
+    {
+      "category": "acao",
+      "text": "O posicionamento exige que o Instagram pare de comunicar 'ofertão' (tom do Ultrabox) e passe a comunicar 'pão quentinho saindo do forno agora' + 'Vinícius te conhece pelo nome'. Mudança de tom urgente."
+    },
+    {
+      "category": "acao",
+      "text": "A PUV 'O mercadinho do seu bairro onde você é conhecido pelo nome e o pão sai do forno todo dia' não pode ser dita por nenhum concorrente sem mentir. Isso é a defesa estratégica do Super Mix."
+    }
+  ],
+  "positioning_map": {
+    "axis_x": "Relacionamento pessoal / Proximidade de bairro → Escala digital / App / Rede",
+    "axis_y": "Preço / Volume / Atacarejo → Frescor / Experiência / Premium",
+    "client_position": "Quadrante superior-esquerdo: Alto relacionamento + Frescor / Experiência de bairro",
+    "justification": "O Super Mix tem localização no miolo de Arniqueira (impossível de replicar), padaria própria (frescor diário), atendimento pelo nome (relacionamento) e GMB 4,9/5 (prova social). Nenhum concorrente direto combina os 3. Ultrabox é inferior (preço/volume). Dona Mercado e Bellavia são superiores-direita (digital/frescor) mas sem relacionamento pessoal. O quadrante superior-esquerdo é o único vazio.",
+    "competitor_positions": [
+      {
+        "name": "Ultrabox",
+        "quadrant": "Inferior-esquerdo: Baixo relacionamento + Preço / Volume"
+      },
+      {
+        "name": "Dona Mercado",
+        "quadrant": "Superior-direito: Médio relacionamento + Frescor / Premium / Delivery"
+      },
+      {
+        "name": "Bellavia",
+        "quadrant": "Superior-direito: Baixo relacionamento + Médio preço / Digitalização / App"
+      },
+      {
+        "name": "Grandes redes (Carrefour, PA)",
+        "quadrant": "Inferior-direito: Baixo relacionamento + Preço / Volume / Escala"
+      }
+    ]
+  },
+  "positioning_statements": [
+    {
+      "label": "A: O Vizinho de Confiança",
+      "statement": "Para a família de Arniqueira que faz compra de reposição 3–5 vezes por semana, o Mercado Super Mix é o mercadinho de bairro que resolve o jantar em 10 minutos a pé, porque está no miolo das quadras, tem pão fresquinho saindo do forno todo dia e o Vinícius te conhece pelo nome.",
+      "justification": "Direção que aposta tudo em proximidade + relacionamento + frescor. Elimina completamente a briga de preço com o Ultrabox. Alinha com o JTBD funcional e emocional da Cláudia. É o território mais defensável.",
+      "bet": "Que a Cláudia valoriza mais 'ser conhecida pelo nome' e 'pão quentinho' do que economizar R$ 5 no quilo da carne.",
+      "risk": "Se o Vinícius não conseguir sustentar o atendimento pessoal à medida que a loja cresce (de R$ 400k para R$ 700k/mês), o diferencial se desgasta. Precisa de plano de escalada do atendimento."
+    },
+    {
+      "label": "B: O Frescor do Bairro",
+      "statement": "Para a família de Arniqueira que se importa com comida de verdade, o Mercado Super Mix é o supermercado de bairro que entrega hortifrúti, açougue e padaria frescos todos os dias, porque compra de reposição não precisa ser industrializada — pode ser fresca, próxima e sem fila.",
+      "justification": "Direção que aposta em frescor como diferenciador principal. Ancora a mensagem 'Tudo fresco. Todo dia.' com evidência real (padaria, açougue, hortifrúti). É mais fácil de comunicar visualmente (fotos de produto).",
+      "bet": "Que a Cláudia aceita pagar +10–15% por produtos frescos e de qualidade, desde que saiba que são frescos antes de ir à loja.",
+      "risk": "A Dona Mercado já comunica hortifrúti + adega + padaria. Se a comunicação de frescor do Super Mix não for mais autêntica e próxima, pode parecer cópia barata da Dona Mercado."
+    },
+    {
+      "label": "C: O Especialista em Sacolinha",
+      "statement": "Para a família de Arniqueira que não quer sair do bairro para repor a geladeira, o Mercado Super Mix é o especialista em compra de reposição rápida, porque entende que você não precisa de 40 itens — precisa de carne fresca, pão quentinho e fruta sem murcha, agora.",
+      "justification": "Direção que aposta em especialização no comportamento 'sacolinha'. Posiciona o Super Mix como o anti-atacarejo: 'não fazemos compra de volume, fazemos reposição de qualidade'. É provocativo e diferencia do Ultrabox de forma clara.",
+      "bet": "Que a Cláudia se identifica com o termo 'sacolinha' e valoriza a especialização em reposição rápida sobre a variedade de um hipermercado.",
+      "risk": "O termo 'sacolinha' pode soar pejorativo se não for comunicado com cuidado. Parecer pequeno demais pode afastar clientes que querem percepção de 'supermercado completo'."
+    }
+  ],
+  "chosen_statement": "Para a família de Arniqueira que faz compra de reposição 3–5 vezes por semana, o Mercado Super Mix é o mercadinho de bairro que resolve o jantar em 10 minutos a pé, porque está no miolo das quadras, tem pão fresquinho saindo do forno todo dia e o Vinícius te conhece pelo nome.",
+  "puv": "O mercadinho do seu bairro onde você é conhecido pelo nome e o pão sai do forno todo dia.",
+  "canvas_4p": {
+    "product": {
+      "delivers": "Não vendemos produtos de supermercado — vendemos 'resolver o jantar da família sem sair do bairro, com comida de verdade e de qualidade'. O que a Cláudia compra é tempo, praticidade e a sensação de cuidar bem da família.",
+      "transformation": "ANTES: A Cláudia chega às 18h, percebe que não tem carne, pega o carro, vai à Dona Mercado ou abre o iFood, gasta 40 minutos, paga mais caro ou recebe produto industrializado. DEPOIS: Ela manda uma mensagem no WhatsApp do Super Mix ('tem filé mignon hoje?'), recebe resposta em 2 minutos, anda 5 minutos, compra carne fresca + pão quentinho + fruta, resolve o jantar em 15 minutos e ainda é chamada de 'dona Cláudia' no caixa.",
+      "doesnt_deliver": "Não fazemos compra de volume/abastecimento do mês — quem quer 40 itens e preço de atacado vai para o Ultrabox. Não fazemos delivery estruturado (ainda) — quem não pode sair de casa vai para a Dona Mercado. Não prometemos ser o mais barato — prometemos ser o mais próximo e o mais fresco."
+    },
+    "price": {
+      "positioning": "mid-market",
+      "justification": "O Super Mix não é o mais barato (Ultrabox ganha) nem o mais caro (Dona Mercado entrega). É o preço justo de bairro para quem valoriza frescor + proximidade + atendimento. Na comunicação: 'Aqui você paga pelo que é fresco e pelo atendimento que te conhece. Para compra de volume, o atacado é melhor escolha mesmo.'",
+      "anchoring": "Ancoragem pelo custo de ir ao atacarejo: 'No Ultrabox você economiza no quilo, mas gasta 30 minutos de carro + fila + estacionamento. Aqui você economiza tempo e ainda leva pão quentinho.'"
+    },
+    "place": {
+      "main_channel": "Google Meu Negócio + Instagram Stories (orgânico)",
+      "main_channel_justification": "A Cláudia descobre o Super Mix via busca local ('mercado perto de mim') ou via Instagram (stories de 'chegou hoje'). O GMB é o canal de aquisição orgânica de custo zero com o maior ROI. O Instagram Stories é o canal de retenção que cria o hábito diário de verificar o estoque.",
+      "support_channel": "WhatsApp Business (lista de transmissão + catálogo)",
+      "avoid_channels": [
+        {
+          "channel": "TikTok",
+          "reason": "ICP é 32–50 anos, mãe, compra de reposição. TikTok não é canal de decisão de supermercado para esse perfil. Budget e esforço de criação seriam desperdiçados."
+        },
+        {
+          "channel": "Google Ads (Search pagos)",
+          "reason": "Sem site, sem landing page, sem pixel. Investir em Google Ads antes de ter GMB otimizado e WhatsApp Business é desperdiçar orçamento. O GMB orgânico resolve 80% da descoberta local sem custo."
+        },
+        {
+          "channel": "iFood / delivery apps",
+          "reason": "Comissão de 20–30% inviabiliza margem de supermercado de bairro. Sem estrutura de logística dedicada, delivery por app é prejuízo. Delivery artesanal via WhatsApp para raio 1km é alternativa de custo zero."
+        }
+      ]
+    },
+    "promotion": {
+      "tone": "Próximo, informal, pessoal — como o Vinícius fala com a Cláudia no caixa. 'Oi, dona Cláudia, chegou filé mignon hoje, passa cedo!' Não é corporativo, não é atacarejo, não é premium distante. É vizinho de bairro que te conhece.",
+      "top_funnel_message": "Você não precisa sair do bairro para comprar comida de verdade. O pão saiu do forno às 7h, a carne está fresca e a fruta não tá murcha. Aqui é a 5 minutos da sua casa.",
+      "bottom_funnel_message": "Manda mensagem no WhatsApp que a gente separa o que você precisa. Ou passa aqui — a gente te conhece pelo nome e já sabe o que você gosta."
+    }
+  },
+  "brand_territory": {
+    "three_words": [
+      "Proximidade",
+      "Frescor",
+      "Relacionamento"
+    ],
+    "description": "O Mercado Super Mix é o mercadinho que mora no mesmo bairro que você. Não é uma rede que 'tem uma unidade aí'. É o lugar onde o dono te conhece pelo nome, sabe o que você gosta e tem pão quentinho saindo do forno quando você passa. Frescor não é promessa — é rotina. Relacionamento não é estratégia — é o jeito de ser do bairro.",
+    "competitor_territories": [
+      {
+        "competitor": "Ultrabox",
+        "territory": "Preço + Volume + Atacarejo"
+      },
+      {
+        "competitor": "Dona Mercado",
+        "territory": "Conveniência + Premium + Delivery"
+      },
+      {
+        "competitor": "Bellavia",
+        "territory": "Digital + Escala + App"
+      }
+    ],
+    "availability_justification": "Nenhum concorrente direto ocupa 'Proximidade + Frescor + Relacionamento'. O Ultrabox é preço (não relacionamento). A Dona Mercado é delivery premium (não proximidade real de bairro). A Bellavia é app e escala (não relacionamento pessoal). O Super Mix é o único que pode sustentar as 3 palavras com evidência real: localização no miolo, padaria própria, Vinícius pelo nome."
+  },
+  "taglines": [
+    {
+      "tagline": "Tudo fresco. Todo dia. Do jeito que família precisa.",
+      "tone": "Emocional + próximo",
+      "justification": "Tagline aprovada na Semana 1 (persona-icp). Ancora o diferencial de frescor e evita briga de preço. É a mais madura e testada com o ICP.",
+      "best_use": "Criativos de anúncio Meta, embalagem da padaria, posts de produto, stories diários"
+    },
+    {
+      "tagline": "Seu mercadinho. Aqui te conhecem pelo nome.",
+      "tone": "Social + identitário",
+      "justification": "Ativa o Job Social da Cláudia (ser reconhecida no bairro) e o diferencial de relacionamento pessoal. É impossível de replicar por redes. Cria identidade de comunidade.",
+      "best_use": "Campanha de fidelização, avaliação Google Maps, WhatsApp de boas-vindas, comunicação de CRM"
+    },
+    {
+      "tagline": "A 5 minutos de casa. Com pão quentinho e carne fresca.",
+      "tone": "Funcional + provocativo",
+      "justification": "Ataca diretamente o Job Funcional (urgência do fim do dia + proximidade). O 'pão quentinho' é gatilho de frequência diária. O '5 minutos' é prova de proximidade real.",
+      "best_use": "Anúncios Google (busca local), bio Instagram, sinalização externa da loja, encarte semanal"
+    }
+  ],
+  "recommended_tagline": "Tudo fresco. Todo dia. Do jeito que família precisa.",
+  "operator_direction": {
+    "strongest_differential": "Localização no miolo + atendimento pelo nome + padaria própria (combinação intransferível)",
+    "desired_position": "Quadrante superior-esquerdo: Alto relacionamento + Frescor — único espaço vazio no mapa competitivo",
+    "positioning_restrictions": [
+      "Não quer ser associado a atacarejo (sem vermelho agressivo, sem tom de 'ofertão')",
+      "Não quer parecer pequeno demais — busca sofisticação sutil",
+      "Não quer brigar por preço — consciente de que não ganha do Ultrabox"
+    ],
+    "desired_tone": "Próximo, informal, pessoal — 'vizinho de bairro que te conhece', com profissionalismo sutil"
+  },
+  "key_insight": {
+    "headline": "Território 'Proximidade + Frescor + Relacionamento' está vazio por 12–18 meses — depois, app + fidelização de rede pode fechar a janela.",
+    "context": "Nenhum concorrente direto ocupa o território de 'mercadinho de bairro com relacionamento pessoal'. A Dona Mercado e a Bellavia estão no quadrante digital/conveniência. O Ultrabox é puro preço. O Super Mix é o único que pode ser 'o vizinho que te conhece'. Mas a janela é finita: se a Bellavia lançar programa de fidelização para Arniqueira ou a Dona Mercado expandir delivery para o miolo das quadras, o espaço vazio encolhe. O relacionamento pessoal é um ativo que precisa ser 'digitalizado' (WhatsApp, GMB, stories) para escalar antes que a concorrência chegue.",
+    "numbered_reasons": [
+      "(1) Ultrabox, Dona Mercado e Bellavia já têm programas de fidelização ou app — o Super Mix é o único sem canal de retenção digital.",
+      "(2) A janela fecha quando o cliente começa a receber notificação de promoção no celular do concorrente antes de decidir onde comprar.",
+      "(3) O Super Mix já tem 4 anos de relacionamento construído fisicamente — só precisa transportar para o digital. Isso é vantagem de tempo que não se recupera."
+    ],
+    "discussion_anchor": "O Vinícius precisa decidir esta semana: ou o Super Mix se posiciona como 'o mercadinho do bairro que te conhece' e investe em WhatsApp + GMB + stories para escalar esse relacionamento, ou continua impulsionando encartes de preço e compete com o Ultrabox num jogo que não pode ganhar. O posicionamento escolhido implica parar de ser invisível no digital.",
+    "feasibility": "alta"
+  },
+  "honesty_alert": "O território 'Relacionamento' é real hoje, mas frágil. Com o crescimento de R$ 400k para R$ 700k/mês, o Vinícius não vai conseguir atender todo mundo pelo nome sozinho. O diferencial de relacionamento precisa ser 'sistematizado' (WhatsApp com nome, GMB com respostas pessoais, stories com o rosto do Vinícius) para escalar sem depender da presença física do dono em 100% das interações. Se não fizer isso, o território 'relacionamento' vira memória e não diferencial.",
+  "completed_at": "2026-06-16T00:00:00Z"
+}

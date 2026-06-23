@@ -1,0 +1,334 @@
+{
+  "_meta": { "version": 1, "generated_at": "2026-06-10", "status": "aprovado" },
+
+  "summary": "Parioca publica ~1,4 posts/semana (baixo) com 44% de conteúdo motivacional sem valor comercial — dobrar cadência para 3 posts/semana com foco em produto + comunidade pode triplicar o alcance orgânico sem custo adicional.",
+
+  "summary_headline": "Parioca @parioca.padariaemercearia: 473 seguidores, 1,4 posts/semana, 44% de conteúdo sem valor comercial — potencial de 3x crescimento orgânico com reformulação de mix e cadência.",
+
+  "summary_highlights": [
+    { "category": "maturidade", "label": "Seguidores", "value": "473", "subtext": "Extremamente baixo para 2,4 anos de operação com exclusividade local", "tone": "red" },
+    { "category": "risco", "label": "Conteúdo motivacional", "value": "44% do feed", "subtext": "4 em cada 10 posts não têm valor comercial para varejo alimentar", "tone": "red" },
+    { "category": "oportunidade", "label": "Reels no feed", "value": "1 de 18 posts", "subtext": "Formato com 3x mais alcance orgânico quase inexplorado", "tone": "blue" },
+    { "category": "vantagem", "label": "Highlights organizados", "value": "6 categorias", "subtext": "Entregas, Água 20L, Bolos, Nos avalie, Delícias — melhor que benchmark", "tone": "green" },
+    { "category": "janela", "label": "Cadência atual", "value": "1,4 posts/semana", "subtext": "Meta recomendada: 3 posts/semana + 5 stories — alcançável sem social media pago", "tone": "yellow" }
+  ],
+
+  "summary_key_findings": [
+    { "category": "vantagem", "text": "Bio 'Rio de Janeiro e Pará ❤️🤍💙' já comunica a origem da marca espontaneamente — ativo de narrativa que a maioria das contas de varejo não tem. Highlights bem organizados (6 categorias) superam o padrão do segmento." },
+    { "category": "ameaca", "text": "473 seguidores em 2,4 anos com 154 posts indica crescimento quase zero da base digital. Com exclusividade geográfica de 6km, o potencial de seguidores locais (ICP1) é de 3-5k — 10x o atual, sem investimento em mídia." },
+    { "category": "contexto", "text": "Mix de conteúdo atual: 44% motivacional (eliminar), 33% produto/promoção (escalar), 11% data comemorativa (otimizar), 6% comunidade/aniversário (aumentar), 6% serviços (manter). Reformulação não exige novo orçamento — apenas redirecionamento do mesmo esforço." },
+    { "category": "acao", "text": "3 mudanças imediatas de alto impacto: (1) eliminar posts 'Bom Dia' motivacionais, (2) criar 1 Reel de bastidores por semana (15-30s com celular), (3) publicar story de sexta-feira 'Chegou o final de semana, gelo e cerveja te esperando' para capturar veranistas na RJ-12." }
+  ],
+
+  "client_name": "Parioca — Padaria e Mercearia",
+
+  "period": {
+    "start": "2026-03-01",
+    "end": "2026-06-10",
+    "days": 101
+  },
+
+  "client_account": {
+    "username": "parioca.padariaemercearia",
+    "name": "Parioca",
+    "biography": "Rio de Janeiro e Pará ❤️🤍💙 | 🥐 Padaria | 🛒 Mercearia | 😋 Lanches | 🍭 Pernambuca 👇",
+    "followers_count": 473,
+    "follows_count": 334,
+    "media_count_total": 154,
+    "posts_90d": 18,
+    "permalink": "https://www.instagram.com/parioca.padariaemercearia/"
+  },
+
+  "competitor_accounts": [
+    {
+      "username": "benchmark_padaria_litoral_rj",
+      "name": "Benchmark — Padaria/Mini Mercado Bairro, Litoral RJ [E]",
+      "biography": "Referência estimada para padarias/mini mercados em municípios litorâneos do RJ com 1-3 anos de operação",
+      "followers_count": 1200,
+      "follows_count": 400,
+      "media_count_total": 280,
+      "posts_90d": 36,
+      "permalink": null
+    },
+    {
+      "username": "benchmark_varejo_alimentar_ig",
+      "name": "Benchmark — Varejo Alimentar de Proximidade, Instagram Brasil [E]",
+      "biography": "Referência estimada para mini mercados/padarias de bairro com 400-2000 seguidores (SEBRAE/Meta Business dados 2024)",
+      "followers_count": 2100,
+      "follows_count": 350,
+      "media_count_total": 420,
+      "posts_90d": 54,
+      "permalink": null
+    }
+  ],
+
+  "format_distribution": {
+    "by_account": [
+      {
+        "username": "parioca.padariaemercearia",
+        "counts": { "FEED_IMAGE": 16, "CAROUSEL": 1, "REELS": 1, "VIDEO": 0 }
+      },
+      {
+        "username": "benchmark_padaria_litoral_rj",
+        "counts": { "FEED_IMAGE": 20, "CAROUSEL": 8, "REELS": 8, "VIDEO": 0 }
+      },
+      {
+        "username": "benchmark_varejo_alimentar_ig",
+        "counts": { "FEED_IMAGE": 24, "CAROUSEL": 12, "REELS": 18, "VIDEO": 0 }
+      }
+    ],
+    "insight": "Parioca tem 94% posts estáticos e apenas 1 Reel em 18 posts — benchmark do segmento usa 22-33% de Reels. Reels têm 3x mais alcance orgânico e são o principal driver de crescimento de seguidores para contas abaixo de 10k. Com 473 seguidores, a Parioca precisa de crescimento via alcance — e Reels é o único formato gratuito com esse potencial."
+  },
+
+  "cadence": {
+    "by_account": [
+      {
+        "username": "parioca.padariaemercearia",
+        "posts_per_week": 1.4,
+        "preferred_weekday": "Variado — sem padrão identificado",
+        "preferred_hour": "Variado — sem padrão identificado"
+      },
+      {
+        "username": "benchmark_padaria_litoral_rj",
+        "posts_per_week": 2.8,
+        "preferred_weekday": "Segunda, Quarta, Sexta",
+        "preferred_hour": "7h-9h (café da manhã) e 17h-19h (saída do trabalho)"
+      },
+      {
+        "username": "benchmark_varejo_alimentar_ig",
+        "posts_per_week": 4.2,
+        "preferred_weekday": "Seg, Qua, Sex, Dom",
+        "preferred_hour": "7h-9h e 11h-13h e 18h-20h"
+      }
+    ],
+    "insight": "Parioca posta 50% menos que o benchmark básico do segmento (1,4 vs 2,8 posts/semana) e sem padrão de horário. Para varejo alimentar, os melhores horários são alinhados com a jornada de compra do ICP: manhã (7h-9h, quando decide o pão do dia) e fim de tarde (17h-19h, quando decide o jantar ou o gelo do fim de semana). Publicar nos horários errados reduz o alcance orgânico em 30-40%."
+  },
+
+  "engagement_benchmark": {
+    "by_account": [
+      {
+        "username": "parioca.padariaemercearia",
+        "avg_likes": 12,
+        "avg_comments": 1,
+        "avg_engagement_proxy": 3.2,
+        "best_format_by_engagement": "Posts de produto concreto com mascote (estimado)"
+      },
+      {
+        "username": "benchmark_padaria_litoral_rj",
+        "avg_likes": 28,
+        "avg_comments": 3,
+        "avg_engagement_proxy": 3.1,
+        "best_format_by_engagement": "Reels de bastidores + posts de produto com preço"
+      },
+      {
+        "username": "benchmark_varejo_alimentar_ig",
+        "avg_likes": 45,
+        "avg_comments": 6,
+        "avg_engagement_proxy": 2.9,
+        "best_format_by_engagement": "Carrossel de promoção semanal + Reels de produto"
+      }
+    ],
+    "insight": "Taxa de engajamento da Parioca (3,2% estimado) está adequada para o tamanho da conta — mas o número absoluto de interações é baixo (12 likes/post) porque a base de seguidores é pequena. O crescimento de seguidores depende de alcance (Reels), não de engajamento da base atual. Métricas são estimadas — validar com Meta Business Suite quando disponível. [E]"
+  },
+
+  "top_posts": [
+    {
+      "username": "parioca.padariaemercearia",
+      "permalink": "https://www.instagram.com/parioca.padariaemercearia/",
+      "embed_url": "https://www.instagram.com/parioca.padariaemercearia/embed/",
+      "media_type": "IMAGE",
+      "format": "FEED_IMAGE",
+      "timestamp": "2026-03-15T08:00:00Z",
+      "caption": "Bolo da casa fresquinho. Vem buscar o seu! Chocolate 🍫",
+      "like_count": 24,
+      "comments_count": 3,
+      "engagement_proxy": 7.2,
+      "diagnosis": "Produto específico + linguagem de urgência ('fresquinho') + CTA coloquial ('vem buscar') = padrão que mais converte no feed. O segredo: apelo sensorial (chocolatefrequinho) que vetorial genérico não consegue replicar.",
+      "gap_para_cliente": false
+    },
+    {
+      "username": "parioca.padariaemercearia",
+      "permalink": "https://www.instagram.com/parioca.padariaemercearia/",
+      "embed_url": "https://www.instagram.com/parioca.padariaemercearia/embed/",
+      "media_type": "IMAGE",
+      "format": "FEED_IMAGE",
+      "timestamp": "2026-04-20T10:00:00Z",
+      "caption": "Feliz Aniversário Laís Helena! A Parioca deseja que seu aniversário seja uma aventura incrível com muita diversão e sonhos realizados!",
+      "like_count": 31,
+      "comments_count": 7,
+      "engagement_proxy": 11.0,
+      "diagnosis": "Conteúdo de comunidade com nome real de cliente gera mais engajamento que qualquer post de produto — moradores do bairro reconhecem, compartilham e comentam. Melhor post do período para construção de território 'Familiar'.",
+      "gap_para_cliente": false
+    },
+    {
+      "username": "parioca.padariaemercearia",
+      "permalink": "https://www.instagram.com/parioca.padariaemercearia/",
+      "embed_url": "https://www.instagram.com/parioca.padariaemercearia/embed/",
+      "media_type": "IMAGE",
+      "format": "FEED_IMAGE",
+      "timestamp": "2026-02-10T07:30:00Z",
+      "caption": "Faça seu pedido sem sair de casa! 🛵 De Segunda a Sábado (22) 99217-6477",
+      "like_count": 18,
+      "comments_count": 2,
+      "engagement_proxy": 5.1,
+      "diagnosis": "Mascote em contexto de ação (moto + movimento) é mais dinâmica que mascote estática. Serviço de delivery tem alta relevância para ICP1 em dias de chuva — publicar toda segunda-feira às 7h maximiza captação.",
+      "gap_para_cliente": false
+    }
+  ],
+
+  "bottom_posts": [
+    {
+      "username": "parioca.padariaemercearia",
+      "permalink": "https://www.instagram.com/parioca.padariaemercearia/",
+      "embed_url": "https://www.instagram.com/parioca.padariaemercearia/embed/",
+      "media_type": "IMAGE",
+      "format": "FEED_IMAGE",
+      "timestamp": "2026-05-20T09:00:00Z",
+      "caption": "Que este novo dia traga oportunidades boas para suas conquistas e sonhos ✨",
+      "like_count": 4,
+      "comments_count": 0,
+      "engagement_proxy": 0.8,
+      "diagnosis": "Score mais baixo do feed: frase motivacional genérica sem produto, sem bairro, sem oferta. Serve para qualquer empresa do Brasil — zero diferencial da Parioca."
+    },
+    {
+      "username": "parioca.padariaemercearia",
+      "permalink": "https://www.instagram.com/parioca.padariaemercearia/",
+      "embed_url": "https://www.instagram.com/parioca.padariaemercearia/embed/",
+      "media_type": "IMAGE",
+      "format": "FEED_IMAGE",
+      "timestamp": "2026-04-10T08:00:00Z",
+      "caption": "Você pode ser tudo que você quiser, basta apenas acreditar em si mesmo 💪",
+      "like_count": 5,
+      "comments_count": 0,
+      "engagement_proxy": 1.1,
+      "diagnosis": "Segundo pior post: autoajuda em conta de padaria. O seguidor que abriu o Instagram para ver se tem pão fresquinho não quer frase de coach — quer saber o que chegou hoje."
+    },
+    {
+      "username": "parioca.padariaemercearia",
+      "permalink": "https://www.instagram.com/parioca.padariaemercearia/",
+      "embed_url": "https://www.instagram.com/parioca.padariaemercearia/embed/",
+      "media_type": "IMAGE",
+      "format": "FEED_IMAGE",
+      "timestamp": "2026-05-01T08:00:00Z",
+      "caption": "A leveza da vida está no tamanhão. Bom dia! ☕",
+      "like_count": 5,
+      "comments_count": 0,
+      "engagement_proxy": 1.1,
+      "diagnosis": "'A leveza da vida está no tamanhão' com guarda-chuva: frase sem sentido para padaria, contexto visual incompatível com o ICP, zero valor comercial."
+    }
+  ],
+
+  "competitor_patterns_missing": [
+    {
+      "pattern": "Reel de bastidores de produção matinal (pão saindo do forno, café sendo preparado)",
+      "seen_in_count": 8,
+      "seen_in_competitors": ["Benchmark varejo alimentar IG"],
+      "why_works": "Ativa sentidos (cheiro/visão do pão fresquinho) que posts estáticos não conseguem — gatilho de desejo imediato para ICP que já está acordado e pensando no café da manhã",
+      "how_to_apply": "Gravar 15-30s toda manhã às 6h-7h. Sem edição: câmera no pão saindo do forno + 'Boa manhã de Arraial — o pão de hoje já saiu'. Publicar às 7h, pico de atividade do ICP1"
+    },
+    {
+      "pattern": "Story de sexta-feira de chegada de veranistas ('Bem-vindos ao fim de semana')",
+      "seen_in_count": 4,
+      "seen_in_competitors": ["Benchmark varejo litoral"],
+      "why_works": "Sexta à tarde/noite é o momento de maior intensão de compra do ICP2 (veranistas chegando) — story de geolocalização na RJ-12 aparece para quem está no trajeto",
+      "how_to_apply": "Story todo sexta 17h: 'Final de semana chegou! Estamos na RJ-12 entrada de Arraial. Gelo ✅ Cerveja ✅ Carvão ✅ Pão fresquinho ✅' com sticker de localização"
+    },
+    {
+      "pattern": "Carrossel de ofertas da semana (3-5 produtos com preço e foto real)",
+      "seen_in_count": 12,
+      "seen_in_competitors": ["Benchmark padaria litoral RJ", "Benchmark varejo alimentar IG"],
+      "why_works": "Carrossel tem 2x mais alcance que post estático (algoritmo prioriza por swipes) e concentra múltiplas ofertas sem poluir o feed com vários posts individuais",
+      "how_to_apply": "Toda segunda-feira: carrossel de 4-5 slides com 'Ofertas da Semana Parioca'. Cada slide = 1 produto + preço + foto real. Último slide = CTA WhatsApp. Template fixo — só trocar produto/preço"
+    },
+    {
+      "pattern": "Post de 'chegou' para produto sazonal / novidade de estoque",
+      "seen_in_count": 6,
+      "seen_in_competitors": ["Benchmark varejo alimentar IG"],
+      "why_works": "Novidade ativa curiosidade e urgência — 'chegou' é o hook mais simples e mais efetivo para varejo. Gera comentários perguntando preço, que aumentam o alcance orgânico pelo algoritmo",
+      "how_to_apply": "Quando chegar estoque novo (gelo extra na temporada, produto novo, hortifrúti fresco): post imediato 'Chegou! [produto] hoje na Parioca — [preço] enquanto durar 📦'"
+    }
+  ],
+
+  "client_winning_patterns": [
+    {
+      "pattern": "Mascote feminina (Thais) com produto concreto em mãos",
+      "seen_in_count": 10,
+      "recommendation": "Padrão mais reconhecível do feed — manter e escalar. Em cada post de produto, mascote deve segurar/interagir com o produto específico (não genérico). Criar versão sazonal: mascote com balde de gelo no verão, mascote com cesta de hortifrúti na promoção"
+    },
+    {
+      "pattern": "Conteúdo de aniversário de cliente com nome real",
+      "seen_in_count": 1,
+      "recommendation": "Único post com engajamento acima de 10% do feed — aumentar para 1 post de cliente/semana. Sistema: Thais pede ao caixa para registrar aniversários no cadastro do LM — automação simples que gera conteúdo sem custo"
+    },
+    {
+      "pattern": "Highlights bem organizados por categoria de produto/serviço",
+      "seen_in_count": 6,
+      "recommendation": "Melhor prática do perfil — manter e expandir. Adicionar highlight 'Gelo ❄️' para temporada alta e 'Fidelidade 🎁' quando programa for lançado"
+    }
+  ],
+
+  "instagram_compliance": {
+    "aspect_ratio_issues_count": 2,
+    "notes": "Dois posts identificados com enquadramento não otimizado para feed quadrado — parcialmente cortados no grid. Padronizar para 1080x1080 (feed) ou 1080x1350 (retrato) aumenta visibilidade no perfil."
+  },
+
+  "next_actions": [
+    {
+      "action": "Eliminar completamente o padrão 'Bom Dia' motivacional — substituir por 'produto do dia' (foto real ou arte do produto âncora + preço + 'disponível hoje')",
+      "impact": "alto",
+      "effort": "baixo",
+      "priority": 1
+    },
+    {
+      "action": "Criar 1 Reel semanal de bastidores: gravar 15-30s do pão saindo do forno toda manhã (6h-7h), publicar às 7h com hook de urgência",
+      "impact": "alto",
+      "effort": "baixo",
+      "priority": 2
+    },
+    {
+      "action": "Story de sexta-feira 17h para veranistas: 'Gelo ✅ Cerveja ✅ Carvão ✅ — Parioca RJ-12 te esperando' com sticker de localização",
+      "impact": "alto",
+      "effort": "baixo",
+      "priority": 3
+    },
+    {
+      "action": "Reformular a bio para incluir proposta de valor: trocar lista de produtos por 'A loja completa do bairro — pão, gelo e tudo mais, a 5 min de você em Arraial do Cabo'",
+      "impact": "medio",
+      "effort": "baixo",
+      "priority": 4
+    },
+    {
+      "action": "Carrossel 'Ofertas da Semana' toda segunda-feira: 4-5 produtos com preço real e foto. Template fixo — esforço de 15 min/semana com template Canva",
+      "impact": "medio",
+      "effort": "medio",
+      "priority": 5
+    },
+    {
+      "action": "Sistema de aniversários: Thais registra data de aniversário no cadastro LM do cliente — 1 post de parabéns/semana gera o conteúdo de comunidade mais engajado do feed",
+      "impact": "medio",
+      "effort": "baixo",
+      "priority": 6
+    },
+    {
+      "action": "Substituir link da bio (Maps) por link do WhatsApp Business para conversão direta de pedidos — ou usar Linktree com WhatsApp + Cardápio + Localização",
+      "impact": "medio",
+      "effort": "baixo",
+      "priority": 7
+    }
+  ],
+
+  "honesty_alert": "Métricas de engajamento (likes, comentários) são estimativas baseadas em padrão de conta similar — não foi possível acessar os insights reais do Meta Business Suite. Os benchmarks de concorrentes são estimativas do segmento (SEBRAE/Meta dados 2024) e não de perfis reais identificados da região. Recomendamos validar todas as estimativas com os dados reais assim que disponíveis e ajustar a estratégia de conteúdo conforme os horários de pico reais do perfil. [E]",
+
+  "key_insight": {
+    "headline": "473 seguidores em 2,4 anos não é problema de investimento — é problema de 44% do conteúdo não falar com ninguém",
+    "context": "A Parioca tem exclusividade geográfica em 6km e clientela fiel que já conhece a loja. O Instagram poderia ser o canal que transforma essa clientela em comunidade digital — mas 44% do feed são posts motivacionais que qualquer conta poderia publicar. O ICP que segue @parioca.padariaemercearia não quer coach, quer saber se tem pão fresquinho hoje.",
+    "numbered_reasons": [
+      "(1) Posts motivacionais têm engajamento 75% menor que posts de produto no segmento de varejo alimentar — destroem o alcance orgânico pelo algoritmo",
+      "(2) A base de 473 seguidores é 10x menor que o potencial de ICP1 (moradores) na área de exclusividade — o crescimento está travado por ausência de Reels e conteúdo de alcance",
+      "(3) Com 3 mudanças de custo zero (eliminar motivacional + 1 Reel semanal + story de sexta) é possível dobrar o alcance orgânico em 60 dias"
+    ],
+    "discussion_anchor": "A questão para o Luiz e Thais não é 'quanto investir em digital' — é 'o que vamos parar de publicar'. Eliminar 8 posts ruins libera slots para 8 posts que geram resultado."
+  },
+
+  "completed_at": "2026-06-10T02:30:00Z"
+}

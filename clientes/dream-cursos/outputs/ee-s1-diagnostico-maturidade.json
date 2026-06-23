@@ -1,0 +1,294 @@
+{
+  "client_name": "Dream Cursos e Profissões",
+  "data_source": "manual",
+  "summary": "Dream Cursos tem 24/100 de maturidade digital — abaixo da média do setor de educação profissional (43/100). O gargalo principal é o CRM inexistente (10/100): dos ~300 leads mensais gerados por R$1.500/mês em mídia, menos de 10% convertem e os demais somem sem follow-up. O ativo mais forte é o GMB com 4,6★ e prova social orgânica de 16 anos — ainda não aproveitados digitalmente.",
+
+  "summary_headline": "Dream Cursos tem 24/100 de maturidade digital — CRM inexistente faz 90% dos leads vazarem e bloqueia o caminho de R$40k para R$100k/mês",
+
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Score Geral",
+      "value": "24/100",
+      "subtext": "Crítico — abaixo da média do setor em todos os pilares",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "CRM",
+      "value": "10/100",
+      "subtext": "Pilar mais fraco — bloqueia retorno de toda a mídia",
+      "tone": "red"
+    },
+    {
+      "category": "maturidade",
+      "label": "Pilar mais forte",
+      "value": "SEO/GMB 35/100",
+      "subtext": "4,6★ e 142 avaliações — ativo local subutilizado",
+      "tone": "yellow"
+    },
+    {
+      "category": "posicao",
+      "label": "Gap vs. setor",
+      "value": "-19 pts",
+      "subtext": "Média do setor de educação profissional = 43/100",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Leads perdidos/mês",
+      "value": "~270 leads",
+      "subtext": "Somem sem follow-up — R$8-16k de receita latente",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "B2B inexplorado",
+      "value": "15+ empresas",
+      "subtext": "Cargill, Petrobras, Vale — sem campanha dedicada",
+      "tone": "blue"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "ameaca",
+      "text": "CRM em 10/100: dos 300 leads mensais, ~270 somem sem follow-up. Aumentar investimento em mídia sem resolver isso só amplifica o desperdício."
+    },
+    {
+      "category": "ameaca",
+      "text": "Criativos genéricos (25/100) confundiam cursos de máquinas com autoescola, gerando leads fora do perfil e diluindo a taxa de conversão para <10%."
+    },
+    {
+      "category": "vantagem",
+      "text": "GMB com 4,6★ (142 avaliações) e vídeos espontâneos de alunos empregados: a Dream tem credibilidade genuína que a maioria dos concorrentes não consegue comprar."
+    },
+    {
+      "category": "vantagem",
+      "text": "Carteira B2B de 15+ grandes empresas (Cargill, Petrobras, Vale) conquistada sem campanha — canal de alta margem pronto para ser ativado."
+    },
+    {
+      "category": "contexto",
+      "text": "Sazonalidade crítica: dias 20-25 de cada mês sem vendas (público depende de benefícios do governo). Campanhas precisam ser concentradas na 1ª e 2ª quinzena."
+    },
+    {
+      "category": "acao",
+      "text": "Prioridade #1: gestão mínima de leads (etiquetas WhatsApp Business + planilha de follow-up D+1/D+3/D+7) — pode começar esta semana sem custo adicional."
+    }
+  ],
+
+  "overall_score": 24,
+  "overall_classification": "critical",
+
+  "pillar_scores": [
+    {
+      "pillar": "midia_paga",
+      "score": 30,
+      "classification": "low",
+      "highlight": "R$1.500/mês sem rastreamento de origem — impossível saber qual canal converte",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "Presente em Meta e Google (duas plataformas)",
+          "~10 leads/dia — geração de atenção existe"
+        ],
+        "weaknesses": [
+          "Sem pixel/tag configurado — sem rastreamento de conversão",
+          "Sem clareza de qual canal (Meta vs Google) gera melhores leads",
+          "Campanhas apenas locais — sub-aproveitamento do alcance nacional dos produtos",
+          "Agência não fazia reuniões de acompanhamento — campanhas rodavam no automático",
+          "Sem remarketing, sem lookalike audience",
+          "Budget de R$1.500/mês é insuficiente para meta de R$100k/mês"
+        ],
+        "metrics": {
+          "monthly_investment": "R$ 1.500",
+          "meta_budget": "R$ 1.000",
+          "google_budget": "R$ 500",
+          "leads_per_month": 300,
+          "conversions_per_month": "25-30",
+          "conversion_rate": "<10%",
+          "estimated_cpl": "R$ 5,00"
+        }
+      }
+    },
+    {
+      "pillar": "criativos",
+      "score": 25,
+      "classification": "critical",
+      "highlight": "Criativos genéricos confundiam produtos com CNH; prova social orgânica forte não está sendo usada",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "Vídeos espontâneos de alunos empregados chegam sem pedido — prova social genuína",
+          "Alessandro tem autoridade técnica (16 anos em campo)"
+        ],
+        "weaknesses": [
+          "Material criativo produzido pela agência era genérico e confuso — anúncios de máquinas pareciam CNH",
+          "Sem estratégia editorial orgânica no Instagram (postagem esporádica)",
+          "Prova social existente (vídeos, depoimentos) não é incorporada nos criativos de anúncio",
+          "Sem UGC estruturado",
+          "Identidade visual inconsistente na comunicação digital"
+        ],
+        "metrics": {
+          "social_posting_frequency": "esporádica (sem cadência)",
+          "creative_source": "agência externa (em rescisão)",
+          "proof_social_assets": "vídeos de alunos (espontâneos, não utilizados em ads)"
+        }
+      }
+    },
+    {
+      "pillar": "cro",
+      "score": 20,
+      "classification": "critical",
+      "highlight": "Site sem LP por produto, sem CTA claro — conversão depende do cliente já decidido",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "Hotmart como canal adicional de venda direta (sem fricção de atendimento)",
+          "WhatsApp como ponto de contato direto e ágil"
+        ],
+        "weaknesses": [
+          "Site não passa no teste dos 5 segundos — não está claro o que é, para quem e qual ganho",
+          "Sem landing pages dedicadas por produto",
+          "Oferta pulverizada demais: máquinas, NRs, trânsito, EJA misturados sem hierarquia",
+          "Sem botão WhatsApp no Hotmart (estava sendo corrigido)",
+          "Sem prova social estruturada na jornada de conversão",
+          "Objeção de medo de golpe não é respondida ativamente no site"
+        ],
+        "metrics": {
+          "conversion_rate": "<10%",
+          "landing_pages_dedicated": 0,
+          "cta_clarity": "fraco",
+          "hotmart_presence": "ativo mas sem otimização"
+        }
+      }
+    },
+    {
+      "pillar": "crm",
+      "score": 10,
+      "classification": "critical",
+      "highlight": "CRM zero — 100% WhatsApp manual sem follow-up; 270 leads/mês se perdem sem rastreio",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "Micaele faz atendimento dedicado e conhece os produtos",
+          "Sistema de certificados recém adquirido permite banco de dados de reciclagem vencendo"
+        ],
+        "weaknesses": [
+          "Sem CRM — nenhum registro de pipeline",
+          "Sem follow-up padronizado para leads que não fecham na 1ª conversa",
+          "Sem banco de dados de alunos com certificação vencendo para reativação",
+          "Sem automação de nenhum tipo",
+          "Processo 100% dependente de Micaele — gargalo humano",
+          "Sem distinção de estágio de lead (novo vs. quente vs. perdido)"
+        ],
+        "metrics": {
+          "crm_tool": null,
+          "follow_up_cadence": "sem padronização",
+          "lead_recovery_rate": "estimado ~0%",
+          "pipeline_visibility": "zero"
+        }
+      }
+    },
+    {
+      "pillar": "seo",
+      "score": 35,
+      "classification": "low",
+      "highlight": "GMB 4,6★ (142 avaliações) é o maior ativo digital — mas site sem SEO e sem páginas por produto",
+      "estimated": true,
+      "details": {
+        "strengths": [
+          "Google Meu Negócio ativo com 4,6★ e 142 avaliações — forte autoridade local",
+          "16 anos de mercado geram menções e reputação orgânica",
+          "YouTube presente (mesmo que básico)"
+        ],
+        "weaknesses": [
+          "Site sem páginas específicas por curso (perda de SEO por produto)",
+          "Sem blog ou conteúdo indexável",
+          "Sem estratégia de palavras-chave",
+          "Sem Google Search Console configurado",
+          "Conteúdo no Instagram sem frequência — não alimenta presença orgânica"
+        ],
+        "metrics": {
+          "gmb_rating": "4,6★",
+          "gmb_reviews": 142,
+          "dedicated_product_pages": 0,
+          "blog": false,
+          "gsc_configured": false
+        }
+      }
+    }
+  ],
+
+  "executive_summary": "A Dream Cursos pontua 24/100 em maturidade digital — abaixo da média do setor de educação profissionalizante (43/100) em todos os cinco pilares. Na prática, isso significa que a empresa está rodando com investimento em mídia sem conseguir capturar o retorno: dos ~300 leads mensais gerados por R$1.500/mês em anúncios, apenas 25-30 viram venda. Os outros 270+ somem sem nenhum acompanhamento sistemático. Para chegar a R$100.000/mês, a Dream precisaria de ~750 vendas/mês mantendo o ticket atual — ou aumentar a conversão de <10% para 30%+. Nenhum dos dois é possível sem estrutura de processo.\n\nO CRM inexistente (10/100) é a sangria principal: cada lead que não fecha na primeira conversa no WhatsApp vai embora para sempre, porque não existe cadência, pipeline ou reativação. O gap é especialmente crítico dado que o próprio Alessandro identificou desconfiança e medo de golpe como razão de perda — um lead que precisa de 2-3 contatos para converter está sendo descartado na primeira interação. Em paralelo, os criativos (25/100) estavam ativamente afastando público qualificado: o material produzido pela agência confundia cursos de máquinas com autoescola, gerando leads sem intenção de compra.\n\nOs dois pontos fortes a acelerar: o GMB com 4,6★ e 142 avaliações é um ativo de autoridade local subutilizado — nenhum concorrente direto de Barreiras tem esse nível de prova social pública, e os vídeos espontâneos de alunos empregados são o ingrediente mais difícil de construir no digital (credibilidade genuína) esperando para virar ferramenta de conversão. O segundo ponto é a carteira B2B latente: Cargill, Petrobras, Vale do Rio Doce e outros 12+ já compraram — sem nenhuma campanha dedicada para este segmento.",
+
+  "priorities": [
+    {
+      "rank": 1,
+      "action": "Implementar gestão mínima de leads: WhatsApp Business com etiquetas por estágio (novo → atendendo → proposta → perdido → reciclagem vencendo) + planilha de follow-up com cadência D+1, D+3, D+7",
+      "rationale": "Dos 300 leads/mês atuais, ~270 somem sem retorno. Com 15% de reativação por follow-up, são 40 vendas extras/mês sem aumentar 1 real em mídia — R$8k-16k de receita imediata. É a ação de maior retorno por menor esforço.",
+      "effort": "low",
+      "pillar": "crm",
+      "dependencies": []
+    },
+    {
+      "rank": 2,
+      "action": "Ativar banco de dados de reciclagem vencendo: usar o sistema de certificados para mapear alunos com certificação vencendo em 30-60 dias e criar fluxo de reativação por WhatsApp",
+      "rationale": "Reciclagem tem 80% de margem e o cliente já confia na empresa. É a venda mais fácil — não custa nada em mídia. Uma base de 500 alunos formados com 20% de reciclagem anual = 100 vendas/ano de R$200-250.",
+      "effort": "low",
+      "pillar": "crm",
+      "dependencies": ["Acesso ao sistema de emissão de certificados (já disponível)"]
+    },
+    {
+      "rank": 3,
+      "action": "Criar landing page dedicada para os 2 produtos estrela (reciclagem + trânsito) com: headline de transformação, prova social com vídeo de aluno, FAQ de objeções (golpe/confiança) e CTA direto para WhatsApp",
+      "rationale": "CRO em 20/100 significa que o tráfego pago cai em página que não converte. Aumentar conversão de 8% para 15% dobra as vendas sem aumentar o budget de mídia. A objeção de golpe precisa ser respondida antes do WhatsApp.",
+      "effort": "medium",
+      "pillar": "cro",
+      "dependencies": ["Definição de posicionamento por produto (ee-s2-posicionamento)"]
+    },
+    {
+      "rank": 4,
+      "action": "Configurar rastreamento de origem: Pixel Meta + tag Google Ads no site/LP, UTMs em todos os links de campanha, e conectar contas na plataforma V4MOS",
+      "rationale": "Sem rastreamento é impossível saber se R$1.000 no Meta ou R$500 no Google converte melhor. A decisão de onde aumentar o budget de mídia é cega — e qualquer aumento de investimento sem rastreamento é jogo de sorte.",
+      "effort": "medium",
+      "pillar": "midia_paga",
+      "dependencies": ["Acesso às contas Meta e Google (Alessandro solicitou à agência)"]
+    },
+    {
+      "rank": 5,
+      "action": "Criar campanha B2B dedicada para RH/segurança do trabalho de empresas do agronegócio do Oeste Baiano: oferta de turmas fechadas com documentação completa e certificado em 24h, usando Cargill como case de referência",
+      "rationale": "Um contrato B2B de 20 funcionários = R$5k-10k por turma com 80% de margem. A carteira atual foi construída sem campanha — há demanda comprovada sem custo de aquisição testado.",
+      "effort": "medium",
+      "pillar": "midia_paga",
+      "dependencies": ["LP de B2B", "Definição de oferta corporativa", "ee-s2-posicionamento"]
+    }
+  ],
+
+  "sector_benchmark": {
+    "sector": "Educação profissionalizante — cursos técnicos PME (Brasil)",
+    "sector_average": 43,
+    "comparison": "significantly_below",
+    "pillar_comparison": [
+      {"pillar": "midia_paga", "client_score": 30, "sector_average": 45, "gap": -15, "position": "below"},
+      {"pillar": "criativos", "client_score": 25, "sector_average": 40, "gap": -15, "position": "below"},
+      {"pillar": "cro", "client_score": 20, "sector_average": 38, "gap": -18, "position": "critical_gap"},
+      {"pillar": "crm", "client_score": 10, "sector_average": 42, "gap": -32, "position": "critical_gap"},
+      {"pillar": "seo", "client_score": 35, "sector_average": 50, "gap": -15, "position": "below"}
+    ],
+    "key_insight": "O maior gap vs. setor é o CRM (-32 pontos). PMEs de educação profissional que faturam acima de R$80k/mês invariavelmente têm gestão mínima de leads. A Dream opera no patamar de quem acabou de entrar no digital, apesar de 16 anos de mercado."
+  },
+
+  "key_insight": {
+    "headline": "CRM em 10/100 é o buraco no balde — qualquer aumento de investimento em mídia vai desperdiçar mais dinheiro, não vender mais",
+    "context": "A Dream Cursos tem um problema de retenção de atenção, não de geração de atenção. Os 300 leads chegam, o WhatsApp notifica, Micaele responde — mas se o lead não fecha na primeira conversa (por medo de golpe, por comparar preços, por não ter dinheiro nos dias 20-25), ele some para sempre. Sem pipeline, sem follow-up, sem reativação.",
+    "numbered_reasons": [
+      "O CRM inexistente significa que todo o investimento em mídia tem vida útil de 1 conversa no WhatsApp — se o lead não converte em D+0, o R$5 de CPC investido vai embora.",
+      "A sazonalidade (dias 20-25 sem vendas) cria um efeito de 'amnésia de leads' — leads que entram nos dias ruins ficam sem atendimento adequado e são esquecidos até o próximo ciclo de pagamento.",
+      "A carteira de reciclagem latente (alunos com certificados vencendo) representa receita imediata de alta margem que não requer investimento em mídia — mas só é capturável com sistema de registro e reativação."
+    ],
+    "discussion_anchor": "A pergunta que Alessandro precisa responder não é 'quanto mais investir em mídia' — é 'de quantos leads eu deixo dinheiro na mesa por semana sem saber?'"
+  },
+
+  "honesty_alert": "A meta de R$100.000/mês até dezembro/2026 representa 2,5x o faturamento atual em ~6 meses. Com a estrutura atual (CRM zero, criativos genéricos, site sem conversão, R$1.500 em mídia), esse crescimento é matematicamente improvável. O plano estratégico precisa incluir aumento de investimento em mídia APÓS resolver o vazamento de leads — do contrário, mais investimento só amplifica o desperdício. O crescimento real vai exigir: CRM implantado (semana 3-4) + LP convertendo (semana 4) + budget de mídia revisado para R$3-5k/mês."
+}

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp .claude/skills/synch-hub/SKILL.md .agents/skills/synch-hub/SKILL.md)",
+      "Bash(rm -rf .claude/skills/ee-feedback .agents/skills/ee-feedback)",
+      "Bash(gog --version)",
+      "Bash(vercel --version)",
+      "Bash(jq --version)",
+      "Bash(rsync --version)",
+      "Bash(mkdir -p \"/c/Users/alves/Downloads/BAIXE ESSA PASTA INTEIRA-20260508T165047Z-3-001/BAIXE ESSA PASTA INTEIRA/.credentials\")",
+      "Bash(mkdir -p \"/c/Users/alves/Downloads/BAIXE ESSA PASTA INTEIRA-20260508T165047Z-3-001/BAIXE ESSA PASTA INTEIRA/clientes\")",
+      "Bash(mkdir -p \"/c/Users/alves/Downloads/BAIXE ESSA PASTA INTEIRA-20260508T165047Z-3-001/BAIXE ESSA PASTA INTEIRA/clientes/art-business/base-de-conhecimento\")",
+      "Bash(mkdir -p \"/c/Users/alves/Downloads/BAIXE ESSA PASTA INTEIRA-20260508T165047Z-3-001/BAIXE ESSA PASTA INTEIRA/clientes/art-business/outputs\")",
+      "Bash(mkdir -p \"/c/Users/alves/Downloads/BAIXE ESSA PASTA INTEIRA-20260508T165047Z-3-001/BAIXE ESSA PASTA INTEIRA/clientes/art-business/semana-1\")",
+      "Bash(mkdir -p \"/c/Users/alves/Downloads/BAIXE ESSA PASTA INTEIRA-20260508T165047Z-3-001/BAIXE ESSA PASTA INTEIRA/clientes/art-business/semana-2\")",
+      "Bash(mkdir -p \"/c/Users/alves/Downloads/BAIXE ESSA PASTA INTEIRA-20260508T165047Z-3-001/BAIXE ESSA PASTA INTEIRA/clientes/art-business/semana-3\")"
+    ]
+  }
+}

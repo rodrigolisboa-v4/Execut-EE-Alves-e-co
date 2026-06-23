@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "name": "Mercado Super Mix",
+    "slug": "mercado-supermix",
+    "workspace_id": null,
+    "created_at": "2026-06-08",
+    "modulo_vendas": false
+  },
+  "briefing": {
+    "identification": {
+      "name": "Mercado Super Mix Comércio de Alimentos LTDA",
+      "cnpj": "42.243.434/0001-62",
+      "contact_name": "Vinícius Gurgel",
+      "contact_role": "Sócio-proprietário / Decisor único",
+      "contact_whatsapp": "(61) 98598-1614",
+      "contact_email": "viniciusgo2007@gmail.com",
+      "segment": "Supermercado de bairro / varejo alimentar",
+      "annual_revenue": "R$ 4,5M–5M estimado (base R$ 380–400k/mês)",
+      "years_in_market": "~4 anos nesta loja",
+      "location": "Arniqueira (Águas Claras), Brasília-DF – CEP 71993-210",
+      "address": "Setor SHA Conjunto 1, Chácara 61, Loja 04",
+      "website": null,
+      "instagram": "@mercado_supermix03",
+      "whatsapp": "(61) 98598-1614",
+      "gmb": true,
+      "gmb_rating": "4.9/5 (39 avaliações)"
+    },
+    "product": {
+      "main_product": "Varejo alimentar de bairro – hortifrúti, açougue e padaria (em expansão)",
+      "ticket": "R$ 28–45 estimado por visita (benchmark – não coletado diretamente)",
+      "billing_model": "varejo",
+      "sales_cycle": "Imediato – varejo presencial",
+      "active_customers": "Não mensurado (sem CRM/fidelização)",
+      "most_profitable": "Hortifrúti e açougue (perecíveis – onde atacarejo não compete)",
+      "growth_potential": "Padaria em expansão + programa de fidelização"
+    },
+    "icp": {
+      "best_customers": "Famílias do bairro (Arniqueira / Águas Claras), classe média/B, compra de reposição recorrente ('sacolinha')",
+      "not_customers": "Clientes que buscam compra de volume (abastecimento do mês) – esses vão para o atacarejo",
+      "problems_before": [
+        "Precisam repor itens do dia a dia sem ir a um supermercado grande",
+        "Querem praticidade e proximidade (no meio das quadras)",
+        "Precisam de produtos frescos (hortifrúti, açougue, padaria)"
+      ],
+      "results_after": [
+        "Reposição rápida sem deslocamento grande",
+        "Acesso a produtos frescos e de qualidade",
+        "Atendimento próximo e personalizado de bairro"
+      ],
+      "churn_reasons": "Preço percebido como alto vs. atacarejo para compras de volume; falta de programa de fidelidade"
+    },
+    "competition": {
+      "competitors": [
+        {
+          "name": "Ultrabox",
+          "type": "atacarejo",
+          "perceived_differential": "Preço de atacado acessível a pessoa física, 2 unidades em Águas Claras, 24h numa delas",
+          "site": "ultraboxatacado.com.br"
+        },
+        {
+          "name": "Dona Mercado",
+          "type": "supermercado de bairro",
+          "perceived_differential": "Delivery ativo, 24h numa unidade, hortifrúti + adega, posicionamento premium",
+          "site": "donafazbem.com.br"
+        },
+        {
+          "name": "Bellavia Supermercados",
+          "type": "rede regional",
+          "perceived_differential": "App próprio, delivery via Instabuy, 13 lojas no DF, WhatsApp Business, encartes digitais",
+          "site": "bellaviasupermercados.com.br"
+        }
+      ],
+      "real_differential": "Localização no miolo das quadras de Arniqueira + reputação Google Maps 4,9/5 (melhor da região) + padaria própria em expansão",
+      "why_choose_us": "Proximidade real (dentro do bairro), atendimento pessoal, produtos frescos (padaria, açougue, hortifrúti)"
+    },
+    "brand": {
+      "adjectives": ["acolhedor", "honesto", "confiável"],
+      "voice_tone": "informal com profissionalismo",
+      "admired_brands": ["grandes redes de supermercado (Pão de Açúcar, Hortifruti, Carrefour Bairro)"],
+      "current_colors": null,
+      "has_logo": true,
+      "restrictions": "Nada muito fora da paleta atual da marca; busca sofisticação sutil — não pode parecer atacarejo (sem visual de ofertão/vermelho agressivo)"
+    },
+    "digital_situation": {
+      "paid_traffic": true,
+      "platforms": ["instagram_boost"],
+      "monthly_investment": "R$ 1.000–1.500",
+      "current_results": "Sem mensuração – percepção apenas pela venda",
+      "crm": null,
+      "lead_sources": "Proximidade física + Instagram (boost de encartes)",
+      "conversion_rate": null,
+      "biggest_pain": "Sem fidelização, sem dados, sem estrutura de marketing. 'Não faço marketing nenhum, zero.'",
+      "system": "SIS (atual, migrando para Lume ERP)"
+    },
+    "accesses": {
+      "meta_business": false,
+      "google_ads": false,
+      "google_analytics": false,
+      "google_search_console": false,
+      "instagram_admin": false,
+      "website_admin": false,
+      "crm": false,
+      "gmb": false,
+      "whatsapp_business": false
+    },
+    "sales_module": null,
+    "goals": {
+      "revenue_target": "R$ 600–700k/mês",
+      "current_revenue": "R$ 380–400k/mês (pico pré-ampliação: R$ 450k)",
+      "gap": "R$ 200–300k/mês (~50–75% de crescimento)"
+    },
+    "context": {
+      "store_size": "~350 m² (recém-ampliada – praticamente dobrou)",
+      "stores_total": 4,
+      "stores_v4": 1,
+      "erp_migration": "SIS → Lume (em curso no início do projeto)",
+      "delivery": false,
+      "loyalty_program": false,
+      "purchase_behavior": "Sacolinha – compra de reposição/proximidade, não compra de volume"
+    }
+  },
+  "research": {
+    "fetched_at": "2026-06-08",
+    "source": "research.md"
+  },
+  "connectors": {
+    "fetched_at": null,
+    "workspace_id": null,
+    "integrations": null
+  },
+  "progress": {
+    "current_week": 3,
+    "skills": {
+      "ee-s1-diagnostico-maturidade": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-08", "completed_at": "2026-06-09"},
+      "ee-s1-swot": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-09", "completed_at": "2026-06-09"},
+      "ee-s1-persona-icp": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-09", "completed_at": "2026-06-09"},
+      "ee-s1-auditoria-comunicacao": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-09", "completed_at": "2026-06-09"},
+      "ee-s2-pesquisa-mercado": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-16", "completed_at": "2026-06-16"},
+      "ee-s2-posicionamento": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-16", "completed_at": "2026-06-16"},
+      "ee-s2-diagnostico-midia": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-16", "completed_at": "2026-06-16"},
+      "ee-s2-diagnostico-criativos": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-16", "completed_at": "2026-06-16"},
+      "ee-s2-diagnostico-cro": {"status": "completed", "checkpoint": 1, "started_at": "2026-06-16", "completed_at": "2026-06-16"},
+      "ee-s3-identidade-visual": {"status": "pending", "checkpoint": 0, "started_at": null, "completed_at": null},
+      "ee-s3-brandbook": {"status": "pending", "checkpoint": 0, "started_at": null, "completed_at": null},
+      "ee-s3-landing-page": {"status": "pending", "checkpoint": 0, "started_at": null, "completed_at": null},
+      "ee-s3-copy-anuncios": {"status": "pending", "checkpoint": 0, "started_at": null, "completed_at": null},
+      "ee-s3-criativos-anuncios": {"status": "pending", "checkpoint": 0, "started_at": null, "completed_at": null},
+      "ee-s3-crm-setup": {"status": "pending", "checkpoint": 0, "started_at": null, "completed_at": null},
+      "ee-s3-forecast-midia": {"status": "pending", "checkpoint": 0, "started_at": null, "completed_at": null},
+      "ee-s3-gmb-otimizacao": {"status": "pending", "checkpoint": 0, "started_at": null, "completed_at": null}
+    }
+  },
+  "history": [
+    {
+      "ts": "2026-06-08T00:00:00Z",
+      "skill": "ee-novo-cliente",
+      "checkpoint": 0,
+      "decision": "Cliente cadastrado. Briefing completo a partir da Documentação Unificada (kick-off 25/05/2026) + pesquisa online. Sem workspace V4MOS. Sem módulo vendas."
+    },
+    {
+      "ts": "2026-06-09T00:00:00Z",
+      "skill": "ee-s1-diagnostico-maturidade",
+      "checkpoint": 1,
+      "decision": "Diagnóstico aprovado. Score geral 14/100 (Crítico) — todos os pilares críticos. Key insight: CRM em 5/100 bloqueia ROI de qualquer mídia futura. Prioridade 1: GMB. Prioridade 2: Meta Pixel. Prioridade 3: fidelização via Lume."
+    },
+    {
+      "ts": "2026-06-09T01:00:00Z",
+      "skill": "ee-s1-persona-icp",
+      "checkpoint": 1,
+      "decision": "ICP e Persona aprovados. Persona: Cláudia Santos, 41 anos, moradora de Arniqueira, compra de reposição 3–5x/semana. Mensagem-chave aprovada: emocional — 'Tudo fresco. Todo dia. Do jeito que família precisa.' Key insight: 1–2 visitas/semana perdidas no estágio de Lembrança por falta de canal de comunicação de estoque."
+    },
+    {
+      "ts": "2026-06-09T02:00:00Z",
+      "skill": "ee-s1-auditoria-comunicacao",
+      "checkpoint": 1,
+      "decision": "Auditoria aprovada. Score médio 14/100 — todos os canais críticos. Maior vazamento: Exposição + Consideração (~65% das oportunidades perdidas antes da Cláudia sair de casa). 5 quick wins identificados: GMB com fotos da nova loja, WhatsApp Business, bio do Instagram, stories diários de 'chegou hoje', responder 39 avaliações GMB."
+    },
+    {
+      "ts": "2026-06-09T03:00:00Z",
+      "skill": "ee-s1-swot",
+      "checkpoint": 1,
+      "decision": "SWOT aprovada. 6F · 6W · 6O · 5T. Key insight: GMB 4,9/5 é o melhor ativo subutilizado — 3h de trabalho para o maior ROI do projeto. Estratégia 90 dias: Fase 1 (GMB+WhatsApp+Stories) → Fase 2 (Lume+Fidelização) → Fase 3 (Meta Business Manager+Pixel). Semana 1 encerrada."
+    },
+    {
+      "ts": "2026-06-16T00:00:00Z",
+      "skill": "ee-s2-pesquisa-mercado",
+      "checkpoint": 1,
+      "decision": "Pesquisa de mercado aprovada. TAM: R$ 957B (varejo alimentar BR). SAM: R$ 80M (supermercados de bairro Arniqueira/Águas Claras). SOM: R$ 8,5M/ano (triangulado por 3 métodos — convergência em R$ 8,4–8,5M). Meta kick-off R$ 7,2M–8,4M/ano está dentro do SOM. Mercado endereçável: R$ 42M (53% do SAM). Mapa competitivo: único espaço vazio é 'mercadinho de bairro com relacionamento pessoal + produtos frescos'. 4 concorrentes analisados. 5 tendências. 3 ameaças. Oportunidade não explorada: território 'único mercadinho de Arniqueira que te conhece pelo nome'."
+    },
+    {
+      "ts": "2026-06-16T01:00:00Z",
+      "skill": "ee-s2-posicionamento",
+      "checkpoint": 1,
+      "decision": "Posicionamento aprovado. Direção escolhida: 'O Vizinho de Confiança' (Opção A). PUV: 'O mercadinho do seu bairro onde você é conhecido pelo nome e o pão sai do forno todo dia.' Território de marca: Proximidade + Frescor + Relacionamento. Tagline aprovada: 'Tudo fresco. Todo dia. Do jeito que família precisa.' Canvas 4P definido: Produto = resolver jantar em 10 min a pé; Preço = mid-market justo; Praça = GMB + Stories + WhatsApp; Promoção = tom próximo/informal. Honesty alert: relacionamento é real mas frágil — precisa ser sistematizado (WhatsApp, GMB, stories) para escalar com crescimento."
+    },
+    {
+      "ts": "2026-06-16T02:00:00Z",
+      "skill": "ee-s2-diagnostico-midia",
+      "checkpoint": 1,
+      "decision": "Diagnóstico de mídia aprovado (plano de lançamento). Cliente não tem mídia estruturada — apenas boost irregular pelo Instagram (R$ 1.000-1.500/mês). Meta Ads score 5/100, Google Ads 0/100. Cenário recomendado: B (Realista) — R$ 1.500/mês Meta com Business Manager + pixel + WhatsApp + retargeting. Projeção: 250 leads/mês, CPL R$ 6, ROAS 4x. 6 hipóteses de teste criativo definidas. Daypart otimizado. Pré-requisitos críticos: Business Manager, pixel, WhatsApp Business. Alerta: sem resposta WhatsApp < 10 min, CPL real será 2-3x maior."
+    },
+    {
+      "ts": "2026-06-16T03:00:00Z",
+      "skill": "ee-s2-diagnostico-criativos",
+      "checkpoint": 1,
+      "decision": "Diagnóstico de criativos aprovado. 10 criativos analisados no Instagram @mercado_supermix03. Score médio 8,1/25. 9 de 10 são encartes de preço com tom de atacarejo (fundo vermelho/azul/amarelo). 0% mostram pessoas. 0% provam frescor. 0% conectam com Arniqueira. Todos eliminados. Briefing de produção Semana 3: 10 criativos novos (2 Reels, 4 Stories, 2 carrosséis, 2 imagens) + 30 variações para teste A/B. Prioridade: Reels de pão quentinho, foto do Vinícius, UGC de clientes. 6 padrões de concorrentes missing identificados."
+    },
+    {
+      "ts": "2026-06-16T04:00:00Z",
+      "skill": "ee-s2-diagnostico-cro",
+      "checkpoint": 1,
+      "decision": "Diagnóstico CRO aprovado. Cliente não tem site nem LP. Wireframe de 7 seções + WhatsApp flutuante + prova social GMB 4,9/5. Meta de conversão: 15-25% com CTA WhatsApp. 7 hipóteses de teste (H1-H7). Top 3: H1 (WhatsApp vs formulário), H2 (GMB 4,9/5 no hero), H3 (Headline com PUV). Pré-requisito crítico: WhatsApp Business + link wa.me funcional. Semana 2 encerrada."
+    }
+  ]
+}

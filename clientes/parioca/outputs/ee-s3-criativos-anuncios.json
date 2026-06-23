@@ -1,0 +1,147 @@
+{
+  "summary": "Briefing criativo para anúncios da Parioca: 5 variações com hooks diferentes, prompts de Midjourney/Ideogram prontos para copiar, e organização do pack por formato (Reels 9:16, Feed 1:1, Stories 9:16). Tudo alinhado à paleta das bandeiras, ao mascote da Thais e ao tom 'de vizinho'.",
+
+  "summary_headline": "Pack de 5 criativos com hooks sensoriais e de urgência — prompts prontos para Midjourney, formato Reels prioritário.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Hooks gerados",
+      "value": "5 direções",
+      "subtext": "Urgência, sensorial, prova social, brand, escassez",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "Formatos",
+      "value": "3 por criativo",
+      "subtext": "Reels 9:16 + Feed 1:1 + Stories 9:16",
+      "tone": "green"
+    },
+    {
+      "category": "maturidade",
+      "label": "Paleta aplicada",
+      "value": "100% das variações",
+      "subtext": "Preto, vermelho Pará, azul Rio, branco gelo",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Execução",
+      "value": "Semi-manual",
+      "subtext": "Operador gera imagens no Midjourney/Ideogram externamente",
+      "tone": "yellow"
+    }
+  ],
+
+  "creative_pack": [
+    {
+      "id": 1,
+      "name": "Sexta Chegou — Urgência de Temporada",
+      "hook": "Gelo + cerveja gelada esperando na chegada de sexta",
+      "concept": "Foto real de gelo e cerveja gelada no freezer da Parioca, com overlay do coração dividido e texto 'Sexta chegou. O gelo tá gelando.' Cores escuras (preto) com destaque vermelho/azul. Transmite urgência e disponibilidade garantida.",
+      "icp_target": "ICP2 (Rafael — veranista chegando de sexta)",
+      "platform": "Meta Ads (Feed + Stories + Reels)",
+      "copy_suggestion": {
+        "headline": "Sexta chegou. O gelo tá gelando.",
+        "primary_text": "A Parioca está aberta até as 20h e o freezer tá cheio. Gelo, cerveja gelada, frios pro churrasco — tudo na RJ-12, entrada de Arraial. Manda mensagem que a Thais separa.",
+        "cta": "Fazer Pedido"
+      },
+      "midjourney_prompt": "A realistic photo of a grocery store freezer section with bags of ice and cold beer bottles perfectly arranged, dark charcoal background (#1A1A1A), dramatic cold lighting with blue tones, subtle red (#C41E3A) and blue (#0077B6) accent lights, small heart icon split in red and blue colors on the corner, professional food photography style, appetizing and fresh, cinematic lighting --ar 9:16 --v 6 --no people, text, words, gradients, 3D render"
+    },
+    {
+      "id": 2,
+      "name": "6h da Manhã — Hook Sensorial",
+      "hook": "Pão saindo do forno às 6h — vapor, cheiro, frescor",
+      "concept": "Foto macro de pão francês quentinho saindo do forno com vapor subindo. Fundo escuro, iluminação quente no pão. Mascote da Thais no canto com a frase '6h da manhã. Pão saindo do forno.' Gatilho sensorial máximo.",
+      "icp_target": "ICP1 (Cláudia — moradora que compra pão todo dia)",
+      "platform": "Meta Ads (Feed + Reels)",
+      "copy_suggestion": {
+        "headline": "6h da manhã. Pão saindo do forno.",
+        "primary_text": "Você ainda vai passar aqui hoje? Pão francês quentinho, crocante por fora, macio por dentro. Toda manhã, às 6h, na RJ-12. A Parioca já resolveu o café da manhã.",
+        "cta": "Saiba Mais"
+      },
+      "midjourney_prompt": "A stunning close-up food photography of fresh French bread (pão francês) just coming out of the oven with steam rising, warm golden lighting on the bread against dark charcoal background (#1A1A1A), professional bakery photography, shallow depth of field, appetizing and fresh, small red (#C41E3A) and blue (#0077B6) heart icon in the corner, morning atmosphere --ar 1:1 --v 6 --no people, text, words, gradients, 3D"
+    },
+    {
+      "id": 3,
+      "name": "O Bairro Já Escolheu — Prova Social",
+      "hook": "2 anos, 5x crescimento, 600 sacos de gelo — números que convencem",
+      "concept": "Design gráfico com os 4 números de impacto (2+ anos, 5x, 70%, 600) em tipografia bold, com foto real da fachada da Parioca ao fundo. Coração dividido como elemento central. Transmite autoridade e confiança.",
+      "icp_target": "Ambos ICPs — especialmente ICP2 indeciso",
+      "platform": "Meta Ads (Feed + Stories)",
+      "copy_suggestion": {
+        "headline": "O bairro já escolheu. E você?",
+        "primary_text": "2 anos sendo a parada do bairro. 5x crescimento. 70% dos vizinhos cadastrados. 600 sacos de gelo no último Carnaval. A Parioca não é só uma loja — é a escolha de Arraial do Cabo.",
+        "cta": "Conhecer"
+      },
+      "midjourney_prompt": "A realistic photo of a cozy neighborhood grocery store storefront at dusk, warm lights inside, 'Parioca' sign visible, customers walking by, dark charcoal sky (#1A1A1A), Brazilian coastal town atmosphere, red (#C41E3A) and blue (#0077B6) heart-shaped decoration on the facade, inviting and familiar, documentary photography style --ar 9:16 --v 6 --no text overlay, words, gradients, 3D render"
+    },
+    {
+      "id": 4,
+      "name": "Chega. A Parioca Já Resolveu. — Brand Awareness",
+      "hook": "Logo aprovado + coração dividido + tagline em destaque",
+      "concept": "Criativo de brand awareness puro: logo da Parioca (script + coração) centralizado em fundo preto, com a tagline 'Chega. A Parioca já resolveu.' em tipografia clara. Subtítulo com 'Padaria & Mercearia | RJ-12, Arraial do Cabo'. Limpo, impactante, memorável.",
+      "icp_target": "Ambos ICPs — descoberta de marca",
+      "platform": "Meta Ads (Feed + Stories) + Google Display",
+      "copy_suggestion": {
+        "headline": "Chega. A Parioca já resolveu.",
+        "primary_text": "A única padaria e mercearia completa de Arraial do Cabo. Do pão da manhã ao gelo do churrasco — a 5 minutos de você. Na RJ-12, entrada da cidade.",
+        "cta": "Saiba Mais"
+      },
+      "midjourney_prompt": "A clean brand identity mockup with a circular logo featuring the word 'Parioca' in elegant white script on dark charcoal background (#1A1A1A), a stylized heart split in half with red (#C41E3A) and blue (#0077B6) colors above the text, minimal and modern grocery store branding, professional logo presentation, high contrast, vector style --ar 1:1 --v 6 --no photorealistic, 3D, photography, gradients, complex backgrounds"
+    },
+    {
+      "id": 5,
+      "name": "Quando Falta em Todo Lugar, Aqui Tem — Escassez",
+      "hook": "Estoque garantido mesmo quando a região inteira fica sem gelo",
+      "concept": "Foto do freezer de gelo da Parioca cheio, com texto 'Quando falta em todo lugar, aqui tem.' Transmite exclusividade e confiabilidade de estoque — diferencial crítico na alta temporada.",
+      "icp_target": "ICP2 (Rafael — veranista em temporada alta)",
+      "platform": "Meta Ads (Stories + Reels)",
+      "copy_suggestion": {
+        "headline": "Quando falta em todo lugar, aqui tem.",
+        "primary_text": "No último Carnaval, vendemos 600 sacos de gelo — enquanto a região inteira ficou sem. A Parioca se prepara para você. Gelo, cerveja, frios e pão fresco na RJ-12, Arraial do Cabo.",
+        "cta": "Reservar pelo WhatsApp"
+      },
+      "midjourney_prompt": "A realistic photo of a well-stocked grocery store freezer full of ice bags, cold beer bottles and frozen products, organized and abundant, dark interior lighting with blue cold tones, red (#C41E3A) and blue (#0077B6) accent lights, small heart icon in corner, professional retail photography, conveys abundance and reliability --ar 9:16 --v 6 --no people, text, words, gradients, 3D"
+    }
+  ],
+
+  "pack_organization": {
+    "total_creatives": 15,
+    "breakdown": "5 hooks × 3 formatos = 15 peças",
+    "formats": [
+      {
+        "format": "Reels",
+        "ratio": "9:16",
+        "dimensions": "1080x1920px",
+        "usage": "Alcance orgânico + anúncios de descoberta (Awareness)",
+        "quantity": 5
+      },
+      {
+        "format": "Feed",
+        "ratio": "1:1",
+        "dimensions": "1080x1080px",
+        "usage": "Anúncios de feed (Consideração + Conversão)",
+        "quantity": 5
+      },
+      {
+        "format": "Stories",
+        "ratio": "9:16",
+        "dimensions": "1080x1920px",
+        "usage": "Stories ads + destaques do Instagram (Engajamento)",
+        "quantity": 5
+      }
+    ],
+    "naming_convention": "PARIOCA_{HOOK}_{FORMAT}_{VERSAO} (ex: PARIOCA_SEXTA_REELS_v1.jpg)"
+  },
+
+  "production_notes": [
+    "Gerar pelo menos 4 variações de cada prompt no Midjourney/Ideogram e selecionar a melhor",
+    "Manter paleta preto/vermelho/azul em 100% dos criativos",
+    "Incluir logo Parioca (coração dividido) em posição consistente: canto inferior direito",
+    "Texto sobre imagem deve ser legível em mobile — usar contraste alto (branco sobre escuro)",
+    "Prioridade para foto real sobre ilustração/vectorial (diagnóstico: fotos reais convertem 40-60% mais)",
+    "Exportar em JPG (qualidade 90%) para web e PNG para materiais que precisam de transparência"
+  ]
+}

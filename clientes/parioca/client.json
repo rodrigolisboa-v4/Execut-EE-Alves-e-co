@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "name": "Parioca — Padaria e Mercearia",
+    "slug": "parioca",
+    "workspace_id": "8236aec3-d0c2-46c6-928c-cf043792acc7",
+    "created_at": "2026-05-13",
+    "modulo_vendas": false
+  },
+  "briefing": {
+    "identification": {
+      "name": "Parioca — Padaria e Mercearia",
+      "contact_name": "Luiz Vieira Jr.",
+      "contact_role": "Sócio (Militar/Funcionário Público)",
+      "contact_2_name": "Thais",
+      "contact_2_role": "Gestora diária (esposa de Luiz)",
+      "segment": "Varejo Alimentar — Mini Mercado de Bairro",
+      "annual_revenue": "R$ 1.200.000 – R$ 1.800.000 (estimado, base: R$ 100–150k/mês)",
+      "years_in_market": "2 anos e 4 meses",
+      "location": "Arraial do Cabo — RJ-12, próximo à entrada da cidade. Lagoa: 5 min a pé. Mar aberto: 10 min a pé.",
+      "website": null,
+      "instagram": "@parioca.padariaemercearia",
+      "whatsapp": "+55 21 98022-1052",
+      "email": "lucavsjr@gmail.com",
+      "gmb": null
+    },
+    "product": {
+      "main_product": "Padaria, mercearia completa, bebidas, frios e limpeza — sem açougue (margem/estrutura)",
+      "ticket": null,
+      "billing_model": "unico",
+      "sales_cycle": "imediato (varejo presencial)",
+      "active_customers": null,
+      "most_profitable": "Gelo e cerveja na temporada (600 sacos de gelo no Carnaval)",
+      "growth_potential": "Mix diversificado + programa de fidelidade reativado + base WhatsApp"
+    },
+    "icp": {
+      "best_customers": "ICP1: Morador local do bairro — residente permanente, compra de reposição rápida e conveniência, recorrência alta. ICP2: Veranista de fim de semana/feriado — visitante sazonal, volume alto por visita, focado em abastecimento rápido e itens de lazer.",
+      "not_customers": "Cliente de fora da cidade (turista distante, sem vínculo com a região).",
+      "problems_before": [
+        "Sem opção conveniente próxima para reposição diária",
+        "Dificuldade de encontrar mix completo (padaria + mercearia + frios + bebidas) num só lugar na região",
+        "Desconhecimento da loja ao chegar na área (veranistas)"
+      ],
+      "results_after": [
+        "Conveniência e proximidade para compras diárias/semanais",
+        "Abastecimento rápido na chegada à área de veraneio",
+        "Fidelidade com benefícios (programa de pontos)"
+      ],
+      "churn_reasons": null
+    },
+    "competition": {
+      "competitors": [
+        {"name": "Concorrentes diretos (supermercado + padaria)", "perceived_differential": "Já fecharam — Parioca capturou esses clientes pelo mix e atendimento. Supermercado havia derrubado 2 donos anteriores do ponto. Padaria concorrente fechou há menos de 1 mês antes do kickoff (mai/2026)."},
+        {"name": "Boa Sorte", "distance_km": "6+", "perceived_differential": "Empresa maior, estética superior, preços competitivos. Entrou na região e tirou clientes do Praia Seca. Não é concorrência imediata para a Parioca."},
+        {"name": "Mercado Praia Seca", "distance_km": "6+", "perceived_differential": "O mais antigo do bairro ('do prego ao foguete'). Dono (Rogério) faleceu em acidente (2024/25). Gerente assumiu com mais autonomia — encartes melhores, preços mais competitivos. Hoje disputa tete-a-tete com o Boa Sorte."}
+      ],
+      "real_differential": "Exclusividade geográfica real: sem concorrentes diretos em raio de 6km (esquerda) e 3km (direita). Mix completo de padaria + mercearia + bebidas + frios. Bom atendimento percebido. Janela de 6–12 meses antes de novo entrante.",
+      "why_choose_us": "Única opção conveniente na região para residentes e veranistas. Mix completo sem precisar sair do bairro."
+    },
+    "brand": {
+      "adjectives": "descontraído, popular, próximo, comunidade local, raiz cultural",
+      "voice_tone": "descontraido",
+      "admired_brands": null,
+      "current_colors": "Preto + Vermelho + Azul (intencionais: vermelho = bandeira do Pará, azul = bandeira do Rio de Janeiro, preto/branco = uniforme)",
+      "has_logo": true,
+      "logo_description": "Circular, 'Parioca' em fonte script/cursiva, fundo escuro, elemento azul. Mascote: personagem cartoon da Thais (gestora) com uniforme Parioca — presente em ~70% dos posts.",
+      "origin_story": "Parioca = Paraense + Carioca. Thais (gestora) é paraense, Luiz (sócio) é carioca. As cores da marca foram escolhidas intencionalmente para representar as bandeiras dos dois estados. Na fachada há um coração dividido com as cores das duas bandeiras. Clientes do norte já associam espontaneamente. Este é o ativo de narrativa de marca mais forte da Parioca — ainda inexplorado.",
+      "instore_assets": "2 TVs instaladas (Black Friday nov/2025): TV1 = preços/promoções, TV2 = entretenimento/cultura. Varanda externa com cadeiras (café/lanche). Uniforme preto com detalhes azul/vermelho/branco.",
+      "restrictions": "Não usar cores fora da marca. Não produzir conteúdos apelativos."
+    },
+    "digital_situation": {
+      "paid_traffic": false,
+      "platforms": [],
+      "monthly_investment": "R$ 0",
+      "current_results": "Sem campanhas estruturadas. Aquisição 100% por fluxo físico espontâneo e boca a boca.",
+      "crm": "LM Informática — sistema regional da Região dos Lagos (cloud). Pacote premium: tem loja integrada + controle de delivery (nunca ativados). CRM básico funciona mas mensagens saem do número da LM, não da Parioca — Luiz não usa. ~70% dos clientes locais já cadastrados por CPF. 883 produtos com estoque mínimo incorreto.",
+      "lead_sources": "Fluxo físico espontâneo, boca a boca, panfletagem ocasional, encartes físicos, placas externas na RJ-12 (em planejamento por Luiz)",
+      "conversion_rate": null,
+      "biggest_pain": "Falta de previsibilidade comercial: sem base de clientes ativa, sem retenção estruturada, sem indicadores gerenciais. PDV com 883 produtos em estoque mínimo incorreto."
+    },
+    "accesses": {
+      "meta_business": false,
+      "google_ads": false,
+      "google_analytics": false,
+      "google_search_console": false,
+      "instagram_admin": true,
+      "website_admin": false,
+      "crm": false,
+      "gmb": null,
+      "whatsapp_business": true
+    },
+    "sales_module": null,
+    "context": {
+      "maturity_level": "Entre Básico e DRO",
+      "toc_restriction": "Previsibilidade comercial com controle de margem",
+      "revenue_current": "R$ 100.000 – R$ 150.000/mês",
+      "revenue_initial": "R$ 30.000/mês (2,4 anos atrás)",
+      "revenue_growth": "5x em 2 anos e 4 meses",
+      "revenue_goal": "Estabilizar R$ 100–110k/mês na baixa temporada (+30% estável)",
+      "revenue_long_term": "Expansão para filial ou supermercado",
+      "seasonality": "Alta temporada (verão/feriados) com pico de veranistas. Baixa temporada é o principal desafio.",
+      "key_risk": "Novo concorrente entrando na área de exclusividade geográfica. Impaciência do decisor (Luiz). Risco de compliance (migração fiscal em andamento) — crescimento visível pode atrair denúncias de concorrentes (sanitária/fiscal).",
+      "scope_contracted": "6 semanas de Estruturação Estratégica (E.E) + Social Media (10%)",
+      "contract_value": "12x R$ 1.700,00",
+      "start_date": "2026-05-04",
+      "decision_maker_profile": "Luiz é militar (Marinha, área financeira), formado em TI, desenvolve sistemas de NF/liquidações. Agenda apertada, vai ao negócio após expediente. Crítico, quer resultados rápidos. Tem background técnico sólido — entende CRM, APIs, sistemas. Fechou com desconto máximo na reunião.",
+      "operator_notes": "Quem toca o dia a dia é a Thais — sem perfil comercial ou técnico forte. Qualquer processo precisa ser simples o suficiente para ela executar sozinha. Luiz demonstrou ceticismo inicial sobre V4 ser focada em leads digitais — reafirmar linguagem de varejo alimentar, não marketing digital genérico. Landing page (ee-s3-landing-page) está no escopo contratado — foi combinado na venda. A fala do kickoff foi sobre não priorizar site institucional completo; a LP de conversão está confirmada na entrega final."
+    }
+  },
+  "research": {
+    "fetched_at": null
+  },
+  "connectors": {
+    "fetched_at": "2026-05-13T14:39:14Z",
+    "period": {
+      "start": "2026-02-12T00:00:00Z",
+      "end": "2026-05-13T23:59:59Z"
+    },
+    "google_ads": null,
+    "facebook_ads": null
+  },
+  "progress": {
+    "current_week": 3,
+    "skills": {
+      "ee-s1-diagnostico-maturidade": {
+        "status": "completed",
+        "checkpoint": 0,
+        "started_at": "2026-05-13T14:39:14Z",
+        "completed_at": "2026-05-13T15:00:00Z"
+      },
+      "ee-s1-swot": {
+        "status": "completed",
+        "checkpoint": 0,
+        "started_at": "2026-05-13T15:30:00Z",
+        "completed_at": "2026-05-13T16:00:00Z"
+      },
+      "ee-s1-persona-icp": {
+        "status": "completed",
+        "checkpoint": 0,
+        "started_at": "2026-05-13T15:00:00Z",
+        "completed_at": "2026-05-13T15:30:00Z"
+      },
+      "ee-s1-auditoria-comunicacao": {
+        "status": "completed",
+        "checkpoint": 0,
+        "started_at": "2026-05-13T16:00:00Z",
+        "completed_at": "2026-05-13T16:30:00Z"
+      },
+      "ee-s2-pesquisa-mercado": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-10T00:00:00Z",
+        "completed_at": "2026-06-10T00:00:00Z"
+      },
+      "ee-s2-posicionamento": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-10T00:00:00Z",
+        "completed_at": "2026-06-10T01:30:00Z"
+      },
+      "ee-s2-diagnostico-midia": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-10T02:00:00Z",
+        "completed_at": "2026-06-10T03:30:00Z"
+      },
+      "ee-s2-diagnostico-organico-ig": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-10T02:00:00Z",
+        "completed_at": "2026-06-10T02:30:00Z"
+      },
+      "ee-s2-diagnostico-criativos": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-10T02:00:00Z",
+        "completed_at": "2026-06-10T02:00:00Z"
+      },
+      "ee-s2-diagnostico-cro": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-10T02:00:00Z",
+        "completed_at": "2026-06-10T03:00:00Z"
+      },
+      "ee-s3-identidade-visual": {
+        "status": "completed",
+        "checkpoint": 2,
+        "version": 1,
+        "started_at": "2026-06-18T00:00:00Z",
+        "completed_at": "2026-06-18T00:00:00Z"
+      },
+      "ee-s3-brandbook": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-18T00:00:00Z",
+        "completed_at": "2026-06-18T00:00:00Z"
+      },
+      "ee-s3-landing-page": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-18T00:00:00Z",
+        "completed_at": "2026-06-18T00:00:00Z"
+      },
+      "ee-s3-copy-anuncios": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-19T00:00:00Z",
+        "completed_at": "2026-06-19T00:00:00Z"
+      },
+      "ee-s3-criativos-anuncios": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-19T00:00:00Z",
+        "completed_at": "2026-06-19T00:00:00Z"
+      },
+      "ee-s3-crm-setup": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-19T00:00:00Z",
+        "completed_at": "2026-06-19T00:00:00Z"
+      },
+      "ee-s3-forecast-midia": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-19T00:00:00Z",
+        "completed_at": "2026-06-19T00:00:00Z"
+      },
+      "ee-s3-gmb-otimizacao": {
+        "status": "completed",
+        "checkpoint": 0,
+        "version": 1,
+        "started_at": "2026-06-18T00:00:00Z",
+        "completed_at": "2026-06-18T00:00:00Z"
+      },
+      "ee-revisao-semanal": {
+        "status": "completed",
+        "version": 1,
+        "started_at": "2026-06-19T00:00:00Z",
+        "completed_at": "2026-06-19T00:00:00Z"
+      }
+    }
+  },
+  "history": [
+    {"ts": "2026-05-13T14:39:14Z", "skill": "ee-novo-cliente", "checkpoint": 0, "decision": "Cliente cadastrado. Briefing preenchido a partir do plano estratégico V4 (qualificação SPICED 21/02/2026 + contato pós-venda 05/05/2026). V4MOS workspace configurado — integrações de mídia paga não conectadas (cliente sem tráfego pago). Campos subjetivos (adjetivos de marca, tom de voz, marcas admiradas, restrições visuais, razões de churn, quem não é cliente) a coletar no kick-off."},
+    {"ts": "2026-05-13T15:00:00Z", "skill": "ee-s1-diagnostico-maturidade", "checkpoint": 0, "decision": "Diagnóstico aprovado. Score geral 11/100 (Crítico). Todos os 5 pilares em nível crítico — base digital zero. Prioridades: (1) base WhatsApp via cadastro no PDV, (2) GMB, (3) Social Media cadenciado, (4) fidelidade digital, (5) link na bio. Honesty alert: janela geográfica de 6–12 meses é o prazo real para estruturar antes de concorrente entrar."},
+    {"ts": "2026-05-13T15:30:00Z", "skill": "ee-s1-persona-icp", "checkpoint": 0, "decision": "ICP aprovado com dois perfis: Cláudia (moradora, 42 anos, reposição diária/semanal) e Rafael (veranista, 38 anos, abastecimento sexta, ticket R$200-350). Mensagem-chave emocional escolhida: 'Chega, abre a geladeira e respira. A Parioca já resolveu.' Anti-persona: comparador de preço online, turista de passagem, comprador de compra mensal. Leakage crítico: invisibilidade digital para veranistas no Google Maps."},
+    {"ts": "2026-05-13T16:00:00Z", "skill": "ee-s1-swot", "checkpoint": 0, "decision": "SWOT aprovada. 5 forças, 5 fraquezas, 5 oportunidades, 4 ameaças. Ponto de alavancagem: first-mover digital na área com exclusividade geográfica — janela de 6-12 meses. Estratégia recomendada 90 dias: (1) cadastro WhatsApp no PDV, (2) GMB completo, (3) fidelidade digitalizada. TOWS: 3 SO + 3 WO + 3 ST + 2 WT. 6 ações prioritárias ordenadas por risk-adjusted score. Honesty alert: E.E não dobra faturamento em 6 semanas — garante que o faturamento existente se mantém quando exclusividade acabar."},
+    {"ts": "2026-05-13T16:30:00Z", "skill": "ee-s1-auditoria-comunicacao", "checkpoint": 0, "decision": "Auditoria aprovada. 4 canais auditados (Instagram 22/100, WhatsApp 28/100, GMB 5/100, Site 0/100 inexistente). Coherence score: 18/100. Maior vazamento: 95% dos veranistas (ICP2) não encontram a Parioca no celular por ausência de GMB. 5 quick wins identificados (total < 5,5h esforço, custo zero). Benchmark: -38 pontos vs mini mercados similares no RJ. Pending: screenshots do Instagram e WhatsApp para refinar análise de criativos e tom."},
+    {"ts": "2026-06-10T00:00:00Z", "skill": "ee-s2-pesquisa-mercado", "checkpoint": 0, "decision": "Pesquisa aprovada. TAM: R$164B (panificação Brasil, ABIP/SEBRAE 2025). SAM: R$95M [E] (varejo alimentar de proximidade, litoral sul fluminense). SOM: R$3,2M [E] (triangulado: residentes + benchmark + top-down). Receita atual: R$1,5M (47% do SOM). GAP: R$1,7M/ano disponível. Concorrentes diretos: 0 no raio de 3–6km. Ameaça crítica: novo entrante local (janela 6–12 meses). Oportunidade inexplorada: 'loja de referência do veranista' via GMB (R$0, 2–3h setup). 3 diferenciais reais + 2 could-have identificados. Instrução do operador: não considerar serviço de xerox/impressão — foco em padaria/mercearia."},
+    {"ts": "2026-06-10T01:30:00Z", "skill": "ee-s2-posicionamento", "checkpoint": 0, "decision": "Posicionamento aprovado. Direção: Opção B — Lar do Bairro. PUV: 'A única loja completa do bairro — do pão da manhã ao gelo do churrasco, a 5 minutos de onde você está.' Tagline: 'Chega. A Parioca já resolveu.' Território: 'Perto. Completa. Familiar.' Canvas 4P: PDV físico como canal principal, WhatsApp como secundário, marketplace/iFood a evitar. Origem da marca (Parioca = Paraense + Carioca, cores das bandeiras) reservada para exploração no brandbook — não altera o posicionamento aprovado."},
+    {"ts": "2026-06-10T01:00:00Z", "skill": "ee-adicionar-base", "checkpoint": 0, "decision": "Transcrição do kickoff 13/05/2026 adicionada à base-de-conhecimento (kickoff-transcript-20260513.md). Principais achados que impactam Semana 3: (1) CRÍTICO — origem do nome 'Parioca' = Paraense + Carioca; cores intencionais (vermelho=Pará, azul=Rio); coração na fachada com as bandeiras = narrativa de marca inexplorada; (2) Concorrentes nomeados: Boa Sorte e Mercado Praia Seca (ambos a 6km+, concorrentes diretos fecharam há <1 mês); (3) Sistema LM Informática com loja integrada/delivery premium não ativado + 70% clientes cadastrados; (4) Sinalização física RJ-12 já em planejamento por Luiz; (5) Gelo como produto âncora de alta temporada (600 sacos no Carnaval); (6) Landing page/site dispensado por Rodrigo — foco em WhatsApp catalog + Instagram. briefing atualizado com concorrentes nomeados, origin_story da marca, localização precisa (Arraial do Cabo, RJ-12), CRM real, riscos de compliance, perfil técnico do Luiz."},
+    {"ts": "2026-06-18T00:00:00Z", "skill": "ee-s3-brandbook", "checkpoint": 0, "decision": "Brandbook aprovado. Tom de voz: Descontraído · Próximo · Direto · De raiz. Origem Paraense+Carioca elevada a ativo narrativo central. Banco de copy: 30 headlines + 25 CTAs prontos para Instagram, WhatsApp, GMB e encarte físico. Anti-vocabulário com 12 palavras banidas (incluindo 'cliente', 'MEGA PROMOÇÃO', 'melhor preço'). Promessa verificável: 'resolve em 15 min andando'. Honesty alert: qualquer pessoa que escreva pela Parioca deve visitar o PDV antes para não soar artificial."},
+    {"ts": "2026-06-18T00:00:00Z", "skill": "ee-s3-gmb-otimizacao", "checkpoint": 0, "decision": "GMB aprovado. Categoria principal: Mercearia (com Padaria como secundária). Descrição SEO de 465 caracteres com keywords naturais. 8 serviços cadastrados, 4 posts para 30 dias, 5 Q&As baseados nas objeções do ICP. Checklist de implementação com 15 itens. Operador deve executar configuração no Google Business Profile. Honesty alert: verificação por cartão postal leva 5-14 dias; sem fotos reais de fachada/interior a taxa de cliques cai 35-42%."},
+    {"ts": "2026-06-18T00:00:00Z", "skill": "ee-s3-identidade-visual", "checkpoint": 2, "decision": "Identidade visual aprovada. Direção escolhida: fusão A+B — script 'Parioca' modernizada com coração dividido (vermelho Pará + azul Rio) como ícone principal acima do nome, circular badge em fundo preto, subtítulo 'PADARIA & MERCEARIA'. Paleta: 4 cores (preto, vermelho #C41E3A, azul #0077B6, branco gelo). Tipografia: Pacifico (títulos) + Nunito (corpo). Conceito: 'encontro de duas raízes num só lugar'. Logo gerado no Midjourney e aprovado pelo operador. Próximo passo: criar versões horizontal, vertical e ícone isolado para todos os canais."},
+    {"ts": "2026-06-19T00:00:00Z", "skill": "ee-s3-landing-page", "checkpoint": 0, "decision": "Landing page aprovada e deployada. Copy validada com operador — depoimentos reais não são foco agora, serão atualizados nos primeiros 30 dias. Hero: 'Chega. A Parioca já resolveu.' (tagline aprovada). 8 seções: hero, problema, solução, como funciona, produtos, prova social, FAQ (5 objeções), CTA final. Código React+Tailwind, mobile-first, CTA WhatsApp em 3 pontos (hero + flutuante + final). Deploy: https://landing-page-pi-two-53.vercel.app. Próximo passo: trocar link da bio do Instagram de Google Maps para a LP + adicionar UTM nos links."},
+    {"ts": "2026-06-19T00:00:00Z", "skill": "ee-s3-copy-anuncios", "checkpoint": 0, "decision": "Copy de anúncios aprovada. 42 variações geradas: 12 topo + 12 meio + 12 fundo (Meta Ads) + 15 headlines + 4 descriptions + 8 keywords (Google Ads Search). Tom de voz alinhado ao brandbook (descontraído, próximo, direto, de raiz). Ângulos: problema (veranista sem opção), autoridade (2 anos, 5x crescimento, 600 sacos gelo), conversão (WhatsApp direto). CTAs organizados por tipo: WhatsApp, visita, aprendizado. Arquivo salvo em outputs/ee-s3-copy-anuncios.json — pronto para importação no Meta Ads Manager e Google Ads Editor."},
+    {"ts": "2026-06-19T00:00:00Z", "skill": "ee-s3-criativos-anuncios", "checkpoint": 0, "decision": "Briefing criativo aprovado. 5 variações com hooks diferentes: (1) Sexta Chegou — urgência de temporada (gelo+cerveja), (2) 6h da Manhã — hook sensorial (pão saindo do forno), (3) O Bairro Já Escolheu — prova social (números reais), (4) Chega. A Parioca Já Resolveu. — brand awareness (logo+tagline), (5) Quando Falta em Todo Lugar — escassez (estoque garantido). Cada variação com prompt Midjourney pronto, copy sugerida e formato recomendado. Pack organizado: 15 peças totais (5 hooks × 3 formatos: Reels 9:16, Feed 1:1, Stories 9:16). Semi-manual: operador gera imagens no Midjourney/Ideogram externamente."},
+    {"ts": "2026-06-19T00:00:00Z", "skill": "ee-s3-forecast-midia", "checkpoint": 0, "decision": "Forecast de mídia aprovado. Modelo 3 meses: Fase 1 (Jul-Set, baixa temporada) R$1.000/mês — Meta Ads R$700 + Google Search R$300, projeção 55 contatos/mês a CPL R$18, ROAS 4.8x. Fase 2 (Nov-Mar, alta temporada) R$1.500/mês, projeção 90 contatos/mês, ROAS 5.7x. Pré-requisito crítico: Meta Pixel instalado na LP ANTES de qualquer campanha. Cronograma: Semana 1 (Pixel), Semana 2 (contas), Semana 3 (Meta Ads no ar), Semana 4 (Google Search no ar), Semanas 5-8 (monitoramento e otimização). Alertas: sazonalidade distorce métricas, orçamento limitado gera dados lentos, Thais precisa atender picos de demanda."},
+    {"ts": "2026-06-19T00:00:00Z", "skill": "ee-s3-crm-setup", "checkpoint": 0, "decision": "CRM setup aprovado. Adaptado ao LM Informática (sistema atual), não Kommo. Pipeline de fidelização: 4 etapas (Cadastrado → Ativo → Fidelizado → Embaixador). 4 réguas de automação: boas-vindas (no ato do cadastro), aniversário (7 dias antes), promoção semanal (toda segunda 9h), reativação (30 dias sem compra). Field mapping para aproveitar 70% dos clientes já cadastrados por CPF. Checklist com 11 itens — prioridade P0: configurar disparo pelo número próprio da Parioca (hoje sai do número da LM), ativar loja online do pacote premium, testar com 5 leads simulados. Recomendação: não migrar para Kommo agora — LM já tem dados e histórico. Usar WhatsApp Business + planilha como camada de CRM se LM não evoluir."},
+    {"ts": "2026-06-19T00:00:00Z", "skill": "ee-revisao-semanal", "action": "completed", "note": "Revisão semanas 1–3: 3 evoluções estratégicas mapeadas (canais/digital, diferencial/origem narrativa, maturidade real). 2 divergências identificadas — crítica (WhatsApp DDD 21 vs 22 na LP, pendente confirmação do operador antes de ligar campanhas) e média (hex azul no histórico, corrigida). 2 de 5 atualizações aplicadas (U2 hex azul, U5 count copy). Portal regenerado."}
+  ]
+}

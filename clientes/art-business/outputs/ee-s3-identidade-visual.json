@@ -1,0 +1,208 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-17",
+    "source": "PDF profissional entregue pelo cliente — 'ART_COSMÉTICOS_IDENTIDADE VISUAL.pdf'. Logo não gerado via Midjourney; identidade criada externamente e registrada no sistema.",
+    "inputs_used": [
+      "client.json briefing",
+      "ee-s2-posicionamento.json v1",
+      "ee-s1-persona-icp.json v2 (Persona Renata)"
+    ]
+  },
+
+  "summary": "Art Business ganha identidade visual premium construída sobre território 'Autêntico · Consultivo · Próximo': logotipo tipográfico 'Art.' com gota integrada na letra A (autoridade Henkel + cuidado consultivo), paleta Cobre Arte (#B87333) + Cacau Sólido (#3D2411) — tom quente e premium que nenhum distribuidor regional ocupa hoje.",
+
+  "summary_headline": "Identidade tipográfica + símbolo integrado aprovada — paleta Cobre/Cacau ocupa território premium-consultivo completamente vago entre os 50+ distribuidores de cosméticos no Norte/Nordeste.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Território visual",
+      "value": "Cobre Arte + Cacau Sólido",
+      "subtext": "Paleta quente premium — ausente em todos os concorrentes diretos mapeados",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "Conceito do símbolo",
+      "value": "Gota na letra A",
+      "subtext": "Triplo significado: ciência cosmética + cuidado pessoal + autorização Henkel",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Concorrentes com paleta similar",
+      "value": "0 de 50+ mapeados",
+      "subtext": "Beleza na Web, Época e informais ML usam paletas frias/brancas genéricas",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Tagline aprovada",
+      "value": "A Arte de Cuidar de Você!",
+      "subtext": "Comunica consultoria + resultado — diferencial invisível dos concorrentes",
+      "tone": "blue"
+    },
+    {
+      "category": "risco",
+      "label": "Tipografia: sistema Windows",
+      "value": "Traditional Arabic",
+      "subtext": "Não está no Google Fonts — usar equivalente web para LP e anúncios",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Aplicação dark premium",
+      "value": "Logo branco em fundo Cacau",
+      "subtext": "Alta percepção de luxo — ideal para Instagram Stories e ML premium",
+      "tone": "blue"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Logotipo 'Art.' com gota integrada na letra A é único no segmento regional: traduz os 3 pilares do posicionamento (autenticidade Henkel, ciência cosmética, cuidado consultivo) em um único glifo memorável."
+    },
+    {
+      "category": "vantagem",
+      "text": "Paleta Cobre Arte + Cacau Sólido ocupa território visual completamente vago entre distribuidores de cosméticos profissionais do Norte/Nordeste — todos os concorrentes mapeados usam paletas frias, brancas ou genéricas."
+    },
+    {
+      "category": "contexto",
+      "text": "Identidade criada profissionalmente e entregue como PDF — não passou por fluxo Midjourney. Decisão de direção já tomada: Tipográfico com Símbolo Integrado. Logo em versão positiva (escuro em fundo claro) e negativa (branco em fundo escuro) disponíveis no manual."
+    },
+    {
+      "category": "ameaca",
+      "text": "Traditional Arabic não está no Google Fonts e não é web-safe além do Windows. Para landing page, Meta Ads e materiais digitais, é necessário usar fonte substituta (Cormorant Garamond ou Libre Baskerville) ou converter a tipografia em SVG/imagem para elementos hero."
+    },
+    {
+      "category": "acao",
+      "text": "Próximo passo imediato: usar a identidade visual como base para ee-s3-brandbook (tom de voz + narrativa) e ee-s3-criativos-anuncios (briefing criativo). Landing page e copy de anúncios dependem do brandbook concluído."
+    }
+  ],
+
+  "creative_concept": "A identidade visual da Art Business traduz a posição de distribuidora consultiva premium: a arte da beleza (tipografia fluida) unida à ciência cosmética (gota integrada na letra A) com a solidez de uma empresa autorizada (ponto final assertivo). A paleta Cobre Arte evoca cabelos saudáveis, resultado premium e calor humano do atendimento consultivo — diferenciando-se dos concorrentes genéricos com paletas frias. Visualmente, a marca diz 'eu entendo de cosméticos de verdade e estou aqui para te orientar'.",
+
+  "color_palette": [
+    {
+      "name": "Cobre Arte",
+      "hex": "#B87333",
+      "rgb": "184, 115, 51",
+      "cmyk": "0, 38, 72, 28",
+      "role": "primary",
+      "justification": "Cobre quente é a cor dominante da identidade — referência direta ao cabelo ruivo/loiro dourado da fotografia-âncora e ao tom consultivo-premium. Comunica calor, resultado visível e sofisticação acessível. Nenhum concorrente regional usa essa cor como primária, criando diferenciação instantânea."
+    },
+    {
+      "name": "Cacau Sólido",
+      "hex": "#3D2411",
+      "rgb": "61, 36, 17",
+      "cmyk": "0, 41, 72, 76",
+      "role": "secondary",
+      "justification": "Marrom escuro rico cria a âncora de autoridade e seriedade — base da empresa consolidada representada pelo ponto final do logotipo. Funciona como fundo premium (aplicação negativa do logo) e evoca a solidez de uma distribuidora autorizada Henkel, diferenciando de marcas superficiais."
+    },
+    {
+      "name": "Areia Consultiva",
+      "hex": "#D4A87A",
+      "rgb": "212, 168, 122",
+      "cmyk": "0, 21, 42, 17",
+      "role": "accent",
+      "justification": "Beige quente que transita entre o Cobre Arte e o Creme Puro — usado como cor de apoio em destaques, badges e elementos de CTA secundário. Mantém o calor da paleta sem competir com a primária, reforçando a consultoria acessível e próxima do posicionamento B2C da Persona Renata."
+    },
+    {
+      "name": "Creme Puro",
+      "hex": "#F5EEE0",
+      "rgb": "245, 238, 224",
+      "cmyk": "0, 3, 9, 4",
+      "role": "neutral",
+      "justification": "Off-white quente substitui o branco frio genérico — cria leveza sem perder a temperatura da paleta. Base para fondos de landing page, embalagens e materiais impressos. Evita a associação com e-commerces commoditizados que usam branco puro."
+    },
+    {
+      "name": "Carvão Elegante",
+      "hex": "#1C1410",
+      "rgb": "28, 20, 16",
+      "cmyk": "0, 29, 43, 89",
+      "role": "background",
+      "justification": "Quase-preto de tom quente (não neutro) para textos-âncora, bordas e aplicações premium dark. Mais sofisticado que preto puro, mantém consistência com o DNA quente da paleta. Ideal para Stories e layouts dark do Instagram premium."
+    }
+  ],
+
+  "typography": {
+    "title": {
+      "font": "Traditional Arabic Bold",
+      "weight": "Bold 700",
+      "size": "36px / 2.25rem",
+      "source": "Fonte do sistema Windows (Microsoft). Para web/digital: substituir por Cormorant Garamond Bold (Google Fonts) ou converter elementos hero em SVG."
+    },
+    "body": {
+      "font": "Traditional Arabic Regular",
+      "weight": "Regular 400",
+      "size": "16px / 1rem",
+      "source": "Fonte do sistema Windows. Para web: substituir por Cormorant Garamond Regular (Google Fonts) — preserva elegância de serif com curvas similares."
+    },
+    "highlight": {
+      "font": "Traditional Arabic Bold",
+      "weight": "Bold 700",
+      "size": "20px / 1.25rem",
+      "source": "Fonte do sistema Windows. Para CTAs e badges digitais: usar Cormorant Garamond SemiBold (Google Fonts) como substituta web-safe."
+    },
+    "justification": "Traditional Arabic foi escolhida pelas curvas elegantes exclusivas que transmitem sofisticação premium sem rigidez geométrica — alinhada ao território Autêntico + Consultivo + Próximo. A fonte comunica acesso à 'elite dos cosméticos' enquanto mantém legibilidade. Honesty alert: é fonte proprietária Windows; para todos os canais digitais (LP, Meta Ads, Instagram), usar Cormorant Garamond como substituta oficial — disponível gratuitamente no Google Fonts com características visuais similares."
+  },
+
+  "shape_guidelines": {
+    "shapes": "mixed",
+    "borders": "mixed",
+    "density": "minimalist",
+    "icon_style": "Ícones de linha fina (stroke 1-1.5px), orgânicos onde referencia o corpo/cabelo, geométricos onde referencia autoridade/certificação. Gota como elemento recorrente de grafismo — pode aparecer isolada como marcador de seção ou bullet point premium. Evitar ícones filled genéricos de bibliotecas padrão."
+  },
+
+  "logo_prompts": [
+    {
+      "direction": "Tipográfico com Símbolo Integrado — ESCOLHIDO",
+      "concept": "Logotipo 'Art.' onde a letra A incorpora uma gota fluida, unindo arte, ciência e solidez numa única forma — identidade profissional entregue via PDF e aprovada.",
+      "prompt": "Professional cosmetics brand logo 'Art.' with a drop/gota integrated into the letter A, elegant serif typography similar to Traditional Arabic, period/dot after 'Art' as authority symbol, below the wordmark subtitle 'COSMÉTICOS' in small caps spacing, warm copper color #B87333 on dark brown background #3D2411, minimalist premium beauty brand, flat design, vector style, white version also shown --v 6.1 --ar 1:1 --no gradients, shadows, generic icons, decorative borders"
+    },
+    {
+      "direction": "Monograma Minimalista — Alternativa não utilizada",
+      "concept": "Apenas a letra A com gota como símbolo standalone, sem wordmark — para uso em favicon, ícone de app e perfil social.",
+      "prompt": "Minimalist cosmetics brand monogram, single letter 'A' with integrated teardrop/drop shape forming the left leg of the letter, warm copper tone #B87333, ultra clean sans-serif base, negative space design, icon mark only no wordmark, premium beauty brand symbol, works at 32x32px favicon size, flat vector --v 6.1 --ar 1:1 --no text, wordmark, gradients, drop shadows, ornaments"
+    },
+    {
+      "direction": "Wordmark Slim — Alternativa não utilizada",
+      "concept": "Logotipo horizontal 'ART COSMÉTICOS' em tipografia condensada elegante, sem símbolo — para aplicações horizontais como embalagens e sinalização.",
+      "prompt": "Elegant horizontal cosmetics brand wordmark 'ART COSMÉTICOS' in condensed premium serif typography, thin weight for 'COSMÉTICOS' below bold 'ART', warm cream #F5EEE0 text on dark cocoa brown #3D2411, generous letter spacing on subtitle, no icon or symbol, pure typographic logo, luxury beauty brand identity, horizontal lockup, vector flat --v 6.1 --ar 3:1 --no icons, symbols, gradients, decorative elements, drop shadows"
+    }
+  ],
+
+  "chosen_direction": "Tipográfico com Símbolo Integrado — logotipo 'Art.' com gota integrada na letra A, desenvolvido profissionalmente e entregue via PDF 'ART_COSMÉTICOS_IDENTIDADE VISUAL.pdf'. Versões positiva (cobre em fundo claro) e negativa (branco em fundo escuro) disponíveis.",
+
+  "dos_and_donts": {
+    "dos": [
+      "Usar sempre o logotipo nas versões aprovadas: positivo (Cobre Arte #B87333 em Creme Puro #F5EEE0) ou negativo (branco em Cacau Sólido #3D2411). Nunca recriar.",
+      "Manter área de proteção ao redor do logo equivalente à altura da letra 'A' do logotipo em todos os lados.",
+      "Usar a tagline 'A Arte de Cuidar de Você!' em toda comunicação B2C — ML, Instagram, WhatsApp, materiais impressos.",
+      "Para tipografia digital (LP, ads, Instagram), usar Cormorant Garamond Bold/Regular do Google Fonts como substituta oficial da Traditional Arabic.",
+      "Fotografar sempre com luz quente e natural, protagonizando cabelos saudáveis com brilho — paleta fotográfica deve refletir o Cobre Arte e tons âmbar da identidade."
+    ],
+    "donts": [
+      "Não usar a marca em fundos que conflitem com a paleta (azuis, verdes, vermelhos, roxos) — a identidade só funciona em contexto quente ou neutro.",
+      "Não distorcer, recolorir ou recriar o logotipo. Se precisar de nova versão (monocromático, P&B), solicitar arquivo original ao designer.",
+      "Não usar Traditional Arabic em plataformas web/digitais sem converter para SVG ou substituir por Cormorant Garamond — risco de fallback para fontes genéricas do sistema.",
+      "Não misturar a paleta com branco puro (#FFFFFF) em grandes áreas — usar sempre Creme Puro (#F5EEE0) para manter consistência do DNA quente da marca.",
+      "Não aplicar a gota (símbolo do logotipo) como elemento decorativo isolado fora do contexto do logo sem aprovação — o símbolo carrega o equity da marca e não deve ser banalizado."
+    ]
+  },
+
+  "key_insight": {
+    "headline": "A gota na letra A resolve o maior problema de credibilidade da Art Business: comunicar 'autorização Henkel' visualmente, sem precisar escrever.",
+    "context": "A Art Business tem um ativo único no Norte: é distribuidora autorizada Henkel. Mas autorização é um conceito abstrato — difícil de comunicar em thumbnail de ML ou story de 5 segundos. A gota integrada ao 'A' cria um símbolo que, depois de repetido em todas as superfícies (embalagens, stories, ML, WhatsApp), passa a funcionar como certificação visual implícita. O cliente não precisa ler 'Henkel autorizada' — ele reconhece a gota.",
+    "numbered_reasons": [
+      "(1) Triplo significado comprimido num único glifo: gota de fórmula cosmética (ciência) + cuidado pessoal (consultoria) + fluido do cabelo saudável (resultado) — nenhum concorrente tem símbolo com essa profundidade semântica",
+      "(2) Funciona em miniatura: a gota é legível em favicon (32x32px), ícone de WhatsApp Business (64x64px) e foto de perfil do ML — requisito crítico para B2C digital",
+      "(3) Diferencia do território visual dos concorrentes ML (todos usam ícones genéricos de produto ou fotos sem identidade) — cria reconhecimento de marca repetido ao longo do funil de compra"
+    ],
+    "discussion_anchor": "A decisão de manter a gota como símbolo recorrente (além do logotipo) precisa ser validada com Igor: usá-la em embalagens de kit, como watermark em fotos de produto e como elemento de stories cria equity de marca acelerado. Mas exige consistência operacional — cada foto postada no ML sem a gota dilui o ativo."
+  },
+
+  "honesty_alert": "Traditional Arabic é fonte do sistema Windows — não está disponível no Google Fonts nem em ambientes Mac/Linux/mobile sem instalação. Para landing page, anúncios Meta, TikTok e qualquer output digital, é obrigatório definir uma substituta web-safe antes de iniciar ee-s3-landing-page. Recomendação: Cormorant Garamond (Google Fonts, gratuita) — serifa elegante com curvas similares. Validar com Igor se a substituição é aceitável ou se prefere converter os elementos tipográficos hero em SVG (mais fiel ao original, mas menos flexível para edição posterior)."
+}

@@ -1,0 +1,404 @@
+{
+  "client_name": "Parioca — Padaria e Mercearia",
+  "summary": "Dois ICPs distintos: Cláudia (moradora local, 42 anos, compra de reposição diária/semanal por conveniência e proximidade) e Rafael (veranista, 38 anos, compra de abastecimento concentrada na chegada, ticket R$ 200–350). Mensagem-chave emocional: 'Chega, abre a geladeira e respira. A Parioca já resolveu.' Maior vazamento: invisibilidade digital para veranistas que pesquisam ao chegar na área.",
+
+  "summary_headline": "Dois ICPs com jobs opostos: Cláudia (moradora) quer reposição em 15 min; Rafael (veranista) quer abastecer tudo na chegada de sexta — a Parioca é a única opção para os dois.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "ICP Principal",
+      "value": "Moradora 28–52 anos",
+      "subtext": "Compra 3–4x/semana por hábito — base de recorrência",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "ICP Secundário",
+      "value": "Veranista 30–50 anos",
+      "subtext": "Ticket R$ 200–350/visita — pico de receita em temporada",
+      "tone": "blue"
+    },
+    {
+      "category": "oportunidade",
+      "label": "WTP Premium",
+      "value": "+30% gelo/frios",
+      "subtext": "Veranista aceita pagar mais por disponibilidade garantida",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Leakage Crítico",
+      "value": "Invisibilidade digital",
+      "subtext": "Veranista não encontra a loja ao pesquisar 'padaria perto de mim'",
+      "tone": "red"
+    },
+    {
+      "category": "janela",
+      "label": "Ciclo de Decisão",
+      "value": "< 5 minutos",
+      "subtext": "Compra por hábito/urgência — não por pesquisa",
+      "tone": "gray"
+    },
+    {
+      "category": "competicao",
+      "label": "Concorrência Direta",
+      "value": "Zero no raio",
+      "subtext": "6km esq. + 3km dir. sem concorrente — janela temporal",
+      "tone": "green"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Dois ICPs com jobs complementares: moradores sustentam recorrência na baixa temporada e veranistas geram volume na alta — o negócio tem base sólida se capturar os dois."
+    },
+    {
+      "category": "contexto",
+      "text": "Ambos os ICPs decidem por urgência e hábito, não por pesquisa — o que significa que fidelização (morador) e visibilidade local (veranista) são as únicas alavancas de crescimento sem mídia paga."
+    },
+    {
+      "category": "ameaca",
+      "text": "O veranista não entra no funil digital: sem GMB otimizado, a Parioca não existe para quem pesquisa 'padaria/mercado perto de mim' ao chegar na região — perda total de ICP2 não fidelizado."
+    },
+    {
+      "category": "acao",
+      "text": "Mensagem-chave aprovada: 'Chega, abre a geladeira e respira. A Parioca já resolveu.' — usar em stories de sexta e em resposta a comentários de chegada na área."
+    }
+  ],
+
+  "icp": {
+    "primary": {
+      "label": "Morador Local",
+      "demographics": {
+        "type": "B2C",
+        "age_range": "28–52 anos (pico 35–45)",
+        "income": "R$ 3.000–8.000/mês (classe B2/C1)",
+        "marital_status": "Casado(a) com filhos (dominante) ou adulto independente",
+        "location": "Morador permanente a até 2km da loja",
+        "occupation": "Auxiliar de enfermagem, professor, comerciante local, servidor público, autônomo"
+      },
+      "behavior": {
+        "purchase_frequency": "3–4x/semana (reposição diária de pão, leite, frios, cerveja)",
+        "decision_type": "Habitual e emocional — não pesquisa, vai por memória e rotina",
+        "price_sensitivity": "Alta em básicos (pão, leite), média em lazer (bebida, frios premium)",
+        "discovery_channels": ["WhatsApp do bairro", "Boca a boca de vizinhos", "Panfletagem", "Memória de passagem física"],
+        "switching_factors": "Ruptura de estoque frequente ou preço muito acima do percebido como justo"
+      },
+      "jtbd": {
+        "functional": "Quando acabo um item básico em casa (pão, ovos, cerveja) e não quero pegar carro para supermercado longe, quero uma mercearia próxima com mix completo, para que eu resolva a reposição em menos de 15 minutos sem sair do bairro.",
+        "emotional": "Quero me sentir tranquilo sabendo que sempre tem o que preciso perto de casa — sem depender de delivery que não chega ou de ir longe por coisa pouca.",
+        "social": "Quero ser o vizinho que conhece as melhores dicas do bairro — incluindo onde comprar bem perto."
+      },
+      "pains": [
+        "Acabar pão, ovos ou bebida à noite sem ter para onde ir — 'aqui não tem nada aberto'",
+        "Ter que ir ao supermercado grande gastar 1h e R$ 30 de gasolina para comprar 5 itens",
+        "Programa de fidelidade que existe mas nunca foi explicado direito — 'pego o cartão e nunca uso'",
+        "Não saber se está pagando caro ou barato nos itens do dia a dia",
+        "Não encontrar o produto que precisa em estoque na hora certa"
+      ],
+      "gains": [
+        "Resolver a reposição em menos de 15 minutos, andando, sem carro",
+        "Ser reconhecido pelo nome e ter benefício real por ser cliente frequente",
+        "Encontrar tudo num lugar: pão fresco + frios + bebida + limpeza sem segunda parada",
+        "Promoções que fazem sentido para o perfil de compra semanal"
+      ]
+    },
+    "secondary": {
+      "label": "Veranista de Fim de Semana / Feriado",
+      "demographics": {
+        "type": "B2C",
+        "age_range": "30–50 anos",
+        "income": "R$ 8.000–20.000/mês (classe A2/B1)",
+        "marital_status": "Casado com filhos (dominante) ou casal sem filhos",
+        "location": "Mora no Rio de Janeiro (Zona Sul, Zona Oeste, Barra) ou municípios vizinhos",
+        "occupation": "Gerente, profissional liberal, servidor público nível médio-alto"
+      },
+      "behavior": {
+        "purchase_frequency": "Concentrada na chegada (sexta à noite ou sábado manhã) — ticket R$ 200–350",
+        "decision_type": "Funcional urgente — resolve logo na chegada, aceita pagar mais pela disponibilidade",
+        "price_sensitivity": "Baixa — aceita 20–30% acima do supermercado da cidade pela conveniência",
+        "discovery_channels": ["Google Maps 'padaria perto de mim'", "Passagem física na chegada", "Indicação de amigo que conhece a área"],
+        "switching_factors": "Falta de estoque (gelo, cerveja) ou loja fechada na chegada"
+      },
+      "jtbd": {
+        "functional": "Quando chego na casa de veraneio sexta à noite com a família, quero abastecer rápido com bebida, frios e itens básicos, para que aproveitemos o fim de semana sem precisar sair mais de uma vez para comprar.",
+        "emotional": "Quero sentir que a 'base logística' da viagem está resolvida logo na chegada — sem frustração de não encontrar o que preciso nem perder tempo de lazer em fila de supermercado.",
+        "social": "Quero aparecer com a geladeira cheia quando os amigos chegam no sábado — sou o anfitrião que se planejou."
+      },
+      "pains": [
+        "Chegar tarde e não encontrar loja aberta com gelo e bebida — 'ficamos sem gelo na sexta'",
+        "Não saber onde fica a melhor opção na área ao pesquisar no Google Maps",
+        "Ter que parar em 2–3 lugares para comprar tudo: padaria + mercado + casa de gelo",
+        "Acabar gelo ou cerveja no meio do churrasco de sábado sem reposição disponível"
+      ],
+      "gains": [
+        "Abastecer completo (café da manhã + churrasco + bebidas) em uma única parada",
+        "Gelo, cerveja e frios sempre disponíveis mesmo em alta temporada",
+        "Horário estendido que atende chegadas tardias sem surpresa",
+        "Mix que serve para todos os momentos do fim de semana"
+      ]
+    }
+  },
+
+  "persona": [
+    {
+      "name": "Cláudia",
+      "age": 42,
+      "icp_ref": "Morador Local",
+      "photo_description": "Mulher de 40 e poucos anos, expressão tranquila mas levemente apressada, cabelo preso, camiseta simples. Segura sacola de compras ou sai de casa com criança ao lado. Contexto de rua de bairro residencial de dia.",
+      "story": "Cláudia mora a 900 metros da Parioca há 6 anos. Trabalha como técnica de enfermagem em escala 12x36 — nos dias de folga, resolve as compras de reposição caminhando até a loja. Tem dois filhos (9 e 14 anos) e um marido que chega tarde do trabalho. O pão francês da tarde é ritual: ela compra na volta de buscar o filho mais novo na escola. Nas sextas de folga, leva frios e cerveja para o fim de semana. Já tentou o cartão de fidelidade mas nunca entendeu como funciona. Compara preço de leite e manteiga com o supermercado a 3km, mas vai à Parioca porque o deslocamento não compensa para pouca coisa.",
+      "quote": "Eu não tenho tempo pra ficar indo longe por coisa pouca. Se tem aqui perto e o preço não é absurdo, eu compro aqui mesmo."
+    },
+    {
+      "name": "Rafael",
+      "age": 38,
+      "icp_ref": "Veranista de Fim de Semana",
+      "photo_description": "Homem de 35–40 anos, camiseta polo ou regata, óculos de sol na cabeça, segurando sacola grande. Expressão de quem acabou de chegar de viagem — levemente apressado mas descontraído. Contexto de estacionamento ou calçada em área de praia.",
+      "story": "Rafael é gerente de TI em Botafogo e tem apartamento próprio na região costeira há 4 anos. Vai quase todo fim de semana longo. Chega sexta entre 19h e 21h — a Parioca é parada obrigatória antes de guardar as malas. Compra para 4–6 pessoas: gelo (3–4 sacos), cerveja (2 packs), frios, pão de forma, iogurte. Quando convida amigos para churrasco no sábado, volta para segunda rodada de gelo e carvão. Não sabe o nome da Thais mas a reconhece. Nunca reclamou de preço — não tem referência de comparação na área.",
+      "quote": "A gente já parou de procurar lugar aqui — vem direto pra cá. Sempre tem o que precisa e tá sempre aberto quando a gente chega."
+    }
+  ],
+
+  "where_to_find": {
+    "digital_channels": [
+      "Grupos de WhatsApp do bairro (moradores)",
+      "Grupos de Facebook 'Moradores de [região costeira]'",
+      "Google Maps — busca 'padaria perto de mim' / 'mercado [região]' (veranistas)",
+      "Instagram com geolocalização da região e hashtags locais (#[região]rj)"
+    ],
+    "keywords": [
+      "padaria [nome do bairro]",
+      "mercearia [região costeira]",
+      "onde comprar gelo [área]",
+      "mercado aberto fim de semana [região]",
+      "horário padaria [bairro]"
+    ],
+    "communities": [
+      "WhatsApp de moradores do bairro (ICP1 — boca a boca)",
+      "Grupos de WhatsApp de amigos com casa na área (ICP2 — indicação)",
+      "Condomínios e residenciais da região (ICP2 — murais, grupos internos)"
+    ]
+  },
+
+  "anti_persona": [
+    {
+      "profile_name": "O Comparador de Preço Online",
+      "description": "Pesquisa preço no iFood/Rappi antes de qualquer compra. Reclama de preço nos comentários do Google Maps ou por WhatsApp. Não tem vínculo com a localização nem valoriza a conveniência como diferencial.",
+      "signals": [
+        "Pergunta 'quanto custa o pacote de leite?' antes de entrar",
+        "Reclama que 'no Assaí é mais barato'",
+        "Compara item a item com o supermercado grande",
+        "Não valoriza a proximidade ou o horário estendido"
+      ],
+      "why_not": "O modelo da Parioca é conveniência e exclusividade geográfica, não guerra de preço. Atender esse perfil erode margem sem gerar fidelidade.",
+      "operational_rule": "Não entrar em guerra de preço por item isolado. Redirecionar para o valor da conveniência: 'aqui você resolve tudo sem perder meia manhã'."
+    },
+    {
+      "profile_name": "O Turista de Passagem Único",
+      "description": "Visitante ocasional sem vínculo com a região — passou uma vez, comprou, não volta. Ticket pontualmente alto mas sem recorrência ou potencial de fidelização.",
+      "signals": [
+        "Pede produto muito específico ou exótico fora do mix",
+        "Não conhece nada da região",
+        "Pergunta 'tem alguma coisa pra levar de lembrança?'"
+      ],
+      "why_not": "Sem recorrência, sem base para comunicação digital, sem potencial de fidelização. Não deve guiar decisões de mix ou precificação.",
+      "operational_rule": "Atender bem, não adequar mix ou comunicação para esse perfil."
+    },
+    {
+      "profile_name": "O Comprador de Compra Mensal",
+      "description": "Quer fazer a compra do mês inteiro na Parioca e compara preço item a item com Atacadão ou Assaí. Insatisfeito com preço de itens de alto volume. Consome tempo de atendimento e vai embora insatisfeito.",
+      "signals": [
+        "Entra com lista longa de 30+ itens",
+        "Pergunta se tem desconto no volume",
+        "Reclama que 'no atacado é diferente'",
+        "Foca em arroz, óleo, açúcar a granel"
+      ],
+      "why_not": "A Parioca não compete em compra de estoque — compete em reposição e conveniência. Esse cliente sempre estará insatisfeito com o modelo.",
+      "operational_rule": "Indicar supermercado grande para compra mensal. Focar atendimento em itens de reposição e conveniência."
+    }
+  ],
+
+  "buyer_journey": {
+    "stages": [
+      {
+        "stage": "Gatilho",
+        "trigger": "Acabou item básico (pão, cerveja, gelo) em casa OU chegada na área de veraneio",
+        "mental_state": "Necessidade urgente e imediata",
+        "primary_channel": "Memória/hábito (morador) / Google Maps (veranista)",
+        "dominant_question": "Onde compro isso rápido perto daqui?",
+        "parioca_intervention": "GMB otimizado com nome, horário e fotos / nome conhecido no bairro por boca a boca",
+        "friction_today": "Parioca invisível no Google para quem não conhece fisicamente",
+        "duration_estimate": "Segundos a 5 minutos"
+      },
+      {
+        "stage": "Lembrança / Pesquisa",
+        "trigger": "Lembra da Parioca ou pesquisa 'mercado perto'",
+        "mental_state": "Funcional — não quer perder tempo",
+        "primary_channel": "WhatsApp do bairro, Google Maps, Instagram geolocalizado",
+        "dominant_question": "A Parioca está aberta? Tem o que preciso?",
+        "parioca_intervention": "Posts de horário no Instagram, informações completas no GMB",
+        "friction_today": "Horário e mix não disponíveis digitalmente — cliente não sabe antes de ir",
+        "duration_estimate": "1–5 minutos"
+      },
+      {
+        "stage": "Decisão",
+        "trigger": "Confirma que está perto e tem o que precisa",
+        "mental_state": "Resolução — quer fechar logo",
+        "primary_channel": "PDV físico",
+        "dominant_question": "Tem tudo que eu preciso?",
+        "parioca_intervention": "Mix visível, vitrine organizada, atendimento rápido no balcão",
+        "friction_today": "Sem catálogo digital de disponibilidade — cliente descobre na hora",
+        "duration_estimate": "Imediato"
+      },
+      {
+        "stage": "Compra",
+        "trigger": "Entra na loja",
+        "mental_state": "Execução",
+        "primary_channel": "PDV presencial",
+        "dominant_question": "Tem mais alguma coisa que eu precisaria?",
+        "parioca_intervention": "Venda casada estruturada, produto âncora em destaque, promoção do dia visível",
+        "friction_today": "Sem sugestão estruturada de venda casada — oportunidade de ticket perdida",
+        "duration_estimate": "5–15 minutos"
+      },
+      {
+        "stage": "Pós-compra",
+        "trigger": "Chegou em casa ou aproveitou o fim de semana",
+        "mental_state": "Satisfação ou frustração",
+        "primary_channel": "Boca a boca, WhatsApp do bairro",
+        "dominant_question": "Vale indicar para minha vizinha / amigo?",
+        "parioca_intervention": "Programa de fidelidade ativo, atendimento que gera vínculo, captura do WhatsApp",
+        "friction_today": "Sem mecanismo de captura — a Parioca não sabe quem comprou",
+        "duration_estimate": "1–7 dias"
+      },
+      {
+        "stage": "Recompra",
+        "trigger": "Nova necessidade de reposição (morador: dias; veranista: próximo fim de semana)",
+        "mental_state": "Habitual",
+        "primary_channel": "Memória — vai direto",
+        "dominant_question": "Já conheço, é aqui mesmo?",
+        "parioca_intervention": "Notificação WhatsApp de promoção semanal, ponto de fidelidade acumulado",
+        "friction_today": "Sem comunicação ativa — depende 100% da memória do cliente",
+        "duration_estimate": "1–30 dias"
+      }
+    ],
+    "critical_leakage_point": "O maior vazamento está nos estágios 1–2: o veranista (ICP2) chega na região sem saber que a Parioca existe e não encontra a loja ao pesquisar 'padaria/mercado perto de mim' no Google Maps. Sem GMB otimizado, a Parioca é invisível no momento exato de maior intenção de compra do ICP de maior ticket."
+  },
+
+  "willingness_to_pay": [
+    {
+      "service": "Pão francês",
+      "current_ticket_range": "R$ 0,80–1,20/unidade",
+      "perceived_fair_range": "R$ 0,80–1,30/unidade",
+      "premium_ceiling": "R$ 1,50 com qualidade perceptível (frescor, horário de fornada garantido)",
+      "elasticity": "baixa — item de referência de preço para morador",
+      "pricing_lever": "Frescor + horário garantido de fornada + conveniência (não precisa ir a outro lugar)"
+    },
+    {
+      "service": "Cesta de frios básicos (presunto + queijo + manteiga)",
+      "current_ticket_range": "R$ 45–80",
+      "perceived_fair_range": "R$ 50–90",
+      "premium_ceiling": "R$ 110 com mix curado e apresentação de qualidade",
+      "elasticity": "média — aceita pagar mais se tiver mix completo disponível",
+      "pricing_lever": "Mix completo sem precisar ir a outro lugar + apresentação de qualidade"
+    },
+    {
+      "service": "Pack cerveja (12 unidades)",
+      "current_ticket_range": "R$ 50–70",
+      "perceived_fair_range": "R$ 55–75",
+      "premium_ceiling": "R$ 90 gelada e pronta para consumo imediato",
+      "elasticity": "baixa em preço — alta em disponibilidade (aceita pagar mais se a única opção)",
+      "pricing_lever": "Gelada + disponível + sem necessidade de esperar + horário estendido"
+    },
+    {
+      "service": "Gelo (saco 5kg)",
+      "current_ticket_range": "R$ 6–8",
+      "perceived_fair_range": "R$ 7–10",
+      "premium_ceiling": "R$ 12–15 em alta temporada e fim de semana (veranista aceita)",
+      "elasticity": "alta — disponibilidade vale muito mais que preço quando precisa",
+      "pricing_lever": "Estoque garantido + disponível na chegada de sexta + sem precisar buscar em outro lugar"
+    },
+    {
+      "service": "Compra completa de fim de semana (veranista)",
+      "current_ticket_range": "R$ 200–350",
+      "perceived_fair_range": "R$ 220–380",
+      "premium_ceiling": "R$ 450–500 com mix completo sem segunda parada",
+      "elasticity": "alta — paga pelo 'one stop shop' e pela economia de tempo",
+      "pricing_lever": "Tudo em uma parada + horário estendido + atendimento ágil na chegada"
+    }
+  ],
+
+  "objection_library": [
+    {
+      "objection": "Aqui é caro.",
+      "subtext": "Comparando preço de 1 item isolado com o supermercado — sem calcular custo de deslocamento + tempo + gasolina",
+      "bad_response": "Não, nosso preço é justo! — negação direta que não convence",
+      "good_response": "Pão aqui pode custar R$ 0,10 a mais que no mercadão — mas ir lá e voltar já custou gasolina e 40 minutos. Aqui você resolve em 5 minutos andando. No pão fresco a gente não perde pra ninguém.",
+      "when_to_use": "Atendimento no balcão, copy de social media comparando conveniência vs deslocamento"
+    },
+    {
+      "objection": "Não sabia que vocês existiam aqui.",
+      "subtext": "Veranista ou morador recente sem presença digital — gap de visibilidade, não de produto",
+      "bad_response": "Estamos aqui há 2 anos! — irrelevante para quem não sabia",
+      "good_response": "Pois é, a gente é o segredo do bairro — mas já virou parada obrigatória de quem mora aqui. Fica o endereço no WhatsApp? Quando você precisar, já sabe onde estamos.",
+      "when_to_use": "Abordagem no PDV na primeira compra, GMB, stories de apresentação para novos seguidores"
+    },
+    {
+      "objection": "O programa de fidelidade vale a pena?",
+      "subtext": "Já teve experiência ruim com fidelidade sem benefício real, ou nunca entendeu o que ganha",
+      "bad_response": "Sim, você acumula pontos e troca por prêmios! — vago, não ancora",
+      "good_response": "Vale, sim. A cada compra você acumula ponto. Quando chegar em [X reais], o pão francês da semana é por nossa conta. A Thais te cadastra agora — só precisa do número do WhatsApp.",
+      "when_to_use": "Atendimento no balcão na hora do cadastro, stories do Instagram"
+    },
+    {
+      "objection": "Prefiro fazer compra grande no Mercadão.",
+      "subtext": "Mentalidade de compra mensal de estoque — não percebe que a Parioca resolve reposição, não compra mensal",
+      "bad_response": "Mas aqui é melhor! — não faz sentido para o contexto",
+      "good_response": "Faz sentido ir lá para a compra grande — nós somos a parada quando você precisa de algo entre uma compra e outra, ou quando chega na sexta e a geladeira tá vazia. É outro momento.",
+      "when_to_use": "Conversa no balcão, copy de social media posicionando como complemento, não substituto"
+    },
+    {
+      "objection": "Às vezes falta produto que eu preciso.",
+      "subtext": "Foi uma vez, não encontrou um item e ficou com impressão de mix limitado — ou houve ruptura real",
+      "bad_response": "Às vezes acaba mesmo. — confirma o problema sem solução",
+      "good_response": "Acontece às vezes, é verdade — mas a gente tá trabalhando nisso. Manda mensagem antes de vir que a gente confere. E se cadastrar no WhatsApp, você fica sabendo das promoções da semana e do que tem chegando.",
+      "when_to_use": "Respostas no Google Maps, atendimento no balcão, DMs do Instagram"
+    }
+  ],
+
+  "key_message": {
+    "chosen": "B",
+    "options": [
+      {
+        "type": "funcional",
+        "message": "Pão, frios, bebida e gelo — tudo resolvido em uma parada.",
+        "rationale": "Endereça o Job Funcional dos dois ICPs diretamente. Específico o suficiente para diferenciar de padaria pura ou mercado que não tem bebida.",
+        "context": "Stories de Instagram, bio do perfil, encarte físico"
+      },
+      {
+        "type": "emocional",
+        "message": "Chega, abre a geladeira e respira. A Parioca já resolveu.",
+        "rationale": "Captura o Job Emocional do veranista (alívio na chegada) e do morador (tranquilidade de ter tudo perto). Tom descontraído conforme briefing. Diferencia dos concorrentes que usam linguagem funcional pura.",
+        "context": "Stories de sexta à tarde, anúncios de geofencing na chegada à área, caption de posts sazonais"
+      },
+      {
+        "type": "social",
+        "message": "O lugar que todo morador indica pra quem chega de fora.",
+        "rationale": "Ativa o Job Social dos dois perfis — o morador se sente especialista local ao indicar, o veranista sente que está sendo bem orientado.",
+        "context": "Depoimentos no GMB, conteúdo de UGC no Instagram, comunicação boca a boca"
+      }
+    ]
+  },
+
+  "key_insight": {
+    "headline": "Cláudia compra por hábito, Rafael compra por urgência — e a Parioca não faz nada pra aparecer para nenhum dos dois antes de eles entrarem na loja.",
+    "context": "Os dois ICPs têm uma coisa em comum: decidem rápido, sem pesquisa longa, por necessidade imediata. O que diferencia quem aparece no momento certo é presença digital local (GMB para o Rafael) e comunicação ativa por WhatsApp (para a Cláudia). A Parioca tem os clientes — falta capturá-los antes que eles deixem de lembrar.",
+    "numbered_reasons": [
+      "(1) Rafael chega toda sexta sem saber se a Parioca vai aparecer no Google Maps — sem GMB, a loja não existe para ele antes da primeira visita física.",
+      "(2) Cláudia compra 3x/semana mas não recebe nenhuma comunicação da Parioca fora da loja — se um concorrente abrir, ela não tem motivo fidelizado para não experimentar.",
+      "(3) Nenhum dos dois tem o contato da loja salvo no celular — quando precisam, dependem da memória. Um cartão de fidelidade digital no WhatsApp resolveria os dois."
+    ],
+    "discussion_anchor": "Para o Luiz: o negócio tem os clientes certos. O que precisa é criar o fio que os conecta à loja fora do momento de compra — tanto para aparecer para quem não conhece (Rafael) quanto para manter quem já conhece (Cláudia)."
+  }
+}

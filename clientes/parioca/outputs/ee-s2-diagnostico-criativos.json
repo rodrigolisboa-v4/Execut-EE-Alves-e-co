@@ -1,0 +1,367 @@
+{
+  "_meta": { "version": 1, "generated_at": "2026-06-10", "status": "aprovado" },
+
+  "summary": "Parioca tem identidade visual consistente e mascote consolidada (ativo único no segmento), mas 44% do feed são posts motivacionais 'Bom Dia' sem valor comercial — eliminar esse padrão e dobrar em conteúdo de produto concreto é a ação de maior retorno imediato.",
+
+  "summary_headline": "Parioca: 1 de 18 criativos para manter — mascote é o maior ativo, posts motivacionais (44% do feed) destroem relevância comercial e devem ser eliminados.",
+
+  "summary_highlights": [
+    { "category": "maturidade", "label": "Score médio", "value": "13,4/25", "subtext": "Zona de otimização — longe do benchmark de 18+ para varejo", "tone": "yellow" },
+    { "category": "risco", "label": "Posts para eliminar", "value": "8 de 18", "subtext": "44% do feed sem valor comercial (motivacionais + fora do escopo)", "tone": "red" },
+    { "category": "oportunidade", "label": "Formato zero explorado", "value": "Reels (1 único)", "subtext": "Reels têm 3x mais alcance que posts estáticos no IG", "tone": "blue" },
+    { "category": "vantagem", "label": "Mascote Thais", "value": "~70% dos posts", "subtext": "Ativo único — nenhum concorrente local tem isso", "tone": "green" },
+    { "category": "oportunidade", "label": "Foto real = autenticidade", "value": "1 único post", "subtext": "Post da fachada real gera mais prova social que vetorial", "tone": "yellow" }
+  ],
+
+  "summary_key_findings": [
+    { "category": "vantagem", "text": "Identidade visual preto/vermelho/azul é 100% consistente em todos os posts — nenhum concorrente local tem essa coerência. Mascote da Thais é recall imediato para moradores." },
+    { "category": "ameaca", "text": "Posts 'Bom Dia' motivacionais representam 44% do feed e são o principal destruidor de relevância: não vendem, não engajam o ICP e diluem o território 'Padaria/Mercearia' na mente do seguidor." },
+    { "category": "contexto", "text": "Zero fotos reais de produto: 100% do conteúdo é vetorial/ilustração. Uma foto real do pão saindo do forno ou do gelo em estoque gera mais conversão do que qualquer arte de designer." },
+    { "category": "acao", "text": "Eliminar 8 posts do padrão motivacional e substituir por: 3 posts de produto âncora/semana (pão, gelo, bebidas) + 1 post de cliente/comunidade/semana. Implementável sem custo na Semana 3." }
+  ],
+
+  "client_name": "Parioca — Padaria e Mercearia",
+  "segment": "Varejo alimentar — padaria e mercearia de bairro",
+  "icp_summary": "ICP1: Cláudia, moradora local 42 anos, compra de reposição rápida diária/semanal. ICP2: Rafael, veranista 38 anos, abastecimento de fds/feriado, ticket R$200-350.",
+  "total_creatives_analyzed": 18,
+  "average_score": 13.4,
+
+  "creative_matrix": [
+    {
+      "number": 1, "type": "feed", "description": "Horários de Funcionamento — Seg a Sáb 6h-20h, Dom 6h-14h",
+      "hook_score": 3, "hook_comment": "Texto direto, informativo — para quem já segue é útil; não para o scroll de novo visitante",
+      "clarity_score": 5, "clarity_comment": "Informação 100% clara e organizada",
+      "icp_coherence_score": 3, "icp_coherence_comment": "Útil para ICP1 (moradora), mas sem gancho emocional ou comercial",
+      "cta_score": 1, "cta_comment": "Zero CTA — poderia terminar com 'te esperamos!'",
+      "visual_score": 3, "visual_comment": "Mascote e paleta ok, fundo preto pesado",
+      "total_score": 15, "verdict": "otimizar",
+      "verdict_reason": "Informação essencial, mas precisa de CTA e enquadramento de benefício ('Abertos todos os dias, até 20h — inclusive sábado')"
+    },
+    {
+      "number": 2, "type": "feed", "description": "Galões de Água 20L — Nascer do Sol, Cascatarui, Cascata",
+      "hook_score": 3, "hook_comment": "Produto visível e reconhecível, mas sem preço ou urgência para parar o scroll",
+      "clarity_score": 4, "clarity_comment": "Produto claro, marcas visíveis",
+      "icp_coherence_score": 4, "icp_coherence_comment": "Galão é produto relevante para moradores e veranistas — especialmente em verão",
+      "cta_score": 2, "cta_comment": "Tem número de WhatsApp mas sem chamada para ação explícita",
+      "visual_score": 3, "visual_comment": "Visual limpo mas sem apelo de urgência ou preço",
+      "total_score": 16, "verdict": "otimizar",
+      "verdict_reason": "Adicionar preço e CTA de urgência ('Entregamos no bairro — ligue agora') transforma em post de conversão"
+    },
+    {
+      "number": 3, "type": "feed", "description": "Conheça Nossos Bolos + parceria Marquespan",
+      "hook_score": 3, "hook_comment": "Logo da Marquespan divide atenção com a Parioca — confusão de marca",
+      "clarity_score": 4, "clarity_comment": "Produto claro, parceria comunicada",
+      "icp_coherence_score": 3, "icp_coherence_comment": "Bolos relevantes para ICP festas/aniversários, mas destaca o fornecedor demais",
+      "cta_score": 2, "cta_comment": "Sem preço, sem como encomendar",
+      "visual_score": 3, "visual_comment": "Duas marcas concorrendo visualmente — paleta Marquespan conflita",
+      "total_score": 15, "verdict": "otimizar",
+      "verdict_reason": "Diminuir logo Marquespan, adicionar 'Encomende pelo WhatsApp' com preço e foto real do bolo"
+    },
+    {
+      "number": 4, "type": "feed", "description": "Pós Páscoa — mensagem comemorativa com coelho pascal",
+      "hook_score": 2, "hook_comment": "Visual de páscoa genérico sem diferencial da Parioca",
+      "clarity_score": 3, "clarity_comment": "Mensagem existe mas não tem proposta comercial",
+      "icp_coherence_score": 2, "icp_coherence_comment": "Não conecta com a realidade de padaria/mercearia — poderia ser de qualquer loja",
+      "cta_score": 1, "cta_comment": "Nenhum CTA",
+      "visual_score": 2, "visual_comment": "Fundo genérico — não tem o preto/vermelho/azul da marca",
+      "total_score": 10, "verdict": "eliminar",
+      "verdict_reason": "Datas comemorativas genéricas sem âncora de produto ou oferta não geram engajamento comercial para varejo"
+    },
+    {
+      "number": 5, "type": "feed", "description": "Impressão e Xerox — novo serviço",
+      "hook_score": 2, "hook_comment": "Serviço fora do core — confunde o posicionamento de padaria/mercearia",
+      "clarity_score": 4, "clarity_comment": "Comunicado claramente",
+      "icp_coherence_score": 1, "icp_coherence_comment": "Fora do escopo estratégico definido — não é o que o ICP associa à Parioca",
+      "cta_score": 2, "cta_comment": "Tem o número mas sem urgência",
+      "visual_score": 3, "visual_comment": "Visual ok, mascote masculino bem usado",
+      "total_score": 12, "verdict": "eliminar",
+      "verdict_reason": "Serviço fora do escopo estratégico confirmado pelo operador — diluí o posicionamento de padaria/mercearia"
+    },
+    {
+      "number": 6, "type": "feed", "description": "Super Ofertas — preços de produtos (massa, refrigerante, pão de forma)",
+      "hook_score": 4, "hook_comment": "Preços visíveis + mascote com carrinho = padrão de encarte que funciona em varejo",
+      "clarity_score": 4, "clarity_comment": "Produtos e preços claros",
+      "icp_coherence_score": 4, "icp_coherence_comment": "Direto para ICP1 (moradora de reposição) e ICP2 (veranista abastecendo)",
+      "cta_score": 3, "cta_comment": "Tem alguma chamada mas layout confuso — muitos produtos brigando",
+      "visual_score": 3, "visual_comment": "Layout poluído com 6+ produtos. Máx 3 produtos por post encarte",
+      "total_score": 18, "verdict": "otimizar",
+      "verdict_reason": "Formato de encarte funciona em varejo, mas precisa simplificar para máx 3 produtos âncora com destaque de preço"
+    },
+    {
+      "number": 7, "type": "feed", "description": "Delivery — 'Faça seu pedido sem sair de casa' com moto",
+      "hook_score": 4, "hook_comment": "Mascote na moto é um hook visual forte — para o scroll",
+      "clarity_score": 4, "clarity_comment": "Serviço claro, horários visíveis",
+      "icp_coherence_score": 4, "icp_coherence_comment": "ICP1 em dia chuvoso / ICP2 já acomodado na praia = conversão alta",
+      "cta_score": 3, "cta_comment": "Tem número de WhatsApp, mas link clicável seria melhor",
+      "visual_score": 4, "visual_comment": "Um dos melhores visuais do feed — dinâmico e reconhecível",
+      "total_score": 19, "verdict": "otimizar",
+      "verdict_reason": "Quase perfeito — adicionar botão de WhatsApp clicável e limitar horário de entrega para criar urgência"
+    },
+    {
+      "number": 8, "type": "feed", "description": "Bolo da casa fresquinho — Chocolate, 'Vem buscar o seu!'",
+      "hook_score": 4, "hook_comment": "'Fresquinho' + 'Vem buscar o seu!' = urgência real e linguagem do cliente",
+      "clarity_score": 5, "clarity_comment": "Produto, qualidade (fresquinho) e CTA em uma linha",
+      "icp_coherence_score": 4, "icp_coherence_comment": "Linguagem que ICP1 usa no dia a dia — autêntico",
+      "cta_score": 3, "cta_comment": "CTA implícito funciona, mas sem preço ainda",
+      "visual_score": 4, "visual_comment": "Mascote bem enquadrada com produto em destaque — visual mais limpo",
+      "total_score": 20, "verdict": "manter",
+      "verdict_reason": "Melhor criativo do feed — linguagem autêntica, produto concreto, urgência. Replicar esse padrão para outros produtos âncora (pão, gelo, cerveja)"
+    },
+    {
+      "number": 9, "type": "feed", "description": "Chegaram Novos Brinquedos",
+      "hook_score": 2, "hook_comment": "Categoria surpresa — seguidores esperam padaria, não brinquedos",
+      "clarity_score": 3, "clarity_comment": "Comunicado claramente mas descontextualizado",
+      "icp_coherence_score": 2, "icp_coherence_comment": "Fora do core — ICP não associa Parioca a brinquedos",
+      "cta_score": 1, "cta_comment": "Nenhum CTA",
+      "visual_score": 2, "visual_comment": "Layout fraco, mascote com produto pequeno",
+      "total_score": 10, "verdict": "eliminar",
+      "verdict_reason": "Produtos fora do core (brinquedos, xerox) fragmentam o posicionamento — o seguidor perde referência do que a Parioca é"
+    },
+    {
+      "number": 10, "type": "feed", "description": "Uma Ótima Quinta — 'Bom dia, Amigos!' motivacional",
+      "hook_score": 1, "hook_comment": "Post de 'bom dia' com dia da semana — nenhuma razão para parar o scroll",
+      "clarity_score": 3, "clarity_comment": "Mensagem existe mas não tem proposta",
+      "icp_coherence_score": 2, "icp_coherence_comment": "ICP de padaria não precisa de motivação — precisa de pão fresquinho",
+      "cta_score": 1, "cta_comment": "Zero CTA",
+      "visual_score": 3, "visual_comment": "Mascote masculino ok mas visual genérico",
+      "total_score": 10, "verdict": "eliminar",
+      "verdict_reason": "Posts 'Bom Dia' sem oferta são o padrão mais fraco do varejo alimentar — consomem slot de post sem retorno comercial"
+    },
+    {
+      "number": 11, "type": "feed", "description": "Feliz Aniversário Laís Helena — cliente da Parioca",
+      "hook_score": 4, "hook_comment": "Post de cliente real é o melhor gatilho de identificação para moradores do bairro — 'a Parioca me conhece'",
+      "clarity_score": 4, "clarity_comment": "Mensagem personalizada e calorosa",
+      "icp_coherence_score": 5, "icp_coherence_comment": "Território 'Familiar' em ação — construção de comunidade que concorrentes não copiam",
+      "cta_score": 1, "cta_comment": "Sem CTA — poderia ter 'Quer comemorar? Encomende seu bolo aqui'",
+      "visual_score": 3, "visual_comment": "Layout de aniversário genérico (rosa/dourado) — poderia usar identidade Parioca",
+      "total_score": 17, "verdict": "otimizar",
+      "verdict_reason": "Conteúdo de comunidade mais valioso do feed — aumentar frequência para 1x/semana e inserir CTA de encomenda de bolo"
+    },
+    {
+      "number": 12, "type": "feed", "description": "Bom Dia — 'Você pode ser tudo que você quiser'",
+      "hook_score": 1, "hook_comment": "Frase motivacional sem relação com padaria ou com o bairro",
+      "clarity_score": 3, "clarity_comment": "Frase clara mas irrelevante",
+      "icp_coherence_score": 1, "icp_coherence_comment": "Zero relação com o que o ICP precisa da Parioca",
+      "cta_score": 1, "cta_comment": "Zero CTA",
+      "visual_score": 3, "visual_comment": "Fachada real ao fundo é o único elemento de valor — poderia ser explorado",
+      "total_score": 9, "verdict": "eliminar",
+      "verdict_reason": "Conteúdo de autoajuda em conta de padaria não gera engajamento nem venda — é ruído"
+    },
+    {
+      "number": 13, "type": "feed", "description": "Bom Dia — 'Que este novo dia traga oportunidades'",
+      "hook_score": 1, "hook_comment": "Idem padrão motivacional — zero diferencial",
+      "clarity_score": 3, "clarity_comment": "Frase genérica",
+      "icp_coherence_score": 1, "icp_coherence_comment": "Poderia ser post de qualquer negócio do Brasil",
+      "cta_score": 1, "cta_comment": "Zero CTA",
+      "visual_score": 2, "visual_comment": "Visual mais fraco da série motivacional",
+      "total_score": 8, "verdict": "eliminar",
+      "verdict_reason": "Score mais baixo do feed — padrão de 'bom dia' é a principal causa do engajamento fraco"
+    },
+    {
+      "number": 14, "type": "feed", "description": "Bom Dia — 'A leveza da vida está no tamanhão'",
+      "hook_score": 1, "hook_comment": "Guarda-chuva não tem relação com padaria no imaginário do ICP",
+      "clarity_score": 3, "clarity_comment": "Mensagem existe",
+      "icp_coherence_score": 1, "icp_coherence_comment": "Completamente desconectado do contexto de varejo alimentar",
+      "cta_score": 1, "cta_comment": "Zero CTA",
+      "visual_score": 3, "visual_comment": "Visual ok mas contexto errado",
+      "total_score": 9, "verdict": "eliminar",
+      "verdict_reason": "Série 'Bom Dia' — eliminar completamente e substituir por produto do dia"
+    },
+    {
+      "number": 15, "type": "feed", "description": "Feliz Dia da Mulher — data comemorativa com mascote e flores",
+      "hook_score": 3, "hook_comment": "Data relevante, visual feminino bem executado",
+      "clarity_score": 4, "clarity_comment": "Mensagem clara e adequada",
+      "icp_coherence_score": 3, "icp_coherence_comment": "ICP1 (Cláudia) é mulher — conecta emocionalmente, mas sem âncora de produto",
+      "cta_score": 1, "cta_comment": "Sem CTA — poderia ter oferta especial para o dia",
+      "visual_score": 4, "visual_comment": "Um dos melhores visuais — flores reais + mascote funciona",
+      "total_score": 15, "verdict": "otimizar",
+      "verdict_reason": "Datas comemorativas funcionam se tiverem oferta vinculada — 'Hoje o café é por nossa conta para todas as mulheres que passarem'"
+    },
+    {
+      "number": 16, "type": "feed", "description": "Bom Dia Sábado — fachada real da loja + mascote com pão",
+      "hook_score": 3, "hook_comment": "Fachada real é rara no feed e gera autenticidade — mas 'Bom Dia' como cópia não engaja",
+      "clarity_score": 3, "clarity_comment": "Mensagem presente mas fraca",
+      "icp_coherence_score": 3, "icp_coherence_comment": "ICP1 reconhece a fachada — localização real conta",
+      "cta_score": 2, "cta_comment": "Fraco mas tem número",
+      "visual_score": 3, "visual_comment": "Único post com foto real — muito mais autêntico que vetorial",
+      "total_score": 14, "verdict": "otimizar",
+      "verdict_reason": "A foto da fachada é um ativo — usar mais fotos reais da loja, não como fundo de frase motivacional mas como produto principal do conteúdo"
+    },
+    {
+      "number": 17, "type": "feed", "description": "Tostoura Salão — parceria com salão de beleza",
+      "hook_score": 2, "hook_comment": "Post de salão de beleza em conta de padaria confunde o seguidor",
+      "clarity_score": 3, "clarity_comment": "Promoção existe mas a lógica da parceria não é clara",
+      "icp_coherence_score": 3, "icp_coherence_comment": "ICP1 feminina pode se interessar, mas não associa a Parioca a salão",
+      "cta_score": 2, "cta_comment": "Tem informação de condição mas não direciona claramente",
+      "visual_score": 2, "visual_comment": "Layout fraco — parece post de terceiro publicado na conta da Parioca",
+      "total_score": 12, "verdict": "eliminar",
+      "verdict_reason": "Parcerias com negócios não complementares fragmentam o posicionamento — manter foco em padaria/mercearia/bairro"
+    },
+    {
+      "number": 18, "type": "reels", "description": "Bora Fazer um Dia Lindo Hoje? — reel com mascote e café",
+      "hook_score": 3, "hook_comment": "Reel tem potencial de alcance 3x maior, mas o hook visual é fraco para o formato",
+      "clarity_score": 2, "clarity_comment": "Mensagem vaga — 'dia lindo' não traduz em produto ou visita",
+      "icp_coherence_score": 3, "icp_coherence_comment": "Café é produto âncora da Parioca — potencial explorado pela metade",
+      "cta_score": 2, "cta_comment": "Sem CTA claro",
+      "visual_score": 3, "visual_comment": "Mascote presente mas formato vertical não totalmente aproveitado",
+      "total_score": 13, "verdict": "otimizar",
+      "verdict_reason": "Único Reel do feed — formato com maior alcance orgânico precisa de hook nos primeiros 2s ('O pão de 6h da manhã que salvou meu dia' é melhor que 'bora fazer um dia lindo')"
+    }
+  ],
+
+  "counts": { "keep_count": 1, "optimize_count": 9, "eliminate_count": 8 },
+
+  "patterns_identified": [
+    {
+      "pattern": "Posts 'Bom Dia' motivacionais sem âncora de produto ou bairro",
+      "affected_creatives": [10, 12, 13, 14],
+      "example": "Post 13: 'Que este novo dia traga oportunidades boas para suas conquistas e sonhos' — frase que serve para academia, pet shop ou qualquer outro negócio"
+    },
+    {
+      "pattern": "CTA ausente ou inacessível — número de WhatsApp como texto, não como link",
+      "affected_creatives": [1, 3, 4, 5, 9, 10, 11, 12, 13, 14, 15],
+      "example": "Post 2: Número '(22) 99217-6477' visível no post mas não clicável — usuário no celular precisa sair do Instagram e digitar manualmente"
+    },
+    {
+      "pattern": "Zero fotos reais de produto — 100% vetorial/ilustração",
+      "affected_creatives": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18],
+      "example": "Post 8 (melhor do feed): bolo de chocolate representado por ilustração quando uma foto real aumentaria o desejo e a conversão"
+    },
+    {
+      "pattern": "Posts de categoria fora do core estratégico (xerox, brinquedos, salão de beleza)",
+      "affected_creatives": [5, 9, 17],
+      "example": "Post 9: 'Chegaram Novos Brinquedos' — produto que não aparece no briefing do cliente e dilui o posicionamento de padaria/mercearia"
+    },
+    {
+      "pattern": "Dois mascotes sem hierarquia clara — masculino (Luiz) e feminino (Thais) sem contexto diferenciado",
+      "affected_creatives": [5, 10, 12, 13],
+      "example": "Post 10: mascote masculino em post genérico de quinta-feira sem contexto que explique quem é o personagem"
+    }
+  ],
+
+  "what_works": [
+    {
+      "element": "Mascote feminina (Thais) com produto em mãos e linguagem de urgência",
+      "seen_in": [7, 8, 15],
+      "reason": "Combinação de rosto familiar + produto concreto + linguagem coloquial ('Vem buscar o seu!') cria conexão emocional que vetorial genérico não faz — replicar em todos os posts de produto"
+    },
+    {
+      "element": "Paleta preto/vermelho/azul consistente",
+      "seen_in": [1, 2, 3, 6, 7, 8, 10, 11, 16, 18],
+      "reason": "Identidade visual reconhecível em 90% do feed — o seguidor identifica a Parioca sem ler o nome. Ativo valioso que precisa de proteção na Semana 3"
+    },
+    {
+      "element": "Conteúdo de comunidade / aniversário de cliente",
+      "seen_in": [11],
+      "reason": "Post 11 é o único que constrói o território 'Familiar' com dados reais — nome da cliente, família, personalização. Moradores do bairro reconhecem e compartilham"
+    },
+    {
+      "element": "Post de delivery com mascote em ação (moto)",
+      "seen_in": [7],
+      "reason": "Mascote em contexto de ação (movimento, situação real) gera mais recall do que mascote estática. Replicar para outros serviços e produtos âncora"
+    }
+  ],
+
+  "competitor_analysis": [
+    {
+      "competitor": "Boa Sorte (mini mercado regional, 6km+)",
+      "active_ads_count": null,
+      "ads_library_url": null,
+      "creative_pattern": "Sem presença digital identificada em Meta Ads Library — compete por fluxo físico e boca a boca, sem criativo pago ativo",
+      "what_works": "Estética superior à concorrência local (Praia Seca) — investimento em fachada e organização da loja como diferencial percebido",
+      "what_to_avoid": "Ausência de estratégia digital — janela de 6-12 meses para a Parioca ocupar o digital antes que Boa Sorte invista",
+      "gap_para_cliente": true,
+      "replication_idea": "Parioca pode ser o primeiro mini mercado da região com presença digital estruturada — vantagem de first-mover em GMB + Instagram + WhatsApp"
+    },
+    {
+      "competitor": "Benchmark padaria/mini mercado bairro RJ litoral (segmento, 500-2k seguidores) [E]",
+      "active_ads_count": null,
+      "ads_library_url": null,
+      "creative_pattern": "Contas similares no litoral fluminense usam predominantemente: (1) foto real de produto quente (pão/croissant saindo do forno), (2) Reels de 15-30s mostrando bastidores da produção, (3) posts de promoção com preço explícito",
+      "what_works": "Foto real de produto com vapor/brilho (pão fresco, café acabado de tirar) gera engajamento 40-60% superior a vetorial equivalente no segmento alimentar",
+      "what_to_avoid": "Templates genéricos de 'bom dia' e datas comemorativas sem âncora de produto — padrão que a Parioca já usa em excesso",
+      "gap_para_cliente": true,
+      "replication_idea": "Tirar 3 fotos reais por semana: pão fresquinho às 7h, balcão de frios organizado, gelo em estoque na temporada. Custo zero, impacto de conversão imediato"
+    }
+  ],
+
+  "competitor_patterns_missing": [
+    {
+      "pattern": "Reels de bastidores de produção (padaria abrindo, pão saindo do forno, café sendo preparado)",
+      "seen_in_competitors": ["Benchmark segmento alimentar"],
+      "ads_count": null,
+      "why_it_works": "Bastidores de produção ativam o gatilho de autenticidade e apetite — o som do pão crocante ou o vapor do café são triggers sensoriais que nenhum vetorial consegue replicar. Para ICP1 (moradora), cria sensação de 'eu conheço essa loja por dentro'",
+      "how_client_could_implement": "Gravar 30s de reel toda manhã (6h-7h): pão saindo do forno + frase simples. Thais pode gravar no próprio celular. Sem edição elaborada — autenticidade supera produção",
+      "priority": "alta"
+    },
+    {
+      "pattern": "Post de 'produto do dia' com preço explícito e urgência de quantidade ('só até esgotar')",
+      "seen_in_competitors": ["Benchmark varejo alimentar"],
+      "ads_count": null,
+      "why_it_works": "ICP de varejo alimentar responde a urgência de disponibilidade ('só enquanto tiver') e preço transparente. Elimina fricção de 'quanto custa?' e gera ação imediata",
+      "how_client_could_implement": "3 posts/semana: produto âncora (gelo na temporada, pão, bebida) com preço + 'disponível hoje' ou 'estoque limitado'. LM Informática tem preços cadastrados — usar direto",
+      "priority": "alta"
+    },
+    {
+      "pattern": "Stories de localização com enquadramento 'estou passando pela RJ-12 e...'" ,
+      "seen_in_competitors": ["Benchmark varejo litoral RJ"],
+      "ads_count": null,
+      "why_it_works": "ICP2 (veranistas) passa pela RJ-12 — stories com geolocalização e referência à rodovia aparecem para quem está no trajeto e cria micro-momento de conversão",
+      "how_client_could_implement": "Story toda sexta-feira (dia de chegada dos veranistas): 'Sexta chegou! Estamos na RJ-12, entrada de Arraial. Gelo, cerveja e pão fresquinho te esperando'",
+      "priority": "alta"
+    },
+    {
+      "pattern": "Foto real de clientes satisfeitos (com autorização) na loja ou com produto comprado",
+      "seen_in_competitors": ["Benchmark varejo alimentar"],
+      "ads_count": null,
+      "why_it_works": "Prova social de cliente real gera 3x mais confiança que ilustração de mascote. Para ICP2 (veranistas que não conhecem a loja), ver uma foto de alguém real valida a escolha",
+      "how_client_could_implement": "Pedir para 1 cliente por semana tirar foto com o produto. Post com nome e depoimento curto — 'O gelo da Parioca salvou o churrasco do Rafael e dos amigos!' + foto real",
+      "priority": "media"
+    }
+  ],
+
+  "production_briefing": {
+    "hook_direction": "Produto real + urgência sensorial: o hook que para o scroll da Parioca é aquele que ativa o sentido do ICP — 'pão fresquinho saindo do forno', 'último gelo disponível em Arraial', 'gelada esperando você'. Substituir completamente frases motivacionais genéricas",
+    "hook_examples": [
+      "Sexta chegou. O gelo tá gelando. 🧊 Parioca, RJ-12.",
+      "6h da manhã. Pão saindo do forno. Você ainda vai passar aqui hoje?",
+      "Laís Helena faz aniversário hoje — e o bolo foi da casa 🎂",
+      "Chuva em Arraial? A Parioca entrega. 🛵",
+      "Acabou o carvão no meio do churrasco? Aqui ainda tem. Até 20h."
+    ],
+    "priority_format": "reels",
+    "format_justification": "Reels têm 3x mais alcance orgânico que posts estáticos no Instagram. A Parioca tem ZERO Reels estruturados (apenas 1, fraco). Com 473 seguidores, o crescimento orgânico da conta depende de alcance para não-seguidores — e Reels é o principal canal para isso. Formato: vertical 9:16, 15-30s, com mascote + produto real + hook nos primeiros 2 segundos",
+    "visual_elements": [
+      "Mascote Thais em contexto de ação (não estática)",
+      "Fotos reais de produto (pão, gelo, café, bebidas) — prioridade máxima",
+      "Paleta preto/vermelho/azul obrigatória em 100% dos criativos",
+      "Fachada real da loja em pelo menos 1 post/semana",
+      "Preço explícito nos posts de produto e promoção",
+      "Logo Parioca em posição consistente (canto inferior direito)"
+    ],
+    "avoid_elements": [
+      "Posts 'Bom Dia' motivacionais sem produto ou oferta vinculada",
+      "Frases de autoajuda ('acredite em você', 'bora fazer um dia lindo') sem contexto de padaria",
+      "Produtos fora do core (brinquedos, xerox, salão parceiro)",
+      "Mais de 3 produtos por post de encarte/oferta",
+      "Datas comemorativas genéricas sem âncora de produto ou oferta específica",
+      "Dois logos competindo (Marquespan igual à Parioca) — logo parceiro 30% do tamanho da Parioca"
+    ],
+    "copy_guidelines": {
+      "length": "short_15_words",
+      "tone": "Descontraído, direto e local — como Thais falaria para uma vizinha. Sem corporativês, sem frases de coach. Exemplos: 'Vem buscar o seu', 'Aqui ainda tem', 'Chega. Parioca resolveu'",
+      "structure": "produto/situação → urgência/benefício → CTA (WhatsApp ou 'passa aqui')",
+      "icp_keywords": ["gelo", "pão fresquinho", "mercearia", "bairro", "entrega", "Arraial", "RJ-12", "veranista", "churrasco", "gelada", "chegou", "ainda tem", "tá no preço"]
+    },
+    "recommended_quantity": 30,
+    "variation_plan": "5 hooks × 3 formatos (Reel 30s, Post feed, Story) × 2 produtos âncora (pão e gelo) = 30 criativos base para 30 dias de conteúdo"
+  },
+
+  "honesty_alert": "Análise baseada em observação visual de 18 posts do feed público — sem acesso a métricas reais (likes, comentários, alcance). Scores de engajamento são estimados com base no benchmark do segmento para perfis de 400-600 seguidores. Os veredictos de manter/otimizar/eliminar refletem alinhamento estratégico com o ICP e posicionamento aprovado, não performance medida. Recomendamos validar com os insights do Meta Business Suite quando disponíveis.",
+
+  "source_outputs": ["ee-s1-persona-icp.json", "ee-s2-posicionamento.json", "base-de-conhecimento/instagram-audit-20260610.md", "base-de-conhecimento/kickoff-transcript-20260513.md"],
+
+  "period": { "start": "2026-03-01", "end": "2026-06-10" },
+
+  "completed_at": "2026-06-10T02:00:00Z"
+}

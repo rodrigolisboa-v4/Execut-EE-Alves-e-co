@@ -1,0 +1,285 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-17",
+    "skill": "ee-s3-gmb-otimizacao",
+    "client": "Art Business",
+    "operator": "rodrigo.lisboa@v4company.com"
+  },
+
+  "summary": "Art Business ainda não possui perfil no Google Business Profile — esta skill entrega tudo que Igor precisa para criar, verificar e otimizar o GMB do zero, posicionando a distribuidora autorizada Henkel em Palmas/TO como referência local em coloração profissional para consumidores B2C.",
+  "summary_headline": "GMB inexistente → oportunidade: Art Business pode ser a primeira distribuidora autorizada Henkel com presença otimizada no Google em Palmas/TO",
+
+  "summary_highlights": [
+    {
+      "category": "status_gmb",
+      "label": "Perfil GMB",
+      "value": "NÃO EXISTE",
+      "subtext": "Igor precisa criar do zero antes de qualquer otimização",
+      "tone": "alerta"
+    },
+    {
+      "category": "diferencial",
+      "label": "Diferencial exclusivo",
+      "value": "Única distribuidora autorizada Henkel em Palmas/TO",
+      "subtext": "Credencial que deve aparecer em todos os campos do perfil",
+      "tone": "oportunidade"
+    },
+    {
+      "category": "alcance",
+      "label": "Área de atendimento",
+      "value": "Tocantins, Pará e Bahia",
+      "subtext": "GMB permite configurar raio de entrega sem endereço físico visível",
+      "tone": "neutro"
+    },
+    {
+      "category": "produto_ancora",
+      "label": "Produto âncora",
+      "value": "Igora Royal (Henkel)",
+      "subtext": "Marca com alta demanda de busca — usar no nome e serviços",
+      "tone": "oportunidade"
+    },
+    {
+      "category": "busca_local",
+      "label": "Intenção de busca principal",
+      "value": "\"Igora Royal Palmas\" / \"coloração profissional Palmas\"",
+      "subtext": "Busca com baixa concorrência no GMB local — janela aberta",
+      "tone": "oportunidade"
+    },
+    {
+      "category": "conversao",
+      "label": "CTA principal",
+      "value": "WhatsApp +55 63 99960-1609",
+      "subtext": "Consultoria de tom gratuita como isca de contato",
+      "tone": "acao"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Palmas/TO tem baixa concorrência de distribuidores de cosméticos profissionais no GMB — criar e otimizar agora posiciona a Art Business como referência antes que concorrentes se movam."
+    },
+    {
+      "category": "vantagem",
+      "text": "O status de distribuidora autorizada Henkel é um diferencial verificável (nota fiscal + autorização) que poucos concorrentes podem reivindicar — deve ser o eixo central de todos os textos do perfil."
+    },
+    {
+      "category": "contexto",
+      "text": "Sem endereço físico com fachada visível ao público, a verificação do GMB pode ser feita por carta (5-7 dias úteis) ou vídeo — Igor deve se preparar para este processo antes de qualquer otimização."
+    },
+    {
+      "category": "ameaca",
+      "text": "Sem GMB, qualquer busca por 'Igora Royal Palmas' ou 'cosméticos profissionais Palmas' não retorna a Art Business — vendas B2C ficam 100% dependentes de plataformas pagas (ML, TikTok Shop)."
+    },
+    {
+      "category": "acao",
+      "text": "Prioridade imediata: criar o perfil, escolher a categoria primária correta e iniciar verificação. A otimização completa (serviços, posts, Q&As) só entra depois da verificação aprovada."
+    }
+  ],
+
+  "key_insight": {
+    "headline": "O GMB é o único canal onde a Art Business pode aparecer organicamente no Google sem pagar — e nenhum concorrente local está bem posicionado.",
+    "context": "Consumidores que buscam 'Igora Royal original Palmas' ou 'coloração profissional Norte' no Google são clientes de alta intenção de compra. Sem GMB, a Art Business é invisível para esse público. Com um perfil otimizado, passa a aparecer no Google Maps e no painel local, construindo confiança antes do primeiro contato.",
+    "numbered_reasons": [
+      "Busca local por Igora Royal em Palmas tem baixa concorrência orgânica — perfil novo já ranqueia rápido",
+      "Avaliações de clientes B2B (salões, lojistas) podem ser migradas como prova social inicial",
+      "A consultoria de tom gratuita vira diferencial rastreável no perfil (serviço + posts + Q&A)",
+      "GMB permite configurar área de entrega cobrindo TO, PA e BA sem exigir endereço físico público"
+    ],
+    "discussion_anchor": "Igor, qual endereço você pretende usar no GMB — o comercial da empresa ou prefere ocultar o endereço e só mostrar a área de atendimento? Isso define o tipo de verificação disponível."
+  },
+
+  "honesty_alert": "ATENÇÃO: O perfil GMB da Art Business ainda não existe. Igor precisa criar o perfil em business.google.com, inserir todos os dados e solicitar verificação antes de qualquer otimização. A verificação mais comum é por carta física enviada ao endereço cadastrado (prazo de 5–7 dias úteis). Sem fachada física visível ao público, o Google pode exigir verificação por vídeo mostrando o local e os produtos — Igor deve ter a documentação de distribuidora autorizada Henkel em mãos para o processo. Somente após aprovação da verificação o perfil fica público e os campos abaixo podem ser preenchidos/indexados.",
+
+  "profile_description": {
+    "text": "A Art Business é distribuidora autorizada Henkel em Palmas, Tocantins, especializada em cosméticos profissionais para cabelos. Trabalhamos com Igora Royal, Joico e Cadivel — produtos originais com nota fiscal, entregues para todo o Tocantins, Pará e Bahia. Para consumidores que compram coloração capilar profissional online, oferecemos consultoria de tom gratuita via WhatsApp: você escolhe a cor certa antes de comprar, sem medo de errar. Nosso diferencial é único na região: somos os únicos distribuidores autorizados Henkel no Norte do Brasil com suporte técnico antes da venda. Atendemos cabeleireiras, lojistas e consumidores finais. Fale com a gente pelo WhatsApp e receba orientação profissional para escolher o tom de Igora Royal ideal para o seu cabelo.",
+    "char_count": 718,
+    "keywords_used": [
+      "distribuidora autorizada Henkel",
+      "Palmas Tocantins",
+      "cosméticos profissionais",
+      "Igora Royal",
+      "coloração capilar profissional",
+      "consultoria de tom",
+      "produtos originais",
+      "nota fiscal",
+      "Joico",
+      "Cadivel"
+    ]
+  },
+
+  "categories": {
+    "primary": "Distribuidor de cosméticos",
+    "secondary": [
+      "Loja de produtos de beleza",
+      "Fornecedor de produtos para cabeleireiro",
+      "Atacado de cosméticos",
+      "Loja de produtos para cabelo",
+      "Fornecedor de produtos de beleza profissionais"
+    ]
+  },
+
+  "attributes": [
+    "Entrega no local",
+    "Entrega sem contato",
+    "Compras pelo WhatsApp",
+    "Produto original com nota fiscal",
+    "Atendimento pelo WhatsApp",
+    "Consultoria gratuita",
+    "Distribuidor autorizado"
+  ],
+
+  "services": [
+    {
+      "name": "Igora Royal original Palmas TO",
+      "description": "Venda de Igora Royal original com nota fiscal. Distribuidora autorizada Henkel em Palmas, Tocantins — produto 100% original com garantia de autenticidade.",
+      "price_range": "Consultar via WhatsApp"
+    },
+    {
+      "name": "Coloração profissional para uso em casa",
+      "description": "Linha completa de coloração capilar profissional Igora Royal e Joico para consumidores finais que desejam resultado de salão em casa.",
+      "price_range": "Consultar via WhatsApp"
+    },
+    {
+      "name": "Consultoria de tom de cabelo gratuita",
+      "description": "Orientação gratuita via WhatsApp para escolher o tom certo de Igora Royal antes da compra. Sem risco de errar a cor — suporte técnico de especialista incluso.",
+      "price_range": "Gratuito"
+    },
+    {
+      "name": "Cosméticos profissionais Joico",
+      "description": "Linha Joico para tratamento e coloração profissional — produtos originais importados, entregues para Tocantins, Pará e Bahia.",
+      "price_range": "Consultar via WhatsApp"
+    },
+    {
+      "name": "Cosméticos Cadivel profissionais",
+      "description": "Linha Cadivel de cosméticos profissionais para salões e uso doméstico. Distribuição para todo o Norte e Nordeste.",
+      "price_range": "Consultar via WhatsApp"
+    },
+    {
+      "name": "Entrega de cosméticos Tocantins Pará Bahia",
+      "description": "Entrega de cosméticos profissionais originais para todo o Tocantins, Pará e Bahia. Produtos Henkel, Joico e Cadivel com nota fiscal.",
+      "price_range": null
+    },
+    {
+      "name": "Fornecimento para salões de beleza",
+      "description": "Distribuição de cosméticos profissionais Igora Royal e Joico para salões de beleza em Palmas e região. Preço de distribuidora autorizada.",
+      "price_range": "Preço atacado — consultar"
+    }
+  ],
+
+  "posts_30_days": [
+    {
+      "order": 1,
+      "type": "apresentacao",
+      "title": "A Art Business chegou no Google",
+      "text": "Você sabia que Palmas tem uma distribuidora autorizada Henkel?\n\nA Art Business trabalha com Igora Royal, Joico e Cadivel — os mesmos produtos que você encontra nos melhores salões, agora com entrega direta para você, com nota fiscal e produto 100% original.\n\nSomos distribuidores autorizados Henkel no Tocantins. Isso significa: sem produto falsificado, sem surpresa na cor, sem dor de cabeça.\n\nE tem mais: antes de comprar, você pode falar com a gente no WhatsApp e a gente te ajuda a escolher o tom certo para o seu cabelo — de graça.\n\nAtendemos Tocantins, Pará e Bahia. Fale com a gente!",
+      "cta_button": "Fale conosco",
+      "cta_link": "https://wa.me/5563999601609"
+    },
+    {
+      "order": 2,
+      "type": "educativo",
+      "title": "Como escolher o tom certo de Igora Royal",
+      "text": "Você já comprou uma coloração e o resultado ficou diferente do esperado? Isso acontece mais do que parece — e quase sempre é por conta da escolha do tom errado.\n\nA numeração da Igora Royal funciona assim:\n• Primeiro número = nível de clareamento (1 = preto, 10 = loiro clarissimo)\n• Segundo número = tom base (0 = natural, 1 = cinza, 3 = dourado, 7 = marrom)\n• Terceiro número (quando tem) = reflexo adicional\n\nMas além da numeração, você precisa considerar o histórico do seu cabelo, se ele tem química, e qual é a sua cor natural.\n\nÉ por isso que a gente oferece consultoria de tom gratuita antes de você comprar. Você me manda uma foto do seu cabelo atual e conta o que quer alcançar — a gente indica o tom certo.\n\nFácil assim. Sem erro.",
+      "cta_button": "Fale conosco",
+      "cta_link": "https://wa.me/5563999601609"
+    },
+    {
+      "order": 3,
+      "type": "oferta",
+      "title": "Igora Royal original com entrega no TO, PA e BA",
+      "text": "Procurando Igora Royal original com procedência garantida?\n\nA Art Business é distribuidora autorizada Henkel em Palmas, Tocantins — e entregamos para todo o Tocantins, Pará e Bahia.\n\nCom a gente você tem:\n✓ Produto original com nota fiscal\n✓ Consultoria de tom gratuita antes da compra\n✓ Atendimento direto pelo WhatsApp\n✓ Entrega rápida para sua cidade\n\nNão arrisque comprar coloração de origem duvidosa. Produto falsificado não cobre, não dura e ainda pode danificar seu cabelo.\n\nFale com a gente agora e peça seu orçamento.",
+      "cta_button": "Fale conosco",
+      "cta_link": "https://wa.me/5563999601609"
+    },
+    {
+      "order": 4,
+      "type": "prova_social",
+      "title": "Resultado real: sem medo de errar o tom",
+      "text": "Uma das maiores dúvidas de quem compra coloração online é: \"E se o tom não ficar certo?\"\n\nÉ uma dúvida válida. Escolher o tom errado gera retrabalho, gasto duplo e frustração.\n\nFoi exatamente por isso que criamos a consultoria de tom gratuita: antes de você comprar, a gente analisa seu cabelo e indica o tom ideal de Igora Royal para o resultado que você quer.\n\nNossos clientes já compraram com confiança de Palmas a Belém, de Gurupi a Salvador — e o retorno é sempre o mesmo: produto original que funciona de verdade.\n\nSe você ainda não experimentou comprar cosméticos profissionais direto de uma distribuidora autorizada, esse é o momento. A gente está no WhatsApp.",
+      "cta_button": "Fale conosco",
+      "cta_link": "https://wa.me/5563999601609"
+    }
+  ],
+
+  "qas": [
+    {
+      "question": "O produto de vocês é original? Como sei que não é falsificado?",
+      "answer": "Sim, todos os nossos produtos são 100% originais. A Art Business é distribuidora autorizada Henkel em Palmas, Tocantins — isso significa que compramos diretamente da Henkel, com nota fiscal emitida em cada venda. Ao receber seu pedido, você pode verificar o código de autenticidade na embalagem diretamente no site oficial da Henkel. Produto falsificado não tem essa rastreabilidade. Se quiser, fale com a gente no WhatsApp antes de comprar: +55 63 99960-1609."
+    },
+    {
+      "question": "Como escolho o tom certo de Igora Royal sem uma cabeleireira?",
+      "answer": "A gente resolve isso pra você. Oferecemos consultoria de tom gratuita via WhatsApp: você nos manda uma foto do seu cabelo atual, conta qual resultado quer alcançar, e a gente indica o tom exato de Igora Royal para o seu caso — considerando o histórico do seu cabelo, se tem química anterior e sua cor natural. É o mesmo tipo de orientação que você receberia em um salão profissional, mas antes da compra, sem custo nenhum. Fale com a gente: +55 63 99960-1609."
+    },
+    {
+      "question": "Vocês entregam para minha cidade? Estou fora de Palmas.",
+      "answer": "Sim! A Art Business entrega para todo o Tocantins, Pará e Bahia. Já atendemos clientes em Belém, Araguaína, Gurupi, Imperatriz, Barreiras e muitas outras cidades da região. O frete é calculado conforme o destino. Para saber o prazo e valor para a sua cidade, é só entrar em contato pelo WhatsApp: +55 63 99960-1609. A gente responde rapidinho."
+    },
+    {
+      "question": "O preço de vocês é mais caro do que outros vendedores online?",
+      "answer": "Nosso preço é de distribuidora autorizada — não é o mais barato do mercado, mas o mais seguro. Vendedores com preço muito abaixo do mercado, na maioria das vezes, trabalham com produto falsificado ou sem procedência. Com a Art Business você paga por: produto original com nota fiscal, consultoria de tom gratuita antes de comprar, e suporte pós-venda caso precise. Para quem valoriza resultado e não quer retrabalho, o custo-benefício é muito superior. Peça um orçamento pelo WhatsApp: +55 63 99960-1609."
+    },
+    {
+      "question": "Como funciona a consultoria de tom gratuita?",
+      "answer": "É simples: você entra em contato pelo WhatsApp (+55 63 99960-1609), manda uma foto do seu cabelo atual com boa iluminação e conta o que quer alcançar (ex: cobrir brancos, mudar para loiro, intensificar o castanho). A gente analisa e indica o tom exato de Igora Royal, a quantidade de tintura e oxidante necessários, e qualquer cuidado especial se seu cabelo tiver química anterior. A consultoria é 100% gratuita e faz parte do nosso atendimento padrão. Você compra só depois de ter certeza do tom certo."
+    }
+  ],
+
+  "implementation_checklist": {
+    "profile_basic": [
+      "Acessar business.google.com com a conta Google da empresa (ou criar uma nova conta empresarial)",
+      "Clicar em 'Adicionar seu negócio' e pesquisar pelo nome 'Art Business' para confirmar que não existe perfil duplicado",
+      "Inserir o nome exato: 'Art Business — Distribuidora Autorizada Henkel'",
+      "Selecionar a categoria primária: 'Distribuidor de cosméticos'",
+      "Inserir endereço comercial (CNPJ registrado) — se preferir não exibir o endereço publicamente, marcar 'Atendo clientes fora do local' e ocultar o endereço",
+      "Configurar área de atendimento: Tocantins, Pará e Bahia",
+      "Inserir telefone: +55 63 99960-1609",
+      "Deixar o campo de website em branco por ora (ou inserir o link do WhatsApp como alternativa temporária)",
+      "Inserir horário de atendimento real",
+      "Solicitar verificação — preferencialmente por carta (5–7 dias úteis) ou por vídeo se disponível"
+    ],
+    "description_categories": [
+      "Após verificação aprovada, acessar 'Editar perfil' > 'Informações'",
+      "Colar a descrição SEO fornecida neste output (campo 'Sobre a empresa', max 750 chars)",
+      "Confirmar que a categoria primária é 'Distribuidor de cosméticos'",
+      "Adicionar as categorias secundárias: Loja de produtos de beleza, Fornecedor de produtos para cabeleireiro, Atacado de cosméticos, Loja de produtos para cabelo",
+      "Ativar todos os atributos relevantes listados neste output"
+    ],
+    "services": [
+      "Acessar 'Editar perfil' > 'Serviços'",
+      "Adicionar cada serviço listado neste output com nome e descrição exatos",
+      "Para serviços com preço variável, marcar como 'A partir de' ou deixar em branco e indicar 'Consultar'"
+    ],
+    "photos": {
+      "minimum": 10,
+      "required_types": [
+        "Capa (1080x608px): foto de produto Igora Royal com embalagem original + nota fiscal visível ao fundo",
+        "Logo (empresa ou marca): fundo neutro, alta resolução",
+        "Produto 1: linha Igora Royal — várias caixas organizadas",
+        "Produto 2: linha Joico — embalagens originais",
+        "Produto 3: linha Cadivel",
+        "Produto 4: close na nota fiscal / documento de distribuidora autorizada Henkel",
+        "Ambiente: local de estocagem organizado (passa confiança de volume e seriedade)",
+        "Equipe: Igor no atendimento (humaniza a marca)",
+        "Resultado antes/depois: cabelo colorido com Igora Royal (pedir autorização ao cliente)",
+        "Embalagem de envio: caixa lacrada pronta para entrega (reforça o serviço de entrega)"
+      ],
+      "specs": "JPG/PNG, mínimo 720x720px, preferencialmente 1080x1080px para fotos de produto. Boa iluminação natural. Sem filtros excessivos."
+    },
+    "posts_qas": [
+      "Publicar os 4 posts na ordem indicada (um por semana, durante o primeiro mês)",
+      "Para cada post: inserir a imagem correspondente ao tema (produto, educativo, equipe)",
+      "Adicionar as 5 perguntas e respostas na seção 'Perguntas e respostas' do perfil",
+      "Monitorar novas perguntas de usuários e responder em até 48h"
+    ],
+    "extras": [
+      "Solicitar avaliação para os 3–5 melhores clientes B2B atuais (salões ou lojistas que já compram há mais de 6 meses) — enviar link direto do GMB via WhatsApp",
+      "Configurar resposta padrão para agradecimento de avaliações positivas (mencionar o produto e convidar para novo pedido)",
+      "Ativar notificações do GMB no celular de Igor para responder mensagens rapidamente",
+      "Após 30 dias, revisar as buscas que trouxeram impressões em 'Desempenho' > 'Como as pessoas encontraram você' e ajustar os serviços conforme as palavras-chave reais"
+    ]
+  },
+
+  "verification_guide": "Para verificar o perfil no Google Business Profile, Igor deve seguir este processo: (1) Após criar o perfil e inserir o endereço, o Google vai oferecer as opções de verificação disponíveis — as mais comuns são por carta (postcard) ou por vídeo. (2) Se disponível, escolher 'Verificação por carta': o Google envia um cartão postal com um código de 5 dígitos para o endereço cadastrado. O prazo é de 5 a 7 dias úteis. Ao receber o cartão, acessar business.google.com, ir em 'Verificar agora' e inserir o código. (3) Se o Google oferecer 'Verificação por vídeo': gravar um vídeo mostrando o endereço externo ou entrada do local, o interior com os produtos (caixas de Igora Royal, Joico, Cadivel visíveis), e a documentação de distribuidora autorizada Henkel. O vídeo é enviado pelo próprio app do Google Business Profile. (4) ATENÇÃO: sem fachada física visível (placa, fachada identificada), a verificação por vídeo pode ser desafiadora. Igor deve ter em mãos: documento de autorização Henkel, nota fiscal de compra de produtos, e o contrato social da MC Comércio e Representação LTDA. (5) Se a verificação for reprovada, contatar o suporte do Google Business Profile pelo chat disponível no painel — há opção de suporte em português. O prazo total de verificação, considerando possíveis tentativas, pode chegar a 15 dias corridos."
+}

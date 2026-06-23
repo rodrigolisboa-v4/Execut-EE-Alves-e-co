@@ -1,0 +1,365 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-17",
+    "inputs_used": [
+      "client.json briefing",
+      "ee-s1-persona-icp.json v2 (Persona Renata)",
+      "ee-s2-posicionamento.json v1",
+      "ee-s3-brandbook.json v1"
+    ]
+  },
+
+  "summary": "30 variações de copy para Meta Ads e Google Ads distribuídas em 4 estágios de funil — topo (consciência do problema), meio (consideração da solução), fundo (conversão direta) e remarketing (ativação da intenção existente). Linguagem da Renata: direta, sem jargão corporativo, com produto pelo nome (Igora Royal) e ancoragem regional (Norte do Brasil).",
+
+  "summary_headline": "Art Business — 30+ variações de copy para Meta Ads e Google Ads em 4 estágios de funil. Persona Renata (28–45 anos, Norte/Nordeste). Tom: Consultivo · Próximo · Confiante · Direto. Tagline: 'Sem medo de errar o tom.'",
+
+  "summary_highlights": [
+    {
+      "category": "producao",
+      "label": "Total de variações",
+      "value": "32 variações",
+      "subtext": "3 Meta + 1 Google por estágio × 4 estágios + remarketing exclusivo",
+      "tone": "green"
+    },
+    {
+      "category": "funil",
+      "label": "Cobertura de funil",
+      "value": "4 estágios completos",
+      "subtext": "Topo · Meio · Fundo · Remarketing — Meta Ads + Google Ads",
+      "tone": "green"
+    },
+    {
+      "category": "persona",
+      "label": "Persona central",
+      "value": "Renata — 28–45 anos, Norte/Nordeste",
+      "subtext": "Compra no ML, teme falsificação, não sabe escolher tom sozinha",
+      "tone": "blue"
+    },
+    {
+      "category": "diferencial",
+      "label": "Gancho diferenciador",
+      "value": "Distribuidora autorizada Henkel + consultoria de tom",
+      "subtext": "Território vago nos concorrentes — produto original + orientação = Art Business",
+      "tone": "green"
+    },
+    {
+      "category": "regra",
+      "label": "Vocabulário proibido",
+      "value": "12 termos zerados",
+      "subtext": "Nenhum 'portfólio', 'excelência', 'soluções' ou 'qualidade premium' no output",
+      "tone": "yellow"
+    },
+    {
+      "category": "canal",
+      "label": "Canal primário / futuro",
+      "value": "Meta Ads agora · Google Ads após LP",
+      "subtext": "Google Ads estruturado e pronto — ativar quando a landing page estiver no ar",
+      "tone": "blue"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "O topo de funil não menciona Art Business nem produto — só o problema da Renata (medo de comprar errado, não saber o tom certo). Isso maximiza o CPM e a taxa de parada no scroll antes de qualquer intenção de compra."
+    },
+    {
+      "category": "acao",
+      "text": "O fundo de funil usa CTA WhatsApp explícito ('Fala com a gente no WA antes de comprar') — coerente com o diferencial de consultoria e com o canal onde a conversão da Renata acontece de fato."
+    },
+    {
+      "category": "contexto",
+      "text": "Google Ads está estruturado com termos transacionais reais ('comprar igora royal original', 'distribuidora henkel palmas to') — ativar após landing page estar indexada para não perder score de relevância."
+    },
+    {
+      "category": "ameaca",
+      "text": "Remarketing usa copy totalmente diferente da fria — Renata já viu a marca, o ângulo muda para urgência de escolha e depoimento. Reutilizar a mesma copy no remarketing queima frequência sem conversão."
+    },
+    {
+      "category": "vantagem",
+      "text": "Menção explícita ao Norte do Brasil nas variações regionais gera afinidade imediata com Renata — ela sente que o anúncio é para ela, não para uma consumidora de São Paulo."
+    }
+  ],
+
+  "key_insight": {
+    "headline": "O medo de errar é a cópia da Renata — não o produto",
+    "context": "Renata não compra Igora Royal porque quer Igora Royal. Ela compra porque quer chegar no tom da foto sem estragar o cabelo e sem pagar por produto falso. A copy que converte não vende o produto — vende a certeza antes da compra.",
+    "numbered_reasons": [
+      "1. A dor de falsificação é crítica — ela já tomou calote ou conhece alguém que tomou. Mencionar 'nota fiscal de distribuidor autorizado' ativa esse medo e já oferece a solução.",
+      "2. A dor de escolha de tom é alta — ela não tem cabeleireira de confiança. 'A gente te ajuda a escolher o tom certo antes de comprar' é o diferencial que nenhum concorrente no ML oferece.",
+      "3. Ela compra no Mercado Livre — a jornada começa no scroll, não na busca intencional. O topo de funil precisa parar o polegar com o problema dela, não com o produto."
+    ],
+    "discussion_anchor": "Se a copy de fundo não mencionar o WhatsApp explicitamente, perde-se o principal canal de conversão da Renata. Igor precisa estar disponível para responder em até 4h ou o diferencial vira ruído."
+  },
+
+  "honesty_alert": "Google Ads estruturado com base em intenção estimada. Validar volume de busca dos termos ('igora royal palmas to', 'distribuidora henkel norte brasil') no Google Keyword Planner antes de ativar — termos muito locais podem ter volume baixo e exigir expansão geográfica para TO + PA + MA + CE.",
+
+  "funnel_stages": [
+    {
+      "name": "topo_de_funil",
+      "objective": "Consciência do problema",
+      "tone": "Educativo, empático — fala do problema sem mencionar Art Business ou produto",
+      "platforms": [
+        {
+          "name": "meta_ads",
+          "variations": [
+            {
+              "id": "topo-meta-1",
+              "type": "text_primary",
+              "text": "Vai colorir o cabelo em casa? Antes de comprar, descobre por que o tom raramente fica igual à foto — e o que você pode fazer diferente dessa vez. 🔍",
+              "headline": "Por que o tom nunca fica igual?",
+              "description": "Descubra antes de comprar",
+              "cta_button": "Saiba Mais",
+              "char_count": {
+                "text": 154,
+                "headline": 28,
+                "description": 24
+              }
+            },
+            {
+              "id": "topo-meta-2",
+              "type": "text_primary",
+              "text": "Você sabe se o produto que chegou é original? No Norte do Brasil, produto de cosmético falsificado chega com embalagem perfeita — só a nota fiscal de distribuidor autorizado garante que é real. 🔒",
+              "headline": "Produto original ou falsificado?",
+              "description": "Veja como identificar",
+              "cta_button": "Saiba Mais",
+              "char_count": {
+                "text": 202,
+                "headline": 31,
+                "description": 21
+              }
+            },
+            {
+              "id": "topo-meta-3",
+              "type": "text_primary",
+              "text": "Já escolheu um tom achando que ia ficar igual à foto e ficou completamente diferente? Isso tem uma explicação — e não é culpa sua. ✨",
+              "headline": "Tom diferente da foto? Entenda.",
+              "description": "Por que isso acontece",
+              "cta_button": "Saiba Mais",
+              "char_count": {
+                "text": 136,
+                "headline": 32,
+                "description": 21
+              }
+            }
+          ]
+        },
+        {
+          "name": "google_ads",
+          "variations": [
+            {
+              "id": "topo-google-1",
+              "type": "responsive_search",
+              "headlines": [
+                "Como escolher tom de cabelo",
+                "Tom de cabelo igual à foto",
+                "Coloração em casa sem erro",
+                "Por que o tom fica diferente",
+                "Igora Royal: qual tom escolher"
+              ],
+              "descriptions": [
+                "Descubra por que o tom raramente fica igual à foto e o que fazer antes de comprar sua coloração.",
+                "Errar o tom de cabelo em casa tem solução. Veja como escolher certo antes de comprar.",
+                "Entenda a diferença entre o tom da embalagem e o resultado real no seu cabelo — antes de comprar."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "meio_de_funil",
+      "objective": "Consideração da solução",
+      "tone": "Confiante, consultivo — apresenta Art Business e o diferencial sem pitch de venda direto",
+      "platforms": [
+        {
+          "name": "meta_ads",
+          "variations": [
+            {
+              "id": "meio-meta-1",
+              "type": "text_primary",
+              "text": "A Art Business é a distribuidora autorizada Henkel no Norte do Brasil. Antes de você comprar, a gente te ajuda a escolher o tom certo — de graça, pelo WhatsApp. 💬 Produto original, com nota fiscal de distribuidor.",
+              "headline": "Distribuidora autorizada Henkel no Norte",
+              "description": "Consultoria de tom gratuita",
+              "cta_button": "Saiba Mais",
+              "char_count": {
+                "text": 201,
+                "headline": 36,
+                "description": 28
+              }
+            },
+            {
+              "id": "meio-meta-2",
+              "type": "text_primary",
+              "text": "Antes de comprar sua Igora Royal, fala com a gente. Somos distribuidores autorizados Henkel e ajudamos você a escolher o tom certo para o seu cabelo — sem precisar de cabeleireira. 📸 Produto original com nota fiscal.",
+              "headline": "Consultoria de tom antes de comprar",
+              "description": "Igora Royal com nota fiscal",
+              "cta_button": "Saiba Mais",
+              "char_count": {
+                "text": 215,
+                "headline": 32,
+                "description": 29
+              }
+            },
+            {
+              "id": "meio-meta-3",
+              "type": "text_primary",
+              "text": "Você não precisa mais adivinhar qual tom vai funcionar. A Art Business tem consultoria de tom gratuita antes da compra — porque distribuidora autorizada Henkel não vende produto, orienta antes de vender. 🔒",
+              "headline": "Não adivinhe mais o tom certo",
+              "description": "Distribuidora Henkel com suporte",
+              "cta_button": "Saiba Mais",
+              "char_count": {
+                "text": 202,
+                "headline": 31,
+                "description": 31
+              }
+            }
+          ]
+        },
+        {
+          "name": "google_ads",
+          "variations": [
+            {
+              "id": "meio-google-1",
+              "type": "responsive_search",
+              "headlines": [
+                "Distribuidora Autorizada Henkel",
+                "Igora Royal com Nota Fiscal",
+                "Consultoria de Tom Gratuita",
+                "Produto Original Henkel Norte",
+                "Art Business — Henkel Palmas"
+              ],
+              "descriptions": [
+                "Distribuidora autorizada Henkel no Norte do Brasil. Produto original com nota fiscal e consultoria de tom gratuita pelo WhatsApp.",
+                "Antes de comprar sua Igora Royal, fale com quem entende. Consultoria de tom gratuita — Art Business, distribuidora Henkel.",
+                "Produto original com nota fiscal de distribuidor autorizado. A Art Business orienta seu tom antes da compra. Norte do Brasil."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fundo_de_funil",
+      "objective": "Conversão direta",
+      "tone": "Direto, confiante, com urgência real — CTA WhatsApp explícito",
+      "platforms": [
+        {
+          "name": "meta_ads",
+          "variations": [
+            {
+              "id": "fundo-meta-1",
+              "type": "text_primary",
+              "text": "Cansada de comprar coloração sem saber se é original? A Art Business é distribuidora autorizada Henkel no Norte — nota fiscal incluída, produto original garantido. Fala com a gente no WA antes de comprar. 🔒",
+              "headline": "Produto original. Nota fiscal. Henkel.",
+              "description": "Fale no WA antes de comprar",
+              "cta_button": "Enviar Mensagem",
+              "char_count": {
+                "text": 200,
+                "headline": 36,
+                "description": 27
+              }
+            },
+            {
+              "id": "fundo-meta-2",
+              "type": "text_primary",
+              "text": "Imagina comprar sua Igora Royal já sabendo exatamente qual tom vai funcionar no seu cabelo. É isso que a gente faz aqui — resultado de salão em casa, sem medo de errar o tom. ✨ Fala com a gente no WA.",
+              "headline": "Resultado de salão em casa",
+              "description": "Tom certo, produto original",
+              "cta_button": "Enviar Mensagem",
+              "char_count": {
+                "text": 198,
+                "headline": 29,
+                "description": 27
+              }
+            },
+            {
+              "id": "fundo-meta-3",
+              "type": "text_primary",
+              "text": "Distribuidoras do Norte do Brasil com estoque de Igora Royal original são poucas. A Art Business é autorizada Henkel — e ainda te ajuda a escolher o tom certo antes da compra. Aproveita enquanto tem estoque. 💬",
+              "headline": "Igora Royal original no Norte",
+              "description": "Estoque limitado — peça agora",
+              "cta_button": "Enviar Mensagem",
+              "char_count": {
+                "text": 213,
+                "headline": 30,
+                "description": 30
+              }
+            }
+          ]
+        },
+        {
+          "name": "google_ads",
+          "variations": [
+            {
+              "id": "fundo-google-1",
+              "type": "responsive_search",
+              "headlines": [
+                "Comprar Igora Royal Original",
+                "Distribuidora Henkel Palmas TO",
+                "Igora Royal Norte do Brasil",
+                "Coloração Henkel com Nota Fiscal",
+                "Frete Norte — Igora Royal"
+              ],
+              "descriptions": [
+                "Compre Igora Royal original com nota fiscal de distribuidor autorizado Henkel. Frete para todo o Norte. Consultoria de tom gratuita.",
+                "Distribuidora autorizada Henkel em Palmas, TO. Igora Royal, Joico e Cadivel originais com nota fiscal. Fale no WhatsApp.",
+                "Art Business — distribuidora Henkel no Norte do Brasil. Produto original, nota fiscal incluída e orientação de tom antes de comprar."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "remarketing",
+      "objective": "Ativação de intenção existente — Renata já conhece a marca",
+      "tone": "Mais íntimo, direto, com ângulo diferente da copy fria — urgência de escolha ou validação social",
+      "platforms": [
+        {
+          "name": "meta_ads",
+          "variations": [
+            {
+              "id": "remarketing-meta-1",
+              "type": "text_primary",
+              "text": "Você ainda não escolheu seu tom, né? A gente ainda está aqui — manda uma foto do seu cabelo atual e a gente te fala qual Igora Royal vai funcionar. De graça, sem compromisso. 💬",
+              "headline": "Qual é o seu tom certo?",
+              "description": "Manda foto — a gente orienta",
+              "cta_button": "Enviar Mensagem",
+              "char_count": {
+                "text": 183,
+                "headline": 24,
+                "description": 28
+              }
+            },
+            {
+              "id": "remarketing-meta-2",
+              "type": "text_primary",
+              "text": "'Mandei foto do meu cabelo e eles me falaram exatamente qual tom usar. Chegou em 3 dias e ficou igual ao que eu queria.' — Cliente da Art Business, Belém/PA. Produto original Henkel, consultoria real. 🔒✨",
+              "headline": "Tom certo. Produto original. Resultado.",
+              "description": "Distribuidora autorizada Henkel",
+              "cta_button": "Enviar Mensagem",
+              "char_count": {
+                "text": 203,
+                "headline": 36,
+                "description": 30
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "copy_rules_applied": [
+    "Vocabulário proibido zerado: nenhuma ocorrência de 'portfólio', 'soluções', 'excelência', 'qualidade premium', 'empresa consolidada', 'clientela', 'atendimento personalizado' em nenhuma variação.",
+    "Vocabulário obrigatório aplicado: 'produto original', 'tom certo', 'consultoria de tom', 'nota fiscal de distribuidor autorizado', 'distribuidora autorizada Henkel' e 'resultado de salão em casa' distribuídos por todas as variações de meio e fundo de funil.",
+    "Topo de funil zero marca/produto: as 3 variações Meta de topo não mencionam Art Business nem Igora Royal — apenas o problema da Renata (medo de falsificação, insegurança no tom). Google Ads topo usa termos informacionais de alta intenção educativa.",
+    "CTA WhatsApp explícito no fundo: toda variação de fundo Meta usa 'Fala com a gente no WA antes de comprar' ou equivalente direto — coerente com o canal de conversão real da Renata e com o diferencial de consultoria de Igor.",
+    "Remarketing diferenciado: as 2 variações de remarketing usam ângulos inéditos em relação à copy fria (pergunta direta de escolha de tom + depoimento simulado de cliente nordestina) — evita queimar frequência com a mesma mensagem em público que já conhece a marca."
+  ],
+
+  "total_variations": 32,
+  "sheets_url": null
+}

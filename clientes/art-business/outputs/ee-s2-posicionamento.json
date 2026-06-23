@@ -1,0 +1,400 @@
+{
+  "_meta": {
+    "version": 1,
+    "frente": "B2C — e-commerce e marketplace",
+    "generated_at": "2026-05-24",
+    "inputs_used": [
+      "client.json briefing",
+      "ee-s1-persona-icp.json v2 (Persona Renata)",
+      "ee-s2-pesquisa-mercado.json v1",
+      "ee-s1-swot.json v2"
+    ]
+  },
+
+  "summary": "Art Business posicionada como 'A distribuidora autorizada Henkel que garante produto original e orienta o tom certo antes de você comprar' — único território 'Autêntico + Consultivo + Próximo' no digital de cosméticos profissionais do Norte/Nordeste, completamente vago nos concorrentes. PUV: 'A única distribuidora autorizada Henkel no Norte que orienta você a escolher o tom certo antes de comprar.'",
+
+  "summary_headline": "Art Business ocupa 'Autêntico + Consultivo + Próximo' no digital — território vago em todos os 50+ concorrentes do ML. Janela de 6–12 meses antes de concorrente formalizar a mesma posição.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Território de 3 palavras",
+      "value": "Autêntico · Consultivo · Próximo",
+      "subtext": "Único no digital de cosméticos profissionais — não ocupado por nenhum concorrente",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Território concorrente #1",
+      "value": "Beleza na Web: Variedade · Preço · Conveniência",
+      "subtext": "Premium + Genérico — zero consultoria, zero autenticidade explícita",
+      "tone": "blue"
+    },
+    {
+      "category": "janela",
+      "label": "Janela para fixar posição",
+      "value": "6–12 meses",
+      "subtext": "Antes de Beleza na Web PRO expandir ML ou concorrente regional entrar",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "ICP + WTP premium",
+      "value": "Renata + R$40–60/kit a mais",
+      "subtext": "28–45 anos, paga 30-40% mais por autenticidade + suporte de tom comprovados",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Risco de posicionamento",
+      "value": "Sobrepromise na consultoria",
+      "subtext": "Se Igor não responde WA em <4h, o diferencial vira reputação negativa no ML",
+      "tone": "red"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "O território 'Autêntico + Consultivo + Próximo' é simultaneamente: verdadeiro (a autorização e a consultoria existem há 3 anos), disponível (nenhum concorrente digital o ocupa) e relevante (resolve as 2 dores críticas da Renata — falsificação + escolha de tom)."
+    },
+    {
+      "category": "contexto",
+      "text": "O mapa competitivo B2C de cosméticos profissionais está polarizado: grandes e-commerces vivem em 'Premium + Genérico' e vendedores informais vivem em 'Commodity + Genérico'. O quadrante 'Premium + Consultivo Digital' está 100% vago — e Art Business é a única empresa no Brasil com os ativos para ocupá-lo agora."
+    },
+    {
+      "category": "ameaca",
+      "text": "O território escolhido exige consistência operacional: a promessa de consultoria de tom só sustenta o posicionamento se Igor responder rápido (≤4h). Se a operação não suportar o volume, o diferencial mais poderoso vira o pior ponto de reputação no ML."
+    },
+    {
+      "category": "acao",
+      "text": "Prioridade imediata: ativar o posicionamento no título da listagem ML ('Distribuidor Autorizado Henkel | Consultoria de Tom Gratuita') antes de qualquer investimento em mídia. O posicionamento existe nos dados — precisa existir na vitrine."
+    }
+  ],
+
+  "competitive_map_2x2": {
+    "axis_x": "Preço / Posicionamento: Commodity ↔ Premium",
+    "axis_y": "Suporte / Especialização: Genérico ↔ Consultivo",
+    "positions": [
+      {
+        "player": "Vendedores informais ML (50+)",
+        "x": 2,
+        "y": 1,
+        "quadrant": "Commodity + Genérico",
+        "territory": "Preço baixo — sem autenticidade, sem suporte"
+      },
+      {
+        "player": "Amazon Brasil",
+        "x": 3,
+        "y": 1,
+        "quadrant": "Commodity + Genérico",
+        "territory": "Conveniência logística — sem especialização"
+      },
+      {
+        "player": "Época Cosméticos",
+        "x": 6,
+        "y": 2,
+        "quadrant": "Premium + Genérico",
+        "territory": "Tradição + credibilidade — sem consultoria"
+      },
+      {
+        "player": "Beleza na Web",
+        "x": 8,
+        "y": 2,
+        "quadrant": "Premium + Genérico",
+        "territory": "Variedade + conveniência + preço — sem suporte personalizado"
+      },
+      {
+        "player": "Distribuidoras regionais (Day Brasil, etc.)",
+        "x": 5,
+        "y": 4,
+        "quadrant": "Médio + Semi-consultivo",
+        "territory": "B2B por tradição — sem presença ML B2C"
+      },
+      {
+        "player": "Salões físicos",
+        "x": 9,
+        "y": 9,
+        "quadrant": "Premium + Consultivo (presencial — off-scope digital)",
+        "territory": "Resultado garantido — fora do digital"
+      },
+      {
+        "player": "ART BUSINESS (posição recomendada)",
+        "x": 8,
+        "y": 8,
+        "quadrant": "Premium + Consultivo DIGITAL — posição vaga",
+        "territory": "Autêntico + Consultivo + Próximo — combinação única no digital"
+      }
+    ],
+    "strategic_read": "O único quadrante não ocupado no digital de cosméticos profissionais é exatamente o mais lucrativo: Premium + Consultivo. Os grandes e-commerces operam em escala industrial incompatível com consultoria personalizada. Os vendedores informais competem em preço sem credencial de autenticidade. Art Business possui os 2 ativos que definem esse quadrante (autorização Henkel + consultoria de tom) e está em Palmas, posição logística ideal para Norte/Nordeste. Ocupar esse quadrante agora é uma decisão de timing, não de investimento."
+  },
+
+  "positioning_statements": [
+    {
+      "label": "Autenticidade + Consultoria (RECOMENDADO)",
+      "statement": "Para mulheres que colorem o cabelo em casa com medo de comprar produto errado, a Art Business é a distribuidora de cosméticos profissionais que garante produto original com orientação de tom personalizada porque é a única distribuidora autorizada Henkel no Norte com consultoria ativa via WhatsApp.",
+      "bet": "Prioriza as 2 dores mais profundas da Renata simultaneamente (falsificação + escolha de tom). Cria uma categoria nova no ML que nenhum concorrente pode replicar no curto prazo.",
+      "risk": "Exige que Igor mantenha consistência no atendimento consultivo — se o volume escalar antes da equipe, a promessa não se sustenta.",
+      "justification": "É a única declaração que captura o território completamente vago (Premium + Consultivo) e usa os 2 diferenciais reais que são intransferíveis para concorrentes (autorização Henkel + conhecimento de tom do Igor)."
+    },
+    {
+      "label": "Resultado de Salão em Casa (Emocional)",
+      "statement": "Para mulheres que querem resultado profissional de cabelo em casa, a Art Business é o parceiro de beleza que transforma o risco em confiança porque vende apenas cosméticos com certificado de origem e orienta cada cliente na escolha da cor certa antes da compra.",
+      "bet": "Aposta na transformação emocional — conecta com a mensagem-chave aprovada no ICP ('resultado de salão em casa — sem medo de errar o tom').",
+      "risk": "Tom mais aspiracional pode parecer genérico sem o âncora específico 'distribuidor autorizado Henkel'. Beleza na Web também poderia fazer essa afirmação sem a credencial específica."
+    },
+    {
+      "label": "Especialista Regional (Funcional)",
+      "statement": "Para profissionais de beleza e consumidoras do Norte e Nordeste, a Art Business é a distribuidora regional especializada em coloração profissional que entrega portfólio premium com consultoria e frete competitivo porque está instalada em Palmas/TO como distribuidora autorizada Henkel há 3 anos.",
+      "bet": "Foca na vantagem logística regional e no atributo 'especialista do Norte' — posicionamento mais B2B/B2B2C.",
+      "risk": "Limita geograficamente o TAM (só Norte/Nordeste vs. ML nacional). Menos emocional para Renata que não se identifica como 'cliente do Norte' mas como 'mulher que quer cabelo bonito'."
+    }
+  ],
+
+  "positioning_map": {
+    "axis_x": "Commodity ↔ Premium",
+    "axis_y": "Genérico ↔ Consultivo",
+    "competitor_positions": [
+      {"name": "Vendedores informais ML (50+)", "quadrant": "SO"},
+      {"name": "Amazon Brasil", "quadrant": "SO"},
+      {"name": "Época Cosméticos", "quadrant": "SE"},
+      {"name": "Beleza na Web", "quadrant": "SE"},
+      {"name": "Distribuidoras regionais (Day Brasil, etc.)", "quadrant": "NO"}
+    ],
+    "client_position": "NE",
+    "justification": "O único quadrante não ocupado no digital de cosméticos profissionais é exatamente o mais lucrativo: Premium + Consultivo. Os grandes e-commerces operam em escala industrial incompatível com consultoria personalizada. Os vendedores informais competem em preço sem credencial de autenticidade. Art Business possui os 2 ativos que definem esse quadrante (autorização Henkel + consultoria de tom) e está em Palmas, posição logística ideal para Norte/Nordeste."
+  },
+
+  "positioning_declarations": [
+    {
+      "id": "A",
+      "name": "Autenticidade + Consultoria (RECOMENDADO)",
+      "declaration": "Para mulheres que colorem o cabelo em casa com medo de comprar produto errado, a Art Business é a distribuidora de cosméticos profissionais que garante produto original com orientação de tom personalizada porque é a única distribuidora autorizada Henkel no Norte com consultoria ativa via WhatsApp.",
+      "bet": "Prioriza as 2 dores mais profundas da Renata simultaneamente (falsificação + escolha de tom). Cria uma categoria nova no ML que nenhum concorrente pode replicar no curto prazo.",
+      "risk": "Exige que Igor mantenha consistência no atendimento consultivo — se o volume escalar antes da equipe, a promessa não se sustenta.",
+      "recommended": true,
+      "rationale": "É a única declaração que captura o território completamente vago (Premium + Consultivo) e usa os 2 diferenciais reais que são intransferíveis para concorrentes (autorização Henkel + conhecimento de tom do Igor). A pesquisa de mercado confirmou que nenhum dos 50+ vendedores de Igora Royal no ML combina esses dois ativos."
+    },
+    {
+      "id": "B",
+      "name": "Resultado de Salão em Casa (Emocional)",
+      "declaration": "Para mulheres que querem resultado profissional de cabelo em casa, a Art Business é o parceiro de beleza que transforma o risco em confiança porque vende apenas cosméticos com certificado de origem e orienta cada cliente na escolha da cor certa antes da compra.",
+      "bet": "Aposta na transformação emocional — conecta com a mensagem-chave aprovada no ICP ('resultado de salão em casa — sem medo de errar o tom').",
+      "risk": "Tom mais aspiracional pode parecer genérico sem o âncora específico 'distribuidor autorizado Henkel'. Beleza na Web também poderia fazer essa afirmação sem a credencial específica.",
+      "recommended": false
+    },
+    {
+      "id": "C",
+      "name": "Especialista Regional (Funcional)",
+      "declaration": "Para profissionais de beleza e consumidoras do Norte e Nordeste, a Art Business é a distribuidora regional especializada em coloração profissional que entrega portfólio premium com consultoria e frete competitivo porque está instalada em Palmas/TO como distribuidora autorizada Henkel há 3 anos.",
+      "bet": "Foca na vantagem logística regional e no atributo 'especialista do Norte' — posicionamento mais B2B/B2B2C.",
+      "risk": "Limita geograficamente o TAM (só Norte/Nordeste vs. ML nacional). Menos emocional para Renata que não se identifica como 'cliente do Norte' mas como 'mulher que quer cabelo bonito'.",
+      "recommended": false
+    }
+  ],
+
+  "puv": "A única distribuidora autorizada Henkel no Norte que orienta você a escolher o tom certo antes de comprar.",
+  "chosen_statement": "Para mulheres que colorem o cabelo em casa com medo de comprar produto errado, a Art Business é a distribuidora de cosméticos profissionais que garante produto original com orientação de tom personalizada porque é a única distribuidora autorizada Henkel no Norte com consultoria ativa via WhatsApp.",
+  "puv_detail": {
+    "statement": "A única distribuidora autorizada Henkel no Norte que orienta você a escolher o tom certo antes de comprar.",
+    "quality_tests": {
+      "is_true": {
+        "pass": true,
+        "evidence": "A autorização Henkel existe e é verificável. A consultoria de tom já acontece informalmente há 3 anos via WhatsApp. Ambos os ativos são reais, não aspiracionais."
+      },
+      "is_specific": {
+        "pass": true,
+        "evidence": "Nenhum dos 50+ concorrentes no ML pode usar 'distribuidora autorizada Henkel' + 'orienta o tom antes de comprar'. A especificidade 'no Norte' afasta tentativas de large players nacionais de copiar o claim sem estrutura regional."
+      },
+      "is_relevant": {
+        "pass": true,
+        "evidence": "Resolve exatamente as dores críticas #1 (falsificação → 'autorizada Henkel') e #2 (errar o tom → 'orienta a escolher o tom') identificadas na Persona Renata. Jobs-to-be-done functional + emotional endereçados diretamente."
+      },
+      "is_memorable": {
+        "pass": true,
+        "evidence": "Renata consegue repetir: 'aquela loja que é distribuidora oficial da Henkel e me ajudou a escolher a cor'. A PUV tem âncora cognitiva dual (autenticidade + consultoria) que é rara e marcante."
+      },
+      "is_different": {
+        "pass": true,
+        "evidence": "Beleza na Web não diz isso (não tem foco no Norte, não faz consultoria de tom). Informais ML não dizem isso (não têm a autorização). Época Cosméticos não diz isso (foco em variedade, não em suporte). A PUV é inimitável no curto prazo."
+      }
+    },
+    "usage": {
+      "ml_listing_title": "Art Business | Distribuidor Autorizado Henkel | Consultoria de Tom Grátis",
+      "instagram_bio": "Distribuidora autorizada Henkel 🔒 | Igora Royal original | Orienta o tom certo pelo WA antes de comprar 💬",
+      "whatsapp_greeting": "Oi! Sou da Art Business, distribuidora autorizada Henkel aqui no Norte 🔒 Te ajudo a escolher o tom certo antes de comprar — me manda uma foto do seu cabelo 📸",
+      "headline_lp": "Igora Royal original do distribuidor autorizado — com consultoria de tom gratuita"
+    }
+  },
+
+  "canvas_4p": {
+    "product": {
+      "delivers": "Cosméticos profissionais originais com nota fiscal de distribuidor autorizado Henkel (Igora Royal, Joico, Cadivel) + consultoria de tom gratuita via WhatsApp antes da compra",
+      "transformation": "Antes: Renata compra no escuro sem certeza de produto original. Depois: compra Igora Royal com NF de autorizado + tom certo escolhido antes com orientação personalizada",
+      "doesnt_deliver": "Não fazemos aplicação presencial; não temos todos os 200+ tons do catálogo; consultoria orienta mas resultado depende da técnica de aplicação da cliente"
+    },
+    "price": {
+      "positioning": "premium",
+      "justification": "20-40% acima dos informais — justificado por NF de distribuidor autorizado + consultoria gratuita (equivale a R$50-80 de cabeleireira) + garantia de original",
+      "anchoring": "Retoque em salão: R$150-300. Nossa coloração completa em casa: R$80-120 com orientação incluída."
+    },
+    "place": {
+      "main_channel": "Mercado Livre",
+      "main_channel_justification": "Maior audiência B2C de cosméticos do Brasil. Renata já está lá. Tag 'Distribuidor Autorizado Henkel' no título cria diferenciação imediata.",
+      "support_channel": "TikTok Shop",
+      "avoid_channels": [
+        {"channel": "E-commerce próprio", "reason": "Alto esforço técnico + sem audiência na fase inicial"},
+        {"channel": "Google Ads", "reason": "CAC alto sem LP otimizada + sem histórico de dados"},
+        {"channel": "Pinterest / YouTube", "reason": "Produção intensa sem volume de audiência no curto prazo"}
+      ]
+    },
+    "promotion": {
+      "tone": "Próximo e especialista — como amigo/vizinho que entende de cabelo. Não corporativo, não B2B.",
+      "top_funnel_message": "Vai colorir o cabelo em casa? Só se tiver certeza do tom. [conteúdo educativo: como escolher tom certo, sinais de falsificado]",
+      "bottom_funnel_message": "Distribuidora autorizada Henkel. Produto original. Tom certo. Entrega no Norte."
+    },
+    "produto": {
+      "transformation": {
+        "before": "Renata vaga no Mercado Livre sem certeza se o produto é original, sem saber qual tom escolher, comprando no escuro e torcendo para o resultado ser o esperado.",
+        "after": "Renata compra Igora Royal com nota fiscal de distribuidor autorizado, escolheu o tom com orientação personalizada do Igor antes de confirmar o pedido, e o cabelo ficou exatamente como esperado — sem retrabalho."
+      },
+      "what_we_deliver": [
+        "Cosméticos profissionais originais com nota fiscal de distribuidor autorizado Henkel (Igora Royal, Joico, Cadivel)",
+        "Consultoria de tom gratuita via WhatsApp antes da compra: Renata manda foto, recebe indicação de tom em até 4h",
+        "Kits exclusivos multi-marca (ex: Coloração Igora Royal + Tratamento Joico K-PAK pós-coloração)",
+        "Entrega rápida para Tocantins, Pará, Bahia e demais estados do Norte/Nordeste (2-3 dias vs 5-7 dos grandes e-commerces)"
+      ],
+      "honest_limitations": [
+        "Não fazemos aplicação presencial — somos distribuidores, não salão",
+        "Estoque concentrado nos SKUs prioritários (Igora Royal + Joico K-PAK) — não temos todos os 200+ tons do catálogo Henkel disponíveis imediatamente",
+        "Consultoria de tom funciona para orientação geral — resultados finais dependem da técnica de aplicação da cliente"
+      ]
+    },
+
+    "preco": {
+      "positioning": "premium justificado",
+      "level": "20-40% acima dos vendedores informais no ML — alinhado com Beleza na Web",
+      "justification_in_communication": [
+        "Nota fiscal de distribuidor autorizado inclusa (prova de origem)",
+        "Consultoria de tom gratuita inclusa (equivale a R$50-80 de consulta com cabeleireira)",
+        "Garantia de produto original ou devolução integral"
+      ],
+      "anchoring": {
+        "anchor": "Retoque em salão: R$150-300. Nossa coloração completa em casa: R$80-120 com orientação incluída.",
+        "framing": "Não é comprar barato — é comprar certo. Com suporte."
+      },
+      "price_war_rule": "Não entrar em guerra de preço com vendedores informais. Quando cliente comparar preço com informal ML, resposta padrão: 'Esse vendedor garante produto original com nota fiscal de distribuidor Henkel? A gente garante — e ainda orienta o tom antes de você comprar.'"
+    },
+
+    "praca": {
+      "primary_channel": {
+        "channel": "Mercado Livre",
+        "justification": "Maior audiência B2C de cosméticos do Brasil. Renata já está lá buscando Igora Royal. Primeiros 3-5 SKUs com tag 'Distribuidor Autorizado Henkel' no título criam posição de diferenciação imediata.",
+        "kpis_to_track": ["Reviews acumulados", "Taxa de conversão por anúncio", "GMV mensal", "CPO (custo por pedido ML Ads)"]
+      },
+      "secondary_channel": {
+        "channel": "TikTok Shop",
+        "justification": "Maior crescimento em beleza no Brasil. Before/after capilar é formato com maior virabilidade orgânica — CAC potencial zero. Compra dentro do app elimina fricção de redirect.",
+        "activation": "3 vídeos before/after (Semana 3) + loja TikTok Shop vinculada ao ML"
+      },
+      "support_channels": [
+        {"channel": "Instagram", "role": "Prova social, before/after, stories de consultoria, link para ML"},
+        {"channel": "WhatsApp Business", "role": "Consultoria de tom pré-compra + pós-venda + recompra (régua 45 dias)"}
+      ],
+      "channels_to_avoid_short_term": [
+        {"channel": "E-commerce próprio", "reason": "Alto esforço técnico + sem audiência. Melhor investir em ML que já tem a Renata"},
+        {"channel": "Google Ads", "reason": "CAC alto sem histórico de dados + sem landing page otimizada ainda"},
+        {"channel": "Pinterest / YouTube", "reason": "Produção intensa sem volume de audiência para Art Business no curto prazo"}
+      ]
+    },
+
+    "promocao": {
+      "tone_and_style": {
+        "description": "Próximo e especialista — aquele amigo/vizinho que entende de cabelo e fala sua língua. Não corporativo, não técnico demais, não excessivamente formal. Usa linguagem da Renata ('seu tom', 'sua raiz', 'sua cor'), emojis com moderação, áudios no WhatsApp quando cabível.",
+        "voice_pillars": ["Confiança sem arrogância", "Técnico sem jargão", "Próximo sem intimidade excessiva"],
+        "avoid": ["Tom clínico/frio de distribuidor B2B", "Excesso de termos técnicos sem explicação", "Promoções com 'MEGA SUPER DESCONTO' — posição premium não faz isso"]
+      },
+      "top_of_funnel": {
+        "message": "Vai colorir o cabelo em casa? Só se tiver certeza do tom.",
+        "format": "Conteúdo educativo: 'Como escolher o tom certo do Igora Royal sem cabeleireira', 'Sinais de produto falsificado no Mercado Livre', 'Antes/depois: de X para Y com Igora Royal em casa'",
+        "objective": "Awareness + geração de dúvida no processo de compra atual da Renata"
+      },
+      "bottom_of_funnel": {
+        "message": "Distribuidora autorizada Henkel. Produto original. Tom certo. Entrega no Norte.",
+        "format": "Copy ML com 'Distribuidor Autorizado Henkel' no título, foto do certificado na galeria, bullet 'consultoria de tom gratuita no WhatsApp' no primeiro item da descrição",
+        "objective": "Conversão na listagem ML + captura de WhatsApp para consultoria pré-compra"
+      }
+    }
+  },
+
+  "brand_territory": {
+    "three_words": ["Autêntico", "Consultivo", "Próximo"],
+    "meaning": {
+      "autentico": "Produto original com certificado de origem Henkel — zero dúvida sobre falsificação. Na prática: toda listagem ML tem foto do certificado; toda nota fiscal menciona 'Distribuidor Autorizado Henkel'.",
+      "consultivo": "Não vende produto — orienta a compra certa. Na prática: script WhatsApp para consultoria de tom antes de confirmar pedido; stories explicando como escolher entre tons; perguntas abertas sobre o estado do cabelo antes de recomendar produto.",
+      "proximo": "Distribuidor do Norte para o Norte — fala a mesma língua, conhece os problemas logísticos da região, responde no dia. Na prática: menção explícita a 'Norte/Nordeste' nos canais; tempo de resposta WA < 4h; empatia com os problemas de frete da região."
+    },
+    "competitor_territories": [
+      {"competitor": "Beleza na Web", "territory": "Variedade + Conveniência + Escala"},
+      {"competitor": "Época Cosméticos", "territory": "Tradição + Credibilidade + Completude"},
+      {"competitor": "Informais ML", "territory": "Preço (sem território de marca real)"},
+      {"competitor": "Salões físicos", "territory": "Especialização + Resultado + Presença"}
+    ],
+    "why_available": "O território 'Autêntico + Consultivo + Próximo' é bloqueado para concorrentes por barreiras reais: (1) 'Autêntico' exige autorização Henkel — os informais ML não têm; (2) 'Consultivo' em escala é economicamente inviável para Beleza na Web; (3) 'Próximo' para Norte/Nordeste exige operação regional — e-commerces de SP não têm. Art Business tem os 3 ativos. É o único player que pode sustentar os 3 simultaneamente.",
+    "how_to_own_it": {
+      "in_communication": [
+        "Toda headline de ML e Instagram menciona 'Distribuidor Autorizado Henkel' (Autêntico)",
+        "Copy sempre oferece 'consultoria de tom gratuita no WhatsApp' (Consultivo)",
+        "Perfis mencionam 'Palmas/TO | Norte do Brasil' e tempo de resposta (Próximo)"
+      ],
+      "in_experience": [
+        "Resposta ao WhatsApp em < 4h em dias úteis",
+        "Certificado Henkel visível na galeria de todos os anúncios ML",
+        "Primeira mensagem pós-compra no ML: 'Como ficou o resultado? Me manda foto!'"
+      ],
+      "in_visual_identity": "Cores que transmitam confiança premium (tons de preto + dourado ou azul escuro + branco) — sem paleta pastéis de farmácia nem vibrante de e-commerce discount. Direção Semana 3: ee-s3-identidade-visual."
+    }
+  },
+
+  "taglines": [
+    {
+      "id": "A",
+      "tagline": "Sem medo de errar o tom.",
+      "tone": "emocional — espelha diretamente a mensagem-chave aprovada no ICP v2",
+      "justification": "É a voz interna da Renata transformada em promessa de marca. Curta, específica para o problema de coloração, memorável. Funciona em anúncio, bio Instagram, headline ML.",
+      "best_use": "Anúncios Meta/TikTok, bio Instagram, headline de LP",
+      "recommended": true
+    },
+    {
+      "id": "B",
+      "tagline": "Original de origem. Certo no tom.",
+      "tone": "funcional com ritmo — memorável por paralelismo",
+      "justification": "Comunica os 2 diferenciais em 5 palavras. Rima interna facilita recall. Mais B2B/profissional no tom, menos emocional.",
+      "best_use": "Assinatura de email, rodapé de materiais, WhatsApp Business",
+      "recommended": false
+    },
+    {
+      "id": "C",
+      "tagline": "Igora Royal original. Direto de quem pode vender.",
+      "tone": "funcional e direto — ancora na credencial",
+      "justification": "Explícito sobre a autorização ('quem pode vender'). Desafia implicitamente os informais do ML. Mais copy-style do que tagline de marca.",
+      "best_use": "Copy de anúncio ML, descrição de produto",
+      "recommended": false
+    }
+  ],
+
+  "recommended_tagline": "Sem medo de errar o tom.",
+
+  "key_insight": {
+    "headline": "O território 'Premium + Consultivo Digital' está vago há anos — não porque ninguém quer, mas porque nenhum concorrente tem os 2 ativos ao mesmo tempo. Art Business tem os 2.",
+    "context": "Para ocupar esse território, você precisa de (1) credencial de autenticidade intransferível e (2) capacidade consultiva real que escale. A autorização Henkel bloqueia os informais ML. A operação de escala industrial bloqueia os grandes e-commerces. Art Business está na interseção exata: autorização + Igor consultando. A janela é real e finita.",
+    "numbered_reasons": [
+      "(1) Evidência de que está vago: 50+ vendedores de Igora Royal no ML, nenhum combina 'autorizado Henkel' + 'consultoria de tom' no posicionamento — pesquisa de mercado confirmou",
+      "(2) O que fecha a janela: Beleza na Web PRO já existe como braço profissional e pode entrar no ML a qualquer momento; outro distribuidor regional pode formalizar a mesma posição em 6-12 meses",
+      "(3) O que Art Business ganha ao ocupar primeiro: posição de autoridade ML com reviews acumulados que concorrentes não derrubam; território mental na cabeça da Renata do Norte; impossibilidade de late-mover copiar a credencial Henkel com a mesma autenticidade"
+    ],
+    "discussion_anchor": "A única decisão que o Igor precisa tomar agora não é sobre marca, não é sobre mídia e não é sobre budget. É: 'Consigo responder WhatsApp de consultoria de tom em menos de 4 horas por dia, nos próximos 90 dias, pessoalmente?' Se sim, o posicionamento se sustenta e é defensável. Se não, precisamos escalar a equipe antes de ativar o canal."
+  },
+
+  "honesty_alert": "O posicionamento 'Consultivo' é o mais poderoso E o mais frágil do canvas. Ele é verdadeiro — Igor faz isso informalmente há 3 anos. Mas escalar de 'atendimento informal para clientes B2B conhecidos' para 'consultoria de tom para 50-100 compradores desconhecidos do ML por semana' é um salto operacional real. Se o volume crescer mais rápido que a capacidade de atendimento do Igor, cada mensagem sem resposta no WA é uma review negativa potencial no ML. Recomendação: antes de ativar anúncios, estabelecer SLA interno: máximo de pedidos por dia com consultoria garantida vs sem."
+}

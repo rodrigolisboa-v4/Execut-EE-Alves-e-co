@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "name": "Dream Cursos e Profissões",
+    "slug": "dream-cursos",
+    "workspace_id": "9e9faee0-4730-4fe6-a982-c902401409f6",
+    "created_at": "2026-06-06",
+    "modulo_vendas": false
+  },
+  "briefing": {
+    "identification": {
+      "name": "Dream Cursos e Profissões LTDA",
+      "cnpj": "55.406.034/0001-72",
+      "contact_name": "Alessandro Ribeiro de Souza",
+      "contact_email": "arssousa@outlook.com",
+      "contact_phone": "(73) 99271-3773",
+      "contact_role": "Decisor principal / Comercial",
+      "contact_2_name": "Micaele",
+      "contact_2_role": "Co-decisora / Operações",
+      "segment": "Educação profissionalizante (máquinas pesadas, agrícolas, trânsito, EJA, operações industriais)",
+      "annual_revenue": "R$ 480.000 (estimado — baseado em R$ 40k/mês confirmado na Growth Class)",
+      "monthly_revenue": "R$ 40.000 (confirmado por Alessandro em 21/05/2026)",
+      "revenue_goal": "R$ 100.000/mês até dezembro de 2026",
+      "years_in_market": "16 anos (desde 2010)",
+      "location": "Barreiras/BA — Rua José Rocha, 302, Centro — CEP 47800-184",
+      "website": "https://dreamcursosonline.com.br",
+      "instagram": "@dreamcursosbarreiras",
+      "whatsapp": "+5573992713773",
+      "gmb": true,
+      "gmb_rating": "4,6 ★ (142 avaliações)"
+    },
+    "product": {
+      "main_product": "Cursos profissionalizantes: máquinas pesadas, trânsito, EJA, reciclagem de máquinas, treinamentos corporativos B2B",
+      "ticket": "R$ 200-800 dependendo do produto (ver tickets_por_produto)",
+      "tickets_por_produto": {
+        "reciclagem_maquinas": "R$ 200-250",
+        "transito": "R$ 350",
+        "eja": "R$ 400",
+        "maquinas_pesadas_com_pratica": "R$ 300-800"
+      },
+      "margem_contribuicao": {
+        "reciclagem_maquinas": "~80% (sem despesas variáveis relevantes)",
+        "outros_cursos": "40-55% (comissão + locação de equipamento)",
+        "eja": "alta (despesas muito baixas)"
+      },
+      "billing_model": "unico",
+      "payment_methods": [
+        "pix",
+        "cartao",
+        "deposito"
+      ],
+      "b2b_payment": "faturamento 30-60 dias",
+      "sales_per_month": "25-30 vendas (de ~300 leads/mês)",
+      "most_sold": "Reciclagem de máquinas + Trânsito (EJA crescendo há 2 anos)",
+      "most_profitable": "Reciclagem — 80% de margem, produto recorrente (certif. válido por 1-2 anos)",
+      "growth_potential": "B2B inexplorado (grande carteira já existe mas sem campanha ativa); expansão nacional via tráfego pago (cursos online já atendem Brasil todo)",
+      "b2b_clients": [
+        "Cargill",
+        "Vale do Rio Doce",
+        "Petrobras",
+        "Coca-Cola",
+        "Caterpillar",
+        "Andrade Gutierrez",
+        "Emex",
+        "Coringa",
+        "Codevá",
+        "Moura",
+        "SC Agrícola",
+        "Golden Cargos",
+        "Tecnogera",
+        "Dividência",
+        "Exército"
+      ],
+      "geographic_reach": {
+        "presencial": "Barreiras/BA (prática de máquinas)",
+        "online": "Brasil inteiro — SP, SC, Manaus, Fortaleza, MT, regiões agrícolas"
+      },
+      "seasonality": "Dias 20-25 de cada mês: queda brusca de vendas — público depende de benefícios do governo",
+      "national_products": [
+        "Trânsito",
+        "EJA",
+        "Reciclagem (pode ser remoto)"
+      ],
+      "local_products": [
+        "Máquinas Pesadas com prática"
+      ]
+    },
+    "icp": {
+      "best_customers": "B2C: Carlos, ~34 anos, profissional que busca qualificação rápida para empregabilidade, regularização ou aumento de renda — sensível a preço, compara opções. B2B: empresas do agro, transporte e logística (ex: Cargill) que precisam de treinamentos obrigatórios para equipes com agilidade, documentação e conformidade legal.",
+      "not_customers": "Clientes fora do ICP — pessoas sem necessidade real de certificação profissional ou sem perfil de empregabilidade/conformidade",
+      "problems_before": [
+        "Não conseguir emprego por falta de qualificação formal",
+        "Precisar de certificado válido para atender exigência da empresa contratante",
+        "Necessidade de conformidade legal com NRs e normas de trânsito",
+        "Falta de documentação para regularizar equipe (B2B)"
+      ],
+      "results_after": [
+        "Empregabilidade e acesso a vagas melhores remuneradas",
+        "Regularização e conformidade — redução de risco trabalhista (B2B)",
+        "Aumento de renda e possibilidade de promoção profissional",
+        "Conclusão dos estudos e abertura de novas oportunidades (EJA)"
+      ],
+      "churn_reasons": "Medo de golpe e desconfiança (mercado digital cheio de fraudes na área de cursos), respostas lentas no atendimento, falta de follow-up para leads que não fecharam na primeira interação",
+      "decision_criteria": [
+        "Preço e parcelamento",
+        "Validade do certificado",
+        "Tempo para concluir",
+        "Formato (presencial/EAD)",
+        "Reputação da empresa",
+        "Provas de credibilidade"
+      ]
+    },
+    "competition": {
+      "competitors": [
+        {
+          "name": "IEOB",
+          "perceived_differential": "Concorrente local direto"
+        },
+        {
+          "name": "SENAI / SENAC / SENAR / SEST SENAT",
+          "perceived_differential": "Forte autoridade institucional e reconhecimento nacional"
+        },
+        {
+          "name": "Plataformas EAD nacionais (PROZ, Microlins)",
+          "perceived_differential": "Preço mais baixo e maior escala digital"
+        }
+      ],
+      "real_differential": "16 anos de mercado com reconhecimento local forte (4,6★ Google), portfólio diversificado com demanda real, presença regional consolidada em Barreiras/BA (polo do agronegócio do Oeste Baiano), cliente B2B de referência (Cargill)",
+      "why_choose_us": null
+    },
+    "brand": {
+      "adjectives": [
+        "confiança",
+        "rapidez",
+        "praticidade"
+      ],
+      "voice_tone": "profissional",
+      "admired_brands": null,
+      "admired_brands_note": "Não tem referências. Pesquisar marcas do setor de educação profissionalizante para benchmark visual.",
+      "current_colors": "Seguir paleta da marca atual (extrair do site dreamcursosonline.com.br)",
+      "has_logo": true,
+      "restrictions": "Manter identidade da marca atual — seguir apenas as cores e referências visuais do site"
+    },
+    "digital_situation": {
+      "paid_traffic": true,
+      "platforms": [
+        "meta_ads",
+        "google_ads"
+      ],
+      "monthly_investment": "R$ 1.500/mês em mídia (R$ 1.000 Meta/Instagram + R$ 500 Google)",
+      "current_results": "~300 leads/mês, 25-30 vendas, taxa de conversão <10% — sem rastreabilidade de origem (Meta vs Google)",
+      "crm": null,
+      "lead_sources": "Maioria indicação (16 anos de mercado, prova social forte) + tráfego pago local",
+      "conversion_rate": "Menos de 10%",
+      "leads_per_day": 10,
+      "sales_per_month": "25-30",
+      "biggest_pain": "Cegueira total sobre o funil: sem CRM, sem rastreamento de leads, sem saber CAC ou taxa de conversão. Processo comercial 100% no feeling via WhatsApp.",
+      "channels": {
+        "site": "Ativo — não otimizado para conversão",
+        "instagram": "Ativo — postagem esporádica, sem estratégia editorial",
+        "facebook": "Ativo — presença sem estratégia",
+        "youtube": "Ativo — presença básica",
+        "whatsapp_business": "Ativo — principal canal de atendimento",
+        "gmb": "Ativo — 4,6★ (142 avaliações) — bom ativo de autoridade local"
+      }
+    },
+    "accesses": {
+      "meta_business": null,
+      "google_ads": null,
+      "google_analytics": null,
+      "google_search_console": null,
+      "instagram_admin": null,
+      "website_admin": null,
+      "crm": false,
+      "gmb": null,
+      "whatsapp_business": null
+    },
+    "sales_module": null
+  },
+  "research": {
+    "fetched_at": null
+  },
+  "connectors": {
+    "fetched_at": "2026-06-06T19:38:36Z",
+    "period": {
+      "start": "2026-03-08T00:00:00Z",
+      "end": "2026-06-06T23:59:59Z"
+    },
+    "google_ads": null,
+    "facebook_ads": null
+  },
+  "progress": {
+    "current_week": 2,
+    "skills": {
+      "ee-s1-diagnostico-maturidade": {
+        "status": "completed",
+        "checkpoint": 1,
+        "started_at": "2026-06-06T00:00:00Z",
+        "completed_at": "2026-06-06T20:00:00Z"
+      },
+      "ee-s1-swot": {
+        "status": "completed",
+        "checkpoint": 1,
+        "started_at": "2026-06-06T21:00:00Z",
+        "completed_at": "2026-06-06T21:30:00Z"
+      },
+      "ee-s1-persona-icp": {
+        "status": "completed",
+        "checkpoint": 1,
+        "started_at": "2026-06-06T20:00:00Z",
+        "completed_at": "2026-06-06T20:30:00Z"
+      },
+      "ee-s1-auditoria-comunicacao": {
+        "status": "completed",
+        "checkpoint": 1,
+        "started_at": "2026-06-06T20:30:00Z",
+        "completed_at": "2026-06-06T21:00:00Z"
+      },
+      "ee-s2-pesquisa-mercado": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s2-posicionamento": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s2-diagnostico-midia": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s2-diagnostico-criativos": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s2-diagnostico-cro": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s3-identidade-visual": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s3-brandbook": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s3-landing-page": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s3-copy-anuncios": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s3-criativos-anuncios": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s3-crm-setup": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s3-forecast-midia": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      },
+      "ee-s3-gmb-otimizacao": {
+        "status": "pending",
+        "checkpoint": 0,
+        "started_at": null,
+        "completed_at": null
+      }
+    }
+  },
+  "history": [
+    {
+      "ts": "2026-06-06T00:00:00Z",
+      "skill": "ee-novo-cliente",
+      "checkpoint": 0,
+      "decision": "Cliente cadastrado. Briefing extraído da documentação consolidada (Dream_Cursos_Documentacao_Consolidada.md). Campos pendentes: ticket médio por produto, tom de voz, adjetivos de marca, restrições visuais, acessos às plataformas — a coletar no kick-off."
+    },
+    {
+      "ts": "2026-06-06T19:50:00Z",
+      "skill": "ee-adicionar-base",
+      "checkpoint": 0,
+      "decision": "Adicionado: Growth Class 21/05/2026 (transcrição Gemini). Correções críticas: faturamento real = R$40k/mês (não 20-30k), investimento em mídia = R$1.500/mês (não R$3.200). Novos dados: tickets por produto, margens, sazonalidade (dias 20-25), carteira B2B completa, leads e conversão, alcance geográfico, meta R$100k/mês até dez/2026."
+    },
+    {
+      "ts": "2026-06-06T20:00:00Z",
+      "skill": "ee-s1-diagnostico-maturidade",
+      "checkpoint": 1,
+      "decision": "Diagnóstico aprovado. Score 24/100 (crítico). CRM 10/100 é o pilar mais fraco e o gargalo sistêmico. Prioridade #1: gestão mínima de leads. Honesty alert: meta de R00k/mês inatingível sem CRM + LP + aumento de budget. Output salvo em outputs/ee-s1-diagnostico-maturidade.json."
+    },
+    {
+      "ts": "2026-06-06T20:30:00Z",
+      "skill": "ee-s1-persona-icp",
+      "checkpoint": 1,
+      "decision": "3 ICPs definidos: Carlos (trabalhador que precisa do certificado), Sandra (adulta sem diploma EJA), B2B (RH/Segurança de empresas agro/industria). Mensagem recomendada: emocional (Carlos) + Diário Oficial 15 dias (Sandra). Objeção universal: medo de golpe. Critical leakage: Consideração→Decisão sem LP centralizada."
+    },
+    {
+      "ts": "2026-06-06T21:00:00Z",
+      "skill": "ee-s1-auditoria-comunicacao",
+      "checkpoint": 1,
+      "decision": "Auditoria aprovada. Score médio 33/100. Maior problema: FAQ Lorem Ipsum (Trânsito) + depoimentos vazios (homepage). Site gerenciado por terceiros — quick wins dependem de acionamento externo. GMB é o único canal sólido (70/100). Quick wins priorizados: FAQ+depoimentos (terceiros), WhatsApp Business (Micaele), destaque Instagram (Alessandro/Micaele), GMB respostas (Alessandro)."
+    },
+    {
+      "ts": "2026-06-06T21:30:00Z",
+      "skill": "ee-s1-swot",
+      "checkpoint": 1,
+      "decision": "SWOT aprovada. 6F / 6W / 6O / 6T. Jogada principal: ativar carteira B2B latente (SO1) + canal reciclagem vencendo (SO3). Risco principal: CRM inexistente + engavetamento do plano. Prioridade 90 dias: arrumar a casa antes de escalar. Semana 1 completa — avançando para Semana 2."
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Landing Page",
+  "description": "Output estruturado da landing page: copy por seção, FAQ, prova social, meta tags e URL de deploy.",
+  "type": "object",
+  "required": [
+    "summary",
+    "sections",
+    "faq",
+    "social_proof",
+    "meta"
+  ],
+  "properties": {
+    "sections": {
+      "type": "array",
+      "description": "Seções da LP em ordem de exibição.",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "hero",
+              "problem",
+              "solution",
+              "how_it_works",
+              "deliverables",
+              "final_cta"
+            ],
+            "description": "Identificador da seção"
+          },
+          "headline": {
+            "type": "string",
+            "description": "Título principal da seção"
+          },
+          "subheadline": {
+            "type": "string",
+            "description": "Subtítulo (quando aplicável)"
+          },
+          "body": {
+            "type": "string",
+            "description": "Texto do corpo (quando aplicável)"
+          },
+          "cta_primary": {
+            "type": "string",
+            "description": "Texto do CTA primário (hero e final_cta)"
+          },
+          "cta_secondary": {
+            "type": "string",
+            "description": "Texto do CTA secundário (hero)"
+          },
+          "cards": {
+            "type": "array",
+            "description": "Cards de dor (seção problem)",
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "body"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "benefits": {
+            "type": "array",
+            "description": "Benefícios com ícone (seção solution)",
+            "items": {
+              "type": "object",
+              "required": [
+                "icon",
+                "title",
+                "body"
+              ],
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "description": "Nome do ícone sugerido (Lucide/Heroicons)"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "steps": {
+            "type": "array",
+            "description": "Passos do como funciona",
+            "items": {
+              "type": "object",
+              "required": [
+                "number",
+                "title",
+                "body"
+              ],
+              "properties": {
+                "number": {
+                  "type": "integer"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "items": {
+            "type": "array",
+            "description": "Itens de entregáveis",
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "benefit"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "benefit": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "faq": {
+      "type": "array",
+      "description": "5 perguntas frequentes que respondem às objeções do ICP.",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "question",
+          "answer"
+        ],
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "social_proof": {
+      "type": "object",
+      "required": [
+        "testimonials",
+        "stats"
+      ],
+      "properties": {
+        "testimonials": {
+          "type": "array",
+          "description": "Depoimentos de clientes (reais ou placeholders).",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "role",
+              "text"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string",
+                "description": "Cargo ou contexto da pessoa"
+              },
+              "text": {
+                "type": "string",
+                "description": "Texto do depoimento"
+              }
+            }
+          }
+        },
+        "stats": {
+          "type": "array",
+          "description": "Números de impacto (clientes, anos, resultados).",
+          "items": {
+            "type": "object",
+            "required": [
+              "number",
+              "label"
+            ],
+            "properties": {
+              "number": {
+                "type": "string",
+                "description": "Número formatado (ex: '500+')"
+              },
+              "label": {
+                "type": "string",
+                "description": "Descrição do número"
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "required": [
+        "title",
+        "description",
+        "og_title",
+        "og_description",
+        "og_type"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "Title tag para SEO"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 155,
+          "description": "Meta description para SEO"
+        },
+        "og_title": {
+          "type": "string"
+        },
+        "og_description": {
+          "type": "string"
+        },
+        "og_type": {
+          "type": "string",
+          "enum": [
+            "website"
+          ],
+          "default": "website"
+        }
+      }
+    },
+    "deploy_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL da LP deployada na Vercel"
+    },
+    "whatsapp_link": {
+      "type": "string",
+      "description": "Link completo do WhatsApp com mensagem pré-formatada"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Resumo de 1-2 frases da landing page. Inclui proposta central da página e número de seções criadas."
+    },
+    "summary_headline": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "Manchete em 1 linha com o veredito desta skill (hero do resumo executivo no portal). Ver shared-templates/PADRAO-OUTPUT.md"
+    },
+    "summary_highlights": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 8,
+      "description": "KPIs visuais categorizados para o resumo executivo. Cada item: {category, label, value, subtext, tone}. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "label",
+          "value"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "posicao",
+              "competicao",
+              "janela",
+              "maturidade",
+              "oportunidade",
+              "risco"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "value": {
+            "type": "string"
+          },
+          "subtext": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "tone": {
+            "type": "string",
+            "enum": [
+              "green",
+              "yellow",
+              "red",
+              "blue",
+              "gray"
+            ]
+          }
+        }
+      }
+    },
+    "summary_key_findings": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "description": "Achados categorizados por intenção (vantagem/contexto/ameaça/ação). Pelo menos 3 dos 4 tipos cobertos. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "text"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "vantagem",
+              "contexto",
+              "ameaca",
+              "acao"
+            ]
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "key_insight": {
+      "type": "object",
+      "description": "Ponto de alavancagem desta skill — o bloco que merece destaque visual para conversa com o stakeholder. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "properties": {
+        "headline": {
+          "type": "string",
+          "description": "Frase-manchete do ponto (pode virar quote destacada no renderer)"
+        },
+        "context": {
+          "type": "string",
+          "description": "Contexto em 2-3 linhas explicando o cenário"
+        },
+        "numbered_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Razões numeradas (renderer vira 3 cards numerados)"
+        },
+        "discussion_anchor": {
+          "type": "string",
+          "description": "Por que este é o ponto para stakeholder decidir/validar"
+        }
+      }
+    },
+    "honesty_alert": {
+      "type": "string",
+      "description": "Alerta se a análise revelou fragilidade real do cliente (sem diferencial claro, premissa contraditória, etc.). Nunca omitir se justificado. Ver shared-templates/PADRAO-OUTPUT.md."
+    }
+  }
+}

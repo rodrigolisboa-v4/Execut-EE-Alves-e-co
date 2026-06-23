@@ -1,0 +1,243 @@
+{
+  "summary": "Setup de CRM da Parioca adaptado ao LM Informática (sistema atual): pipeline de fidelização com 4 etapas, 4 réguas de automação (boas-vindas, aniversário, promoção semanal, reativação), field mapping para aproveitar os 70% de clientes já cadastrados por CPF, e checklist de implementação. Luiz tem background técnico para executar com suporte da LM.",
+
+  "summary_headline": "CRM: pipeline de fidelização + 4 réguas de automação no LM Informática — aproveitando 70% dos clientes já cadastrados.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Sistema atual",
+      "value": "LM Informática",
+      "subtext": "70% dos clientes já cadastrados por CPF — base existente",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "Pipeline",
+      "value": "4 etapas",
+      "subtext": "Cadastro → Ativação → Fidelização → Embaixador",
+      "tone": "green"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Automações",
+      "value": "4 réguas",
+      "subtext": "Boas-vindas, aniversário, promoção semanal, reativação",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Número do WhatsApp",
+      "value": "Sai do LM",
+      "subtext": "Mensagens saem do número da LM, não da Parioca — Luiz não usa",
+      "tone": "red"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "contexto",
+      "text": "A Parioca já tem 70% dos clientes locais cadastrados no LM Informática por CPF. O problema não é falta de dados — é falta de uso estratégico. As mensagens automáticas existem mas saem do número da LM (não da Parioca), o que gera desconfiança. Luiz, com background em TI, tem capacidade técnica para configurar APIs e automações."
+    },
+    {
+      "category": "oportunidade",
+      "text": "O LM Informática tem pacote premium com loja integrada e controle de delivery — ambos nunca ativados. Ativar a loja online no LM permite que clientes façam pedidos pelo WhatsApp com catálogo digital, reduzindo a carga de atendimento da Thais."
+    },
+    {
+      "category": "ameaca",
+      "text": "Se o número do WhatsApp continuar saindo do LM (não da Parioca), taxa de abertura das mensagens fica abaixo de 15%. Clientes ignoram mensagens de números desconhecidos. É necessário configurar disparo do número próprio (+55 21 98022-1052) ou migrar para API oficial do WhatsApp Business."
+    },
+    {
+      "category": "acao",
+      "text": "Executar checklist: (1) verificar se LM permite disparo por número próprio, (2) configurar 4 réguas de automação, (3) ativar loja online no pacote premium, (4) segmentar base em moradores vs veranistas, (5) testar com 5 leads simulados antes de ligar para base real."
+    }
+  ],
+
+  "crm_diagnosis": {
+    "current_system": "LM Informática — sistema regional cloud da Região dos Lagos",
+    "current_tier": "Pacote premium (loja integrada + delivery + CRM básico)",
+    "active_features": ["Cadastro de clientes por CPF", "Controle de estoque (883 produtos)", "Histórico de compras por CPF", "Mensagens automáticas básicas (aniversário)"],
+    "inactive_features": ["Loja online integrada", "Controle de delivery", "Catálogo digital", "Automações avançadas de WhatsApp"],
+    "main_issue": "Mensagens automáticas saem do número da LM, não da Parioca (+55 21 98022-1052). Luiz não usa por isso. Taxa de resposta próxima de zero.",
+    "data_quality": "70% dos clientes locais cadastrados por CPF. Campos disponíveis: nome, CPF, telefone, endereço (parcial), histórico de compras. Faltam: data de nascimento (completa), segmentação (morador/veranista), preferências de produto, data da última compra."
+  },
+
+  "pipeline": {
+    "name": "Fidelização Parioca — LM Informática",
+    "stages": [
+      {
+        "stage_id": 1,
+        "name": "Cadastrado",
+        "description": "Cliente cadastrado no PDV com CPF. Ainda não ativou programa de fidelidade nem recebeu comunicação estruturada.",
+        "automation_trigger": "Cadastro no PDV",
+        "action": "Enviar mensagem de boas-vindas com explicação do programa de fidelidade e convite para salvar o WhatsApp da Parioca",
+        "exit_criteria": "Cliente responde mensagem ou faz 2ª compra no mesmo mês"
+      },
+      {
+        "stage_id": 2,
+        "name": "Ativo",
+        "description": "Cliente compra regularmente (2-4x/mês) mas ainda não acumulou pontos suficientes para resgate.",
+        "automation_trigger": "Compra registrada no PDV",
+        "action": "Acumular pontos automaticamente (1 ponto a cada R$1). Enviar mensagem semanal com promoção do dia e saldo de pontos.",
+        "exit_criteria": "Cliente atinge 50 pontos (resgate de pão francês da semana)"
+      },
+      {
+        "stage_id": 3,
+        "name": "Fidelizado",
+        "description": "Cliente resgatou benefício pelo menos 1x. Compra 3-4x/semana. Recebe ofertas exclusivas.",
+        "automation_trigger": "Resgate de pontos ou 10+ compras no trimestre",
+        "action": "Ofertas exclusivas por WhatsApp (antecipação de promoções, produtos reservados). Mensagem de aniversário com brinde.",
+        "exit_criteria": "Cliente indica novo cliente ou posta sobre a Parioca nas redes"
+      },
+      {
+        "stage_id": 4,
+        "name": "Embaixador",
+        "description": "Cliente que indica outros, posta nas redes, defende a loja. Recebe benefícios especiais.",
+        "automation_trigger": "3 indicações confirmadas OU postagem marcando @parioca.padariaemercearia",
+        "action": "Brinde surpresa mensal, acesso antecipado a produtos novos, convite para eventos da loja.",
+        "exit_criteria": "Nenhum — manter no estágio máximo"
+      }
+    ]
+  },
+
+  "automation_workflows": [
+    {
+      "workflow_id": "boas-vindas",
+      "name": "Régua de Boas-Vindas",
+      "trigger": "Novo cadastro no PDV",
+      "delay": "Imediato (no ato do cadastro)",
+      "channel": "WhatsApp",
+      "message_template": "Oi {nome}! 🎉 Bem-vindo à Parioca — a loja do bairro que resolve tudo em uma parada só. Você acabou de entrar no nosso programa de fidelidade: a cada compra você acumula pontos, e quando chegar em 50, o pão francês da semana é por nossa conta. 🥖 Pergunta pra Thais no balcão como funciona — é rapidinho. E salva nosso número: quando precisar de algo, manda mensagem!",
+      "objective": "Ativar o cliente no programa de fidelidade e gerar primeiro contato pelo WhatsApp",
+      "expected_open_rate": "60-70% (mensagem no ato da compra, contexto favorável)",
+      "expected_conversion": "40% dos cadastrados ativam o cartão de fidelidade no mesmo dia"
+    },
+    {
+      "workflow_id": "aniversario",
+      "name": "Régua de Aniversário",
+      "trigger": "Data de nascimento no cadastro",
+      "delay": "7 dias antes do aniversário",
+      "channel": "WhatsApp",
+      "message_template": "Ei {nome}, faltam 7 dias pro seu aniversário! 🎂 Aqui na Parioca a gente não esquece dos nossos vizinhos. Passa na loja essa semana — tem um brinde especial te esperando no balcão. E se for fazer churrasco, já sabe: gelo e cerveja gelada garantidos. 😉",
+      "objective": "Gerar visita ao PDV e fortalecer vínculo emocional",
+      "expected_open_rate": "70-80%",
+      "expected_conversion": "30% dos aniversariantes visitam a loja para resgatar brinde"
+    },
+    {
+      "workflow_id": "promocao-semanal",
+      "name": "Régua de Promoção Semanal",
+      "trigger": "Agendado — toda segunda-feira às 9h",
+      "delay": "Recorrente semanal",
+      "channel": "WhatsApp (lista de transmissão segmentada)",
+      "message_template": "Bom dia, bairro! ☀️ Essa semana na Parioca tem: {produto_destaque} em promoção. A Thais já separou os melhores — vem buscar o seu! Aberto das 6h às 20h, na RJ-12. Quer reservar? Manda mensagem que a gente segura. 👋",
+      "objective": "Manter top-of-mind e gerar visita semanal recorrente",
+      "expected_open_rate": "50-60%",
+      "expected_conversion": "15-20% dos destinatários visitam a loja na semana da promoção"
+    },
+    {
+      "workflow_id": "reativacao",
+      "name": "Régua de Reativação",
+      "trigger": "Cliente sem compra há 30 dias",
+      "delay": "30 dias após última compra",
+      "channel": "WhatsApp",
+      "message_template": "Oi {nome}! Sentimos sua falta na Parioca. 😊 Faz um tempinho que você não passa aqui — tudo bem? Se quiser, manda mensagem que a gente confere se tem aquele produto que você sempre compra. E olha: você ainda tem {pontos} pontos acumulados no programa de fidelidade. Dá pra resgatar já!",
+      "objective": "Recuperar clientes inativos antes que migrem para concorrente",
+      "expected_open_rate": "40-50%",
+      "expected_conversion": "10-15% dos inativos retornam à loja"
+    }
+  ],
+
+  "field_mapping": {
+    "source_fields_lm": ["Nome", "CPF", "Telefone", "Endereço", "Data_Nascimento", "Ultima_Compra", "Total_Compras"],
+    "target_use": {
+      "Nome": "Personalização de mensagens WhatsApp",
+      "CPF": "Identificação única + programa de fidelidade",
+      "Telefone": "Canal de comunicação (WhatsApp)",
+      "Endereço": "Verificação de cobertura de delivery",
+      "Data_Nascimento": "Trigger da régua de aniversário",
+      "Ultima_Compra": "Trigger da régua de reativação (30 dias)",
+      "Total_Compras": "Segmentação (Cadastrado vs Ativo vs Fidelizado)"
+    },
+    "missing_fields_to_collect": [
+      "Data de nascimento completa (muitos cadastros têm apenas CPF)",
+      "Segmentação: morador local (ICP1) ou veranista (ICP2)",
+      "Preferências de produto (pão, gelo, frios, bebidas)",
+      "Autorização LGPD para comunicação por WhatsApp"
+    ]
+  },
+
+  "implementation_checklist": [
+    {
+      "item": "Verificar com LM Informática se é possível configurar disparo de WhatsApp pelo número próprio da Parioca (+55 21 98022-1052)",
+      "status": "pending",
+      "owner": "Luiz",
+      "priority": "P0"
+    },
+    {
+      "item": "Ativar loja online no pacote premium do LM (nunca foi usada)",
+      "status": "pending",
+      "owner": "Luiz/Thais",
+      "priority": "P1"
+    },
+    {
+      "item": "Cadastrar data de nascimento nos 70% de clientes já existentes (coletar no PDV ou via mensagem)",
+      "status": "pending",
+      "owner": "Thais",
+      "priority": "P1"
+    },
+    {
+      "item": "Criar lista de transmissão no WhatsApp Business: 'Moradores do Bairro' e 'Veranistas'",
+      "status": "pending",
+      "owner": "Thais",
+      "priority": "P1"
+    },
+    {
+      "item": "Configurar mensagem automática de boas-vindas no LM (ou no WhatsApp Business se LM não permitir número próprio)",
+      "status": "pending",
+      "owner": "Luiz",
+      "priority": "P0"
+    },
+    {
+      "item": "Configurar régua de aniversário (mensagem 7 dias antes)",
+      "status": "pending",
+      "owner": "Luiz",
+      "priority": "P2"
+    },
+    {
+      "item": "Configurar régua de promoção semanal (toda segunda 9h)",
+      "status": "pending",
+      "owner": "Thais",
+      "priority": "P2"
+    },
+    {
+      "item": "Configurar régua de reativação (30 dias sem compra)",
+      "status": "pending",
+      "owner": "Luiz",
+      "priority": "P2"
+    },
+    {
+      "item": "Criar script no PDV para Thais perguntar 'É morador ou veranista?' no cadastro",
+      "status": "pending",
+      "owner": "Thais",
+      "priority": "P2"
+    },
+    {
+      "item": "Adicionar aviso de LGPD no cadastro: 'Ao se cadastrar, você autoriza o uso dos seus dados para comunicações da Parioca'",
+      "status": "pending",
+      "owner": "Luiz",
+      "priority": "P1"
+    },
+    {
+      "item": "Testar automações com 5 leads simulados antes de ligar para base real",
+      "status": "pending",
+      "owner": "Luiz/Thais",
+      "priority": "P0"
+    }
+  ],
+
+  "kommo_migration_note": {
+    "recommendation": "Não migrar agora. O LM Informática já tem 70% dos clientes cadastrados, histórico de compras e pacote premium pago. Migrar para Kommo agora geraria perda de dados, retrabalho e custo adicional.",
+    "when_to_consider": "Se o LM não permitir (a) disparo pelo número próprio da Parioca, (b) automações segmentadas por comportamento, ou (c) integração com WhatsApp Business API oficial.",
+    "alternative": "Usar WhatsApp Business + Planilha Google (ou Notion) como camada de CRM até o LM evoluir ou até a Parioca ter volume justificando migração."
+  }
+}

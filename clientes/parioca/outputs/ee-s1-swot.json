@@ -1,0 +1,415 @@
+{
+  "client_name": "Parioca — Padaria e Mercearia",
+  "summary": "Parioca tem uma combinação rara: exclusividade geográfica real (sem concorrente em 6km) + crescimento de 5x validado + infraestrutura física pronta (fidelidade, WhatsApp, Instagram). O risco central não é competição hoje — é não construir base digital antes que a janela feche. A jogada é usar as forças existentes (fluxo físico, Instagram, programa de fidelidade) para capturar o que já está na loja antes de qualquer centavo em mídia.",
+  "data_source": "manual",
+
+  "summary_headline": "Parioca cresce 5x sem digital e tem exclusividade geográfica real — janela de 6-12 meses para digitalizar o fluxo físico antes que concorrente entre e encontre R$100k+/mês desprotegido.",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "Balanço SWOT",
+      "value": "5F / 5Fr / 5O / 4A",
+      "subtext": "Mais forças e oportunidades — mas ameaça de concorrente é assimétrica",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Maior SO win",
+      "value": "GMB + WhatsApp",
+      "subtext": "R$0 de investimento, 14 dias para executar, R$8-18k/mês estimado incremental",
+      "tone": "green"
+    },
+    {
+      "category": "risco",
+      "label": "Ameaça crítica",
+      "value": "Concorrente na área",
+      "subtext": "Sem base digital = sem amortecedor se concorrente entrar hoje",
+      "tone": "red"
+    },
+    {
+      "category": "janela",
+      "label": "Urgência",
+      "value": "6-12 meses",
+      "subtext": "Estimativa do próprio Luiz — prazo para estruturar antes de exposição",
+      "tone": "red"
+    },
+    {
+      "category": "maturidade",
+      "label": "Alavancagem digital",
+      "value": "R$8-18k/mês",
+      "subtext": "Estimativa conservadora com base WhatsApp de 300 contatos na baixa",
+      "tone": "green"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Exclusividade geográfica real (6km esquerda + 3km direita) combinada com mix completo único na região é um monopólio de fato — construído sem nenhuma estrutura digital. É o ativo mais valioso e o mais vulnerável."
+    },
+    {
+      "category": "contexto",
+      "text": "O negócio já tem os três ativos para digitalizar sem custo: programa de fidelidade físico existente, Instagram ativo com audiência orgânica e WhatsApp Business ativo. A digitalização não requer construir do zero — requer ativar o que já existe."
+    },
+    {
+      "category": "ameaca",
+      "text": "A principal ameaça não é um concorrente que aparece amanhã — é a Parioca chegar na baixa temporada de 2026-2027 sem base de clientes ativa, dependendo 100% de tráfego espontâneo enquanto o faturamento cai para R$60-70k/mês."
+    },
+    {
+      "category": "acao",
+      "text": "Estratégia recomendada em 90 dias: (1) GMB + cadastro WhatsApp no PDV — R$0 de investimento, impacto imediato; (2) digitalizar programa de fidelidade — transforma ativo ocioso em motor de retenção; (3) Social Media cadenciado — 3 posts/semana com promoção âncora por setor."
+    }
+  ],
+
+  "strengths": [
+    {
+      "id": "F1",
+      "title": "Exclusividade geográfica real — 6km esquerda, 3km direita sem concorrente direto",
+      "description": "Os concorrentes anteriores que existiam na área fecharam. A Parioca capturou esses clientes e hoje opera como única opção conveniente em raio expressivo. Não é percepção — é fato geográfico verificável. Isso inclui mix completo (padaria + mercearia + bebidas + frios), que grandes redes a 6km+ não conseguem substituir por conveniência.",
+      "strategic_implication": "Esta força cria pricing power e fidelidade por comodidade. Deve ser alavancada agora para construir base registrada antes de qualquer concorrente entrar — porque quando entrar, a Parioca já terá base ativa e reconhecimento digital que novos entrantes não terão."
+    },
+    {
+      "id": "F2",
+      "title": "Crescimento de 5x em 2,4 anos valida modelo e localização",
+      "description": "De R$30k/mês inicial para R$100-150k/mês atual — sem nenhuma estrutura de marketing ou digital. O crescimento valida que a demanda existe, o mix é certo e o atendimento funciona. Este histórico é ativo de credibilidade com decisores (Luiz) e referência de baseline para projeções.",
+      "strategic_implication": "Comunicar este crescimento externamente (via GMB e Instagram) gera prova social poderosa. Internamente, estabelece que a base para crescer mais está construída — o que falta é captura e retenção."
+    },
+    {
+      "id": "F3",
+      "title": "Programa de fidelidade físico existente — infraestrutura pronta para digitalizar",
+      "description": "Programa de pontos já existe na Parioca, com benefício âncora mapeado (pão francês a preço especial para cadastrados). A infraestrutura está pronta. O que falta é a camada digital: associar o cadastro a WhatsApp e usar listas segmentadas para comunicação.",
+      "strategic_implication": "Este é o ativo mais subutilizado da Parioca. Digitalizar o programa tem custo zero e converte o fluxo físico em base ativa mensurável. É o caminho mais rápido para CRM funcional sem investimento em ferramenta paga."
+    },
+    {
+      "id": "F4",
+      "title": "Instagram ativo com audiência orgânica real (@parioca.padariaemercearia)",
+      "description": "Canal existente com seguidores reais — sem compra de seguidores, sem tráfego pago. Isso significa que há audiência orgânica que escolheu seguir a Parioca. O canal tem cadência irregular mas existe, o que é raro para varejo alimentar local neste estágio.",
+      "strategic_implication": "Com cadência definida (3 posts/semana, promoção âncora por setor), o canal passa de presença passiva para ferramenta de geração de demanda. Serve também como vitrine de descoberta para veranistas que pesquisam antes de chegar na região."
+    },
+    {
+      "id": "F5",
+      "title": "WhatsApp Business ativo como canal de conversão existente",
+      "description": "Canal já está em uso funcional — o que significa que o cliente já sabe que pode contatar a Parioca pelo WhatsApp. O ponto de partida não é criar o canal mas estruturá-lo: listas segmentadas (morador vs veranista), resposta rápida, comunicação de promoções.",
+      "strategic_implication": "WhatsApp segmentado com 300 contatos é suficiente para gerar R$8-18k/mês incremental na baixa temporada. O canal existe — o que falta é a régua de comunicação e a base de contatos qualificados."
+    }
+  ],
+
+  "weaknesses": [
+    {
+      "id": "Fr1",
+      "title": "Maturidade digital 11/100 — base zero em todos os cinco pilares",
+      "description": "Sem pixel, sem conta de anúncios, sem site, sem CRM digital, sem histórico de performance, GMB com status desconhecido. O negócio opera digitalmente como se fosse o primeiro dia. Isso significa que qualquer iniciativa digital começa do zero, sem dados de baseline para otimizar.",
+      "strategic_implication": "O risco imediato é que a Parioca entre na baixa temporada de 2026-2027 sem nenhum amortecedor digital. Se não corrigir nos próximos 60 dias, qualquer investimento futuro em mídia paga será desperdiçado por falta de base (pixel, lista, CRM)."
+    },
+    {
+      "id": "Fr2",
+      "title": "100% do fluxo físico é perdido após a compra — sem base de clientes registrada",
+      "description": "A Parioca recebe clientes todos os dias e não tem nenhum mecanismo para registrar quem comprou. Sem nome, sem WhatsApp, sem histórico de compra. O programa de fidelidade existe mas não está sendo usado para cadastro ativo. Estimativa: 20-30% do faturamento de alta temporada não é reconvertido na baixa por falta de canal de reativação.",
+      "strategic_implication": "Este é o gargalo que torna inútil qualquer investimento futuro em criativos ou mídia — você não consegue reativar quem não conhece. Corrigir exige apenas disciplina no PDV (coletar nome + WhatsApp no cadastro de fidelidade)."
+    },
+    {
+      "id": "Fr3",
+      "title": "PDV com 883 produtos em estoque mínimo incorreto — impede gestão e identificação de clientes",
+      "description": "O sistema de PDV tem boa estrutura técnica mas está sendo operado de forma parcial. Com 883 produtos em estoque mínimo incorreto, os alertas de reposição não funcionam, a margem por categoria não é rastreável e a identificação de clientes no ponto de venda é prejudicada.",
+      "strategic_implication": "Sem PDV operando corretamente, não é possível saber quais categorias têm maior margem, quais produtos estão em risco de ruptura, ou quais clientes são mais frequentes. É pré-requisito para qualquer régua de comunicação segmentada por comportamento de compra."
+    },
+    {
+      "id": "Fr4",
+      "title": "Gestão diária por Thais — sem perfil comercial, decisões por percepção",
+      "description": "A pessoa que opera o negócio no dia a dia não tem background comercial. Decisões de precificação, gestão de mix, comunicação e atendimento são feitas por percepção, sem dados ou critério estruturado. Luiz acompanha estrategicamente em janelas curtas.",
+      "strategic_implication": "A fragilidade não é a Thais — é a ausência de processos que qualquer pessoa possa seguir sem depender de feeling. Implementar rotinas simples (painel semanal, script de cadastro, calendário de postagem) reduz a dependência de perfil e melhora resultado."
+    },
+    {
+      "id": "Fr5",
+      "title": "Sem indicadores gerenciais — CAC, LTV, margem por categoria são desconhecidos",
+      "description": "Luiz não conhece o CAC de nenhum canal, o LTV médio por perfil de cliente, nem a margem por categoria de produto. A tomada de decisão sobre compra, precificação e promoção é manual e baseada em percepção ou histórico informal.",
+      "strategic_implication": "Sem indicadores, a Parioca não consegue medir se as ações da E.E estão funcionando — o que é um risco direto de churn da parceria com Luiz. Implementar painel mínimo semanal (faturamento, ticket médio, nº vendas, recompra) cria a prova de resultado."
+    }
+  ],
+
+  "opportunities": [
+    {
+      "id": "O1",
+      "title": "First-mover digital na área — nenhum concorrente local está estruturado digitalmente",
+      "description": "Os concorrentes que fecharam não deixaram legado digital. As grandes redes a 6km+ têm presença digital mas não competem por conveniência local. A Parioca pode se tornar a referência digital do bairro (GMB, Instagram, WhatsApp) antes de qualquer novo entrante — e essa posição é difícil de reverter.",
+      "strategic_implication": "GMB otimizado hoje é posição ranqueada que um concorrente que abrir amanhã vai levar 6-12 meses para alcançar. Esta é a janela mais assimétrica disponível: R$0 de custo, impacto de longo prazo."
+    },
+    {
+      "id": "O2",
+      "title": "GMB como canal gratuito de descoberta para veranistas — o ICP2 pesquisa no celular ao chegar",
+      "description": "Rafael (veranista, ICP2) abre o celular ao chegar na região e pesquisa 'padaria perto de mim', 'mercado aberto agora', 'onde comprar gelo [bairro]'. Com GMB desconhecido, a Parioca não aparece. Com GMB otimizado (fotos, horários, avaliações, descrição com palavras-chave locais), passa a aparecer em todas essas buscas.",
+      "strategic_implication": "A demanda do veranista já existe — ele vai comprar em algum lugar. GMB captura essa demanda sem custo de aquisição. Ação de impacto imediato no ICP2 que representa o pico de faturamento da alta temporada."
+    },
+    {
+      "id": "O3",
+      "title": "Base WhatsApp como motor de retenção de baixo custo para moradores na baixa temporada",
+      "description": "Cláudia (morador local, ICP1) tem alta recorrência mas na baixa temporada precisa de estímulo para manter frequência. Uma lista segmentada com 300 contatos e comunicação semanal (promoção âncora por setor, combo de semana) é suficiente para manter R$8-18k/mês incremental sem investimento em mídia.",
+      "strategic_implication": "Este é o amortecedor da baixa temporada. A diferença entre R$70k/mês e R$100k/mês na entressafra é exatamente o que uma base ativa de WhatsApp com régua de comunicação resolve."
+    },
+    {
+      "id": "O4",
+      "title": "Programa de fidelidade digitalizado como barreira competitiva contra novos entrantes",
+      "description": "Programa físico já existe com benefício âncora validado (pão francês). Digitalizar — associando cadastro WhatsApp ao acúmulo de pontos e comunicando benefícios via stories — transforma um ativo ocioso em motor de retenção. Quando um concorrente entrar na área, clientes com benefícios ativos têm menor propensão a migrar.",
+      "strategic_implication": "Fidelidade digital é barreira de saída para o cliente e barreira de entrada para o concorrente. Construída agora, durante a janela de exclusividade, tem custo zero e payback imediato."
+    },
+    {
+      "id": "O5",
+      "title": "Segmentação moradores/veranistas inexplorada — comunicação atual é genérica para ambos",
+      "description": "Nenhum negócio na área faz comunicação segmentada por perfil. Moradores querem conveniência e fidelidade; veranistas querem abastecimento rápido e itens de lazer. Uma lista segmentada no WhatsApp e posts específicos por perfil no Instagram geram relevância que comunicação genérica não consegue.",
+      "strategic_implication": "A segmentação não requer ferramenta paga. Duas listas no WhatsApp e dois tipos de post no Instagram já entregam personalização percebida que gera recorrência no morador e recall no veranista quando ele voltar na próxima temporada."
+    }
+  ],
+
+  "threats": [
+    {
+      "id": "A1",
+      "title": "Novo concorrente na área de exclusividade geográfica — o principal risco existencial do negócio",
+      "description": "A exclusividade geográfica é temporária. O próprio Luiz estima 6-12 meses de janela. Um novo entrante com mix semelhante e qualquer estrutura digital básica (GMB + Instagram) competiria diretamente com a Parioca pelo ICP2 (veranistas que pesquisam no celular) — o segmento de maior ticket e menor fidelidade.",
+      "strategic_implication": "A mitigação não é impedimento — é antecipação. Base de clientes ativa, GMB consolidado, programa de fidelidade digital e reconhecimento de marca criam barreiras que um novo entrante leva meses para superar. Cada semana sem isso é vulnerabilidade."
+    },
+    {
+      "id": "A2",
+      "title": "Impaciência do decisor (Luiz) — tolerância de 6-12 meses sem resultado visível",
+      "description": "Luiz é militar, crítico, diz já saber tudo e fechou com desconto máximo. Tolerância declarada de 6-12 meses. Sem indicadores visíveis de progresso, o churn da parceria é um risco real — mesmo que as ações estejam corretas mas demoradas para medir.",
+      "strategic_implication": "Mitigação: criar quick wins visíveis nas primeiras 4 semanas (GMB ao vivo, primeiros cadastros WhatsApp no PDV, stories com promoção ativa) que Luiz possa ver sem precisar de relatório. Painel semanal mínimo transforma percepção em dado."
+    },
+    {
+      "id": "A3",
+      "title": "Baixa temporada 2026-2027 sem base digital — risco de queda para R$60-70k/mês sem amortecedor",
+      "description": "A alta temporada sustenta o faturamento via veranistas. Na baixa, o negócio depende de moradores locais com ticket menor e frequência que pode cair sem estímulo. Sem base de WhatsApp, sem programa de fidelidade ativo e sem comunicação regular, a baixa temporada pode reduzir faturamento em 30-40%.",
+      "strategic_implication": "A próxima baixa temporada começa em ~6 meses. Para ter base de 300 contatos qualificados até lá, o cadastro no PDV precisa começar esta semana. A ameaça não é abstrata — é o próximo ciclo comercial."
+    },
+    {
+      "id": "A4",
+      "title": "Dependência operacional de Thais — risco de descontinuidade sem processos documentados",
+      "description": "Toda a operação diária passa por uma pessoa. Sem processo documentado, rotina definida ou backup operacional, qualquer ausência de Thais (doença, viagem, saída) impacta diretamente o negócio. Isso inclui qualquer processo digital que for implementado.",
+      "strategic_implication": "As implementações digitais precisam ser simples o suficiente para funcionar com qualquer pessoa na operação. Scripts de cadastro no PDV, calendário de postagem fixo e resposta rápida no WhatsApp devem ser rotinas documentadas, não dependências de pessoa."
+    }
+  ],
+
+  "strategic_synthesis": {
+    "paragraph_so": "A combinação mais poderosa da Parioca é: exclusividade geográfica (F1) × first-mover digital na área (O1). Nenhum concorrente está estruturado digitalmente na área, o que significa que os primeiros a aparecer no Google Maps, a ter Instagram cadenciado e a construir base de WhatsApp segmentada vão estabelecer uma posição que novos entrantes vão levar 12-18 meses para alcançar. O investimento para capturar essa oportunidade é zero — GMB, cadastro WhatsApp e calendário de postagem não custam mídia. O que custam é disciplina operacional e consistência nas próximas 8 semanas.",
+    "paragraph_wt": "A fraqueza mais perigosa é a ausência de base de clientes (Fr2) combinada com a ameaça de novo entrante (A1). Sem base registrada, a Parioca não tem amortecedor: se um concorrente entrar na área hoje, cada cliente que ele capturar é um cliente que a Parioca não consegue recuperar porque nunca soube quem era. Agravando: Thais opera sem processos (Fr4) e Luiz pode cortar a parceria em 6 meses (A2) se não vir resultado. A janela de correção é a mesma janela de exclusividade — e as duas estão correndo ao mesmo tempo.",
+    "paragraph_recommended": "Nos próximos 90 dias, a Parioca deve executar três movimentos em sequência: (1) Construir base — cadastro nome+WhatsApp no PDV desde a semana 1, meta 100 contatos/mês, programa de fidelidade digitalizado como gancho; (2) Tornar-se encontrável — GMB otimizado com fotos reais, horários, palavras-chave locais e primeiras avaliações captadas nos próximos 14 dias; (3) Comunicar com cadência — 3 posts/semana no Instagram com promoção âncora por setor e mensagens semanais para as listas segmentadas do WhatsApp. Nenhuma dessas ações requer investimento em mídia. Todas requerem disciplina. O painel semanal mínimo (faturamento + nº cadastros + engajamento) é o que vai manter Luiz informado e a parceria sustentada."
+  },
+
+  "tows_matrix": {
+    "so": [
+      {
+        "id": "SO1",
+        "strategy": "Ativar GMB com fotos reais e palavras-chave locais usando a exclusividade geográfica como argumento de autoridade",
+        "rationale": "F1 (exclusividade geográfica) + O2 (veranistas pesquisam no celular): a Parioca é A opção na área — o GMB é a forma de comunicar isso digitalmente antes de qualquer concorrente aparecer na busca.",
+        "expected_outcome": "Veranistas (ICP2) passam a encontrar a Parioca ao pesquisar 'padaria perto de mim' na chegada à região. Captura de demanda já existente sem custo de mídia."
+      },
+      {
+        "id": "SO2",
+        "strategy": "Digitalizar programa de fidelidade físico como diferencial de barreira antes que concorrente entre na área",
+        "rationale": "F3 (programa de fidelidade existente) + O4 (fidelidade digital como barreira): o programa já existe — ativá-lo digitalmente com WhatsApp transforma clientes frequentes em base protegida com benefício ativo.",
+        "expected_outcome": "Base de 200-300 moradores com benefício ativo em 60 dias. Quando concorrente entrar, esses clientes têm razão registrada para não migrar."
+      },
+      {
+        "id": "SO3",
+        "strategy": "Usar crescimento de 5x como prova social no Instagram e GMB para estabelecer autoridade antes de concorrente se posicionar",
+        "rationale": "F2 (crescimento validado) + O1 (first-mover digital): o histórico de 5x em 2.4 anos é prova de que o modelo funciona. Comunicar isso via stories, posts e resposta a avaliações cria credibilidade antes de qualquer competição.",
+        "expected_outcome": "Avaliações Google com histórico positivo, Instagram com conteúdo de bastidores da operação. Posicionamento de 'loja estabelecida' vs 'novo entrante sem histórico'."
+      }
+    ],
+    "wo": [
+      {
+        "id": "WO1",
+        "strategy": "Implementar cadastro WhatsApp no PDV para capturar o fluxo físico e criar base ativa antes da baixa temporada",
+        "rationale": "Fr2 (fluxo físico perdido) + O3 (base WhatsApp como motor de retenção): cada cliente que entra na loja hoje é uma oportunidade de cadastro. Rotina simples no PDV (nome + WhatsApp vinculado ao programa de fidelidade) transforma perda em base.",
+        "expected_outcome": "Meta: 100 contatos nas primeiras 4 semanas, 300 em 90 dias. Com lista segmentada e promoção semanal: estimativa de R$8-18k/mês incremental na baixa temporada."
+      },
+      {
+        "id": "WO2",
+        "strategy": "Corrigir operação do PDV para habilitar indicadores gerenciais e segmentação de clientes por comportamento de compra",
+        "rationale": "Fr3 (PDV com estoque incorreto) + O5 (segmentação moradores/veranistas): PDV correto é pré-requisito para saber quem compra o quê, com qual frequência e qual margem — base para comunicação segmentada.",
+        "expected_outcome": "Em 30 dias com PDV operacional: painel semanal mínimo funcionando. Em 60 dias: possibilidade de identificar moradores mais frequentes para régua de fidelidade personalizada."
+      },
+      {
+        "id": "WO3",
+        "strategy": "Criar rotinas documentadas de operação digital para reduzir dependência de perfil e capturar a janela de first-mover",
+        "rationale": "Fr4 (Thais sem perfil comercial) + O1 (first-mover digital): processos simples e documentados (script de cadastro, calendário fixo, template de mensagem semanal) permitem execução consistente independente de perfil.",
+        "expected_outcome": "Redução do risco operacional. Calendário de postagem e rotina de cadastro que qualquer atendente consegue seguir sem depender de feeling."
+      }
+    ],
+    "st": [
+      {
+        "id": "ST1",
+        "strategy": "Construir base WhatsApp ativa antes de novo concorrente entrar — a base é o escudo mais efetivo contra novos entrantes",
+        "rationale": "F3 (programa de fidelidade) + A1 (concorrente na área): cliente com benefício ativo e comunicação regular tem custo de troca alto. Construído agora, é barreira que novo entrante não pode copiar rapidamente.",
+        "expected_outcome": "Base de 300 contatos com programa de fidelidade ativo = estimativa de 70-80% de retenção mesmo com novo concorrente, vs ~40% sem base estruturada."
+      },
+      {
+        "id": "ST2",
+        "strategy": "Usar exclusividade geográfica para dominar ranqueamento local no GMB antes de qualquer concorrente criar perfil na área",
+        "rationale": "F1 (exclusividade geográfica) + A1 (concorrente na área): GMB consolidado com avaliações, fotos e histórico de posts é posição de ranqueamento que leva 6-12 meses para um concorrente superar — mesmo que ele abra amanhã.",
+        "expected_outcome": "Posição #1 para buscas locais de padaria/mercearia na área. Vantagem de ranqueamento que se mantém mesmo após eventual entrada de concorrente."
+      },
+      {
+        "id": "ST3",
+        "strategy": "Criar quick wins visíveis para Luiz nas primeiras 4 semanas para manter confiança na parceria durante a construção de base",
+        "rationale": "F4 (Instagram ativo) + A2 (impaciência de Luiz): resultados rápidos e mensuráveis (GMB ao vivo, primeiros cadastros, engajamento no Instagram) são a prova de movimento que Luiz precisa ver para tolerar o tempo de construção de base.",
+        "expected_outcome": "Luiz vê progresso concreto nas primeiras 4 semanas. Risco de churn da parceria reduzido. Alinhamento de expectativas sobre o que muda em 30 vs 90 dias."
+      }
+    ],
+    "wt": [
+      {
+        "id": "WT1",
+        "strategy": "Implementar painel semanal mínimo ANTES da próxima baixa temporada para não entrar no pior cenário às cegas",
+        "rationale": "Fr5 (sem indicadores) + A3 (baixa temporada sem base): sem painel, não dá para saber se a baixa está chegando antes que ela chegue. Com painel mínimo (faturamento semanal, nº vendas, ticket médio), Luiz e Thais têm dados para reagir antes da queda.",
+        "expected_outcome": "Em 45 dias: painel semanal operacional com 4 métricas básicas. Identifica tendência de queda 4-6 semanas antes do impacto, dando tempo de reação."
+      },
+      {
+        "id": "WT2",
+        "strategy": "Documentar processo de cadastro e operação digital para blindar contra ausência da Thais e manter continuidade das ações",
+        "rationale": "Fr4 (dependência de Thais) + A4 (risco operacional): qualquer processo digital que depende de uma pessoa específica tem risco de parar. Processos documentados e simples garantem continuidade.",
+        "expected_outcome": "Checklist de cadastro no PDV, template de mensagem semanal no WhatsApp, calendário de postagem fixo — todos executáveis por qualquer atendente em 15 minutos/dia."
+      }
+    ]
+  },
+
+  "priority_actions": [
+    {
+      "rank": 1,
+      "action": "Implementar rotina de cadastro nome + WhatsApp no PDV vinculada ao programa de fidelidade existente — meta 100 contatos nos primeiros 30 dias",
+      "swot_basis": "Endereça Fr2 (fluxo físico perdido), executa WO1, prepara base para SO2 e ST1",
+      "impact": "alto",
+      "suggested_timeframe": "Semana 1 (iniciar até dia 5 após kickoff)",
+      "financial_impact": {
+        "investment": "R$ 0",
+        "expected_return_90d": "R$ 24.000 – R$ 54.000",
+        "payback_days": 7,
+        "roi_multiple": null,
+        "note": "ROI não calculável por ausência de investimento. Estimativa baseada em base de 300 contatos com campanha semanal gerando R$8-18k/mês incremental × 3 meses na baixa temporada."
+      },
+      "risk_adjusted_score": {
+        "impact": 10,
+        "probability_of_success": 8,
+        "reversibility": 9,
+        "score": 9.0
+      },
+      "dependency": "PDV lançando notas corretamente (pré-requisito operacional para identificação de clientes)"
+    },
+    {
+      "rank": 2,
+      "action": "Confirmar status do GMB, preencher perfil completo (fotos reais da loja e produtos âncora, horários precisos, descrição com palavras-chave: 'padaria [bairro]', 'mercearia [região]', 'gelo e bebidas [bairro]') e captar primeiras 10 avaliações com clientes frequentes",
+      "swot_basis": "Endereça Fr1 (SEO 8/100), executa SO1 e ST2, captura O2 (veranistas no celular)",
+      "impact": "alto",
+      "suggested_timeframe": "Semana 1 (publicar ao vivo até dia 7)",
+      "financial_impact": {
+        "investment": "R$ 0",
+        "expected_return_90d": "R$ 12.000 – R$ 25.000",
+        "payback_days": 14,
+        "roi_multiple": null,
+        "note": "Estimativa de captura de 5-10% dos veranistas que pesquisam ao chegar — que hoje não encontram a Parioca. Conservadora: assume apenas ICP2 (veranistas de fim de semana/feriado)."
+      },
+      "risk_adjusted_score": {
+        "impact": 9,
+        "probability_of_success": 9,
+        "reversibility": 10,
+        "score": 9.0
+      },
+      "dependency": "Nenhuma dependência externa"
+    },
+    {
+      "rank": 3,
+      "action": "Digitalizar programa de fidelidade: associar cadastro WhatsApp ao acúmulo de pontos, definir benefício âncora (pão francês a preço especial para cadastrados) e comunicar via stories 2x/semana",
+      "swot_basis": "Alavanca F3 (fidelidade existente), executa SO2 e ST1, captura O4 (barreira competitiva)",
+      "impact": "alto",
+      "suggested_timeframe": "Semana 2 (depende de base WhatsApp inicial da ação 1)",
+      "financial_impact": {
+        "investment": "R$ 200",
+        "expected_return_90d": "R$ 9.000 – R$ 18.000",
+        "payback_days": 21,
+        "roi_multiple": 67.5,
+        "note": "Custo estimado de comunicação e material físico de apoio ao cadastro. Retorno via aumento de frequência de compra de moradores cadastrados na baixa temporada."
+      },
+      "risk_adjusted_score": {
+        "impact": 8,
+        "probability_of_success": 8,
+        "reversibility": 8,
+        "score": 8.0
+      },
+      "dependency": "Base WhatsApp (ação 1) com pelo menos 50 contatos iniciais"
+    },
+    {
+      "rank": 4,
+      "action": "Criar calendário fixo de Social Media: 3 posts/semana com promoção âncora por setor (2ª: padaria/limpeza, 4ª: frios/bebidas, 6ª: combo fim de semana). Tom descontraído. Proibido: conteúdo apelativo, preços sem margem e promoções fora da marca.",
+      "swot_basis": "Alavanca F4 (Instagram ativo), executa SO3, endereça Fr1 (criativos 18/100)",
+      "impact": "médio",
+      "suggested_timeframe": "Semana 2 (calendário criado antes da primeira postagem)",
+      "financial_impact": {
+        "investment": "R$ 400",
+        "expected_return_90d": "R$ 6.000 – R$ 12.000",
+        "payback_days": 30,
+        "roi_multiple": 22.5,
+        "note": "Custo de tempo de produção e eventuais materiais gráficos. Retorno via awareness incremental para moradores e vitrine de descoberta para veranistas que visitam o perfil antes de chegar."
+      },
+      "risk_adjusted_score": {
+        "impact": 7,
+        "probability_of_success": 7,
+        "reversibility": 9,
+        "score": 7.5
+      },
+      "dependency": "Identidade visual mínima (cores, logo) — pode iniciar com fotos reais sem identidade formal"
+    },
+    {
+      "rank": 5,
+      "action": "Implementar painel semanal mínimo (faturamento, nº vendas, ticket médio, nº novos cadastros) e rotina de revisão de 15 minutos/semana com Thais",
+      "swot_basis": "Endereça Fr5 (sem indicadores), executa WT1, mitiga A2 (impaciência de Luiz) e A3 (baixa temporada às cegas)",
+      "impact": "médio",
+      "suggested_timeframe": "Semana 2 (PDV corrigido é pré-requisito)",
+      "financial_impact": {
+        "investment": "R$ 0",
+        "expected_return_90d": "R$ 0",
+        "payback_days": 0,
+        "roi_multiple": null,
+        "note": "ROI não direto — o painel é infraestrutura de decisão. Valor: (1) mantém Luiz informado reduzindo risco de churn da parceria; (2) detecta queda antecipada na baixa temporada; (3) mede impacto das outras ações."
+      },
+      "risk_adjusted_score": {
+        "impact": 6,
+        "probability_of_success": 8,
+        "reversibility": 10,
+        "score": 7.0
+      },
+      "dependency": "PDV lançando notas corretamente para extrair dados confiáveis"
+    },
+    {
+      "rank": 6,
+      "action": "Criar ponto de conversão digital único (link na bio do Instagram) com endereço, horários atualizados, WhatsApp direto e promoção da semana — Linktree ou página simples",
+      "swot_basis": "Endereça Fr1 (CRO 10/100), executa WO1 indireto, captura O2 (veranistas que chegam via Instagram)",
+      "impact": "médio",
+      "suggested_timeframe": "Semana 1 (execução rápida, baixo esforço)",
+      "financial_impact": {
+        "investment": "R$ 0",
+        "expected_return_90d": "R$ 3.000 – R$ 6.000",
+        "payback_days": 3,
+        "roi_multiple": null,
+        "note": "Captura visitantes do Instagram que hoje não têm caminho claro para ação. Retorno estimado via conversão de 5-10% dos visitantes do perfil que antes saíam sem contato."
+      },
+      "risk_adjusted_score": {
+        "impact": 6,
+        "probability_of_success": 10,
+        "reversibility": 10,
+        "score": 7.0
+      },
+      "dependency": "GMB (ação 2) — link na bio deve incluir link para o GMB"
+    }
+  ],
+
+  "key_insight": {
+    "headline": "A Parioca não tem problema de produto, não tem problema de localização — tem um problema de memória: cada cliente que entra na loja sai para sempre.",
+    "context": "O negócio cresceu 5x sem nenhuma ferramenta de retenção. Isso valida o modelo e a localização. Mas significa também que todo crescimento foi por fluxo novo — e na baixa temporada não há fluxo novo suficiente. A base digital não é acelerador de crescimento para a Parioca — é o mecanismo que transforma o crescimento que já acontece em faturamento que se mantém quando a temporada termina.",
+    "numbered_reasons": [
+      "(1) O fluxo físico existe e é real: R$100-150k/mês com zero digital prova que clientes chegam. O gap é que nenhum deles é registrado — sem nome, sem WhatsApp, sem histórico.",
+      "(2) O programa de fidelidade físico já está construído: o benefício âncora (pão francês) foi mapeado, a infraestrutura existe. Digitalizar é só conectar cadastro WhatsApp ao que já existe — não é construir do zero.",
+      "(3) A janela é de 6-12 meses: exclusividade geográfica não é permanente. Base ativa construída agora é barreira que um concorrente demora 12-18 meses para superar. Construída depois que ele entra, já é tarde."
+    ],
+    "discussion_anchor": "Luiz precisa decidir sobre a urgência do cadastro no PDV esta semana. Não daqui a 30 dias — esta semana. Cada cliente que entra e sai sem WhatsApp registrado é uma reativação impossível na próxima baixa temporada."
+  },
+
+  "honesty_alert": "A Parioca tem um negócio saudável construído sobre uma vantagem que não depende de marketing. O risco não é o marketing não funcionar — é o marketing chegar tarde. Score 5/5 em 'forças operacionais' vs 0/5 em 'infraestrutura digital' cria uma combinação rara: alta capacidade de execução física, zero capacidade de retenção. A E.E não vai dobrar o faturamento da Parioca em 6 semanas. O que vai fazer é garantir que o faturamento que já existe continue existindo quando a exclusividade geográfica acabar."
+}

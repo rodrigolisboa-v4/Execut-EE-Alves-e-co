@@ -1,0 +1,415 @@
+{
+  "client_name": "Mercado Super Mix",
+  "summary": "O Mercado Super Mix tem 10 criativos no Instagram — 9 são 100% encartes de preço com tom de atacarejo. Nenhum mostra pessoas, nenhum prova frescor, nenhum conecta com Arniqueira. Score médio: 8,1/25. Todos devem ser eliminados e substituídos por criativos de 'pão quentinho + rosto humano + bairro'.",
+  "summary_headline": "Mercado Super Mix tem 10 criativos — 9 são encartes de preço. Nenhum mostra pessoas, nenhum prova frescor, nenhum conecta com o bairro. Todos precisam ser eliminados.",
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Score médio criativos",
+      "value": "8,1/25",
+      "subtext": "0 manter · 0 otimizar · 10 eliminar",
+      "tone": "red"
+    },
+    {
+      "category": "maturidade",
+      "label": "Padrão dominante",
+      "value": "90% preço/promo",
+      "subtext": "100% dos criativos com fundo vermelho/azul/amarelo de atacarejo",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Problema mais recorrente",
+      "value": "Zero rosto humano",
+      "subtext": "0% de 10 criativos mostram pessoas — perde conexão com Cláudia",
+      "tone": "red"
+    },
+    {
+      "category": "competicao",
+      "label": "Concorrência ativa",
+      "value": "Bellavia + Dona Mercado",
+      "subtext": "Ambos já usam Reels, UGC e fotos de produto com contexto",
+      "tone": "yellow"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Padrão missing mais impactante",
+      "value": "UGC + Reels + pão quentinho",
+      "subtext": "Super Mix é o único que pode filmar 'pão saindo do forno' no bairro",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "Tom de voz atual",
+      "value": "Atacarejo genérico",
+      "subtext": "100% 'OFERTA', 'ECONOMIZE', 'SUPER PROMO' — idêntico ao Ultrabox",
+      "tone": "red"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "ameaca",
+      "text": "9 dos 10 criativos são encartes de preço com fundo vermelho/azul/amarelo. Isso posiciona o Super Mix como atacarejo de bairro — exatamente o território do Ultrabox, onde o Super Mix não pode ganhar."
+    },
+    {
+      "category": "contexto",
+      "text": "O único criativo que não é encarte (post de entrega, amarelo com ilustração) ainda é genérico — não mostra a loja real, não mostra o Vinícius, não mostra Arniqueira. Parece delivery de qualquer lugar."
+    },
+    {
+      "category": "acao",
+      "text": "A mudança de criativos é a ação mais urgente do projeto. Pode começar ANTES de ter Business Manager pronto — basta o Vinícius filmar 3 Reels por dia com celular: pão saindo do forno, fruta sendo escolhida, açougue cortando carne."
+    },
+    {
+      "category": "vantagem",
+      "text": "O Super Mix tem o único ativo visual que nenhum concorrente pode replicar: a padaria própria em operação, dentro do bairro, com pão saindo do forno todo dia. Nenhum criativo atual usa isso."
+    },
+    {
+      "category": "acao",
+      "text": "O briefing de produção da Semana 3 deve priorizar: Reels de 15-30s com pão quentinho, foto do Vinícius + produto, Stories com 'chegou hoje', e depoimentos de clientes reais de Arniqueira."
+    }
+  ],
+  "catalog_summary": {
+    "total_creatives": 10,
+    "icp_target": "Cláudia Santos, 41 anos, mãe, moradora de Arniqueira, compra de reposição 3-5x/semana, valoriza frescor + proximidade + atendimento pessoal",
+    "tone_of_voice_declared": "acolhedor, honesto, confiável, informal com profissionalismo",
+    "tone_of_voice_actual": "atacarejo agressivo, preço, promoção, genérico",
+    "objective": "Mídia paga: boost de posts para 'trazer gente'. Nenhum objetivo de conversão, nenhuma mensuração.",
+    "performance_data_available": false,
+    "performance_data_source": "Não há dados de performance (CTR, CPL, impressions) porque o cliente não tem pixel, não tem Business Manager e não mensura. Investimento estimado: R$ 1.000-1.500/mês em boost."
+  },
+  "creative_matrix": [
+    {
+      "id": "C1",
+      "type": "Feed / Ilustração",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 2,
+      "cta": 2,
+      "visual": 1,
+      "total": 8,
+      "verdict": "E",
+      "comment_hook": "'já saia de casa nós vamos até você' não é hook — não para o scroll. Não diz o que se vende, não diz para quem, não diz por que. Genérico demais.",
+      "comment_clarity": "Em 5 segundos, o espectador entende 'delivery', mas não entende o quê, para quem, ou por que este delivery é diferente. Faltam produto, frescor e diferencial.",
+      "comment_icp": "A Cláudia não se reconhece aqui. Não há pessoas, não há bairro, não há comida de verdade. A ilustração genérica parece de app de delivery, não de mercadinho de bairro.",
+      "comment_cta": "Telefone (61)99108-0119 sem contexto. Não diz o que acontece ao ligar. Não há link de WhatsApp. Não há 'manda mensagem'.",
+      "comment_visual": "Ilustração de scooter genérica, amarelo puxado, sem identidade. Parece de app de delivery de qualquer cidade. Não destaca no feed."
+    },
+    {
+      "id": "C2",
+      "type": "Feed / Imagem produto",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 2,
+      "cta": 2,
+      "visual": 2,
+      "total": 9,
+      "verdict": "E",
+      "comment_hook": "'ATENÇÃO' é o hook mais fraco possível — sinal de spam. 'Economizar' reforça posicionamento de preço. Não para o scroll de quem valoriza frescor.",
+      "comment_clarity": "Entende-se 'padaria com pães', mas não entende-se 'pão quentinho saindo do forno'. A mensagem é 'economizar', não 'frescor'. A palavra 'economizar' é a antítese do território de marca.",
+      "comment_icp": "A Cláudia vai ao Super Mix porque precisa de pão quentinho para o café da manhã dos filhos. Não porque quer 'economizar'. Este criativo fala com o anti-persona 'Caçador do Ofertão', não com a Cláudia.",
+      "comment_cta": "'Mercado Super Mix' como única ação. Fraco. Não diz 'passa aqui', 'manda mensagem', 'reserva o seu'. Não gera urgência.",
+      "comment_visual": "Foto de pães em cesta — boa, mas genérica. Não mostra o forno, não mostra o padeiro, não mostra o 'saindo agora'. Parece foto de stock."
+    },
+    {
+      "id": "C3",
+      "type": "Feed / Imagem produto",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 2,
+      "cta": 2,
+      "visual": 2,
+      "total": 9,
+      "verdict": "E",
+      "comment_hook": "'ECONOMIZE' é a mesma palavra do Ultrabox. Não diferencia. Não para o scroll. Não conecta com a dor da Cláudia (falta de informação de estoque, não falta de desconto).",
+      "comment_clarity": "Entende-se 'frutas e legumes', mas não entende-se 'frescos', 'selecionados', 'de hoje'. A mensagem é genérica — poderia ser de qualquer supermercado.",
+      "comment_icp": "Sem pessoas, sem bairro, sem contexto. A Cláudia não se reconhece. Não há 'escolhido uma por uma', 'chegou hoje', 'do seu bairro'.",
+      "comment_cta": "Logo + endereço. Sem CTA de ação. O espectador vê, mas não sabe o que fazer.",
+      "comment_visual": "Foto de legumes em sacola — ok, mas genérica. Não destaca. Não mostra frescor (água, brilho, corte)."
+    },
+    {
+      "id": "C4",
+      "type": "Feed / Oferta produto",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 1,
+      "cta": 2,
+      "visual": 2,
+      "total": 8,
+      "verdict": "E",
+      "comment_hook": "'OFERTA DO DIA!' é o tom do Ultrabox. Não para o scroll de quem busca frescor. A Cláudia não decide 'vou ao Super Mix' porque viu cerveja em promoção.",
+      "comment_clarity": "Preço claro, mas sem contexto. 'Itaipava 12x269 ML R$ 24,96 CX' — é informação de encarte, não é criativo de mídia. Não explica por que comprar no Super Mix.",
+      "comment_icp": "Cerveja em promoção atrai o anti-persona 'Caçador do Ofertão' (LTV zero). Não atrai a Cláudia (mãe que compra pão e fruta para os filhos).",
+      "comment_cta": "Preço como 'CTA'. Fraco. Não gera ação, apenas informa.",
+      "comment_visual": "Foto de produto em fundo azul — genérico, parece tabloide de supermercado. Não destaca no feed."
+    },
+    {
+      "id": "C5",
+      "type": "Feed / Produto pontual",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 1,
+      "cta": 2,
+      "visual": 1,
+      "total": 7,
+      "verdict": "E",
+      "comment_hook": "'SUPERMIX VELA DE CITRONELA' é catálogo, não é criativo. Não para o scroll. Não conecta com dor.",
+      "comment_clarity": "Produto claro, mas sem contexto de uso. Não diz 'para seu quintal', 'para churrasco', 'para noites de verão'. Genérico.",
+      "comment_icp": "Vela de citronela não é item de reposição semanal da Cláudia. Não conecta com o Job de 'resolver o jantar'. Post irrelevante para o ICP.",
+      "comment_cta": "Telefone + endereço. Sem contexto. Sem urgência. Sem ação.",
+      "comment_visual": "Foto de produto em fundo verde. Nada destaca. Parece catálogo de e-commerce. Sem conexão emocional."
+    },
+    {
+      "id": "C6",
+      "type": "Feed / Encarte promo",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 1,
+      "cta": 2,
+      "visual": 1,
+      "total": 7,
+      "verdict": "E",
+      "comment_hook": "'SUPER PROMO DA SEMANA' é tom de atacarejo. 'SUPER' em caixa alta, fundo vermelho. Antagônico ao território 'acolhedor + confiável'.",
+      "comment_clarity": "Preço do leite claro. Mas sem contexto. Sem 'por que comprar aqui'. Sem diferencial.",
+      "comment_icp": "Leite em promoção é commodity. A Cláudia compra leite no lugar mais próximo, não no lugar mais barato. Este criativo compete com o Ultrabox numa briga que o Super Mix perde.",
+      "comment_cta": "WhatsApp + endereço. Sem CTA de ação. Sem 'reserva', 'separa', 'passa cedo'.",
+      "comment_visual": "Fundo vermelho/amarelo com 'SUPER' em 3D. Visual de atacarejo. Genérico. Não destaca. Não transmite frescor."
+    },
+    {
+      "id": "C7",
+      "type": "Feed / Encarte promo",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 1,
+      "cta": 2,
+      "visual": 1,
+      "total": 7,
+      "verdict": "E",
+      "comment_hook": "Mesmo padrão C6: 'SUPER PROMO DA SEMANA' = atacarejo. Não para o scroll.",
+      "comment_clarity": "Preço do açúcar. Sem contexto. Sem diferencial.",
+      "comment_icp": "Açúcar em promoção é anti-ICP. A Cláudia não muda de mercado por açúcar mais barato. Este criativo atrai o público errado.",
+      "comment_cta": "WhatsApp + endereço. Sem ação.",
+      "comment_visual": "Fundo vermelho/amarelo idêntico a C6. Visual de tabloide. Sem identidade."
+    },
+    {
+      "id": "C8",
+      "type": "Feed / Encarte promo",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 1,
+      "cta": 2,
+      "visual": 1,
+      "total": 7,
+      "verdict": "E",
+      "comment_hook": "Mesmo padrão C6/C7: 'SUPER PROMO DA SEMANA'.",
+      "comment_clarity": "Preço do sabão. Sem contexto.",
+      "comment_icp": "Sabão em promoção é commodity. A Cláudia não decide ir ao Super Mix por sabão.",
+      "comment_cta": "WhatsApp + endereço.",
+      "comment_visual": "Fundo vermelho/amarelo idêntico. Visual de tabloide."
+    },
+    {
+      "id": "C9",
+      "type": "Feed / Oferta produto",
+      "hook": 1,
+      "clarity": 2,
+      "icp_coherence": 1,
+      "cta": 2,
+      "visual": 1,
+      "total": 7,
+      "verdict": "E",
+      "comment_hook": "'OFERTA DO DIA!' = atacarejo. Não para o scroll.",
+      "comment_clarity": "Preço dos ovos. Sem contexto.",
+      "comment_icp": "Ovos em promoção é commodity. Não atrai a Cláudia.",
+      "comment_cta": "Preço como 'CTA'. Fraco.",
+      "comment_visual": "Fundo amarelo/vermelho com 'OFERTAS'. Visual de encarte. Genérico."
+    },
+    {
+      "id": "C10",
+      "type": "Feed / Colagem produtos",
+      "hook": 1,
+      "clarity": 3,
+      "icp_coherence": 2,
+      "cta": 2,
+      "visual": 1,
+      "total": 9,
+      "verdict": "E",
+      "comment_hook": "'WhatsApp' não é hook. Não para o scroll.",
+      "comment_clarity": "Lista de produtos + endereço. Informação útil, mas não é criativo de performance. Não gera curiosidade.",
+      "comment_icp": "Colagem de produtos não conecta com a Cláudia. Não há pessoas, não há frescor, não há bairro.",
+      "comment_cta": "Telefone + endereço. Sem contexto. Sem 'manda mensagem'. Sem 'reserva'.",
+      "comment_visual": "Colagem de fotos de produto. Feia, amadora, sem identidade. Não destaca no feed."
+    }
+  ],
+  "patterns": {
+    "problems": [
+      {
+        "pattern": "100% dos criativos são encartes de preço/promo (C2-C9)",
+        "affected_creatives": ["C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9"],
+        "impact": "Posiciona o Super Mix como atacarejo de bairro — território do Ultrabox. Atrai anti-persona, afasta ICP."
+      },
+      {
+        "pattern": "0% dos criativos mostram pessoas (rosto humano)",
+        "affected_creatives": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10"],
+        "impact": "Perde conexão emocional. A Cláudia não se reconhece. Não há 'Vinícius te conhece pelo nome'."
+      },
+      {
+        "pattern": "0% dos criativos mostram contexto de bairro/Arniqueira",
+        "affected_creatives": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10"],
+        "impact": "Não há prova de proximidade. Não há 'a 5 minutos de casa'. Não há 'miolo das quadras'."
+      },
+      {
+        "pattern": "0% dos criativos provam frescor (pão quentinho, fruta selecionada, carne fresca)",
+        "affected_creatives": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10"],
+        "impact": "O diferencial real (padaria própria, açougue, hortifrúti) é invisível. Nenhum criativo comunica 'Tudo fresco. Todo dia.'"
+      },
+      {
+        "pattern": "0% dos criativos são vídeo/Reels",
+        "affected_creatives": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10"],
+        "impact": "Meta prioriza vídeo. Reels tem 2-3x mais alcance que imagem estática. O Super Mix não está no formato que performa."
+      },
+      {
+        "pattern": "Fundo vermelho/azul/amarelo genérico (visual de atacarejo)",
+        "affected_creatives": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10"],
+        "impact": "Visual confunde com Ultrabox. Não destaca no feed. Não transmite identidade de 'acolhedor + confiável'."
+      }
+    ],
+    "working_elements": [
+      {
+        "element": "Foto de pães (C2) — produto é real, foto é boa",
+        "note": "A única foto de produto que não é genérica. Se tivesse contexto (forno, padeiro, vapor), viraria criativo de 'frescor'."
+      },
+      {
+        "element": "Telefone + endereço presentes em todos (C1-C10)",
+        "note": "Informação de contato está lá, mas não é CTA. Precisa ser transformado em 'manda mensagem no WhatsApp' com link."
+      }
+    ]
+  },
+  "competitor_analysis": [
+    {
+      "competitor": "Ultrabox",
+      "active_ads_count": null,
+      "ads_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=ultrabox",
+      "creative_pattern": "Tabloides, encartes de preço, 'SUPER PROMO', fundo vermelho/amarelo. Visual de atacarejo. 100% foco em preço.",
+      "what_works": "Escala de preço real. Quem quer comprar volume vai para o Ultrabox. O visual de atacarejo é coerente com o posicionamento deles.",
+      "what_to_avoid": "Não copiar o visual de atacarejo. O Super Mix não é atacarejo e nunca será. Copiar o padrão do Ultrabox é suicídio estratégico.",
+      "gap_para_cliente": true,
+      "replication_idea": "O oposto: em vez de 'SUPER PROMO', usar 'pão quentinho saindo do forno'. Em vez de fundo vermelho, usar foto real da padaria com luz natural."
+    },
+    {
+      "competitor": "Dona Mercado",
+      "active_ads_count": null,
+      "ads_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=dona+mercado",
+      "creative_pattern": "Fotos profissionais de produtos, lifestyle, delivery, 'Hortifruti + Adega + Padaria'. Visual premium, cores sóbrias, contexto de conveniência.",
+      "what_works": "Fotos de produto com contexto (mesa posta, família, cozinha). Visual premium que justifica preço mais alto. App e delivery como CTA.",
+      "what_to_avoid": "Não tentar ser 'premium distante'. O Super Mix é próximo, não é sofisticado. Não copiar o tom de 'adega' e 'gourmet'.",
+      "gap_para_cliente": true,
+      "replication_idea": "Replicar o contexto de produto (foto de mesa, família), mas com tom de 'vizinho' em vez de 'premium'. 'Aqui a gente escolhe a fruta uma por uma' em vez de 'seleção premium'."
+    },
+    {
+      "competitor": "Bellavia",
+      "active_ads_count": null,
+      "ads_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=bellavia+supermercados",
+      "creative_pattern": "Feed consistente com identidade visual, encartes digitais, Stories diários, link para catálogo Instabuy. App e fidelização como CTA.",
+      "what_works": "Identidade visual consistente. Cores próprias. Logo sempre presente. Frequência de postagem. App como canal de conversão.",
+      "what_to_avoid": "Não tentar escala visual. O Super Mix é uma loja, não uma rede. Não precisa de 'identidade corporativa' — precisa de 'identidade de bairro'.",
+      "gap_para_cliente": true,
+      "replication_idea": "Replicar a consistência de postagem (1 por dia), mas com conteúdo de 'pão quentinho' e 'Vinícius no açougue' em vez de encartes digitais."
+    }
+  ],
+  "competitor_patterns_missing": [
+    {
+      "pattern": "Vídeo vertical curto (Reels 15-30s) com produto fresco em ação — pão saindo do forno, açougue cortando carne, fruta sendo escolhida",
+      "seen_in_competitors": ["Dona Mercado", "Bellavia"],
+      "ads_count": null,
+      "why_it_works": "Meta prioriza vídeo. Reels tem 2-3x mais alcance. Prova de frescor em movimento é mais convincente que foto estática. A Cláudia consome Reels no Instagram.",
+      "how_client_could_implement": "Vinícius filma 3 Reels por dia com celular: (1) pão saindo do forno às 7h, (2) fruta sendo escolhida no hortifrúti, (3) açougue cortando filé mignon. 15-20 segundos. Sem edição complexa.",
+      "priority": "alta"
+    },
+    {
+      "pattern": "Rosto humano + contexto de bairro — dono/funcionário aparece no criativo com nome e rosto visível",
+      "seen_in_competitors": ["Dona Mercado"],
+      "ads_count": null,
+      "why_it_works": "Rostos humanos geram 40% mais conexão emocional. O Vinícius 'te conhece pelo nome' é o diferencial mais forte. Nenhum concorrente multi-unidade pode replicar.",
+      "how_client_could_implement": "Foto do Vinícius segurando pão quentinho com legenda: 'Sou eu que escolhe a fruta. Sou eu que tira o pão do forno. Sou eu que te conhece pelo nome.'",
+      "priority": "alta"
+    },
+    {
+      "pattern": "UGC / Depoimento de cliente real — foto do cliente + citação em texto sobreposto",
+      "seen_in_competitors": ["Bellavia", "Dona Mercado"],
+      "ads_count": null,
+      "why_it_works": "Prova social é o gatilho de conversão mais forte. A frase real da Cláudia ('eu gosto dali porque eles me conhecem') tem mais poder que qualquer copy escrita.",
+      "how_client_could_implement": "Pedir para 3 clientes frequentes (incluindo a Cláudia) gravarem 10s de vídeo: 'Eu vou no Super Mix porque...'. Usar como Reels e Stories.",
+      "priority": "alta"
+    },
+    {
+      "pattern": "Stories nativos com 'chegou hoje' — foto simples de produto com texto sobreposto, estilo orgânico (não produção)",
+      "seen_in_competitors": ["Bellavia"],
+      "ads_count": null,
+      "why_it_works": "Stories parecem orgânicos, não anúncios. FOMO de 'chegou hoje, quantidade limitada' cria urgência de visita. A Cláudia decide onde comprar em < 5 minutos.",
+      "how_client_could_implement": "Todo dia às 7h: Vinícius tira foto do pão saindo do forno. Texto: 'Pão quentinho agora. Vai acabar cedo.' Posta no Stories. 2 minutos de trabalho.",
+      "priority": "alta"
+    },
+    {
+      "pattern": "Foto de produto com contexto de uso — 'mesa posta', 'família no café da manhã', 'churrasco de fim de semana'",
+      "seen_in_competitors": ["Dona Mercado"],
+      "ads_count": null,
+      "why_it_works": "Não mostra o produto isolado — mostra o RESULTADO do produto (família feliz, mesa bonita). Conecta emocionalmente com a Cláudia.",
+      "how_client_could_implement": "Foto de mesa com pão quentinho, manteiga, café. Legenda: 'Café da manhã de quarta da família da dona Cláudia. Pão saindo do forno às 7h.'",
+      "priority": "media"
+    },
+    {
+      "pattern": "CTA claro com botão/link — 'Pedir agora', 'Ver cardápio', 'Baixar app' em vez de telefone genérico",
+      "seen_in_competitors": ["Dona Mercado", "Bellavia"],
+      "ads_count": null,
+      "why_it_works": "CTA com ação clara gera 2x mais conversão. 'Manda mensagem no WhatsApp' é melhor que 'WhatsApp (61)99108-0119'. Baixo atrito.",
+      "how_client_could_implement": "Criar link direto wa.me/5561991080119. Todos os criativos com botão 'Mandar mensagem no WhatsApp'. Bio do Instagram com link funcional.",
+      "priority": "media"
+    }
+  ],
+  "production_brief": {
+    "hook_direction": "Priorizar hooks que ativam frescor + proximidade + relacionamento. Não preço. Não promoção. Não 'economize'.",
+    "hook_examples": [
+      "Pão saindo do forno agora em Arniqueira 🔥 (Reels, 15s — mostrar o forno, o pão, o vapor)",
+      "'Eu gosto dali porque eles me conhecem.' — Dona Cláudia, cliente há 3 anos (foto + citação)",
+      "Sou o Vinícius. Escolho a fruta uma por uma. (foto do Vinícius no hortifrúti)",
+      "A 5 minutos da sua casa. Com pão quentinho e carne fresca. (foto da loja + produto)",
+      "Chegou filé mignon em promoção. Quantidade limitada. 🥩 (Story com urgência)"
+    ],
+    "priority_format": "Reels (9:16, 15-30s) — Meta prioriza vídeo. Reels tem 2-3x mais alcance que imagem estática. Stories (9:16, foto + texto) — canal de comunicação diária de estoque. Carrossel (1:1, 3-5 slides) — para educação comparativa (ex: 'Super Mix vs. Ultrabox para reposição').",
+    "format_justification": "A Cláudia (41 anos, mãe) consome Reels e Stories no Instagram. Não consome feed de imagem estática. Reels de 'pão quentinho' é o formato que para o scroll e cria hábito diário de visita.",
+    "visual_elements_include": [
+      "Rosto humano (Vinícius, funcionários, clientes) — 40% mais conexão emocional",
+      "Contexto de bairro (Arniqueira, quadras, casas) — prova de proximidade",
+      "Produto fresco em ação (pão saindo do forno, fruta com brilho, carne sendo cortada) — prova de frescor",
+      "Luz natural, tom quente, cores terrosas (não vermelho/azul de atacarejo) — transmite acolhimento",
+      "Texto sobreposto curto, grande, legível em mobile (estilo meme/Stories) — Meta não penaliza, aumenta clareza"
+    ],
+    "visual_elements_avoid": [
+      "Fundo vermelho/amarelo com 'SUPER PROMO' — atacarejo genérico",
+      "Fotos de stock americanas/genéricas — perde confiança",
+      "Produto isolado sem contexto (só a embalagem) — não conecta emocionalmente",
+      "Texto > 20% da área da imagem — Meta penaliza entrega",
+      "Logo como elemento principal — ninguém para o scroll por logo",
+      "'ECONOMIZE', 'OFERTA', 'PROMOÇÃO' — palavras que posicionam como atacarejo"
+    ],
+    "copy_guidelines": {
+      "length": "Curta: 1-2 linhas para Reels/Stories. 3-4 linhas para carrossel. Nunca mais que 5 linhas.",
+      "tone": "Próximo, informal, pessoal — como o Vinícius fala no caixa. 'Oi, dona Cláudia, chegou filé mignon hoje, passa cedo!'",
+      "structure": "Hook (1 linha) → Dor/contexto (1 linha) → Solução/diferencial (1 linha) → Prova (1 linha) → CTA (1 linha).",
+      "keywords": "quentinho, fresquinho, bairro, Arniqueira, vizinho, família, hoje, agora, limitedado, passa cedo, manda mensagem",
+      "avoid_words": "economize, oferta, promoção, super, desconto, barato, preço baixo, atacado"
+    },
+    "quantity": "Semana 3: 10 criativos novos (2 Reels, 4 Stories, 2 carrosséis, 2 imagens feed). + 3 variações de hook por criativo = 30 peças para teste A/B."
+  },
+  "key_insight": {
+    "headline": "O Super Mix tem 10 criativos no Instagram e 9 são idênticos aos do Ultrabox — a única diferença é que o Ultrabox tem 24 lojas e escala de preço real.",
+    "context": "O padrão criativo mais recorrente e mais destrutivo é o encarte de preço com fundo vermelho/amarelo. Esse padrão aparece em 9 dos 10 criativos do Super Mix. É o mesmo padrão que o Ultrabox usa — e o Ultrabox faz isso melhor (preço mais baixo, mais unidades, 24h). O Super Mix não pode ganhar nessa briga. Mas é o único que pode filmar 'pão saindo do forno no miolo de Arniqueira'.",
+    "numbered_reasons": [
+      "(1) 9 de 10 criativos são encartes de preço — 100% do budget de mídia comunica 'atacarejo', antagonizando o território de marca 'Proximidade + Frescor + Relacionamento'.",
+      "(2) Nenhum criativo mostra pessoas, nenhum mostra a loja real, nenhum mostra Arniqueira. A Cláudia não se reconhece em nenhum deles.",
+      "(3) O único criativo que não é encarte (post de entrega) é genérico — parece app de delivery de qualquer cidade. Não aproveita o diferencial de 'miolo do bairro'."
+    ],
+    "discussion_anchor": "O Vinícius precisa entender que cada encarte de preço que ele impulsiona reforça que o Super Mix é 'mais um atacarejo'. Isso é o oposto do que ele quer. A mudança de criativos é a ação mais barata e mais urgente do projeto — basta 3 fotos por dia com celular."
+  },
+  "honesty_alert": "Nenhum dos 10 criativos atuais pode ser 'otimizado'. Todos precisam ser eliminados e substituídos. Isso é trabalhoso, mas é a ação de maior impacto do projeto. A boa notícia: o Super Mix já tem o conteúdo (pão, açougue, hortifrúti, Vinícius, clientes). Não precisa produzir nada — precisa apenas PARAR de fotografar preço e COMEÇAR a fotografar pessoas. O custo é zero. O retorno é estratégico. A única barreira é o hábito: o Vinícius está acostumado a postar encartes. Mudar isso exige disciplina de 10 min/dia.",
+  "completed_at": "2026-06-16T02:00:00Z"
+}

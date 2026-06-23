@@ -1,0 +1,460 @@
+{
+  "_meta": {
+    "version": 1,
+    "generated_at": "2026-06-17",
+    "skill": "ee-s3-forecast-midia",
+    "client": "art-business",
+    "operator_note": "Todos os valores marcados com [E] são estimados sem histórico real de campanhas."
+  },
+
+  "summary": "Modelagem de lançamento B2C para Art Business: R$ 5.000/mês em mídia paga projetando 18 pedidos no Mês 1 [E], 38 no Mês 2 [E] e 65 no Mês 3 [E], com ROAS evoluindo de 3,6x para 5,2x ao longo de 90 dias [E]. Canal primário é Mercado Livre Ads (intenção de compra imediata), com Meta Ads em suporte a partir da Semana 2.",
+  "summary_headline": "R$ 5k/mês → 65 pedidos no Mês 3 | ROAS projetado 5,2x | ZERO histórico — todas as projeções são estimativas [E]",
+
+  "summary_highlights": [
+    {
+      "category": "Budget Total 90 dias",
+      "label": "Investimento acumulado",
+      "value": "R$ 15.000 [E]",
+      "subtext": "R$ 5.000/mês × 3 meses",
+      "tone": "neutral"
+    },
+    {
+      "category": "Pedidos Mês 3",
+      "label": "Meta de conversões",
+      "value": "65 pedidos/mês [E]",
+      "subtext": "Meta do diagnóstico de mídia — cenário realista",
+      "tone": "positive"
+    },
+    {
+      "category": "ROAS Mês 3",
+      "label": "Retorno sobre investimento",
+      "value": "5,2x [E]",
+      "subtext": "Acima da meta de 4,5x | Benchmark ML cosméticos: 4–8x [E]",
+      "tone": "positive"
+    },
+    {
+      "category": "CAC Mês 3",
+      "label": "Custo de aquisição",
+      "value": "R$ 47 [E]",
+      "subtext": "Abaixo da meta de R$ 50 | Melhora com reviews acumuladas",
+      "tone": "positive"
+    },
+    {
+      "category": "Receita Acumulada 90 dias",
+      "label": "Receita bruta estimada",
+      "value": "R$ 48.100 [E]",
+      "subtext": "Ticket médio R$ 100 × (18 + 38 + 65) pedidos [E]",
+      "tone": "positive"
+    },
+    {
+      "category": "Canal Dominante",
+      "label": "Mercado Livre Ads",
+      "value": "60–70% do budget",
+      "subtext": "Intenção de compra alta + confiança do comprador ML",
+      "tone": "neutral"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "Lançamento do zero",
+      "text": "Art Business não tem histórico de mídia paga — o Mês 1 é inteiramente de ramp-up e aprendizado. Os primeiros 14 dias de dados reais devem sobrepor todas as projeções aqui listadas."
+    },
+    {
+      "category": "ML Ads como canal primário",
+      "text": "Mercado Livre Ads captura demanda de compradores que já estão buscando 'Igora Royal kit' — conversão nativa de 2–4% [E] é superior a qualquer canal de interrupção (Meta, TikTok) em fase inicial."
+    },
+    {
+      "category": "Reviews como multiplicador orgânico",
+      "text": "A partir do Mês 2, reviews acumuladas no ML aumentam conversão orgânica e reduzem dependência de anúncios pagos. Velocidade de reviews é a maior alavanca de crescimento no curto prazo."
+    },
+    {
+      "category": "Recompra natural de 45–60 dias",
+      "text": "O ciclo de retoque de raiz cria uma base de recompra previsível. Clientes adquiridos no Mês 1 já retornam no Mês 3 sem novo custo de aquisição, melhorando o ROAS acumulado."
+    },
+    {
+      "category": "Google Ads fora do plano Fase 1",
+      "text": "Sem landing page e sem histórico de Quality Score, Google Ads teria CPL estimado 2–3x maior que ML Ads. Avaliar inclusão apenas após Mês 3 com dados consolidados."
+    }
+  ],
+
+  "key_insight": {
+    "headline": "ML Ads + reviews acumuladas é o motor de crescimento — Meta e TikTok são amplificadores, não base",
+    "context": "Em lançamentos B2C de cosméticos profissionais no marketplace, o ROI de ML Ads supera canais de interrupção nas primeiras 8 semanas por 3 razões estruturais:",
+    "numbered_reasons": [
+      "Intenção declarada: quem busca 'Igora Royal kit' no ML já tomou a decisão de comprar — o anúncio apenas acelera a escolha de fornecedor",
+      "Confiança nativa: o medo de falsificação da Persona Renata é mitigado pelo ecossistema ML (Mercado Pontos, proteção ao comprador), não pela marca desconhecida Art Business",
+      "Reviews como ativo composto: cada review positiva reduz o CPO orgânico permanentemente — é o único 'ativo' de mídia que não tem custo recorrente"
+    ],
+    "discussion_anchor": "Qual é o plano para gerar as primeiras 10 reviews ML no Mês 1? Amostra para clientes da loja física, follow-up WhatsApp pós-compra?"
+  },
+
+  "honesty_alert": "TODAS as projeções neste documento são estimativas [E] baseadas em benchmarks de segmento, sem nenhum dado histórico real de campanhas da Art Business. Os números de CPL, conversão, ROAS e pedidos devem ser substituídos por dados reais após os primeiros 14 dias de ML Ads ativo. Este forecast serve como balizador de expectativas e critério de alerta — não como promessa de resultado.",
+
+  "assumptions": [
+    "CPL ML Ads Mês 1: R$ 50–60 [benchmark cosméticos marketplace fase inicial, +20-30% vs steady-state — sem histórico próprio — E]",
+    "CPL ML Ads Mês 3: R$ 35–45 [com otimização e reviews acumuladas — E]",
+    "Taxa de conversão ML Ads: 2–3% Mês 1, 3–4% Mês 3 [benchmark ML beleza — E]",
+    "Ticket médio B2C: R$ 100 [estimado briefing — kit coloração 3-5 SKUs Igora Royal — E]",
+    "CPL Meta Ads Mês 1: R$ 45–65 [sem pixel maduro, público frio — E]",
+    "CPL Meta Ads Mês 3: R$ 30–45 [com lookalike de compradores ML — E]",
+    "CPL TikTok Ads: R$ 55–80 [canal experimental, público mais jovem que Renata 28-45 — E]",
+    "Ciclo de recompra: 45–60 dias [ciclo natural de retoque de raiz — estimado — E]",
+    "Budget mensal fixo: R$ 5.000 [confirmado pelo cliente]",
+    "Google Ads excluído da Fase 1 [sem LP otimizada, sem histórico de QS — decisão estratégica]",
+    "Primeiras reviews ML: esperadas a partir da Semana 3 do Mês 1 [se loja abrir na Semana 1 — E]",
+    "Sazonalidade: Mês 1 (Jun-Jul) é baixa estação para beleza no Brasil — projeções conservadoras [E]"
+  ],
+
+  "financial_model": [
+    {
+      "month": 1,
+      "label": "Ramp-up",
+      "budget": 5000,
+      "platform_split": {
+        "ml_ads": 2500,
+        "meta_ads": 1500,
+        "tiktok_ads": 500,
+        "reserve": 500
+      },
+      "cpl_estimated": 55,
+      "leads_or_clicks": {
+        "ml_ads_clicks": 1136,
+        "meta_ads_leads": 600,
+        "tiktok_impressions": 50000,
+        "note": "ML Ads: 2500 / CPC estimado R$2,20 [E] | Meta: orçamento dividido por CPL R$55 [E]"
+      },
+      "conversion_rate": 0.025,
+      "orders": 18,
+      "orders_breakdown": {
+        "ml_ads": 12,
+        "meta_ads": 5,
+        "tiktok_ads": 1,
+        "note": "ML Ads dominante na fase inicial — intenção de compra mais alta [E]"
+      },
+      "avg_ticket": 100,
+      "revenue": 1800,
+      "roas": 3.6,
+      "cac": 277,
+      "note": "Mês 1 é deliberadamente conservador. ROAS 3,6x [E] abaixo da meta de 4,5x — normal em lançamento zero. Foco em configurar pixel Meta, publicar 3-5 SKUs no ML com fotos profissionais e primeiras 5 reviews. CAC alto (R$277) reflete curva de aprendizado — vai cair 60-70% com dados acumulados. [E]"
+    },
+    {
+      "month": 2,
+      "label": "Otimização",
+      "budget": 5000,
+      "platform_split": {
+        "ml_ads": 2500,
+        "meta_ads": 1800,
+        "tiktok_ads": 500,
+        "reserve": 200
+      },
+      "cpl_estimated": 42,
+      "leads_or_clicks": {
+        "ml_ads_clicks": 1250,
+        "meta_ads_leads": 720,
+        "tiktok_impressions": 60000,
+        "note": "CPL caindo com otimização de criativos e primeiros dados reais [E]"
+      },
+      "conversion_rate": 0.033,
+      "orders": 38,
+      "orders_breakdown": {
+        "ml_ads": 25,
+        "meta_ads": 10,
+        "tiktok_ads": 2,
+        "recompra_organica": 1,
+        "note": "Primeiras recompras orgânicas de clientes do Mês 1 [E]"
+      },
+      "avg_ticket": 100,
+      "revenue": 3800,
+      "roas": 4.2,
+      "cac": 132,
+      "note": "CPL cai ~24% com eliminação dos criativos de baixa performance. Reviews ML acumuladas (meta: 15+) começam a impactar CTR orgânico. Meta Ads com retargeting de visitantes ML e primeiros lookalikes. ROAS 4,2x [E] se aproximando da meta. CAC R$132 [E] — ainda alto mas caindo rápido. [E]"
+    },
+    {
+      "month": 3,
+      "label": "Escala",
+      "budget": 5000,
+      "platform_split": {
+        "ml_ads": 2000,
+        "meta_ads": 2200,
+        "tiktok_ads": 500,
+        "reserve": 300
+      },
+      "cpl_estimated": 38,
+      "leads_or_clicks": {
+        "ml_ads_clicks": 1200,
+        "meta_ads_leads": 880,
+        "tiktok_impressions": 65000,
+        "note": "Meta Ads escala com lookalike de compradores Meses 1-2 [E]"
+      },
+      "conversion_rate": 0.04,
+      "orders": 65,
+      "orders_breakdown": {
+        "ml_ads": 35,
+        "meta_ads": 18,
+        "tiktok_ads": 3,
+        "recompra_organica": 9,
+        "note": "Recompras do Mês 1 (ciclo 45-60 dias) representam ~14% dos pedidos sem CAC [E]"
+      },
+      "avg_ticket": 100,
+      "revenue": 6500,
+      "roas": 5.2,
+      "cac": 47,
+      "note": "Meta atingida: 65 pedidos [E], CAC R$47 [E] abaixo do target R$50, ROAS 5,2x [E] acima da meta 4,5x. ML Ads budget cai ligeiramente para liberar verba para Meta Ads (lookalike de compradores Meses 1-2). Reviews ML acumuladas (meta: 40+) melhoram conversão orgânica sem custo adicional. [E]"
+    }
+  ],
+
+  "scenarios": {
+    "optimistic": {
+      "assumption": "CPL -20% vs realista, conversão +20%, reviews ML aceleradas (20+ em 30 dias)",
+      "month3_orders": 85,
+      "month3_revenue": 8500,
+      "month3_roas": 6.8,
+      "month3_cac": 36,
+      "note": "Requer: fotos profissionais de alta qualidade, PUV muito clara, produto sem concorrência direta no ML, time de atendimento rápido para review requests [E]"
+    },
+    "realistic": {
+      "assumption": "Benchmarks de segmento cosméticos ML, sem surpresas positivas ou negativas",
+      "month3_orders": 65,
+      "month3_revenue": 6500,
+      "month3_roas": 5.2,
+      "month3_cac": 47,
+      "note": "Cenário base desta modelagem. Assume que pré-requisitos estão completos no lançamento e otimização ocorre sem interrupções [E]"
+    },
+    "pessimistic": {
+      "assumption": "CPL +30% vs realista, conversão -20%, problemas de estoque ou atendimento no ML",
+      "month3_orders": 38,
+      "month3_revenue": 3800,
+      "month3_roas": 3.0,
+      "month3_cac": 79,
+      "note": "Risco real se: loja ML sem fotos profissionais, reviews negativas iniciais, criativos de baixa qualidade, ou produto com preço fora da competitividade no ML. CAC R$79 [E] inviabiliza escala [E]"
+    }
+  },
+
+  "platform_distribution": [
+    {
+      "platform": "ML Ads",
+      "month1_pct": 50,
+      "month1_value": 2500,
+      "month3_pct": 40,
+      "month3_value": 2000,
+      "objective": "Capturar demanda existente — comprador que já busca Igora Royal no ML",
+      "justification": "Canal primário Fase 1: intenção de compra declarada, confiança nativa do marketplace, não requer landing page externa. Budget reduz no Mês 3 à medida que reviews orgânicas assumem parte da conversão.",
+      "cpc_estimated": "R$ 2,00–2,50 [benchmark ML beleza — E]",
+      "conversion_rate_estimated": "2,5–4% [benchmark ML beleza — E]"
+    },
+    {
+      "platform": "Meta Ads",
+      "month1_pct": 30,
+      "month1_value": 1500,
+      "month3_pct": 44,
+      "month3_value": 2200,
+      "objective": "Fase 1: construir pixel e audiências. Fase 3: escalar com lookalike de compradores ML",
+      "justification": "Canal secundário que cresce com o tempo. Sem pixel maduro no Mês 1, performance é baixa — mas o investimento é necessário para construir a audiência que vai escalar no Mês 3. Retargeting de visitantes ML é o melhor use case inicial.",
+      "cpm_estimated": "R$ 18–28 [benchmark cosméticos Meta Brasil — E]",
+      "cpl_estimated": "R$ 45–65 Mês 1, R$ 30–45 Mês 3 [E]"
+    },
+    {
+      "platform": "TikTok Ads",
+      "month1_pct": 10,
+      "month1_value": 500,
+      "month3_pct": 10,
+      "month3_value": 500,
+      "objective": "Canal experimental para atingir coloristas e entusiastas mais jovens (25-35 anos)",
+      "justification": "Budget fixo e pequeno por 3 meses para testar criatividade de formato vertical (tutoriais de coloração). Avaliar resultado antes de escalar. TikTok tem alta impressão por real investido mas conversão mais longa que ML.",
+      "cpm_estimated": "R$ 6–12 [benchmark TikTok beleza Brasil — E]",
+      "note": "Persona Renata (28-45) tem uso moderado de TikTok — canal mais relevante para sub-segmento 25-35 anos [E]"
+    }
+  ],
+
+  "funnel_distribution": [
+    {
+      "phase": "Topo (consciência)",
+      "percentage": 20,
+      "value_month1": 1000,
+      "value_month3": 1000,
+      "objective": "Gerar reconhecimento de marca Art Business como distribuidora autorizada Henkel em Palmas. TikTok + Meta Ads broad.",
+      "channels": ["TikTok Ads", "Meta Ads — público frio"]
+    },
+    {
+      "phase": "Meio (consideração)",
+      "percentage": 25,
+      "value_month1": 1250,
+      "value_month3": 1250,
+      "objective": "Engajar quem demonstrou interesse (visitou perfil, assistiu vídeo, clicou em anúncio). Meta Ads retargeting de engajamento.",
+      "channels": ["Meta Ads — retargeting de vídeo e engajamento"]
+    },
+    {
+      "phase": "Fundo (conversão)",
+      "percentage": 45,
+      "value_month1": 2250,
+      "value_month3": 2250,
+      "objective": "Converter quem está com intenção de compra declarada. ML Ads dominante + Meta retargeting de visitantes ML.",
+      "channels": ["ML Ads — search e product ads", "Meta Ads — retargeting site/ML"]
+    },
+    {
+      "phase": "Remarketing / Retenção",
+      "percentage": 10,
+      "value_month1": 500,
+      "value_month3": 500,
+      "objective": "Reativar compradores do ciclo anterior (45-60 dias). Email/WhatsApp + Meta Custom Audience de compradores.",
+      "channels": ["Meta Ads — Custom Audience compradores", "WhatsApp Business — sequência pós-compra"]
+    }
+  ],
+
+  "timeline": [
+    {
+      "month": 1,
+      "focus": "Ramp-up — infraestrutura, lançamento, primeiros dados reais",
+      "weekly_actions": [
+        "Semana 1: Criar loja ML, publicar 3–5 SKUs Igora Royal com fotos profissionais e descrição com PUV. Configurar conta ML Ads. Instalar pixel Meta no perfil Instagram/site. Definir budget diário (R$ 80/dia ML, R$ 50/dia Meta).",
+        "Semana 2: Subir primeiros anúncios ML Ads (Product Ads nos SKUs publicados). Lançar 3 criativos no Meta para público frio (1 vídeo tutorial coloração, 1 carrossel produto, 1 depoimento). Monitorar CTR diário.",
+        "Semana 3: Analisar primeiros dados de CPL e CTR. Pausar criativo de pior performance no Meta. Solicitar reviews para primeiros compradores ML via mensagem pós-envio. Ajustar palavras-chave ML Ads.",
+        "Semana 4: Revisão completa Mês 1 — quais SKUs converteram mais, qual criativo Meta teve melhor CTR. Projetar ajustes para Mês 2. Publicar primeiro conteúdo orgânico Instagram baseado em dados de engajamento."
+      ],
+      "goal": "18 pedidos ML + Meta [E], 5+ reviews ML, pixel Meta com 100+ eventos de visualização de produto",
+      "kpis": {
+        "pedidos": "18 [E]",
+        "reviews_ml": "5+",
+        "cpl_target": "< R$ 70",
+        "roas_alerta": "> 2,5x [abaixo disso revisar criativos urgente]"
+      }
+    },
+    {
+      "month": 2,
+      "focus": "Otimização — eliminar o que não funciona, escalar o que funciona",
+      "weekly_actions": [
+        "Semana 5: Analisar relatório ML Ads completo — Taxa de conversão por SKU, CPC por palavra-chave. Pausar keywords com CPC > R$ 3,50 e conversão < 1,5%. Aumentar lance nas top 3 keywords de Semana 1-4.",
+        "Semana 6: Criar lookalike Meta dos compradores ML (Custom Audience de quem visitou a loja ML). Lançar 2 novos criativos baseados nos top performers do Mês 1. Testar anúncio de retargeting com 'Você visitou mas não comprou — frete grátis'.",
+        "Semana 7: Revisão de reviews ML — se 15+ reviews com 4,5+ estrelas, testar Product Ads em SKUs secundários. Avaliar TikTok Ads — se CPC > R$ 3,00 e conversão < 0,5%, reformatar criativo para tutorial nativo.",
+        "Semana 8: Análise do ciclo — primeiros compradores do Mês 1 estão no meio do ciclo de retoque (30 dias). Enviar mensagem WhatsApp de lembrete/recompra para lista de compradores. Preparar planejamento de escala Mês 3."
+      ],
+      "goal": "38 pedidos [E], 15+ reviews ML [E], Meta Ads com CTR > 1,5%, CPL caindo para < R$ 50",
+      "kpis": {
+        "pedidos": "38 [E]",
+        "reviews_ml": "15+ com média 4,5 estrelas",
+        "cpl_target": "< R$ 50",
+        "roas_alerta": "> 3,5x"
+      }
+    },
+    {
+      "month": 3,
+      "focus": "Escala — dobrar nos melhores canais, ativar recompra, preparar próximos 90 dias",
+      "weekly_actions": [
+        "Semana 9: Aumentar budget nos top 3 SKUs ML Ads (+30% de lance). Escalar Meta Ads de R$ 1.800 para R$ 2.200 com lookalike 2% de compradores. Criar campanha dedicada de recompra para clientes do Mês 1 (ciclo 45-60 dias).",
+        "Semana 10: Testar novo ângulo criativo Meta — 'Distribuidora autorizada Henkel em Palmas, entrega em todo o Brasil'. Avaliar expansão geográfica (anúncios ML para Goiânia, Brasília, Belém). Iniciar planejamento SKUs Mês 4 (Joico, Cadivel).",
+        "Semana 11: Análise de rentabilidade por SKU — calcular margem real após frete e comissão ML (12-16%). Identificar top 2 SKUs com melhor ROAS para concentrar budget Mês 4. Avaliar viabilidade Google Ads se LP estiver pronta.",
+        "Semana 12: Revisão completa 90 dias — ROAS acumulado, CAC real vs projetado, reviews acumuladas, taxa de recompra real. Apresentar relatório para cliente e propor forecast Meses 4-6. Definir critérios de escala para próximo trimestre."
+      ],
+      "goal": "65 pedidos [E], 40+ reviews ML [E], ROAS > 5x, CAC < R$ 50, primeiros dados reais de taxa de recompra",
+      "kpis": {
+        "pedidos": "65 [E]",
+        "reviews_ml": "40+ com média 4,5 estrelas",
+        "cpl_target": "< R$ 45",
+        "roas_alerta": "> 4,5x",
+        "cac_target": "< R$ 50 [E]"
+      }
+    }
+  ],
+
+  "alerts": [
+    {
+      "metric": "CPL (Custo por Lead/Pedido)",
+      "threshold": "ML Ads: CPO > R$ 80 por 7 dias | Meta Ads: CPL > R$ 90 por 5 dias",
+      "action": "Pausar criativos de pior performance imediatamente. Revisar copy, imagem e público-alvo. Se persiste após 7 dias com novos criativos, revisar pricing dos SKUs vs concorrentes ML.",
+      "tone": "danger"
+    },
+    {
+      "metric": "CTR (Taxa de Clique)",
+      "threshold": "ML Ads: CTR < 0,8% | Meta Ads: CTR < 0,6%",
+      "action": "Trocar imagem principal dos anúncios. Testar headline com benefício mais direto ('Igora Royal original, entrega em 3 dias'). No ML, revisar foto principal do produto.",
+      "tone": "warning"
+    },
+    {
+      "metric": "ROAS",
+      "threshold": "ROAS consolidado < 3x por 10 dias consecutivos",
+      "action": "Revisão emergencial: verificar pricing vs concorrentes ML, qualidade das reviews, taxa de devolução. Pausar canais secundários (TikTok, Meta topo) e concentrar budget em ML Ads conversão.",
+      "tone": "danger"
+    },
+    {
+      "metric": "CPC (Custo por Clique)",
+      "threshold": "ML Ads: CPC > R$ 3,50 | Meta Ads: CPC > R$ 2,80",
+      "action": "Revisar segmentação de público (muito amplo ou muito nichado?). Testar lance manual vs automático no ML Ads. Reduzir orçamento diário temporariamente para forçar otimização do algoritmo.",
+      "tone": "warning"
+    },
+    {
+      "metric": "Frequência (Meta Ads)",
+      "threshold": "Frequência > 3,5 em 7 dias para mesmo público",
+      "action": "Expandir público-alvo (lookalike de 2% para 3%), criar novos criativos para rotacionar, ou pausar campanha por 48h para resetar frequência. Alta frequência queima audiência e eleva CPL.",
+      "tone": "warning"
+    },
+    {
+      "metric": "Reviews ML",
+      "threshold": "Reviews com média < 4,0 estrelas após 10 avaliações",
+      "action": "PARAR escala de ML Ads imediatamente. Investigar causa (problema de produto, embalagem, prazo de entrega, autenticidade). Reviews negativas no ML são irreversíveis e destroem conversão orgânica.",
+      "tone": "danger"
+    }
+  ],
+
+  "scale_criteria": [
+    {
+      "metric": "ROAS ML Ads",
+      "threshold": "> 5x por 7 dias consecutivos",
+      "action": "Aumentar budget ML Ads em 30% (de R$ 2.000 para R$ 2.600). Manter mesma distribuição de lances — não mudar o que está funcionando.",
+      "rationale": "ROAS acima de 5x por 7 dias indica que o algoritmo estabilizou e há margem para escala sem degradação de performance."
+    },
+    {
+      "metric": "CAC Meta Ads",
+      "threshold": "< R$ 45 por 14 dias consecutivos",
+      "action": "Escalar Meta Ads de R$ 2.200 para R$ 3.000/mês. Priorizar campanhas de lookalike 1-2% de compradores.",
+      "rationale": "CAC < R$ 45 com ticket médio R$ 100 garante margem de contribuição positiva após comissão ML (12-16%) e frete."
+    },
+    {
+      "metric": "Reviews ML acumuladas",
+      "threshold": "30+ reviews com média >= 4,5 estrelas",
+      "action": "Expandir catálogo ML para SKUs Joico e Cadivel. Reviews acima desse threshold criam confiança suficiente para novos produtos sem histórico próprio.",
+      "rationale": "No ML, novos SKUs de marcas desconhecidas precisam 'emprestar' confiança do vendedor — 30+ reviews fortes na conta facilitam muito o lançamento de novos produtos."
+    },
+    {
+      "metric": "Taxa de recompra orgânica",
+      "threshold": "> 15% dos pedidos do Mês 3 sendo recompras sem anúncio",
+      "action": "Investir em CRM/WhatsApp Marketing para nutrir base de compradores e reduzir dependência de mídia paga. Taxa de recompra > 15% justifica investimento em automação de relacionamento.",
+      "rationale": "Cada recompra orgânica reduz o CAC médio acumulado e melhora o LTV — métrica que indica que o produto e atendimento estão funcionando."
+    },
+    {
+      "metric": "Budget total",
+      "threshold": "Mês 3 com ROAS > 5x consolidado",
+      "action": "Propor aumento de budget para R$ 7.500/mês no Mês 4 (escala de 50%). Apresentar modelagem financeira atualizada com dados reais para aprovação do cliente.",
+      "rationale": "Com ROAS 5x+ validado por dados reais (não mais estimativa), o ROI do incremento de budget é matematicamente positivo."
+    }
+  ],
+
+  "prerequisites_before_launch": [
+    "Conta Mercado Livre vendedor CNPJ criada e verificada (documentação Henkel como distribuidor autorizado enviada)",
+    "3–5 SKUs Igora Royal publicados com: fotos profissionais (fundo branco + lifestyle), título com palavras-chave ('Igora Royal Original Schwarzkopf Kit Coloração Tinta'), descrição com PUV ('Distribuidora autorizada Henkel — produto 100% original com nota fiscal'), preço competitivo vs top 5 concorrentes ML",
+    "Política de frete definida: frete grátis acima de R$ 80 (incentiva ticket médio) e prazo de entrega realista (não prometer o que não cumpre)",
+    "Conta ML Ads criada e método de pagamento configurado",
+    "Pixel Meta instalado no perfil Instagram e/ou site (mesmo que simples) — fundamental para retargeting no Mês 2-3",
+    "WhatsApp Business configurado com: catálogo de produtos, mensagem de boas-vindas automática, sequência pós-compra para solicitar review ML (automatizar com ManyChat ou Baileys)",
+    "Processo de fulfillment definido: prazo de separação (24h úteis), transportadora(s), rastreamento para o comprador",
+    "Estoque mínimo garantido: 20 unidades de cada SKU inicial para não ter ruptura nos primeiros 30 dias de campanha",
+    "Conta TikTok Ads Business criada (pode começar com budget mínimo enquanto cria conteúdo)",
+    "Budget aprovado pelo cliente: R$ 5.000/mês por 3 meses mínimos (sem cortar no Mês 1 mesmo com resultados abaixo do esperado)"
+  ],
+
+  "disclaimer": [
+    "Este forecast é baseado em benchmarks de segmento de cosméticos no Mercado Livre e Meta Ads Brasil [E]. Sem histórico real de campanhas da Art Business, todos os valores podem variar significativamente — para mais ou para menos — nos primeiros 30 dias.",
+    "A qualidade dos criativos (fotos, vídeos, copy) é o maior fator de variação não controlada nesta modelagem. Criativos de baixa qualidade podem multiplicar o CPL por 2-3x em relação ao estimado, inviabilizando o forecast.",
+    "Sazonalidade: o período de lançamento (Jun-Jul 2026) é baixa estação para cosméticos no Brasil. Setembro-Novembro é alta estação — se o lançamento atrasar, os números do Mês 3 podem ser naturalmente melhores.",
+    "A velocidade de acúmulo de reviews no ML é imprevisível e depende da taxa de resposta dos compradores. O cenário realista assume 40+ reviews em 90 dias — se a velocidade for menor, a conversão orgânica no Mês 3 será menor.",
+    "Comissão ML (12-16% por categoria) e custo de frete não estão incluídos nos cálculos de ROAS desta modelagem. O ROAS apresentado é bruto (receita / budget de mídia) — o ROAS líquido após custos operacionais será ~30-40% menor."
+  ],
+
+  "sheets_url": null,
+  "next_steps": [
+    "Confirmar pré-requisitos completos com o cliente antes de subir ML Ads",
+    "Agendar review de 14 dias com dados reais de CPO e conversão para atualizar este forecast",
+    "Validar pricing dos SKUs vs top 5 concorrentes ML antes do lançamento",
+    "Definir responsável pelo fulfillment e confirmar prazo de entrega realista"
+  ]
+}

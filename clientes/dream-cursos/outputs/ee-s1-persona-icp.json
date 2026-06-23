@@ -1,0 +1,475 @@
+{
+  "client_name": "Dream Cursos e Profissões",
+  "summary": "ICP principal B2C são dois perfis distintos: Carlos (34 anos, trabalhador que precisa de certificado para emprego) e Sandra (40 anos, adulta que não terminou o colégio e precisa do diploma EJA). ICP B2B são empresas do agro/transporte/indústria com carteira já existente. A objeção universal é medo de golpe — resolvida com prova concreta (GMB 4,6★, Diário Oficial, CNPJ visível). Mensagem recomendada: 'Você já sabe fazer. Falta só o papel pra provar.'",
+
+  "summary_headline": "Carlos (34, trabalhador bloqueado por falta de certificado) e Sandra (40, adulta sem diploma) são os 2 ICPs da Dream Cursos — ambos decidem em horas quando veem prova de que não é golpe",
+
+  "summary_highlights": [
+    {
+      "category": "posicao",
+      "label": "ICP B2C principal",
+      "value": "25-45 anos",
+      "subtext": "Trabalhadores de baixa renda com urgência de certificação",
+      "tone": "blue"
+    },
+    {
+      "category": "oportunidade",
+      "label": "WTP gap — Reciclagem",
+      "value": "+R$100/venda",
+      "subtext": "Teto premium R$350 vs. ticket atual R$200-250",
+      "tone": "green"
+    },
+    {
+      "category": "janela",
+      "label": "Ciclo de decisão",
+      "value": "Horas a 3 dias",
+      "subtext": "Decide rápido quando tem urgência de emprego e vê prova de legitimidade",
+      "tone": "yellow"
+    },
+    {
+      "category": "risco",
+      "label": "Objeção universal",
+      "value": "Medo de golpe",
+      "subtext": "100% dos leads passam por essa barreira antes de pagar",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "EJA — persona nova",
+      "value": "Sandra, 30-55 anos",
+      "subtext": "Diploma MEC em 15 dias — mercado nacional inexplorado em ads",
+      "tone": "green"
+    },
+    {
+      "category": "competicao",
+      "label": "Diferencial real",
+      "value": "16 anos + GMB 4,6★",
+      "subtext": "Nenhum concorrente local tem essa prova social pública",
+      "tone": "blue"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "A Dream tem o antídoto para a objeção de golpe — 16 anos de mercado, 142 avaliações 4,6★ no GMB, carteira B2B com Cargill e Petrobras — mas não usa esses ativos na jornada de compra de Carlos e Sandra."
+    },
+    {
+      "category": "ameaca",
+      "text": "O leakage crítico acontece na Consideração→Decisão: a persona passa 1-3 dias buscando provas de legitimidade dispersas em GMB, Instagram e vídeos de WhatsApp — sem LP que concentre tudo. Se não fecha no D+0, some para sempre."
+    },
+    {
+      "category": "contexto",
+      "text": "Sandra (EJA) é um ICP distinto de Carlos: ciclo de decisão mais longo, barreira emocional de vergonha, e gatilho diferente (promoção/exigência de diploma). Precisa de mensagem e LP separados."
+    },
+    {
+      "category": "acao",
+      "text": "Mensagem recomendada para Carlos: 'Você já sabe fazer. Falta só o papel pra provar.' Para Sandra: 'Seu diploma no Diário Oficial em até 15 dias — porque nunca foi tarde.' Canais: Meta Ads segmentado por perfil + Google (palavras-chave de urgência)."
+    },
+    {
+      "category": "contexto",
+      "text": "Sazonalidade crítica: dias 20-25 sem vendas. Campanha deve concentrar budget na 1ª e 2ª quinzena. Follow-up de leads frios deve ser ativado quando o dinheiro cai (início do mês)."
+    }
+  ],
+
+  "icps": [
+    {
+      "icp_id": "b2c_carlos",
+      "icp_name": "O Trabalhador que precisa do papel",
+      "type": "b2c",
+      "demographics": {
+        "age_range": "25-45 anos (núcleo ~34)",
+        "income": "R$1.500-3.500/mês — depende de benefícios do governo",
+        "location": "Barreiras/BA e região (presencial) + Brasil inteiro (online)",
+        "education": "Ensino médio completo ou incompleto",
+        "occupation": "Operador de máquinas, motorista, trabalhador rural, operador de empilhadeira, autônomo",
+        "family": "Casado ou em união estável, com filhos"
+      },
+      "behavioral": {
+        "decision_style": "Individual — consulta esposa/mãe antes de gastar",
+        "research_channels": ["Google local", "Grupos de WhatsApp de trabalhadores", "Facebook local"],
+        "main_objection": "Medo de golpe — já ouviu de fraudes em cursos online",
+        "conversion_trigger": "Depoimento de conhecido que fez e foi contratado",
+        "purchase_frequency": "1x por ciclo de certificação (1-2 anos)",
+        "decision_cycle": "Horas a 2-3 dias — só decide quando tem dinheiro na conta"
+      },
+      "jtbd": {
+        "functional": "Quando meu empregador exige certificado para eu entrar na obra/empresa, quero conseguir o documento rapidamente e com validade reconhecida, para que eu não perca a vaga ou seja mandado embora por falta de documentação.",
+        "emotional": "Quer sentir que é competente e tem valor no mercado — que não é descartável e consegue sustentar a família mesmo sem diploma universitário.",
+        "social": "Quer ser visto pelo empregador e pela família como alguém qualificado, que se virou, que correu atrás."
+      },
+      "pains": [
+        "Perco a vaga se não tiver o certificado até sexta — urgência aguda, perda de renda iminente",
+        "Tenho medo de pagar e ser golpe — já ouvi falar de empresa falsa no mercado de cursos",
+        "Não entendo como funciona online — será que consigo fazer do celular?",
+        "Meu certificado venceu e não sabia que tinha prazo",
+        "O dinheiro tá curto agora — não sei se consigo pagar essa semana"
+      ],
+      "gains": [
+        "Ser contratado ou mantido no emprego — objetivo imediato e tangível",
+        "Poder trabalhar legalmente sem medo de fiscalização",
+        "Sentir que evoluiu profissionalmente — agora sou certificado",
+        "Resolver rápido sem burocracia",
+        "Ter prova de que a empresa é séria antes de pagar"
+      ]
+    },
+    {
+      "icp_id": "b2c_sandra",
+      "icp_name": "A adulta que parou de estudar e precisa do diploma agora",
+      "type": "b2c",
+      "product": "EJA",
+      "demographics": {
+        "age_range": "30-55 anos (núcleo ~40)",
+        "income": "R$1.200-2.500/mês",
+        "location": "Brasil inteiro (100% online)",
+        "education": "Ensino fundamental completo ou ensino médio incompleto",
+        "occupation": "Comércio, serviços, indústria leve, autônoma, doméstica, auxiliar administrativo",
+        "family": "Casada ou separada, com filhos adolescentes ou adultos"
+      },
+      "behavioral": {
+        "decision_style": "Consulta filhos adultos ou marido — ciclo mais lento que Carlos",
+        "research_channels": ["YouTube (busca por dúvidas sobre EJA)", "Google (validade do diploma)", "Facebook (grupos de educação adulta)"],
+        "main_objection": "Vergonha de admitir que não terminou + desconfiança de que diploma em 15 dias seja golpe",
+        "conversion_trigger": "Saber que o diploma é publicado no Diário Oficial do Estado — prova concreta de legitimidade",
+        "purchase_frequency": "Compra única — mas indica muito se experiência for positiva",
+        "decision_cycle": "2-5 dias — precisa de mais confiança antes de pagar"
+      },
+      "jtbd": {
+        "functional": "Quando preciso do diploma de ensino médio para conseguir a promoção, fazer outro curso ou atender exigência do novo emprego, quero concluir meus estudos rapidamente sem precisar voltar para a escola, para que eu consiga avançar sem abrir mão do trabalho e da família.",
+        "emotional": "Quer se sentir capaz e redimida — provar para si mesma que não é menos que os outros por ter parado. Esse diploma fecha uma ferida antiga.",
+        "social": "Quer ser vista pelos filhos, marido e colegas como alguém que não desistiu. 'Minha mãe terminou o colégio' é a frase que ela quer ouvir."
+      },
+      "pains": [
+        "Tenho vergonha de contar que não terminei o colégio — às vezes finjo que terminei",
+        "Tenho medo de que em 15 dias não seja diploma de verdade — já cai em coisa parecida antes",
+        "Não tenho tempo para estudar — trabalho o dia todo e cuido da casa à noite",
+        "E se eu não conseguir? Faz tempo que não estudo e tenho dificuldade em português/matemática",
+        "Onde esse diploma vai ser aceito? Não quero passar vergonha na empresa"
+      ],
+      "gains": [
+        "Ter o diploma nas mãos — objeto físico que resolve o problema e pode mostrar para o empregador",
+        "Sentir que fechou esse capítulo — alívio emocional de uma conta pendente há anos",
+        "Poder fazer cursos profissionalizantes que exigem ensino médio",
+        "Conseguir a promoção ou vaga que estava bloqueada",
+        "Ser exemplo para os filhos — se eu consegui, você também consegue"
+      ]
+    },
+    {
+      "icp_id": "b2b_rh",
+      "icp_name": "RH/Segurança que precisa de documentação rápida",
+      "type": "b2b",
+      "demographics": {
+        "company_sector": "Agronegócio, transporte rodoviário, indústria, construção civil, logística",
+        "company_size": "50-5.000 funcionários",
+        "location": "Oeste Baiano, Mato Grosso, regiões agrícolas do Centro-Oeste e Norte",
+        "real_examples": ["Cargill", "Petrobras", "Vale do Rio Doce", "Caterpillar", "Andrade Gutierrez", "Coca-Cola"]
+      },
+      "decision_maker": {
+        "role": "Analista/Coordenador de RH, Técnico de Segurança do Trabalho (SESMT), Gerente de Operações",
+        "pain": "Auditoria chegando, exigência do MTE, funcionário sem NR válida",
+        "decision_style": "Comitê informal (RH + jurídico + operações)"
+      },
+      "jtbd": {
+        "functional": "Quando tenho uma turma de operadores sem certificação válida e auditoria se aproximando, quero contratar treinamento com documentação completa e ágil, para que não leve multa e não pare a operação.",
+        "emotional": "Quer se sentir protegido profissionalmente — tomou a decisão certa, a empresa não vai questionar.",
+        "social": "Quer ser visto internamente como o responsável que resolveu o problema antes de virar crise."
+      }
+    }
+  ],
+
+  "personas": [
+    {
+      "persona_id": "carlos",
+      "name": "Carlos Eduardo",
+      "icp_ref": "b2c_carlos",
+      "age": "34 anos",
+      "photo_description": "Homem de 33-37 anos. Expressão séria mas aberta. Vestindo capacete de obra ou camisa de trabalho, com maquinário ou campo ao fundo. Celular na mão — é o canal de tudo.",
+      "story": "Carlos trabalha como auxiliar de operador de retroescavadeira numa fazenda do Oeste Baiano. Ele já sabe operar a máquina — aprendeu na prática, com o pai. Mas a fazenda nova exige certificado. Ele ouviu falar de cursos online e achou estranho: como vai aprender a operar máquina pela internet? Então percebeu que já sabe operar — só precisa do papel. Mas tem medo de pagar e ser golpe. Procurou no Google, viu a Dream Cursos, foi no perfil, leu as avaliações do Google Maps, viu os vídeos de alunos que postaram emprego novo. Aí entrou no WhatsApp. A pergunta foi direta: o certificado é reconhecido? Quanto tempo demora?",
+      "quote": "Já sei fazer o serviço faz anos. Só falta o papel pra poder entrar na empresa. Mas esses cursos online, né… é muita gente golpeando. Quero ver prova de que é sério antes de passar o Pix."
+    },
+    {
+      "persona_id": "sandra",
+      "name": "Sandra Aparecida",
+      "icp_ref": "b2c_sandra",
+      "age": "43 anos",
+      "photo_description": "Mulher de 40-46 anos. Expressão determinada mas tensa. Cabelo preso, roupa simples de trabalho (uniforme de comércio ou roupa casual de casa). Segurando o celular com as duas mãos — expressão de quem está lendo algo importante e tomando uma decisão.",
+      "story": "Sandra trabalha há 20 anos no mesmo mercado. Sempre foi esforçada, chegou a supervisora de caixa — mas o gerente novo exige ensino médio para oficializar o cargo. Ela parou no segundo ano, aos 17, quando engravidou. Nunca voltou. Já tentou o EJA presencial duas vezes: a primeira desistiu porque o horário colidia com o trabalho, a segunda a escola fechou durante a pandemia. Quando uma colega contou que fez um EJA online em 12 dias e o diploma saiu no Diário Oficial, Sandra desconfiou. Pesquisou no Google, achou a Dream Cursos, ficou olhando as avaliações por dois dias. Aí mandou mensagem no WhatsApp: o diploma é real mesmo?",
+      "quote": "Tenho vergonha de falar que não terminei o colégio. Minha filha já fez faculdade e eu ainda tô sem o ensino médio. Se esse diploma for de verdade, eu faço. Mas já me enganaram antes com essas coisas de curso online."
+    }
+  ],
+
+  "where_to_find": {
+    "carlos": {
+      "digital_channels": [
+        "Grupos de WhatsApp de trabalhadores rurais e operadores ('Empregos em Barreiras', 'Vagas para operadores BA')",
+        "Facebook: grupos 'Empregos no Oeste Baiano', 'Vagas Barreiras e Região'",
+        "YouTube: buscas por 'como tirar certificado máquinas pesadas', 'curso NR online vale?'",
+        "Instagram: feed e stories com anúncio por interesse (agropecuária, construção) + geolocalização"
+      ],
+      "keywords": [
+        "curso operador máquinas barreiras",
+        "certificado NR online",
+        "curso trânsito ambulância como funciona",
+        "reciclagem maquinas pesadas barato",
+        "curso máquinas pesadas online válido"
+      ],
+      "communities": [
+        "Sindicatos de trabalhadores rurais e rodoviários",
+        "Grupos de WhatsApp de vagas de emprego regionais",
+        "OLX Empregos e Indeed (onde vê vagas que exigem certificado)"
+      ]
+    },
+    "sandra": {
+      "digital_channels": [
+        "YouTube: 'eja online rápido', 'como terminar ensino médio sendo adulto', 'diploma eja é válido'",
+        "Google: 'eja online reconhecido pelo mec', 'terminar ensino médio rápido', 'supletivo online 2026'",
+        "Facebook: grupos 'Mães que estudam', 'Educação de Adultos Brasil'",
+        "Instagram: conteúdo motivacional de educação adulta, reels 'nunca é tarde para estudar'"
+      ],
+      "keywords": [
+        "eja online em 15 dias é golpe",
+        "diploma ensino médio adulto reconhecido mec",
+        "supletivo online rápido e barato",
+        "como terminar o ensino médio sendo adulto trabalhador",
+        "eja diário oficial como funciona"
+      ]
+    }
+  },
+
+  "anti_personas": [
+    {
+      "profile_name": "O Caçador de Preço",
+      "description": "Entra no WhatsApp perguntando só o preço, sem contexto. Compara a Dream com o concorrente mais barato que achou. Quer desconto antes de entender o produto. Se não ganhar, some.",
+      "signals": [
+        "Primeira mensagem só com 'Quanto é o curso?'",
+        "Envia print de concorrente mais barato",
+        "Pede desconto antes de perguntar qualquer coisa sobre o produto",
+        "Some quando não há promoção ativa",
+        "Não responde perguntas de qualificação"
+      ],
+      "why_not": "Não valoriza validade do certificado nem reputação. Compra pelo preço mínimo e vai embora. Margem zero, custo de atendimento alto.",
+      "operational_rule": "Se perguntar só preço e não engajar ao receber a resposta, enviar tabela padrão e não priorizar follow-up. Não dar desconto sem qualificação prévia."
+    },
+    {
+      "profile_name": "O Curioso sem Urgência",
+      "description": "Pergunta sobre o curso 'para no futuro', sem data de emprego ou exigência concreta. Fica na conversa mas nunca fecha. Consome tempo de Micaele sem intenção real de compra no curto prazo.",
+      "signals": [
+        "'Tô só pesquisando'",
+        "'Quando eu precisar eu entro em contato'",
+        "Não responde 'pra quando você precisa?'",
+        "Pergunta tudo mas não menciona nenhuma vaga ou empresa exigindo",
+        "Retorna semanas depois como se fosse a primeira vez"
+      ],
+      "why_not": "Sem gatilho imediato, ciclo de decisão se estende indefinidamente. Baixo potencial de conversão no curto prazo.",
+      "operational_rule": "Perguntar na triagem: 'você tem alguma vaga ou empresa pedindo o certificado?' Se não → lista fria de reativação para quando a necessidade surgir. Não investir tempo de atendimento agora."
+    },
+    {
+      "profile_name": "O Reclamador Profissional",
+      "description": "Compra o curso mas gera atrito em cada etapa. Reclama do prazo, do formato da prova, da apostila. Pede reembolso sem justificativa objetiva. Testa os limites do processo.",
+      "signals": [
+        "Histórico de reclamação mencionado já na triagem",
+        "Pergunta 'e se eu não passar, devolve?' antes de comprar",
+        "Começa o curso e some, depois cobra certificado sem ter concluído",
+        "Tom agressivo ou impaciente na primeira mensagem",
+        "Exige condições especiais fora do padrão"
+      ],
+      "why_not": "Custo operacional alto, risco de reputação online, não é resolvido por nenhum ajuste de produto.",
+      "operational_rule": "Esclarecer o processo completo antes de fechar (prazo, etapas, critérios). Se fizer exigências fora do escopo, manter o padrão e não ceder."
+    }
+  ],
+
+  "anti_persona_master_rule": "Se o cliente não consegue responder 'pra quando você precisa e qual empresa está pedindo', não é hora de fechar — é hora de qualificar.",
+
+  "buyer_journey": {
+    "persona_ref": "carlos",
+    "stages": [
+      {
+        "stage": "Gatilho",
+        "trigger": "Empregador exige certificado OR certificado venceu OR viu vaga com requisito",
+        "mental_state": "Urgência + ansiedade ('vou perder a oportunidade')",
+        "primary_channel": "Amigo, colega de trabalho, OLX Empregos",
+        "dominant_question": "Onde consigo esse certificado rápido?",
+        "dream_intervention": "Sem intervenção atual — depende de indicação orgânica",
+        "friction_today": "Empresa não aparece no momento do gatilho — não está presente onde Carlos busca vagas",
+        "duration_estimate": "Horas"
+      },
+      {
+        "stage": "Pesquisa",
+        "trigger": "Pesquisa no Google ou pergunta no grupo de WhatsApp",
+        "mental_state": "Dúvida + desconfiança ('tem muita gente golpeando')",
+        "primary_channel": "Google, grupos WhatsApp, Facebook local",
+        "dominant_question": "Esse curso é válido? É golpe? Quanto custa?",
+        "dream_intervention": "Aparecer no Google via GMB e SEO local; anúncios segmentados",
+        "friction_today": "Site não ranqueia bem para as palavras-chave de urgência; GMB existe mas não é ativado em anúncio",
+        "duration_estimate": "1-3 dias"
+      },
+      {
+        "stage": "Consideração",
+        "trigger": "Encontrou a Dream no Google Maps ou Instagram",
+        "mental_state": "Análise + medo de perder dinheiro",
+        "primary_channel": "Google Maps (avaliações), Instagram (depoimentos)",
+        "dominant_question": "Essa empresa é confiável? O certificado realmente funciona?",
+        "dream_intervention": "Avaliações GMB 4,6★, vídeos de alunos empregados",
+        "friction_today": "Esses ativos existem mas estão dispersos — Carlos tem que achar sozinho. Sem LP que concentre prova social + CNPJ + Diário Oficial + cases B2B",
+        "duration_estimate": "1-3 dias"
+      },
+      {
+        "stage": "Decisão",
+        "trigger": "Entra no WhatsApp — pergunta preço e prazo",
+        "mental_state": "Urgência voltando ('preciso resolver logo')",
+        "primary_channel": "WhatsApp",
+        "dominant_question": "Quanto é? Quando recebo? É seguro pagar?",
+        "dream_intervention": "Atendimento de Micaele — responde dúvidas, fecha contrato",
+        "friction_today": "Sem script padronizado de redução de objeção de golpe; se Carlos não fechar no D+0, não há follow-up",
+        "duration_estimate": "Horas a 1 dia"
+      },
+      {
+        "stage": "Pós-compra",
+        "trigger": "Pagou, recebeu acesso",
+        "mental_state": "Alívio + expectativa",
+        "primary_channel": "WhatsApp + plataforma de aulas",
+        "dominant_question": "Quando vou receber meu certificado?",
+        "dream_intervention": "Acompanhamento do progresso, emissão do certificado",
+        "friction_today": "Sem comunicação proativa de status — Carlos fica em dúvida se está tudo certo",
+        "duration_estimate": "1-15 dias"
+      },
+      {
+        "stage": "Recompra / Indicação",
+        "trigger": "Certificado vencendo (1-2 anos) OR amigo pedindo indicação",
+        "mental_state": "Neutro — não pensa nisso até urgência nova surgir",
+        "primary_channel": "WhatsApp / memória da experiência anterior",
+        "dominant_question": "Onde eu fiz aquele curso mesmo?",
+        "dream_intervention": "Sem banco de dados de vencimento — Dream não lembra de Carlos",
+        "friction_today": "Cliente não é reativado proativamente; indicação vem por acaso, não por sistema",
+        "duration_estimate": "Anual"
+      }
+    ],
+    "critical_leakage_point": "O maior vazamento é na transição Consideração→Decisão: Carlos passa 1-3 dias buscando provas de que a empresa é séria (avaliações, depoimentos), mas esses ativos estão dispersos (Google Maps, Instagram, vídeos soltos no WhatsApp) sem LP que concentre tudo. Quando entra no WhatsApp e não fecha no D+0, some para sempre — estima-se que 70%+ dos leads caem aqui por falta de follow-up."
+  },
+
+  "willingness_to_pay": [
+    {
+      "service": "Reciclagem de Máquinas",
+      "current_ticket_range": "R$200-250",
+      "perceived_fair_range": "R$200-300",
+      "premium_ceiling": "R$350 com prazo garantido + suporte WhatsApp pós-emissão",
+      "elasticity": "baixa — aceita pagar mais se certificado for entregue mais rápido que o praticado",
+      "pricing_lever": "Velocidade de entrega + garantia de validade"
+    },
+    {
+      "service": "Curso de Trânsito",
+      "current_ticket_range": "R$350",
+      "perceived_fair_range": "R$300-400",
+      "premium_ceiling": "R$500 com acompanhamento no processo Detran incluso",
+      "elasticity": "média — o processo Detran gera insegurança; quem resolve junto cobra mais",
+      "pricing_lever": "Bundle tudo incluso com suporte até aprovação no Detran"
+    },
+    {
+      "service": "EJA",
+      "current_ticket_range": "R$400",
+      "perceived_fair_range": "R$350-450",
+      "premium_ceiling": "R$600 com tutoria e prazo garantido de 10 dias",
+      "elasticity": "média — quem quer acelerar paga mais; adulto valoriza praticidade e certeza",
+      "pricing_lever": "Garantia de conclusão em 10-15 dias + suporte de dúvidas + publicação no Diário Oficial confirmada"
+    },
+    {
+      "service": "Máquinas Pesadas (com prática)",
+      "current_ticket_range": "R$300-800",
+      "perceived_fair_range": "R$400-600",
+      "premium_ceiling": "R$900 com laudo + prática estendida + fotos para portfólio",
+      "elasticity": "alta — quem precisa do emprego específico aceita pagar mais",
+      "pricing_lever": "Laudo incluso + certificado MTE + prática documentada"
+    }
+  ],
+
+  "objection_library": [
+    {
+      "objection": "É golpe?",
+      "subtext": "Já ouvi de alguém que pagou e não recebeu. Não quero ser idiota.",
+      "bad_response": "Não, não somos golpe! Somos sérios e confiáveis.",
+      "good_response": "Entendo — tem muita empresa falsa por aí mesmo. A gente tá no mercado há 16 anos, tem 142 avaliações no Google com 4,6 estrelas (manda link do GMB). Olha esse vídeo do [aluno] que fez o curso mês passado e já tá trabalhando. Aqui o CNPJ: 55.406.034/0001-72 — pode pesquisar agora.",
+      "when_to_use": "Primeira ou segunda mensagem; quando Carlos demorar a responder após receber o preço"
+    },
+    {
+      "objection": "O certificado é válido?",
+      "subtext": "Minha empresa vai rejeitar e eu perco o dinheiro.",
+      "bad_response": "Sim, é totalmente válido!",
+      "good_response": "O certificado é emitido conforme a NR específica e reconhecido pelo MTE. A Cargill aqui de Barreiras já treinou equipe com a gente — se precisar, posso te passar o contato do RH deles para confirmar.",
+      "when_to_use": "Qualquer momento em que Carlos ou Sandra perguntar sobre validade ou aceitação"
+    },
+    {
+      "objection": "Tá caro",
+      "subtext": "Não vejo por que pagar mais que o mínimo para resolver isso.",
+      "bad_response": "Temos o melhor preço do mercado! (ou dar desconto imediatamente)",
+      "good_response": "Entendo. Pra qual empresa você precisa? Tem empresa que aceita qualquer coisa, mas empresa grande rejeita certificado de qualquer lugar. Se for para empresa grande, vale a pena ter um que não vai ser questionado. Quer a gente ver se o seu caso precisa desse nível?",
+      "when_to_use": "Quando Carlos comparar com concorrente mais barato ou pedir desconto"
+    },
+    {
+      "objection": "Precisa vir até Barreiras?",
+      "subtext": "Moro longe e não tenho como pagar passagem + hospedagem além do curso.",
+      "bad_response": "Não precisa vir não!",
+      "good_response": "Depende do curso. Reciclagem, trânsito e EJA são 100% online — você faz do celular. Só máquinas pesadas com prática precisa vir aqui para um dia. A gente pode combinar uma data que você aproveite para fazer mais de um curso e economize a viagem.",
+      "when_to_use": "Quando mencionar que mora fora de Barreiras ou perguntar sobre presencialidade"
+    },
+    {
+      "objection": "Quanto tempo demora? Preciso urgente",
+      "subtext": "Se demorar mais que minha urgência aguenta, não adianta.",
+      "bad_response": "Depende, pode variar...",
+      "good_response": "Reciclagem: emite em 24h após completar as aulas. Trânsito: média 5-7 dias + Detran (a gente agenda). EJA: 10-15 dias e você tem o diploma. Qual curso e qual é o prazo da empresa?",
+      "when_to_use": "Sempre que mencionar urgência — transformar em qualificação de produto"
+    },
+    {
+      "objection": "E se eu não passar?",
+      "subtext": "Tenho medo de perder o dinheiro e não resolver meu problema.",
+      "bad_response": "Nosso curso é fácil, você vai passar!",
+      "good_response": "A gente acompanha você até passar. Se tiver dificuldade, tira dúvida no WhatsApp e você pode refazer. Não vamos te deixar no meio do caminho — nossos 142 alunos no Google podem confirmar isso.",
+      "when_to_use": "Quando demonstrar insegurança com a capacidade de completar"
+    },
+    {
+      "objection": "Diploma em 15 dias parece golpe (EJA)",
+      "subtext": "Já ouvi de EJA online que não vale nada.",
+      "bad_response": "Não, é real! Pode confiar!",
+      "good_response": "Entendo — tem muita coisa falsa por aí. O nosso diploma é publicado no Diário Oficial do Estado — você pode pesquisar pelo seu nome depois. É a mesma modalidade desde 1996 pela Lei 9.394. A diferença é que fazemos online em até 15 dias. Quer que eu mande um exemplo de como fica no Diário Oficial?",
+      "when_to_use": "Primeira ou segunda mensagem de Sandra sobre EJA"
+    }
+  ],
+
+  "key_messages": [
+    {
+      "type": "funcional",
+      "message": "Certificado válido em até 24h — do celular, sem sair de casa",
+      "rationale": "Resolve as 2 objeções mais frequentes (demora + presencialidade) numa frase. Específico e verificável.",
+      "context": "Headline do site, Google Ads (palavra-chave 'certificado rápido'), anúncios de performance"
+    },
+    {
+      "type": "emocional",
+      "message": "Você já sabe fazer. Falta só o papel pra provar.",
+      "rationale": "Fala diretamente com Carlos que opera há anos mas não tem o certificado — valida o conhecimento dele e reduz o ego de 'precisar estudar'. É a frase que ele diria para si mesmo.",
+      "context": "Instagram (feed + stories), remarketing, bio, landing page hero",
+      "recommended": true
+    },
+    {
+      "type": "social",
+      "message": "16 anos formando quem as grandes empresas do Brasil contratam",
+      "rationale": "Usa a carteira B2B (Cargill, Petrobras, Vale) como prova social que eleva o valor percebido e é o melhor antídoto contra a objeção de golpe.",
+      "context": "GMB, apresentação B2B, destaques do Instagram, cold outreach corporativo"
+    },
+    {
+      "type": "emocional_eja",
+      "message": "Seu diploma no Diário Oficial em até 15 dias — porque nunca foi tarde",
+      "rationale": "Une prova concreta (Diário Oficial = legitimidade) com acolhimento emocional ('nunca foi tarde' = sem julgamento). Responde objeção de golpe e valida Sandra emocionalmente ao mesmo tempo.",
+      "context": "Anúncios Meta segmentados para mulheres 30-55, headline LP de EJA, stories com depoimento de aluna"
+    }
+  ],
+
+  "key_insight": {
+    "headline": "Carlos e Sandra não precisam ser convencidos a comprar — precisam ser convencidos de que não é golpe",
+    "context": "A Dream Cursos já tem o produto certo, o preço certo e a reputação certa. O que trava a conversão não é falta de desejo — é falta de prova de legitimidade no momento certo da jornada. Carlos passa 1-3 dias procurando essa prova dispersa em GMB, Instagram e vídeos de WhatsApp. Sandra demora 2-5 dias fazendo o mesmo. Nenhum dos dois encontra tudo num só lugar.",
+    "numbered_reasons": [
+      "O GMB com 4,6★ e 142 avaliações existe mas não está integrado na LP nem nos anúncios — o lead tem que achar sozinho.",
+      "A carteira B2B com Cargill, Petrobras e Vale é o argumento de legitimidade mais poderoso da Dream — e não é usado em nenhuma comunicação B2C.",
+      "O Diário Oficial (para EJA) é a prova definitiva que Sandra busca — e não está em lugar nenhum da comunicação atual."
+    ],
+    "discussion_anchor": "Se a Dream Cursos concentrasse suas 142 avaliações + carteira B2B + Diário Oficial numa LP de 1 página por produto, quantos dos 270 leads que somem por mês fechariam sem precisar de follow-up?"
+  }
+}

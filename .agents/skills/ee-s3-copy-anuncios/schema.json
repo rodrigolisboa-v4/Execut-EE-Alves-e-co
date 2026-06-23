@@ -1,0 +1,261 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Copy de Anúncios",
+  "description": "Output estruturado de copy de anúncios: variações por fase de funil e plataforma, com limites de caracteres.",
+  "type": "object",
+  "required": [
+    "summary",
+    "funnel_stages",
+    "copy_rules_applied",
+    "total_variations"
+  ],
+  "properties": {
+    "funnel_stages": {
+      "type": "array",
+      "description": "Fases do funil com variações de copy por plataforma.",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "objective",
+          "tone",
+          "platforms"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "topo_de_funil",
+              "meio_de_funil",
+              "fundo_de_funil",
+              "remarketing"
+            ],
+            "description": "Fase do funil"
+          },
+          "objective": {
+            "type": "string",
+            "description": "Objetivo da fase"
+          },
+          "tone": {
+            "type": "string",
+            "description": "Tom recomendado para esta fase"
+          },
+          "platforms": {
+            "type": "array",
+            "description": "Plataformas de mídia com variações.",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "variations"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "meta_ads",
+                    "google_ads"
+                  ],
+                  "description": "Plataforma de mídia"
+                },
+                "variations": {
+                  "type": "array",
+                  "description": "Variações de copy para esta plataforma.",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "type"
+                    ],
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Tipo de variação (text_primary, responsive_search, etc.)"
+                      },
+                      "text": {
+                        "type": "string",
+                        "description": "Texto principal do anúncio"
+                      },
+                      "headline": {
+                        "type": "string",
+                        "description": "Título do anúncio"
+                      },
+                      "description": {
+                        "type": "string",
+                        "description": "Descrição do anúncio"
+                      },
+                      "cta": {
+                        "type": "string",
+                        "description": "Call-to-action do botão"
+                      },
+                      "headlines": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Títulos para Google Ads responsivo"
+                      },
+                      "descriptions": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Descrições para Google Ads responsivo"
+                      },
+                      "char_count": {
+                        "type": "object",
+                        "description": "Contagem de caracteres por campo",
+                        "properties": {
+                          "text": {
+                            "type": "integer"
+                          },
+                          "headline": {
+                            "type": "integer"
+                          },
+                          "description": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "copy_rules_applied": {
+      "type": "array",
+      "description": "5 regras de copy aplicadas neste conjunto.",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 5
+    },
+    "total_variations": {
+      "type": "integer",
+      "description": "Total de variações geradas.",
+      "minimum": 30
+    },
+    "sheets_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL da planilha Google Sheets exportada"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Resumo de 1-2 frases da copy de anúncios. Inclui número de variações geradas e principais ganchos usados."
+    },
+    "summary_headline": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "Manchete em 1 linha com o veredito desta skill (hero do resumo executivo no portal). Ver shared-templates/PADRAO-OUTPUT.md"
+    },
+    "summary_highlights": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 8,
+      "description": "KPIs visuais categorizados para o resumo executivo. Cada item: {category, label, value, subtext, tone}. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "label",
+          "value"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "posicao",
+              "competicao",
+              "janela",
+              "maturidade",
+              "oportunidade",
+              "risco"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "value": {
+            "type": "string"
+          },
+          "subtext": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "tone": {
+            "type": "string",
+            "enum": [
+              "green",
+              "yellow",
+              "red",
+              "blue",
+              "gray"
+            ]
+          }
+        }
+      }
+    },
+    "summary_key_findings": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "description": "Achados categorizados por intenção (vantagem/contexto/ameaça/ação). Pelo menos 3 dos 4 tipos cobertos. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "text"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "vantagem",
+              "contexto",
+              "ameaca",
+              "acao"
+            ]
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "key_insight": {
+      "type": "object",
+      "description": "Ponto de alavancagem desta skill — o bloco que merece destaque visual para conversa com o stakeholder. Ver shared-templates/PADRAO-OUTPUT.md.",
+      "properties": {
+        "headline": {
+          "type": "string",
+          "description": "Frase-manchete do ponto (pode virar quote destacada no renderer)"
+        },
+        "context": {
+          "type": "string",
+          "description": "Contexto em 2-3 linhas explicando o cenário"
+        },
+        "numbered_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Razões numeradas (renderer vira 3 cards numerados)"
+        },
+        "discussion_anchor": {
+          "type": "string",
+          "description": "Por que este é o ponto para stakeholder decidir/validar"
+        }
+      }
+    },
+    "honesty_alert": {
+      "type": "string",
+      "description": "Alerta se a análise revelou fragilidade real do cliente (sem diferencial claro, premissa contraditória, etc.). Nunca omitir se justificado. Ver shared-templates/PADRAO-OUTPUT.md."
+    }
+  }
+}

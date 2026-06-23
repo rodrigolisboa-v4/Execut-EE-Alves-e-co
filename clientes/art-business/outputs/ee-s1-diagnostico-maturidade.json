@@ -1,0 +1,345 @@
+{
+  "_meta": {
+    "version": 2,
+    "frente": "B2C — e-commerce e marketplace",
+    "note": "Reprocessado em 2026-05-24. V1 (2026-05-08) era focado em frente B2B. Este output avalia maturidade para a frente B2C: Mercado Livre, TikTok Shop, Instagram e tráfego pago para consumidora final (Persona Renata)."
+  },
+
+  "client_name": "Art Business",
+  "skill": "ee-s1-diagnostico-maturidade",
+  "generated_at": "2026-05-24",
+  "data_source": "manual",
+
+  "summary": "Art Business tem maturidade digital B2C de 6/100 (Crítico) — 36 pontos abaixo do benchmark de e-commerce de cosméticos. Empresa tem produto premium e diferencial real (distribuidora autorizada Henkel), mas zero infraestrutura B2C: sem loja ML, sem criativos, sem pixel, sem CRM pós-venda. Toda demanda da Persona Renata vaza 100% hoje.",
+
+  "summary_headline": "Art Business: 6/100 em maturidade B2C — loja no ML inexistente, criativos zerados e nenhuma infraestrutura para capturar a Persona Renata que já está comprando cosméticos premium online.",
+
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Score Geral B2C",
+      "value": "6/100",
+      "subtext": "Crítico — benchmark e-commerce cosméticos é 42/100",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Leakage B2C atual",
+      "value": "100%",
+      "subtext": "Toda Renata que busca Igora Royal no ML não encontra a Art Business",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Busca ML (estimado)",
+      "value": "50k+/mês",
+      "subtext": "Pesquisas por Igora Royal no ML sem distribuidora autorizada posicionada [E]",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "Gap vs benchmark",
+      "value": "-36 pts",
+      "subtext": "Todos os 5 pilares em nível Crítico para B2C",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Janela de entrada ML",
+      "value": "6–12 meses",
+      "subtext": "Nenhum distribuidor autorizado Henkel posicionado no ML hoje [E]",
+      "tone": "blue"
+    },
+    {
+      "category": "risco",
+      "label": "Risco de canibalização",
+      "value": "Alto",
+      "subtext": "80% do faturamento em 1 cliente B2B — B2C deve ter política de canal antes de escalar",
+      "tone": "yellow"
+    }
+  ],
+
+  "summary_key_findings": [
+    {
+      "category": "vantagem",
+      "text": "Autorização oficial Henkel em Palmas/TO é ativo intransferível — nenhum vendedor informal no ML pode colocar 'distribuidor autorizado' na listagem. É o diferencial que justifica preço premium e constrói confiança com a Persona Renata (medo de falsificação = dor #1)."
+    },
+    {
+      "category": "contexto",
+      "text": "A Art Business tem produto, preço e diferencial real — falta apenas o canal. Abrir a loja ML com 3–5 SKUs bem listados ativa um canal que nunca existiu, sem capex e sem depender de mídia paga no início."
+    },
+    {
+      "category": "ameaca",
+      "text": "Criativos zerados para B2C: sem fotos de produto com fundo branco, sem vídeos before/after, sem UGC — inviabiliza ML, TikTok Shop e Instagram simultaneamente. É o gargalo criativo mais urgente do stack B2C."
+    },
+    {
+      "category": "ameaca",
+      "text": "80% do faturamento concentrado em 1 cliente B2B. Qualquer ação B2C que não tenha política de canal definida (preço ML vs preço televendas) pode destruir a confiança do principal cliente. A política de canal é pré-requisito absoluto."
+    },
+    {
+      "category": "acao",
+      "text": "Sequência B2C antes de investir em mídia: (1) política de canal B2B×B2C → (2) loja ML + 3 SKUs + fotos → (3) WhatsApp Business com script de consultoria de tom → (4) 3 vídeos before/after TikTok/Instagram → (5) pixel Meta + primeiras campanhas."
+    }
+  ],
+
+  "executive_summary": "A Art Business tem score de maturidade digital B2C de 6/100 (Crítico) — 36 pontos abaixo do benchmark de e-commerce de cosméticos no Brasil (42/100). O número captura uma realidade objetiva: a empresa tem produto, preço e um diferencial raro (distribuidora autorizada Henkel em Palmas/TO), mas zero infraestrutura para vender B2C. Enquanto a Renata busca 'Igora Royal comprar online' no Mercado Livre, encontra apenas revendedores informais sem garantia de autenticidade — e a Art Business simplesmente não aparece. Cada mês sem loja ML é receita B2C que vai para informalidade.\n\nOs dois maiores gaps que custam resultado agora: (1) Ausência total de presença marketplace — sem loja no ML, sem TikTok Shop, sem Instagram com link de compra. Não há como a Persona Renata encontrar ou comprar da Art Business no digital, independente de orçamento em mídia. Isso não é falta de tráfego — é falta de destino. (2) Zero criativos B2C — sem fotos profissionais de produto, sem vídeos before/after, sem UGC. Para B2C de cosméticos premium, o criativo é o produto. Sem imagens de qualidade, ML rebaixa a listagem, TikTok Shop não converte e Instagram não existe. Investir em mídia paga antes de ter criativos seria repetir o erro das 'tentativas amadoras anteriores com baixíssimo ROI' já documentadas no briefing.\n\nDois pontos fortes que precisam ser acelerados imediatamente: (1) Consultoria de tom informal existe há 3 anos — Igor sabe ajudar Renata a escolher o tom certo pelo WhatsApp. Isso é uma vantagem competitiva que nenhum e-commerce de cosméticos nacional oferece e pode ser ativada a custo zero. (2) Tração B2B de R$230k/mês confirma que os produtos vendem e que há demanda real na região — a base de clientes B2B (salões, lojistas) pode gerar as primeiras avaliações e fotos de resultado para alimentar o canal B2C.",
+
+  "pillar_scores": [
+    {
+      "pillar": "midia_paga",
+      "score": 8,
+      "classification": "critical",
+      "estimated": true,
+      "highlight": "Zero contas Meta/Google/TikTok configuradas para B2C. Sem pixel em nenhum ponto de contato. Zero ML Ads. Tentativas amadoras anteriores sem estrutura documentadas no briefing.",
+      "details": {
+        "strengths": ["Budget de R$5k/mês disponível e aprovado para quando a estrutura estiver pronta"],
+        "weaknesses": [
+          "Sem conta Meta Business Manager criada",
+          "Sem conta Google Ads criada",
+          "Sem TikTok Business Center criada",
+          "Sem pixel instalado em nenhum canal",
+          "Sem ML Ads configurado",
+          "Sem histórico de campanhas para lookalike ou remarketing"
+        ],
+        "metrics": {
+          "campanhas_ativas": 0,
+          "pixel_instalado": false,
+          "budget_mensal_atual": "R$0",
+          "budget_mensal_planejado": "R$5.000",
+          "nota": "Todos os dados estimados [E] — zero histórico V4MOS"
+        }
+      }
+    },
+    {
+      "pillar": "criativos",
+      "score": 5,
+      "classification": "critical",
+      "estimated": true,
+      "highlight": "Zero criativos B2C produzidos. Sem fotos de produto com fundo branco, sem vídeos before/after, sem UGC. Identidade visual inexistente. Para B2C de cosméticos, criativo é o produto — este é o gargalo crítico.",
+      "details": {
+        "strengths": [
+          "Igor tem acesso a produtos premium (Igora Royal, Joico) para fotografar",
+          "Base de clientes B2B (salões) pode fornecer before/after reais para UGC"
+        ],
+        "weaknesses": [
+          "Zero fotos de produto com qualidade e-commerce (fundo branco, ângulos múltiplos)",
+          "Zero vídeos before/after capilares para TikTok/Instagram/Reels",
+          "Sem identidade visual — construída do zero na S3",
+          "Sem UGC de clientes satisfeitos",
+          "Nenhum formato de criativo para ML (imagem hero + gallery)"
+        ],
+        "metrics": {
+          "criativos_ativos": 0,
+          "formatos_produzidos": [],
+          "ugc_disponivel": false,
+          "nota": "Todos os dados estimados [E]"
+        }
+      }
+    },
+    {
+      "pillar": "cro",
+      "score": 6,
+      "classification": "critical",
+      "estimated": true,
+      "highlight": "Sem loja ML, sem TikTok Shop, sem site, sem LP. O único ponto de conversão é WhatsApp pessoal (não Business) com 0% de estrutura. Para B2C, CRO começa com a listagem no marketplace — e ela não existe.",
+      "details": {
+        "strengths": [
+          "WhatsApp já é usado para conversão — base para estruturar WhatsApp Business com script",
+          "Consultoria de tom informal tem alta taxa de fechamento [E] — potencial enorme se estruturado"
+        ],
+        "weaknesses": [
+          "Sem loja Mercado Livre (canal prioritário B2C)",
+          "Sem TikTok Shop (canal de maior crescimento em cosméticos no Brasil)",
+          "Sem site ou landing page B2C",
+          "Sem GA4 ou pixel para medir conversão",
+          "WhatsApp pessoal — sem saudação, catálogo ou script",
+          "Sem reviews/avaliações públicas para prova social"
+        ],
+        "metrics": {
+          "loja_ml": false,
+          "tiktok_shop": false,
+          "site_lp": false,
+          "whatsapp_business": false,
+          "taxa_conversao": null,
+          "reviews_publicos": 0,
+          "nota": "Todos os dados estimados [E] — sem GA4"
+        }
+      }
+    },
+    {
+      "pillar": "crm",
+      "score": 5,
+      "classification": "critical",
+      "estimated": true,
+      "highlight": "Sem CRM para B2C pós-venda. No contexto B2C, CRM é a régua de recompra: lembrar Renata da tintura quando a raiz crescer (6–8 semanas) e coletar avaliação no ML. Nenhum desses fluxos existe.",
+      "details": {
+        "strengths": [
+          "Igor já faz pós-venda consultivo informalmente — existe o comportamento, falta a ferramenta"
+        ],
+        "weaknesses": [
+          "Sem CRM configurado para B2C",
+          "Sem régua de recompra (ciclo capilar ~6-8 semanas = oportunidade de lembrete)",
+          "Sem automação de coleta de reviews pós-entrega no ML",
+          "Sem segmentação por produto comprado (Igora vs Joico vs Cadivel)",
+          "Sem histórico de compra B2C para cross-sell/upsell"
+        ],
+        "metrics": {
+          "crm_ativo": false,
+          "regua_recompra": false,
+          "coleta_reviews_automatica": false,
+          "nota": "Todos os dados estimados [E]"
+        }
+      }
+    },
+    {
+      "pillar": "seo",
+      "score": 5,
+      "classification": "critical",
+      "estimated": true,
+      "highlight": "Para B2C, SEO inclui marketplace SEO (otimização de listagem ML) + social search (Instagram/TikTok) + Google. Nenhum dos três existe. Invisibilidade total para Renata em todos os canais de descoberta.",
+      "details": {
+        "strengths": [
+          "Domínio 'artbusiness' pode ser registrado sem concorrência — ativo futuro"
+        ],
+        "weaknesses": [
+          "Sem listagem no ML — zero marketplace SEO",
+          "Sem perfil Instagram — sem social search",
+          "Sem TikTok — sem descoberta orgânica via vídeo",
+          "Sem site — sem Google orgânico",
+          "Sem GMB relevante para B2C (modelo é nacional, não local)"
+        ],
+        "metrics": {
+          "ml_listings": 0,
+          "instagram_seguidores": 0,
+          "tiktok_seguidores": 0,
+          "google_posicoes": 0,
+          "nota": "Todos os dados estimados [E]"
+        }
+      }
+    }
+  ],
+
+  "overall_score": 6,
+  "overall_classification": "critical",
+  "_score_formula": "(8×0.25) + (5×0.20) + (6×0.25) + (5×0.15) + (5×0.15) = 2.0 + 1.0 + 1.5 + 0.75 + 0.75 = 6/100",
+
+  "sector_benchmark": {
+    "sector": "Saúde/Beleza — E-commerce B2C (cosméticos profissionais)",
+    "sector_average": 42,
+    "comparison": "significantly_below",
+    "pillar_comparison": [
+      {
+        "pillar": "midia_paga",
+        "client_score": 8,
+        "sector_average": 38,
+        "gap": -30,
+        "position": "critical_gap"
+      },
+      {
+        "pillar": "criativos",
+        "client_score": 5,
+        "sector_average": 40,
+        "gap": -35,
+        "position": "critical_gap"
+      },
+      {
+        "pillar": "cro",
+        "client_score": 6,
+        "sector_average": 35,
+        "gap": -29,
+        "position": "critical_gap"
+      },
+      {
+        "pillar": "crm",
+        "client_score": 5,
+        "sector_average": 30,
+        "gap": -25,
+        "position": "critical_gap"
+      },
+      {
+        "pillar": "seo",
+        "client_score": 5,
+        "sector_average": 35,
+        "gap": -30,
+        "position": "critical_gap"
+      }
+    ],
+    "key_insight": "No segmento de cosméticos B2C online, mesmo pequenos vendedores do ML têm score de Criativos ~35/100 (fotos razoáveis de produto, 1-2 reviews). A Art Business está 30 pontos abaixo neste pilar — o mais decisivo para conversão em marketplace. A boa notícia: o gap de Criativos é o mais rápido de fechar (3-5 dias com sessão fotográfica + 3 vídeos before/after)."
+  },
+
+  "priorities": [
+    {
+      "rank": 1,
+      "action": "Definir política de canal B2B×B2C antes de qualquer ação digital",
+      "rationale": "Com 80% do faturamento em 1 cliente B2B, abrir ML sem regra de preço pode destruir a confiança do principal cliente. A política define: preço ML = preço tabela B2B ou com acréscimo de X%; produtos que entram no ML vs os que ficam exclusivos B2B. Sem isso, toda ação B2C é um risco existencial.",
+      "effort": "low",
+      "pillar": "cro",
+      "dependencies": []
+    },
+    {
+      "rank": 2,
+      "action": "Abrir loja Mercado Livre + listar 3–5 SKUs com fotos e copy otimizados",
+      "rationale": "ML é o canal com mais compradores de cosméticos premium no Norte/Nordeste (50k+ buscas/mês estimadas para Igora Royal [E]) e nenhum distribuidor autorizado Henkel está posicionado. Primeiro SKU a listar: Igora Royal Creme Coloração (mais buscado). Inclui título com palavra-chave, bullet points de benefício, foto hero fundo branco, indicação 'Distribuidor Autorizado Henkel'.",
+      "effort": "medium",
+      "pillar": "cro",
+      "dependencies": ["Política de canal (rank 1)", "Fotos de produto mínimas (pelo menos hero + ângulo lateral)"]
+    },
+    {
+      "rank": 3,
+      "action": "Configurar WhatsApp Business com script de consultoria de tom + catálogo básico",
+      "rationale": "A consultoria de tom já existe informalmente há 3 anos e é o maior diferencial competitivo vs ML e Beleza na Web — nenhum concorrente faz isso. Estruturar com: mensagem de saudação ('Oi! Sou da Art Business, distribuidora autorizada Henkel. Me conta: você quer cobrir o branco, iluminar ou mudar a cor?'), catálogo dos 5 SKUs principais, resposta rápida para dúvidas de tom. Custo: zero.",
+      "effort": "low",
+      "pillar": "crm",
+      "dependencies": ["Política de canal (rank 1)"]
+    },
+    {
+      "rank": 4,
+      "action": "Produzir 3 vídeos before/after capilares para TikTok + Instagram Reels",
+      "rationale": "Conteúdo before/after capilar é o formato com maior virabilidade orgânica no TikTok/Instagram em cosméticos — CAC potencial zero se viralizar. A Art Business tem acesso a clientes de salões (B2B) que usam Igora Royal e podem aparecer nos vídeos. 3 vídeos = base para TikTok Shop, Instagram e ML (thumbnail dos produtos). Formato: 15-30s, antes/depois do tratamento, voz do Igor ou legenda sobre o tom aplicado.",
+      "effort": "low",
+      "pillar": "criativos",
+      "dependencies": ["Instagram básico criado (rank 5 implícito)", "Autorização do cliente do salão para gravar"]
+    },
+    {
+      "rank": 5,
+      "action": "Criar Instagram básico (bio + primeiros 3 posts) + TikTok Shop",
+      "rationale": "Instagram é destino de tráfego para anúncios Meta Ads futuros e canal de prova social para ML (comprador pesquisa a marca antes de comprar). TikTok Shop permite compra dentro do vídeo — elimina o atrito de redirecionar para ML. Ambos podem ser criados em 1 dia e alimentados com os vídeos before/after do rank 4.",
+      "effort": "low",
+      "pillar": "seo",
+      "dependencies": ["3 vídeos before/after (rank 4) para ter conteúdo inicial"]
+    },
+    {
+      "rank": 6,
+      "action": "Instalar pixel Meta + rodar primeiras campanhas com criativo before/after",
+      "rationale": "Com loja ML, WhatsApp Business e 3 vídeos prontos, o pixel tem destino e o criativo tem conteúdo. Budget inicial sugerido: R$2.000/mês (de R$5k disponíveis) em Meta Ads, objetivo Conversão para ML, segmentação: mulheres 25-45 anos, interesses em cabelo/beleza, Norte/Nordeste. CPA meta: R$25-40/pedido ML.",
+      "effort": "medium",
+      "pillar": "midia_paga",
+      "dependencies": ["Loja ML ativa (rank 2)", "Instagram criado (rank 5)", "Pixel instalado na LP ou via ML pixel (se disponível)"]
+    },
+    {
+      "rank": 7,
+      "action": "Implementar CRM Kommo com régua de recompra B2C (ciclo 6–8 semanas)",
+      "rationale": "Tintura capilar tem ciclo natural de recompra de 6-8 semanas (raiz cresce). Uma automação simples: pós-compra no ML → tag no Kommo → disparo no WhatsApp em D+45 ('Oi Renata! Seu Igora Royal deve estar chegando no fim. Quer renovar?'). Potencial de LTV: de 1 compra para 6-8 compras/ano sem CAC adicional.",
+      "effort": "medium",
+      "pillar": "crm",
+      "dependencies": ["WhatsApp Business configurado (rank 3)", "Primeiras vendas ML para ter base de dados (rank 2)"]
+    }
+  ],
+
+  "key_insight": {
+    "headline": "Loja ML inexistente + zero criativos = 100% das Renatas que buscam Igora Royal compram de vendedores sem autorização Henkel.",
+    "context": "A Art Business tem o produto mais buscado (Igora Royal), o diferencial mais raro (distribuidora autorizada Henkel) e o consultivo que nenhum e-commerce oferece — e está completamente ausente do canal onde Renata compra. Não é problema de mídia, não é problema de preço: é ausência de presença. Cada semana sem loja ML é demanda que vai para informalidade ou para Beleza na Web.",
+    "numbered_reasons": [
+      "(1) No ML, Renata filtra por 'Igora Royal' e encontra apenas revendedores sem certificação — a tag 'Distribuidor Autorizado Henkel' na listagem da Art Business seria o único resultado com essa credencial em toda a plataforma para a região Norte",
+      "(2) Criativos são o segundo bloqueio sistêmico: sem fotos profissionais de produto não há listagem ML competitiva, sem vídeos before/after não há TikTok Shop, sem nenhum dos dois não há Instagram. Os três canais B2C dependem de criativos mínimos para existir",
+      "(3) ROI de destravar: loja ML com 3 SKUs + 3 vídeos before/after = R$0 de custo (além de tempo) e abre canal que nunca existiu. Com ticket médio B2C de ~R$80-120 [E] e 50+ pedidos/mês [E], o upside de curto prazo é R$4k-6k/mês adicionais sem investimento em mídia"
+    ],
+    "discussion_anchor": "A pergunta para Igor não é 'quanto investir em mídia' — é 'quando abrir a loja no ML'. Cada semana de atraso é outra semana de concorrentes sem autorização Henkel acumulando reviews e posição no algoritmo do ML. A janela de ser o primeiro distribuidor autorizado posicionado é agora."
+  },
+
+  "honesty_alert": "A Art Business tem zero histórico B2C — todas as projeções de volume (50k buscas ML, ticket R$80-120, 50 pedidos/mês) são estimativas [E] sem dados reais de demanda comprovada. O diagnóstico v1 (B2B) identificou 80% do faturamento em 1 único cliente como risco existencial — qualquer canibalização desse cliente ao abrir B2C pode ser catastrófica. A política de canal B2B×B2C não é opcional: é o primeiro passo antes de qualquer ação digital.",
+
+  "v1_reference": {
+    "note": "Diagnóstico v1 (2026-05-08, foco B2B) identificava CRM como bloqueador sistêmico principal. No contexto B2C, o bloqueador muda: a ausência de presença marketplace (sem loja ML) e de criativos substitui CRM como prioridade #1 e #2. CRM B2C (régua de recompra) continua relevante mas é prioridade 7 — depois de ter os canais ativos para gerar as primeiras compras."
+  }
+}

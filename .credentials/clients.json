@@ -1,0 +1,17 @@
+{
+  "78805eb1-3d26-43d5-bd38-a7a370c2fa2a": {
+    "client_id": "be395d00-343f-4a49-8a82-7d7546589a11",
+    "client_secret": "89cfb00977d1f022a95605d915b05a7829c238ff022d91795aeda25493e8d036",
+    "client_name": "Art Business"
+  },
+  "8236aec3-d0c2-46c6-928c-cf043792acc7": {
+    "client_id": "8236aec3-d0c2-46c6-928c-cf043792acc7",
+    "client_secret": "41a94466b5cfeeaf73ae0fe5b6ae1acf5051327381a50c3ab9cefcf7780131f2",
+    "client_name": "Parioca"
+  },
+  "9e9faee0-4730-4fe6-a982-c902401409f6": {
+    "client_id": "9e9faee0-4730-4fe6-a982-c902401409f6",
+    "client_secret": "bd95ac229e878c34747787bb68e46dd50a74d1fbce1eac0f2784cec2567a8f0b",
+    "client_name": "Dream Cursos e Profissões"
+  }
+}

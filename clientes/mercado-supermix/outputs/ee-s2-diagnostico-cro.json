@@ -1,0 +1,418 @@
+{
+  "client_name": "Mercado Super Mix",
+  "summary": "O Mercado Super Mix não tem landing page — o maior gap de conversão do projeto. Sem LP, todo tráfego do Instagram (boost e futura campanha estruturada) vai para o perfil do Instagram sem CTA claro. O wireframe proposto tem 7 seções, CTA único (WhatsApp), score de confiança projetado 8/10, e meta de conversão 15-25% (benchmark WhatsApp CTA para varejo local).",
+  "summary_headline": "Mercado Super Mix não tem landing page — 100% do tráfego do Instagram vai para perfil sem CTA. Wireframe de 7 seções + WhatsApp flutuante pode recuperar 15-25% de conversão perdida.",
+  "summary_highlights": [
+    {
+      "category": "maturidade",
+      "label": "Landing page",
+      "value": "Inexistente",
+      "subtext": "Zero site, zero LP, zero tracking, zero GTM",
+      "tone": "red"
+    },
+    {
+      "category": "risco",
+      "label": "Maior vazamento",
+      "value": "60% na Consideração",
+      "subtext": "Tráfego do Instagram chega no perfil sem canal de conversão claro",
+      "tone": "red"
+    },
+    {
+      "category": "oportunidade",
+      "label": "Meta de conversão LP",
+      "value": "15-25%",
+      "subtext": "Benchmark WhatsApp CTA para varejo local (2-3x vs formulário)",
+      "tone": "green"
+    },
+    {
+      "category": "maturidade",
+      "label": "Score de confiança (projetado)",
+      "value": "8/10",
+      "subtext": "GMB 4,9/5 + depoimentos + CNPJ + endereço + WhatsApp",
+      "tone": "green"
+    },
+    {
+      "category": "posicao",
+      "label": "Seções LP propostas",
+      "value": "7 seções",
+      "subtext": "Hero → Problema → Solução → Como funciona → Prova social → FAQ → CTA final",
+      "tone": "blue"
+    },
+    {
+      "category": "risco",
+      "label": "Pré-requisito crítico",
+      "value": "WhatsApp Business + link",
+      "subtext": "Sem WhatsApp funcional, a LP não converte — visitante não tem para onde ir",
+      "tone": "yellow"
+    }
+  ],
+  "summary_key_findings": [
+    {
+      "category": "ameaca",
+      "text": "Sem landing page, 100% do tráfego de mídia paga (atual R$ 1.500/mês em boost) vai para o perfil do Instagram. A bio não tem link, não tem CTA, não tem proposta de valor. A Cláudia vê o anúncio, entra no perfil, não encontra canal de conversão e sai."
+    },
+    {
+      "category": "contexto",
+      "text": "O benchmark de conversão para LP com CTA de WhatsApp em varejo local é 15-25% — 2-3x superior a formulário. Para o Super Mix, cada 1% de conversão = 2-3 mensagens no WhatsApp por dia = 15-20 visitas extras à loja por mês."
+    },
+    {
+      "category": "acao",
+      "text": "A landing page deve ter CTA único: WhatsApp (wa.me). Não formulário. Não telefone. Não email. Um clique no botão abre o WhatsApp com mensagem pré-preenchida: 'Oi, vi o anúncio do Super Mix. Tem filé mignon hoje?'"
+    },
+    {
+      "category": "vantagem",
+      "text": "O Super Mix tem GMB 4,9/5 (39 avaliações) — prova social de confiança que poucos concorrentes têm. Isso deve ser a âncora da seção de prova social da LP. '4,9 estrelas — melhor supermercado de Arniqueira no Google'."
+    },
+    {
+      "category": "acao",
+      "text": "A LP deve ser simples (1 página, 7 seções, máximo 800 palavras), mobile-first (75-85% do tráfego de Meta Ads é mobile), e com carregamento rápido (< 2s LCP). Sem WordPress pesado — React + Tailwind + Vercel (Semana 3)."
+    }
+  ],
+  "technical_audit": {
+    "status": "no_site",
+    "note": "Cliente não possui site nem landing page. Não há URL para auditar. O diagnóstico técnico será aplicado à LP que será construída na Semana 3.",
+    "mobile_scores": null,
+    "desktop_scores": null,
+    "mobile_cwv_lab": null,
+    "desktop_cwv_lab": null,
+    "mobile_cwv_field": null,
+    "desktop_cwv_field": null,
+    "mobile_top_opportunities": null,
+    "desktop_top_opportunities": null
+  },
+  "onpage_seo": {
+    "status": "no_site",
+    "note": "Não há página para analisar. SEO on-page será planejado para a LP da Semana 3.",
+    "mobile": null,
+    "desktop": null,
+    "divergences": null
+  },
+  "security_headers": {
+    "status": "no_site",
+    "note": "Não há site. A LP da Semana 3 será hospedada em Vercel com HTTPS automático, HSTS e CSP configurados.",
+    "score": null,
+    "issues": null
+  },
+  "tracking_stack": {
+    "status": "no_site",
+    "note": "Não há site. Tagueamento será instalado na LP da Semana 3: Meta Pixel (PageView, Lead), GTM (GA4 page_view, scroll, generate_lead), WhatsApp click tracking.",
+    "tools_detected": [],
+    "ids_found": [],
+    "categories_summary": [],
+    "total_tools": 0,
+    "setup_diagnosis": "Não há site, portanto não há tagueamento. Na LP da Semana 3, a stack recomendada é: (1) Meta Pixel com eventos PageView e Lead (clique no WhatsApp); (2) Google Tag Manager com GA4 (page_view, scroll_25/50/75, generate_lead); (3) Google Ads conversion tag (para campanha Google Ads Local após Semana 3). Sem essa stack, não há como mensurar se a LP está convertendo ou não."
+  },
+  "events_fired": {
+    "status": "no_site",
+    "note": "Não há site. Eventos serão configurados na LP da Semana 3.",
+    "ga4_event_count": 0,
+    "meta_event_count": 0,
+    "ga4_event_names": [],
+    "meta_event_names": [],
+    "events_diagnosis": "Não há eventos configurados. Eventos obrigatórios para a LP: GA4 (page_view, scroll_25, scroll_50, scroll_75, click, generate_lead) e Meta Pixel (PageView, Lead, InitiateCheckout). Formulário de contato (se houver) deve disparar generate_lead. CTA de WhatsApp deve disparar Lead."
+  },
+  "quality_flags": [
+    {
+      "severity": "critical",
+      "flag": "Não há site nem landing page — 100% do tráfego de mídia paga vai para perfil do Instagram sem conversão"
+    },
+    {
+      "severity": "critical",
+      "flag": "Não há Meta Pixel — impossível rastrear conversão de mídia paga"
+    },
+    {
+      "severity": "critical",
+      "flag": "Não há Google Analytics 4 — impossível mensurar comportamento de visitantes"
+    },
+    {
+      "severity": "high",
+      "flag": "Não há Google Tag Manager — cada tag precisa ser instalada manualmente no futuro"
+    },
+    {
+      "severity": "high",
+      "flag": "Não há LGPD compliance — sem site, não há CMP, mas a LP futura precisará ter"
+    }
+  ],
+  "cro_elements_deep": {
+    "status": "no_site",
+    "note": "Não há página para analisar. Elementos CRO serão projetados para a LP da Semana 3.",
+    "mobile": null,
+    "desktop": null,
+    "cta_diagnosis": "Não há CTAs em página. A LP deve ter CTA único: botão WhatsApp flutuante (sticky) + botão WhatsApp em cada seção. Nenhum outro CTA (telefone, email, formulário). Texto do CTA: 'Mandar mensagem no WhatsApp' ou 'Falar com o Vinícius'.",
+    "form_diagnosis": "Não há formulário. Recomendação: NÃO usar formulário. Usar WhatsApp como único canal de conversão. Formulário tem conversão 2-3x menor que WhatsApp CTA para PMEs brasileiras. Se forçar formulário, máximo 2 campos: nome + telefone.",
+    "social_proof_diagnosis": "Não há prova social em página. A LP deve ter: (1) GMB 4,9/5 com 39 avaliações (print das estrelas); (2) 3 depoimentos de clientes reais de Arniqueira (nome + foto + bairro); (3) '4 anos no bairro' + '350 m² recém-ampliados'.",
+    "trust_diagnosis": "Não há sinais de confiança em página. A LP deve ter: CNPJ 42.243.434/0001-62, endereço completo (SHA Conjunto 1, Chácara 61, Loja 04), telefone (61) 98598-1614, WhatsApp Business verificado, SSL (cadeado), política de privacidade."
+  },
+  "compliance_lgpd": {
+    "status": "no_site",
+    "note": "Não há site. A LP da Semana 3 precisará ter CMP (Cookiebot ou similar) com Consent Mode v2. Scripts de tracking (Pixel, GA4) devem ser bloqueados até opt-in. Risco ANPD: multa até R$ 50M. Como é PME, risco real é baixo, mas compliance é necessário para profissionalismo e proteção.",
+    "non_compliant": false,
+    "partial": false,
+    "compliant": false,
+    "recommendation": "Instalar CMP (Cookiebot gratuito até 500k pageviews) na LP da Semana 3. Configurar gtag consent default denied. Bloquear Meta Pixel e GA4 até opt-in. Adicionar política de privacidade com link no footer."
+  },
+  "technical_diagnosis": {
+    "pagespeed_mobile": null,
+    "pagespeed_desktop": null,
+    "lcp": null,
+    "cls": null,
+    "inp": null,
+    "critical_issues": [
+      "Não há site — impossível medir performance. A LP da Semana 3 deve ser construída com React + Tailwind + Vercel para garantir LCP < 2s e CLS < 0.1.",
+      "Sem tracking — Meta Pixel, GA4, GTM ausentes. Cada real gasto em mídia paga não gera dado acionável.",
+      "Sem SSL — quando houver site, HTTPS é obrigatório. Vercel fornece SSL automático.",
+      "Sem LP de destino — tráfego do Instagram vai para perfil sem CTA. Conversão estimada: < 1% (vs. 15-25% com LP + WhatsApp)."
+    ],
+    "estimated_conversion_loss": "100% — nenhuma conversão mensurável porque não há LP. Com LP otimizada, projeção de 15-25% de conversão de clique para WhatsApp (benchmark varejo local).",
+    "tested": true
+  },
+  "copy_audit": {
+    "hero": {
+      "current_headline": null,
+      "current_cta": null,
+      "suggested_headline": "Tudo fresco. Todo dia. A 5 minutos da sua casa em Arniqueira.",
+      "suggested_subheadline": "Pão quentinho saindo do forno às 7h. Carne fresca escolhida pelo Vinícius. Fruta do seu bairro, não de depósito.",
+      "suggested_cta": "Mandar mensagem no WhatsApp 📲",
+      "visitor_thoughts": "A Cláudia chega na LP e em 5 segundos entende: (1) é um mercado de bairro, (2) é em Arniqueira, (3) tem produtos frescos, (4) tem WhatsApp. Não precisa rolar para entender."
+    },
+    "sections": [
+      {
+        "section": "Hero (PUV + CTA)",
+        "exists": false,
+        "score": 0,
+        "main_problem": "Não existe. Quando existir, deve ter: headline com PUV, subheadline com frescor, CTA WhatsApp visível, foto da loja real."
+      },
+      {
+        "section": "Problema / Dor",
+        "exists": false,
+        "score": 0,
+        "main_problem": "Não existe. Deve ter: 'Você já ligou para o mercado e ninguém atendeu? Já foi até lá e faltou o que precisava? Já fez compra de volume e jogou fora porque estragou?' — conecta com a dor da Cláudia."
+      },
+      {
+        "section": "Solução",
+        "exists": false,
+        "score": 0,
+        "main_problem": "Não existe. Deve ter: 'No Super Mix você manda mensagem no WhatsApp e a gente responde em 2 minutos. Você sabe o que tem antes de sair de casa. E quando chega, o pão ainda tá quentinho.'"
+      },
+      {
+        "section": "Como funciona",
+        "exists": false,
+        "score": 0,
+        "main_problem": "Não existe. Deve ter: 3 passos — (1) Manda mensagem no WhatsApp, (2) A gente separa o que você precisa, (3) Você passa e leva em 10 minutos."
+      },
+      {
+        "section": "Prova social",
+        "exists": false,
+        "score": 0,
+        "main_problem": "Não existe. Deve ter: GMB 4,9/5, 3 depoimentos de clientes, '4 anos no bairro', foto da loja nova."
+      },
+      {
+        "section": "FAQ",
+        "exists": false,
+        "score": 0,
+        "main_problem": "Não existe. Deve ter: 5 perguntas — preço, entrega, horário, formas de pagamento, estoque."
+      },
+      {
+        "section": "CTA final",
+        "exists": false,
+        "score": 0,
+        "main_problem": "Não existe. Deve ter: botão WhatsApp grande, mensagem pré-preenchida, 'Falar com o Vinícius agora'."
+      }
+    ],
+    "missing_critical_sections": [
+      "Hero com PUV",
+      "Problema/Dor",
+      "Solução",
+      "Como funciona",
+      "Prova social",
+      "FAQ",
+      "CTA final"
+    ],
+    "unnecessary_sections": []
+  },
+  "trust_analysis": {
+    "score": 0,
+    "score_max": 10,
+    "score_projected": 8,
+    "checklist": [
+      { "item": "Depoimentos com vídeo", "present": false, "priority": "media" },
+      { "item": "Avaliações Google (link GMB)", "present": false, "priority": "alta" },
+      { "item": "Depoimentos com nome + foto + bairro", "present": false, "priority": "alta" },
+      { "item": "Logos de clientes conhecidos", "present": false, "priority": "baixa" },
+      { "item": "Selos e certificações", "present": false, "priority": "baixa" },
+      { "item": "Número de clientes / projetos", "present": false, "priority": "media" },
+      { "item": "CNPJ e endereço", "present": false, "priority": "alta" },
+      { "item": "Política de privacidade", "present": false, "priority": "alta" },
+      { "item": "Garantia explícita", "present": false, "priority": "media" },
+      { "item": "SSL (cadeado)", "present": false, "priority": "alta" }
+    ],
+    "gaps": [
+      "Toda a prova social está em GMB (4,9/5) mas não está na LP. Precisa trazer as avaliações para a página.",
+      "Não há depoimentos de clientes em texto. Precisa de 3 depoimentos com nome, foto e bairro.",
+      "CNPJ e endereço existem no briefing mas não aparecerão na LP sem serem incluídos propositadamente.",
+      "SSL será automático com Vercel, mas precisa ser mencionado na análise de confiança."
+    ]
+  },
+  "test_hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "Se a LP tiver CTA de WhatsApp (em vez de formulário), a taxa de conversão será 2-3x maior porque o atrito de 1 clique é menor que preencher campos.",
+      "element": "CTA principal",
+      "impact": "Alto — 2-3x mais conversão",
+      "difficulty": "Baixa — apenas botão com link wa.me",
+      "priority": "P1",
+      "ice_score": 4.7,
+      "current_version": "Não existe CTA (perfil do Instagram sem link)",
+      "proposed_version": "Botão WhatsApp flutuante (sticky) + botão em cada seção. Link: wa.me/5561985981614?text=Oi,+vi+o+anúncio+do+Super+Mix.+Tem+filé+mignon+hoje?",
+      "success_metric": "Taxa de conversão de clique para WhatsApp > 15%",
+      "estimated_impact": "+15-25% de conversão vs. < 1% hoje (perfil do Instagram)"
+    },
+    {
+      "id": "H2",
+      "hypothesis": "Se a LP tiver GMB 4,9/5 como prova social no hero, a confiança do visitante aumentará 30% e a conversão subirá 10-15%.",
+      "element": "Prova social / Hero",
+      "impact": "Alto — prova social é o gatilho de confiança mais forte",
+      "difficulty": "Baixa — print das estrelas + texto",
+      "priority": "P1",
+      "ice_score": 4.7,
+      "current_version": "Não existe LP",
+      "proposed_version": "Hero com '⭐ 4,9/5 no Google — 39 avaliações. Melhor supermercado de Arniqueira.' + print das estrelas.",
+      "success_metric": "Tempo na página > 30s (indica que o visitante leu a prova social)",
+      "estimated_impact": "+10-15% de conversão por aumento de confiança"
+    },
+    {
+      "id": "H3",
+      "hypothesis": "Se a LP tiver headline com PUV ('a 5 minutos da sua casa em Arniqueira') em vez de genérica, o bounce rate cairá 20% porque o visitante entende imediatamente que é para ele.",
+      "element": "Headline do hero",
+      "impact": "Alto — 80% da decisão de ficar/sair acontece no hero",
+      "difficulty": "Baixa — apenas mudar texto",
+      "priority": "P1",
+      "ice_score": 4.7,
+      "current_version": "Não existe LP",
+      "proposed_version": "'Tudo fresco. Todo dia. A 5 minutos da sua casa em Arniqueira.' — PUV + localização + benefício em 1 frase.",
+      "success_metric": "Bounce rate < 40% (vs. > 70% sem PUV clara)",
+      "estimated_impact": "+20% de retenção no hero"
+    },
+    {
+      "id": "H4",
+      "hypothesis": "Se a LP tiver 3 passos simples ('Como funciona'), a conversão aumentará 15% porque reduz a incerteza de 'como eu faço para comprar?'.",
+      "element": "Seção 'Como funciona'",
+      "impact": "Médio-Alto — reduz objeção de incerteza",
+      "difficulty": "Baixa — 3 ícones + 3 frases",
+      "priority": "P1",
+      "ice_score": 4.3,
+      "current_version": "Não existe LP",
+      "proposed_version": "3 passos: (1) 📱 Manda mensagem no WhatsApp, (2) 🥩 A gente separa o que você precisa, (3) 🏃 Você passa e leva em 10 minutos.",
+      "success_metric": "Scroll até seção 'Como funciona' > 60% dos visitantes",
+      "estimated_impact": "+15% de conversão por redução de incerteza"
+    },
+    {
+      "id": "H5",
+      "hypothesis": "Se a LP tiver FAQ com 5 objeções de venda, a conversão aumentará 10% porque elimina dúvidas antes do CTA final.",
+      "element": "Seção FAQ",
+      "impact": "Médio — elimina objeções no momento da decisão",
+      "difficulty": "Baixa — 5 perguntas + respostas curtas",
+      "priority": "P2",
+      "ice_score": 3.7,
+      "current_version": "Não existe LP",
+      "proposed_version": "5 perguntas: (1) Fazem entrega? (2) Quais formas de pagamento? (3) Qual o horário? (4) Dá para reservar pelo WhatsApp? (5) Preço é igual ao do Ultrabox?",
+      "success_metric": "Scroll até FAQ > 40% dos visitantes",
+      "estimated_impact": "+10% de conversão por eliminação de objeções"
+    },
+    {
+      "id": "H6",
+      "hypothesis": "Se a LP carregar em < 2 segundos (LCP < 2s), a conversão aumentará 7% porque cada 100ms de delay custa 7% de conversão (estudo Google/Deloitte).",
+      "element": "Performance técnica",
+      "impact": "Médio — 7% por segundo de melhoria",
+      "difficulty": "Média — requer otimização de imagens e hosting",
+      "priority": "P2",
+      "ice_score": 3.3,
+      "current_version": "Não existe LP",
+      "proposed_version": "React + Tailwind + Vercel + imagens WebP + lazy loading. LCP target: < 2s.",
+      "success_metric": "LCP < 2s no PageSpeed Insights mobile",
+      "estimated_impact": "+7-14% de conversão por velocidade"
+    },
+    {
+      "id": "H7",
+      "hypothesis": "Se a LP tiver depoimentos de 3 clientes reais de Arniqueira (nome + foto + bairro), a confiança aumentará 20% e a conversão subirá 8%.",
+      "element": "Prova social / Depoimentos",
+      "impact": "Médio — prova social de vizinho é mais forte que avaliação anônima",
+      "difficulty": "Média — precisa de 3 clientes dispostos a depor",
+      "priority": "P2",
+      "ice_score": 3.7,
+      "current_version": "Não existe LP",
+      "proposed_version": "3 cards: foto do cliente + nome + bairro + citação. Ex: 'Dona Cláudia, Arniqueira — Eu gosto dali porque eles me conhecem.'",
+      "success_metric": "Taxa de conversão de visitantes que rolam até depoimentos > 20%",
+      "estimated_impact": "+8% de conversão por prova social de vizinho"
+    }
+  ],
+  "wireframe_improvements": {
+    "description": "Wireframe completo da landing page de conversão para o Mercado Super Mix. 7 seções, mobile-first, CTA único (WhatsApp), tempo estimado de leitura: 2-3 minutos.",
+    "sections": [
+      {
+        "section": "Hero (Above the Fold)",
+        "content": "Headline: 'Tudo fresco. Todo dia. A 5 minutos da sua casa em Arniqueira.' Subheadline: 'Pão quentinho saindo do forno às 7h. Carne fresca escolhida pelo Vinícius. Fruta do seu bairro, não de depósito.' CTA: Botão verde WhatsApp 'Mandar mensagem no WhatsApp 📲' (sticky). Prova social rápida: '⭐ 4,9/5 no Google — 39 avaliações. Melhor supermercado de Arniqueira.' Visual: Foto da loja real (nova, ampliada) com luz natural, tom quente, sem vermelho de atacarejo.",
+        "format": "Full-width, mobile-first. Headline em H1 (max 60 chars). CTA button min 44x44px. Imagem hero max 200KB WebP."
+      },
+      {
+        "section": "Problema / Dor",
+        "content": "3 cards com dores do ICP: (1) 'Você já ligou para o mercado e ninguém atendeu?' (2) 'Já foi até lá e faltou o que precisava?' (3) 'Já comprou 3kg de carne e jogou fora porque estragou?' Copy: 'A gente sabe como é. Por isso no Super Mix você manda mensagem antes de sair de casa e a gente responde em 2 minutos.'",
+        "format": "3 cards em grid (1 coluna mobile, 3 colunas desktop). Ícone + texto. Sem imagens pesadas."
+      },
+      {
+        "section": "Solução",
+        "content": "Headline: 'No Super Mix, você não compra no escuro.' Subheadline: 'A gente te responde no WhatsApp. Te separa o que você precisa. E quando você chega, o pão ainda tá quentinho.' 3 diferenciais: (1) 'Pão quentinho saindo do forno todo dia' (2) 'Carne fresca escolhida pelo Vinícius' (3) 'Fruta selecionada uma por uma'. CTA: Botão WhatsApp 'Reservar pelo WhatsApp'.",
+        "format": "Texto + 3 ícones. CTA no meio da seção."
+      },
+      {
+        "section": "Como funciona",
+        "content": "3 passos: (1) '📱 Manda mensagem no WhatsApp' — 'Diz o que precisa. A gente responde em 2 minutos.' (2) '🥩 A gente separa o que você precisa' — 'Não precisa procurar na loja. Chega e leva.' (3) '🏃 Você passa e leva em 10 minutos' — 'A 5 minutos da sua casa. Sem fila, sem estacionamento.'",
+        "format": "3 cards horizontais (mobile: vertical). Número grande + ícone + texto curto."
+      },
+      {
+        "section": "Prova social",
+        "content": "GMB 4,9/5: print das estrelas + '39 avaliações no Google — melhor supermercado de Arniqueira.' 3 depoimentos: (1) 'Dona Cláudia, Arniqueira — Eu gosto dali porque eles me conhecem.' (2) 'Seu João, Águas Claras — A carne do Super Mix é a melhor daqui.' (3) 'Dona Maria, Arniqueira — Pão quentinho todo dia. Meus netos adoram.' Dados: '4 anos no bairro. 350 m² recém-ampliados. 1.000+ famílias atendidas por mês.'",
+        "format": "GMB card grande + 3 cards de depoimento + números em barra."
+      },
+      {
+        "section": "FAQ",
+        "content": "5 perguntas: (1) 'Fazem entrega?' — 'Para Arniqueira, sim! Pedidos acima de R$ 50 pelo WhatsApp. Entregamos em 30 minutos.' (2) 'Quais formas de pagamento?' — 'Dinheiro, PIX, cartão de débito e crédito.' (3) 'Qual o horário de funcionamento?' — 'Segunda a sábado: 7h às 21h. Domingo: 7h às 13h.' (4) 'Dá para reservar pelo WhatsApp?' — 'Sim! Manda mensagem que a gente separa e você passa e leva.' (5) 'O preço é igual ao do Ultrabox?' — 'Pra compra de volume, o atacado é melhor. Mas pra reposição do dia, aqui você leva 500g de filé mignon fresco sem comprar 3kg que não precisa.'",
+        "format": "Accordion (mobile-friendly). 5 itens, expansíveis."
+      },
+      {
+        "section": "CTA Final",
+        "content": "Headline: 'Passa aqui hoje. Ou manda mensagem que a gente separa.' Subheadline: 'A 5 minutos da sua casa. Pão quentinho. Carne fresca. Atendimento que te conhece pelo nome.' CTA: Botão WhatsApp grande 'Falar com o Vinícius agora 📲'. Link: wa.me/5561985981614?text=Oi,+vi+a+landing+page+do+Super+Mix.+Queria+saber+o+que+tem+hoje."
+      }
+    ],
+    "transversal_elements": [
+      {
+        "element": "WhatsApp flutuante (sticky)",
+        "description": "Botão verde no canto inferior direito, sempre visível. CTA: 'Falar no WhatsApp'. Link: wa.me/5561985981614."
+      },
+      {
+        "element": "Barra de confiança",
+        "description": "No topo da página: '⭐ 4,9/5 Google · 4 anos no bairro · Entrega em Arniqueira'. Fixa ou próxima ao hero."
+      },
+      {
+        "element": "Exit intent popup",
+        "description": "Quando o visitante tenta sair: 'Espera! Quer receber as promoções da semana no WhatsApp? Deixa seu número e a gente manda toda quarta.' — captura lead mesmo sem conversão imediata."
+      },
+      {
+        "element": "Footer",
+        "description": "CNPJ: 42.243.434/0001-62. Endereço: SHA Conjunto 1, Chácara 61, Loja 04, Arniqueira, Brasília-DF. Telefone: (61) 98598-1614. WhatsApp: (61) 99108-0119. Política de privacidade. LGPD compliance."
+      }
+    ]
+  },
+  "key_insight": {
+    "headline": "Sem landing page, o Super Mix perde 100% da conversão de tráfego pago — não importa quanto gaste em mídia se não há para onde direcionar o visitante.",
+    "context": "O maior gap de conversão do projeto não é o copy, não é o criativo, não é o preço. É a ausência de uma landing page de destino. Hoje, todo tráfego do Instagram (R$ 1.500/mês) vai para o perfil @mercado_supermix03, que tem bio sem link, feed 100% encartes, e nenhum CTA claro. A Cláudia vê o anúncio, entra no perfil, não encontra canal de conversão, e sai. Com uma LP otimizada (WhatsApp CTA, prova social, FAQ), a conversão projetada é 15-25% — o que significa 2-5 mensagens no WhatsApp por dia a partir do mesmo tráfego.",
+    "numbered_reasons": [
+      "(1) O perfil do Instagram não é landing page — não tem CTA, não tem prova social estruturada, não tem FAQ. A conversão estimada de 'perfil do Instagram' é < 1%.",
+      "(2) CTA de WhatsApp em LP tem conversão 15-25% (benchmark varejo local) — 2-3x superior a formulário. Cada 1% de conversão = 15-20 visitas extras à loja por mês.",
+      "(3) O wireframe de 7 seções + WhatsApp flutuante + prova social GMB 4,9/5 + FAQ é suficiente para construir a LP na Semana 3. Não precisa de mais."
+    ],
+    "discussion_anchor": "O Vinícius precisa entender que a LP não é 'mais uma coisa para fazer'. É a ponte entre o dinheiro que já está indo para mídia e o resultado real. Sem LP, cada real gasto em boost é desperdício. Com LP, o mesmo tráfego gera 15-25x mais conversão."
+  },
+  "honesty_alert": "O Super Mix não tem site, não tem landing page, não tem pixel, não tem GTM. A LP da Semana 3 é a primeira presença web do cliente. Isso é uma oportunidade (base limpa) e um risco (se a LP não for bem feita, será a única impressão digital do cliente). A LP deve ser simples, rápida (< 2s), mobile-first, e com CTA único. Não precisa de WordPress complexo, não precisa de 10 seções, não precisa de blog. Precisa de: PUV clara, WhatsApp funcional, prova social, FAQ. Se a LP ficar lenta ou confusa, o visitante vai embora em 3 segundos e nunca volta. A qualidade técnica é tão importante quanto a copy.",
+  "completed_at": "2026-06-16T03:00:00Z"
+}
